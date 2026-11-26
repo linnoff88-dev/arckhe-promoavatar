@@ -2,13 +2,13 @@ Formato escolhido: erro comum
 Ganchos descartados: "Você nêo vai ser substituído pela IA." (slogan do público, fecha em si); "Seus alunos estêo usando IA." (todo mundo já sabe, sem lacuna); "A imagem nêo é mais prova." (tese, nêo gancho); "Proíba o celular na sala." (ordem que contradiz a tese).
 
 ### FALA
-A turma inteira acreditou na foto errada. Cláudia, professora de história, levou uma imagem histórica pra aula e trinta alunos discutiram o contexto por dez minutos. A imagem tinha sido gerada na véspera. O erro comum é o professor reagir proibindo. Proibir só tira a cena da sua frente, ela continua no celular deles no recreio. O que Cláudia fez foi virar a aula: gerou, ali, três versões da mesma cena e pediu pra turma achar o que denunciava cada uma. Ninguém dormiu nessa aula. Ela nêo virou professora de tecnologia. Continuou professora de história, com uma aula que a internet nêo dá. Entre agora no inema.club e comece pela trilha FEP, Engenharia de Prompts. Nêo ensine a desconfiar. Ensine a verificar.
+A turma inteira acreditou na foto errada. Cláudia, professora de história, levou uma imagem histórica pra aula e trinta alunos discutiram o contexto por dez minutos. A imagem tinha sido gerada na véspera. O erro comum é o professor reagir proibindo. Proibir só tira a cena da sua frente, ela continua no celular deles no recreio. O que Cláudia fez foi virar a aula: gerou, ali, três versões da mesma cena e pediu pra turma achar o que denunciava cada uma. Ninguém dormiu nessa aula. Ela nêo virou professora de tecnologia. Continuou professora de história, com uma aula que a internet nêo dá. Entre agora no ARCKHÉ AI e comece pela trilha FEP, Engenharia de Prompts. Nêo ensine a desconfiar. Ensine a verificar.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: a turma inteira acreditou na foto errada
 RETENÇêO: o que ela fez em vez de proibir — e por que ninguém dormiu
 ENGAJAMENTO: comenta se um aluno seu já entregou algo gerado por IA
-CTA: trilha FEP — Engenharia de Prompts, no inema.club
+CTA: trilha FEP — Engenharia de Prompts, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "A turma inteira acreditou na foto errada" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: NINGUÉM DORMIU | NESSA AULA
 hook: a turma inteira caçando o detalhe que {denuncia}
 prompt: Teenagers crowded around a printed image on a classroom table, one circling a detail with chalk in hand, all attention on the same spot, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: ENGENHARIA | DE PROMPTS
 hook: nêo ensine a desconfiar, ensine a {verificar}
 prompt: A Brazilian teacher in her forties opening a laptop at her home kitchen table at night, stack of student notebooks beside it, focused, photorealistic editorial
 
 ## ESTRUTURA
-Dor (a prova visual que sustentava a aula deixou de valer) → possibilidade (a mesma tecnologia vira o exercício) → demonstraçêo (Cláudia gera três versões e a turma caça o que denuncia cada uma) → CTA gratuito (trilha FEP — Engenharia de Prompts, inema.club). Lacuna aberta em "acreditou na foto errada" e fechada em "ensine a verificar".
+Dor (a prova visual que sustentava a aula deixou de valer) → possibilidade (a mesma tecnologia vira o exercício) → demonstraçêo (Cláudia gera três versões e a turma caça o que denuncia cada uma) → CTA gratuito (trilha FEP — Engenharia de Prompts, ARCKHÉ AI). Lacuna aberta em "acreditou na foto errada" e fechada em "ensine a verificar".

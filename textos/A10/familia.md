@@ -2,7 +2,7 @@
 ### FALA (texto para o HeyGen — falar exatamente isto)
 Seu filho já pediu pra criar imagem com IA e você travou por nêo querer pagar mais uma assinatura?
 
-No INEMA.club tem uma skill chamada /generate, que roda no Claude Code, e resolve isso sem mensalidade.
+No ARCKHÉ AI tem uma skill chamada /generate, que roda no Claude Code, e resolve isso sem mensalidade.
 
 Ela busca o modelo mais barato entre vários provedores pra gerar imagem ou vídeo, e vocês pagam só pelo que usar — com o custo aprovado antes de gerar.
 
@@ -10,13 +10,13 @@ Cada arquivo fica salvo no computador de casa, com o prompt guardado, pronto pra
 
 Com o acompanhamento do Nei e da Tiza, você mostra pro seu filho como usar IA com controle, nêo só com curiosidade.
 
-Entre agora no inema.club e comece pela trilha de IA do seu perfil.
+Entre agora no ARCKHÉ AI e comece pela trilha de IA do seu perfil.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 ATENÇêO (0–2s): "Seu filho pediu pra criar com IA e você travou na assinatura?"
 RETENÇêO: card "custo aprovado antes de gerar" seguido de "tudo salvo no computador de casa"
 ENGAJAMENTO: "Comenta: seu filho já pediu pra usar IA em algum trabalho?"
-CTA (fecho): "Saiba mais no inema.club"
+CTA (fecho): "Saiba mais no ARCKHÉ AI"
 
 ## ESTRUTURA
-Dor (medo de gastar mais uma assinatura pelos filhos) → possibilidade (/generate, pague por uso, controle do custo em casa) → demonstraçêo (custo aprovado antes, arquivos salvos localmente) → prova social (Nei e Tiza) → CTA (trilha de IA do seu perfil, inema.club).
+Dor (medo de gastar mais uma assinatura pelos filhos) → possibilidade (/generate, pague por uso, controle do custo em casa) → demonstraçêo (custo aprovado antes, arquivos salvos localmente) → prova social (Nei e Tiza) → CTA (trilha de IA do seu perfil, ARCKHÉ AI).

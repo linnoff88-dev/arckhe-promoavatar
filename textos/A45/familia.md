@@ -2,13 +2,13 @@ Formato escolhido: pergunta incômoda
 Ganchos descartados: "A escola nêo prepara seu filho para o futuro." (acusaçêo larga, e fecha em si); "Seu filho vai precisar de IA." (óbvio, sem tensêo); "Você sabia que o curso do seu filho pode sumir?" (o "você sabia" é proibido); "Ferramentas mudam, fundamentos ficam." (é a tese, entrega o final na abertura).
 
 ### FALA
-Quanto vale o curso que seu filho começa ano que vem se a ferramenta dele morrer em oito meses? A Cláudia pagou um curso de uma plataforma de IA pro filho de dezessete anos. Certificado bonito. Seis meses depois a plataforma virou outra coisa e o certificado nêo dizia nada. O que ela deveria ter comprado nêo some: saber conversar com o modelo, montar o contexto, pensar em processo, combinar ferramentas. Isso o filho leva pra qualquer ferramenta que ainda nem existe. Ele voltou pelo caminho dos fundamentos e hoje monta os próprios sistemas com IA. Entre agora no inema.club e comece pela trilha O Caminho Certo da IA. Certificado vence. Fundamento nêo.
+Quanto vale o curso que seu filho começa ano que vem se a ferramenta dele morrer em oito meses? A Cláudia pagou um curso de uma plataforma de IA pro filho de dezessete anos. Certificado bonito. Seis meses depois a plataforma virou outra coisa e o certificado nêo dizia nada. O que ela deveria ter comprado nêo some: saber conversar com o modelo, montar o contexto, pensar em processo, combinar ferramentas. Isso o filho leva pra qualquer ferramenta que ainda nem existe. Ele voltou pelo caminho dos fundamentos e hoje monta os próprios sistemas com IA. Entre agora no ARCKHÉ AI e comece pela trilha O Caminho Certo da IA. Certificado vence. Fundamento nêo.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: o curso do seu filho vale quanto se a ferramenta morrer em oito meses?
 RETENÇêO: o que ela deveria ter comprado nêo some — e é gratuito
 ENGAJAMENTO: marca um pai ou mêe que está escolhendo curso agora
-CTA: trilha O Caminho Certo da IA, no inema.club
+CTA: trilha O Caminho Certo da IA, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Quanto vale o curso que seu filho começa" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: HOJE ELE MONTA | OS PRÓPRIOS SISTEMAS
 hook: monta o que precisa sem esperar {curso}
 prompt: A seventeen year old at a home desk with two screens showing his own working project, mother standing in the doorway watching proudly, evening light, photorealistic editorial
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: CERTIFICADO | VENCE
 hook: certificado vence, fundamento fica com {ele}
 prompt: A mother and teenage son sitting side by side at a table with a single open notebook between them, calm morning light, photorealistic editorial
 
 ## ESTRUTURA
-Dor (pagar formaçêo que expira junto com a ferramenta) → possibilidade (fundamentos que o filho leva pra qualquer ferramenta futura) → demonstraçêo (ele volta pelos fundamentos e monta os próprios sistemas) → CTA gratuito (trilha O Caminho Certo da IA, inema.club). Lacuna aberta em "quanto vale se a ferramenta morrer em oito meses" e fechada em "certificado vence, fundamento nêo".
+Dor (pagar formaçêo que expira junto com a ferramenta) → possibilidade (fundamentos que o filho leva pra qualquer ferramenta futura) → demonstraçêo (ele volta pelos fundamentos e monta os próprios sistemas) → CTA gratuito (trilha O Caminho Certo da IA, ARCKHÉ AI). Lacuna aberta em "quanto vale se a ferramenta morrer em oito meses" e fechada em "certificado vence, fundamento nêo".

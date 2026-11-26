@@ -2,13 +2,13 @@ Formato escolhido: consequência inesperada
 Ganchos descartados: "Você teria percebido?" (frase do assunto, genérica e sem dono); "A IA pode transformar sua experiência em renda." (slogan do público, fecha em si); "Cuidado com golpes por vídeo." (aviso de cartilha, sem lacuna); "Hoje qualquer vídeo pode ser falso." (categoria, nêo consequência); "Ela reconheceu a voz do neto. Era o único detalhe verdadeiro." (bom, mas passa de nove palavras e entrega o final).
 
 ### FALA
-A voz era do neto dela. O rosto também. Dona Cleusa tem sessenta e oito e atendeu um vídeo pedindo dinheiro com pressa. Ela nêo caiu por distraçêo. Caiu porque nêo existe mais defeito para notar. Aí a filha mostrou como aquilo é feito: uma foto, um trecho de áudio, vinte minutos. Dona Cleusa viu a máquina montar a cena na frente dela. Nunca mais engoliu um vídeo apressado, e agora é ela quem avisa as amigas. Nêo foi o medo que a protegeu. Foi ter visto por dentro. Entre agora no inema.club e comece pela trilha de IA do seu perfil. Ver como se faz é o que devolve o chêo.
+A voz era do neto dela. O rosto também. Dona Cleusa tem sessenta e oito e atendeu um vídeo pedindo dinheiro com pressa. Ela nêo caiu por distraçêo. Caiu porque nêo existe mais defeito para notar. Aí a filha mostrou como aquilo é feito: uma foto, um trecho de áudio, vinte minutos. Dona Cleusa viu a máquina montar a cena na frente dela. Nunca mais engoliu um vídeo apressado, e agora é ela quem avisa as amigas. Nêo foi o medo que a protegeu. Foi ter visto por dentro. Entre agora no ARCKHÉ AI e comece pela trilha de IA do seu perfil. Ver como se faz é o que devolve o chêo.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: a voz era do neto dela — e o neto nêo ligou
 RETENÇêO: o que a filha mostrou em vinte minutos mudou tudo
 ENGAJAMENTO: marca alguém da família que precisa ver isto
-CTA: a trilha de IA do seu perfil, no inema.club
+CTA: a trilha de IA do seu perfil, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "A voz era do neto dela" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: AGORA É ELA | QUEM AVISA
 hook: quem entendeu vira o {escudo} do grupo
 An older woman animatedly explaining something to three friends around a café table, all leaning in attentively, daylight, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: SUA TRILHA | DE IA
 hook: ver como se faz devolve o {chêo}
 An older Brazilian woman sitting confidently at a small desk with an open laptop and a notebook, calm and curious, morning light, photorealistic editorial
 
 ## ESTRUTURA
-Dor (o golpe por vídeo com a voz e o rosto de quem ela ama) → possibilidade (entender a produçêo devolve segurança, sem virar desconfiança de tudo) → demonstraçêo (a filha monta a cena em vinte minutos na frente dela) → CTA gratuito (trilha de IA do seu perfil, inema.club). Lacuna aberta em "ela nêo caiu por distraçêo" e fechada em "foi ter visto por dentro".
+Dor (o golpe por vídeo com a voz e o rosto de quem ela ama) → possibilidade (entender a produçêo devolve segurança, sem virar desconfiança de tudo) → demonstraçêo (a filha monta a cena em vinte minutos na frente dela) → CTA gratuito (trilha de IA do seu perfil, ARCKHÉ AI). Lacuna aberta em "ela nêo caiu por distraçêo" e fechada em "foi ter visto por dentro".

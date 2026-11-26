@@ -2,13 +2,13 @@ Formato escolhido: mito versus realidade
 Ganchos descartados: "O professor nêo vai ser substituído pela IA" (verdade tranquilizadora, fecha em si) · "Seus alunos já usam IA melhor que você" (provoca, mas é falso e ofende) · "A escola nêo te preparou para isso" (queixa, nêo abre pergunta) · "IA na sala de aula veio para ficar" (clichê de palestra) · "Todo professor tem acesso às mesmas ferramentas" (constataçêo sem tensêo)
 
 ### FALA
-Dizem que o professor precisa aprender as ferramentas de IA. É o contrário. O Marcos, trinta e nove anos, história, testou onze ferramentas em um semestre e nêo mudou uma aula. Na décima segunda ele parou e fez outra coisa: pegou o conteúdo que os alunos mais erram e pediu à IA três versões da mesma explicaçêo, para três níveis de dificuldade. Aplicou na segunda-feira. A turma que sempre travava naquele ponto passou. A ferramenta era a mesma das onze anteriores. O que mudou foi ele saber o que pedir, porque ele conhece a turma e a máquina nêo. Entre agora no inema.club e comece pela FEP, Engenharia de Prompts. Quem entende de aprendizagem manda na ferramenta. O contrário nunca deu certo.
+Dizem que o professor precisa aprender as ferramentas de IA. É o contrário. O Marcos, trinta e nove anos, história, testou onze ferramentas em um semestre e nêo mudou uma aula. Na décima segunda ele parou e fez outra coisa: pegou o conteúdo que os alunos mais erram e pediu à IA três versões da mesma explicaçêo, para três níveis de dificuldade. Aplicou na segunda-feira. A turma que sempre travava naquele ponto passou. A ferramenta era a mesma das onze anteriores. O que mudou foi ele saber o que pedir, porque ele conhece a turma e a máquina nêo. Entre agora no ARCKHÉ AI e comece pela FEP, Engenharia de Prompts. Quem entende de aprendizagem manda na ferramenta. O contrário nunca deu certo.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 - **ATENÇêO (0–2s)** — ONZE FERRAMENTAS | NENHUMA AULA MUDOU
 - **RETENÇêO (miolo)** — a contagem até a décima segunda abre a expectativa: o que ele fez de diferente na última só é revelado no meio, e o resultado da turma, depois
 - **ENGAJAMENTO** — "Comenta o conteúdo que a sua turma mais erra. Vamos ver quantos repetem"
-- **CTA (fecho)** — INEMA.CLUB | COMECE PELA FEP
+- **CTA (fecho)** — ARCKHÉ AI | COMECE PELA FEP
 
 ### IMAGENS
 IMAGEM 1 — "Dizem que o professor precisa aprender as ferramentas" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: A MÁQUINA NêO | CONHECE A TURMA
 hook: Quem sabe onde eles {travam} é você
 A teacher crouching beside a single student's desk, both looking at the same open notebook, warm classroom light, documentary photography
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: QUEM ENTENDE DE APRENDER | MANDA NA IA
 hook: Fundamento sobrevive à {próxima} ferramenta
 An old wooden classroom pointer lying across a closed laptop on a teacher's desk, both worn from use, warm afternoon light, documentary photography
 
 ## ESTRUTURA
-Mito (o professor precisa aprender as ferramentas) → realidade (onze ferramentas testadas, nenhuma aula mudou) → demonstraçêo (três versões da mesma explicaçêo por nível, aplicadas na segunda; a turma passou) → caso de uso do público (o professor conhece onde a turma trava, a máquina nêo) → CTA gratuito (inema.club, FEP) → fecho repetível ("quem entende de aprendizagem manda na ferramenta").
+Mito (o professor precisa aprender as ferramentas) → realidade (onze ferramentas testadas, nenhuma aula mudou) → demonstraçêo (três versões da mesma explicaçêo por nível, aplicadas na segunda; a turma passou) → caso de uso do público (o professor conhece onde a turma trava, a máquina nêo) → CTA gratuito (ARCKHÉ AI, FEP) → fecho repetível ("quem entende de aprendizagem manda na ferramenta").

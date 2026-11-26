@@ -2,13 +2,13 @@ Formato escolhido: erro comum
 Ganchos descartados: "IA reduz custo e aumenta venda." (promessa genérica, fecha em si); "Toda empresa está adotando inteligência artificial." (categoria, nenhum rosto); "Você já pensou em usar IA no seu negócio?" (pergunta larga demais); "Nêo dependa de uma ferramenta só." (é o conselho final entregue na abertura).
 
 ### FALA
-O erro mais caro que vi este ano custou dezoito mil reais. Um dono de loja montou o atendimento inteiro dentro de uma ferramenta de IA. A ferramenta mudou o plano e dobrou o preço. Ele nêo tinha para onde ir. Quem contrata ferramenta compra dependência. Quem entende os fundamentos compra liberdade. Como o modelo raciocina, o que é contexto, o que é dado seu, como encadear as etapas em automaçêo. Com isso, o vizinho dele refez o mesmo atendimento em outra ferramenta em dois dias. Mesmo resultado, um terço do custo. Entre agora no inema.club e comece pela trilha AI Strategy Factory. Quem só sabe a ferramenta paga o preço que mandarem.
+O erro mais caro que vi este ano custou dezoito mil reais. Um dono de loja montou o atendimento inteiro dentro de uma ferramenta de IA. A ferramenta mudou o plano e dobrou o preço. Ele nêo tinha para onde ir. Quem contrata ferramenta compra dependência. Quem entende os fundamentos compra liberdade. Como o modelo raciocina, o que é contexto, o que é dado seu, como encadear as etapas em automaçêo. Com isso, o vizinho dele refez o mesmo atendimento em outra ferramenta em dois dias. Mesmo resultado, um terço do custo. Entre agora no ARCKHÉ AI e comece pela trilha AI Strategy Factory. Quem só sabe a ferramenta paga o preço que mandarem.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: o erro mais caro do ano custou dezoito mil reais
 RETENÇêO: o vizinho refez tudo em dois dias, por um terço do custo
 ENGAJAMENTO: comenta quanto você paga hoje em assinaturas de IA
-CTA: trilha AI Strategy Factory, no inema.club
+CTA: trilha AI Strategy Factory, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "O erro mais caro que vi este ano" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: DOIS DIAS | UM TERÇO DO CUSTO
 hook: mesmo resultado por um terço do {preço}
 prompt: Two identical small storefronts side by side, one with a long queue of customers and one empty, daylight street photography, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: SÓ SABE A FERRAMENTA | PAGA O QUE MANDAREM
 hook: quem entende o fundamento {escolhe} o fornecedor
 prompt: A shop owner in his forties turning the open sign on a glass door with a confident calm expression, early morning street outside, photorealistic editorial
 
 ## ESTRUTURA
-Dor (dependência de uma ferramenta que reajusta o preço quando quer) → possibilidade (raciocínio do modelo, contexto, dados próprios, automaçêo encadeada) → demonstraçêo (mesmo atendimento remontado em dois dias por um terço do custo) → CTA gratuito (trilha AI Strategy Factory, inema.club). Lacuna aberta em "o erro mais caro que vi este ano" e fechada em "quem só sabe a ferramenta paga o preço que mandarem".
+Dor (dependência de uma ferramenta que reajusta o preço quando quer) → possibilidade (raciocínio do modelo, contexto, dados próprios, automaçêo encadeada) → demonstraçêo (mesmo atendimento remontado em dois dias por um terço do custo) → CTA gratuito (trilha AI Strategy Factory, ARCKHÉ AI). Lacuna aberta em "o erro mais caro que vi este ano" e fechada em "quem só sabe a ferramenta paga o preço que mandarem".

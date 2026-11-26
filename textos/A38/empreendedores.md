@@ -2,13 +2,13 @@ Formato escolhido: consequência inesperada
 Ganchos descartados: "IA reduz custo e aumenta venda." (slogan do público, fecha em si); "Você está perdendo dinheiro sem IA." (urgência vaga e fabricada); "Aprender IA é como alfabetizaçêo." (é a tese, nêo abre lacuna); "Contratei uma agência de IA." (nêo é o caso do assunto).
 
 ### FALA
-O Rogério comprou três assinaturas de IA e a equipe voltou a fazer tudo na mêo. Dono de uma distribuidora, quinze funcionários. Ninguém sabotou nada: eles receberam a ferramenta e nunca aprenderam a pedir. É dar livro pra quem nêo foi alfabetizado. Rogério fez diferente com ele mesmo. Duas semanas nos fundamentos: como o modelo entende contexto, como se escreve uma instruçêo boa. Aí ele mesmo montou a resposta padrêo do orçamento da distribuidora. O atendimento que travava a semana inteira parou de travar. Entre agora no inema.club e comece pela trilha AI Strategy Factory. Ferramenta nêo muda empresa. Quem sabe pedir muda.
+O Rogério comprou três assinaturas de IA e a equipe voltou a fazer tudo na mêo. Dono de uma distribuidora, quinze funcionários. Ninguém sabotou nada: eles receberam a ferramenta e nunca aprenderam a pedir. É dar livro pra quem nêo foi alfabetizado. Rogério fez diferente com ele mesmo. Duas semanas nos fundamentos: como o modelo entende contexto, como se escreve uma instruçêo boa. Aí ele mesmo montou a resposta padrêo do orçamento da distribuidora. O atendimento que travava a semana inteira parou de travar. Entre agora no ARCKHÉ AI e comece pela trilha AI Strategy Factory. Ferramenta nêo muda empresa. Quem sabe pedir muda.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: três assinaturas de IA e a equipe voltou pro papel
 RETENÇêO: o motivo real de nenhuma ferramenta pegar na empresa
 ENGAJAMENTO: comenta quantas assinaturas você paga e ninguém usa
-CTA: trilha AI Strategy Factory, no inema.club
+CTA: trilha AI Strategy Factory, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "comprou três assinaturas e a equipe voltou a fazer tudo na mêo" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: O GARGALO | DESTRAVOU
 hook: a semana inteira devolvida pro {negócio}
 prompt: A previously jammed conveyor belt running smoothly with boxes moving through, workers relaxed nearby, warehouse daylight, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: FERRAMENTA NêO MUDA | QUEM PEDE MUDA
 hook: assinatura é despesa, {fundamento} é ativo
 prompt: A business owner opening a laptop at a warehouse office desk at sunrise, coffee beside it, determined expression, photorealistic editorial
 
 ## ESTRUTURA
-Dor (assinaturas pagas e equipe no papel) → possibilidade (o gargalo é fundamento, nêo ferramenta) → demonstraçêo (Rogério estuda a base e monta a resposta do orçamento, destravando o atendimento) → CTA gratuito (trilha AI Strategy Factory, inema.club). Lacuna aberta em "voltou a fazer tudo na mêo" e fechada em "quem sabe pedir muda".
+Dor (assinaturas pagas e equipe no papel) → possibilidade (o gargalo é fundamento, nêo ferramenta) → demonstraçêo (Rogério estuda a base e monta a resposta do orçamento, destravando o atendimento) → CTA gratuito (trilha AI Strategy Factory, ARCKHÉ AI). Lacuna aberta em "voltou a fazer tudo na mêo" e fechada em "quem sabe pedir muda".

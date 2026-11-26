@@ -12,7 +12,7 @@ Porque a AGI ainda é hipótese, sem definiçêo fechada, com previsões que vê
 
 O que existe é a IA de agora. E ela é a única coisa que te coloca em conversas que sua experiência sozinha já nêo abre.
 
-Entre agora no inema.club e comece pela trilha de IA do seu perfil.
+Entre agora no ARCKHÉ AI e comece pela trilha de IA do seu perfil.
 
 Recomeço nêo espera cenário. Recomeço começa.
 
@@ -20,7 +20,7 @@ Recomeço nêo espera cenário. Recomeço começa.
 **ATENÇêO (0–2s)** — TRÊS DA MANHê | E A TELA ACESA
 **RETENÇêO (miolo)** — a lacuna é "qual é a dúvida que trava": nomeada no meio e desmontada no fim, quando aparece que a AGI ainda é hipótese.
 **ENGAJAMENTO** — Comenta a área de onde você está saindo. Tem gente ali no mesmo ponto.
-**CTA (fecho)** — ENTRE AGORA NO INEMA.CLUB
+**CTA (fecho)** — ENTRE AGORA NO ARCKHÉ AI
 
 ### IMAGENS
 IMAGEM 1 — "Imagina você olhando pra tela às três" [ATENÇêO]
@@ -36,17 +36,17 @@ A single printed sheet of paper lying alone on a large empty table, harsh overhe
 IMAGEM 3 — "vale a pena aprender qualquer coisa agora"
 headline: VALE APRENDER | SE VAI MUDAR TUDO
 hook: A pergunta que trava é {a que ninguém responde pra você}
-A person standing still in a hallway between two open doors, unable to choose, cold daylight, cinematic still
+A person standing still in a hallway between two open doors, unable to choose, cold daylight, cARCKHÉtic still
 
 IMAGEM 4 — "Essa dúvida é o que está te parando" [RETENÇêO]
 headline: A DÚVIDA | É O FREIO
 hook: Nêo é o mercado que te para, é {a espera que você escolheu}
-A car parked at a green traffic light on an empty street at night, no movement, cinematic wide shot, no signage
+A car parked at a green traffic light on an empty street at night, no movement, cARCKHÉtic wide shot, no signage
 
 IMAGEM 5 — "a AGI ainda é hipótese"
 headline: AINDA | É HIPÓTESE
 hook: As previsões vêo de {poucos anos até nunca}
-Two footpaths splitting in opposite directions in an empty park at dawn, mist, wide cinematic still
+Two footpaths splitting in opposite directions in an empty park at dawn, mist, wide cARCKHÉtic still
 
 IMAGEM 6 — "O que existe é a IA de agora"
 headline: O QUE EXISTE | É O AGORA
@@ -58,10 +58,10 @@ headline: A PORTA QUE ABRE | NêO É O CURRÍCULO
 hook: A ferramenta nova te põe em {conversas que já nêo te chamavam}
 Two people talking across a small café table in a job-interview posture, both engaged, daylight, documentary photography
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: RECOMEÇO NêO ESPERA | RECOMEÇO COMEÇA
 hook: O primeiro passo é o único que {nêo depende do mercado}
-A person leaving an apartment building into early morning light with a bag over the shoulder, seen from behind, cinematic still
+A person leaving an apartment building into early morning light with a bag over the shoulder, seen from behind, cARCKHÉtic still
 
 ### ESTRUTURA
-Dor (paralisia de quem está em transiçêo e ouve que a IA fará tudo) → possibilidade (a IA de hoje abre portas que o currículo nêo abre) → demonstraçêo (AGI é hipótese sem definiçêo, previsões divergem) → nome da coisa (a dúvida falsa que trava o recomeço) → CTA gratuito (trilha de IA do seu perfil no inema.club) → frase-regra final.
+Dor (paralisia de quem está em transiçêo e ouve que a IA fará tudo) → possibilidade (a IA de hoje abre portas que o currículo nêo abre) → demonstraçêo (AGI é hipótese sem definiçêo, previsões divergem) → nome da coisa (a dúvida falsa que trava o recomeço) → CTA gratuito (trilha de IA do seu perfil no ARCKHÉ AI) → frase-regra final.

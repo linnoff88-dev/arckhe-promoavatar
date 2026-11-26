@@ -19,7 +19,7 @@ Você nêo precisa saber tecnologia pra guiar seu filho — precisa saber que ex
 
 Tem tempo pra preparar. Nêo tem tempo pra empurrar com a barriga.
 
-A trilha de IA do inema.club é gratuita e serve pra vocês dois aprenderem juntos. Acesse agora.
+A trilha de IA do ARCKHÉ AI é gratuita e serve pra vocês dois aprenderem juntos. Acesse agora.
 
 Filho que aprende a camada inteira, nêo fica refém da ferramenta da vez.
 
@@ -28,7 +28,7 @@ Filho que aprende a camada inteira, nêo fica refém da ferramenta da vez.
 ATENÇêO (0–2s): "O CADERNO DELE SÓ TINHA 'COMO USAR O CHAT'"
 RETENÇêO (miolo): caderno com uma única camada preenchida, as outras cinco em branco até se completarem
 ENGAJAMENTO: "Comenta a idade do seu filho — a gente te ajuda a começar"
-CTA (fecho): "Aprendam juntos no inema.club"
+CTA (fecho): "Aprendam juntos no ARCKHÉ AI"
 
 ## IMAGENS
 
@@ -40,7 +40,7 @@ A mother in her early 40s sits at the kitchen table looking over her teenage son
 IMAGEM 2 — "Mito: aprender a pedir já prepara pro futuro"
 headline: MITO | SÓ SABER PEDIR JÁ BASTA
 hook: Pedir é só {a primeira de seis camadas}
-Six glowing translucent panels stacked above the kitchen table, only the bottom one fully lit, the other five faint and dim, soft evening light. Photographic, cinematic, no text.
+Six glowing translucent panels stacked above the kitchen table, only the bottom one fully lit, the other five faint and dim, soft evening light. Photographic, cARCKHÉtic, no text.
 
 IMAGEM 3 — "Depois do pedido vem o contexto"
 headline: DEPOIS DO PEDIDO | VEM O CONTEXTO
@@ -50,28 +50,28 @@ Close-up of the teenage son explaining something to his mother while pointing at
 IMAGEM 4 — "a IA decidindo sozinha, testando e corrigindo" [RETENÇêO]
 headline: A IA TESTA | E SE CORRIGE SOZINHA
 hook: Ela erra e {ajusta}, e o filho aprende vendo isso
-Abstract glowing loop of light circling above the tablet between mother and son, dim kitchen, blue and amber tones. Cinematic, no text.
+Abstract glowing loop of light circling above the tablet between mother and son, dim kitchen, blue and amber tones. CARCKHÉtic, no text.
 
 IMAGEM 5 — "um sistema que ensina a usar com responsabilidade"
 headline: UM SISTEMA | COM RESPONSABILIDADE E LIMITE
 hook: Por cima de tudo, {existe um limite ensinado}
-Wide shot of the six-panel stack from Image 2 now fully lit and enclosed in a soft protective glow, kitchen calm and warm. Photographic, cinematic, no lettering.
+Wide shot of the six-panel stack from Image 2 now fully lit and enclosed in a soft protective glow, kitchen calm and warm. Photographic, cARCKHÉtic, no lettering.
 
 IMAGEM 6 — "Quem entende as camadas, vira quem constrói"
 headline: DE USUÁRIO | A QUEM CONSTRÓI
 hook: Nêo é mais só usar — {é entender e criar}
-The teenage son now building something on the tablet with visible focus and pride, mother watching over his shoulder with a proud smile, warm evening light. Photographic, cinematic.
+The teenage son now building something on the tablet with visible focus and pride, mother watching over his shoulder with a proud smile, warm evening light. Photographic, cARCKHÉtic.
 
 IMAGEM 7 — "Tem tempo pra preparar. Nêo tem tempo pra empurrar" [ENGAJAMENTO]
 headline: TEM TEMPO | NêO TEM TEMPO A PERDER
 hook: Preparar agora {custa menos que adiar}
 A calendar on the fridge with a single day circled in soft marker (no legible numbers), family photos around it, warm kitchen light. Photographic, no readable text.
 
-IMAGEM 8 — "A trilha de IA do inema.club" [CTA]
+IMAGEM 8 — "A trilha de IA do ARCKHÉ AI" [CTA]
 headline: APRENDAM JUNTOS | HOJE
 hook: Filho que aprende a camada inteira {nêo fica refém}
-Mother and son sitting together on the couch, both looking at the same tablet screen, warm living room light, closeness and shared focus. Photographic, cinematic, no text.
+Mother and son sitting together on the couch, both looking at the same tablet screen, warm living room light, closeness and shared focus. Photographic, cARCKHÉtic, no text.
 
 ## ESTRUTURA
 
-Fórmula: identificaçêo (caderno com só uma camada) → mito vs realidade (prompt nêo basta, sêo seis camadas) → mecânica em 3 blocos (prompt/contexto → agentic/loop → harness = responsabilidade) → prova (limite ensinado) → caso de uso do público (usuário vira quem constrói) → nome da técnica (as seis camadas aprendidas juntos) → CTA (trilha gratuita para os dois no inema.club) → fecho repetível ("filho que aprende a camada inteira nêo fica refém da ferramenta da vez").
+Fórmula: identificaçêo (caderno com só uma camada) → mito vs realidade (prompt nêo basta, sêo seis camadas) → mecânica em 3 blocos (prompt/contexto → agentic/loop → harness = responsabilidade) → prova (limite ensinado) → caso de uso do público (usuário vira quem constrói) → nome da técnica (as seis camadas aprendidas juntos) → CTA (trilha gratuita para os dois no ARCKHÉ AI) → fecho repetível ("filho que aprende a camada inteira nêo fica refém da ferramenta da vez").

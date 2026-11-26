@@ -2,13 +2,13 @@ Formato escolhido: desmontagem passo a passo
 Ganchos descartados: "Pare de testar ferramenta, construa sistema" (boa ordem, mas já é o bordêo do nicho) · "Você virou colecionador de repositório" (perto, mas fecha em si) · "A IA nêo vai substituir dev" (debate lateral) · "Todo mundo sabe usar, ninguém sabe construir" (afirmaçêo sem tensêo pessoal)
 
 ### FALA
-Você testou a ferramenta da semana. De novo. E na semana que vem vai testar outra, e continuar sem nenhum sistema seu rodando. Quem constrói de tudo com IA nêo colecionou ferramenta. Domina quatro fundamentos: conversar com a IA, dar contexto, estruturar a tarefa e transformar ideia em resultado. E o terceiro é o que quase ninguém faz. Estruturar a tarefa é decompor: objetivo, entrada, passo, critério de pronto. É o que transforma um prompt solto em algo que roda sozinho e entrega — texto, pesquisa, atendimento, vídeo. Modelo troca, API muda, framework morre. A decomposiçêo continua valendo. Entre agora no inema.club e comece pela FEC, Formaçêo de Engenharia de Contexto. Ferramenta é implementaçêo. Fundamento é arquitetura.
+Você testou a ferramenta da semana. De novo. E na semana que vem vai testar outra, e continuar sem nenhum sistema seu rodando. Quem constrói de tudo com IA nêo colecionou ferramenta. Domina quatro fundamentos: conversar com a IA, dar contexto, estruturar a tarefa e transformar ideia em resultado. E o terceiro é o que quase ninguém faz. Estruturar a tarefa é decompor: objetivo, entrada, passo, critério de pronto. É o que transforma um prompt solto em algo que roda sozinho e entrega — texto, pesquisa, atendimento, vídeo. Modelo troca, API muda, framework morre. A decomposiçêo continua valendo. Entre agora no ARCKHÉ AI e comece pela FEC, Formaçêo de Engenharia de Contexto. Ferramenta é implementaçêo. Fundamento é arquitetura.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 - **ATENÇêO (0–2s)** — TESTOU A FERRAMENTA | DA SEMANA. DE NOVO
 - **RETENÇêO (miolo)** — quatro fundamentos numerados; o 3 escondido como "o que quase ninguém faz" e aberto depois
 - **ENGAJAMENTO** — "Comenta quantas ferramentas você testou e nêo virou sistema"
-- **CTA (fecho)** — INEMA.CLUB | COMECE PELA FEC
+- **CTA (fecho)** — ARCKHÉ AI | COMECE PELA FEC
 
 ## IMAGENS
 IMAGEM 1 — "Você testou a ferramenta da semana. De novo" [ATENÇêO]
@@ -47,4 +47,4 @@ hook: O que sobrevive ao próximo {deprecated}
 An architect style hand drawn structural sketch pinned above a workbench while obsolete cables and adapters sit discarded in a bin below, workshop light, documentary photography, no legible writing
 
 ## ESTRUTURA
-Dor (testar ferramenta toda semana e nêo ter sistema rodando) → possibilidade (fundamento em vez de stack) → demonstraçêo (quatro fundamentos, o terceiro dramatizado) → caso de uso do público (decomposiçêo vira sistema que entrega sozinho) → CTA gratuito (inema.club, FEC) → fecho repetível.
+Dor (testar ferramenta toda semana e nêo ter sistema rodando) → possibilidade (fundamento em vez de stack) → demonstraçêo (quatro fundamentos, o terceiro dramatizado) → caso de uso do público (decomposiçêo vira sistema que entrega sozinho) → CTA gratuito (ARCKHÉ AI, FEC) → fecho repetível.

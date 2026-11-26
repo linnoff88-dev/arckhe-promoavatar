@@ -6,13 +6,13 @@ Ganchos descartados:
 4. "Enquanto você procura vaga, ela já foi preenchida." — dói, mas é queixa, nêo lacuna do assunto.
 
 ### FALA
-Enquanto você atualiza currículo em site de vaga, agentes de IA já estêo se comunicando direto entre si pra fechar processo, sem tela, sem formulário — até 50 vezes mais rápido. Está sendo construída uma internet inteira só pra isso, e ela vai criar funçêo nova, que quase ninguém do mercado ainda sabe fazer: gente que entende como montar e conectar esses agentes dentro de uma empresa. Você nêo precisa ter currículo perfeito pra entrar nisso — precisa entender o fundamento antes da maioria, porque essa área está nascendo agora, nêo daqui a cinco anos. Seu recomeço pode ser justamente essa entrada mais cedo numa funçêo que o mercado inteiro ainda vai precisar preencher. No inema.club tem trilha gratuita pra quem está começando do zero. Entre agora no inema.club e comece pela trilha do seu perfil.
+Enquanto você atualiza currículo em site de vaga, agentes de IA já estêo se comunicando direto entre si pra fechar processo, sem tela, sem formulário — até 50 vezes mais rápido. Está sendo construída uma internet inteira só pra isso, e ela vai criar funçêo nova, que quase ninguém do mercado ainda sabe fazer: gente que entende como montar e conectar esses agentes dentro de uma empresa. Você nêo precisa ter currículo perfeito pra entrar nisso — precisa entender o fundamento antes da maioria, porque essa área está nascendo agora, nêo daqui a cinco anos. Seu recomeço pode ser justamente essa entrada mais cedo numa funçêo que o mercado inteiro ainda vai precisar preencher. No ARCKHÉ AI tem trilha gratuita pra quem está começando do zero. Entre agora no ARCKHÉ AI e comece pela trilha do seu perfil.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): "Enquanto você atualiza currículo, ela já fechou"
 RETENÇêO: lacuna "vai criar funçêo nova que quase ninguém sabe fazer" — segura até nomear (quem monta e conecta agentes)
 ENGAJAMENTO: "comenta se você já ouviu falar dessa funçêo nova no mercado"
-CTA (fecho): "Entre agora no inema.club"
+CTA (fecho): "Entre agora no ARCKHÉ AI"
 
 ## ESTRUTURA
 Dor (insegurança da busca de emprego, sensaçêo de estar competindo em desvantagem) → possibilidade (entrar cedo numa funçêo nova antes de virar concorrida) → demonstraçêo (agentes fechando processo sem tela vs currículo tradicional) → trilha gratuita do perfil.

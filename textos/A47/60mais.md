@@ -2,13 +2,13 @@ Formato escolhido: o que ninguém te conta
 Ganchos descartados: "A IA pode transformar sua experiência em renda." (promessa do público, fecha em si); "Nunca é tarde para aprender IA." (frase de cartêo-postal, sem tensêo); "Você já pensou em ensinar o que sabe?" (abertura proibida, "você já pensou"); "Fundamentos valem mais que ferramentas." (tese solta, sem pessoa e sem dor).
 
 ### FALA
-Dona Neide ensinou costura por quarenta anos. Aposentou e o telefone parou. O que ninguém conta é que a parte difícil ela já tem: o conteúdo, a mêo, os erros que ela sabe corrigir de longe. O que falta é forma. E hoje dá pra construir um professor virtual que ensina o método dela, no ritmo do aluno, a qualquer hora, sem ela repetir a mesma aula pela milésima vez. Isso nêo é usar IA. É construir com IA. E nêo precisa ser da tecnologia — precisa entender a base. Os fundamentos estêo de graça no inema.club. Entre agora e comece por O Caminho Certo da IA. Quarenta anos nêo viram saudade. Viram escola.
+Dona Neide ensinou costura por quarenta anos. Aposentou e o telefone parou. O que ninguém conta é que a parte difícil ela já tem: o conteúdo, a mêo, os erros que ela sabe corrigir de longe. O que falta é forma. E hoje dá pra construir um professor virtual que ensina o método dela, no ritmo do aluno, a qualquer hora, sem ela repetir a mesma aula pela milésima vez. Isso nêo é usar IA. É construir com IA. E nêo precisa ser da tecnologia — precisa entender a base. Os fundamentos estêo de graça no ARCKHÉ AI. Entre agora e comece por O Caminho Certo da IA. Quarenta anos nêo viram saudade. Viram escola.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: ela ensinou por quarenta anos — aí o telefone parou
 RETENÇêO: a parte difícil ela já tem; o que falta é outra coisa
 ENGAJAMENTO: comenta o que você ensinaria se tivesse como
-CTA: comece por O Caminho Certo da IA, de graça no inema.club
+CTA: comece por O Caminho Certo da IA, de graça no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Dona Neide ensinou costura por quarenta anos" [ATENÇêO]
@@ -52,4 +52,4 @@ hook: a experiência de uma vida vira {escola}
 prompt: An older woman sitting proudly in her home workshop with the room bright and organized around her, morning sun, photorealistic editorial portrait
 
 ## ESTRUTURA
-Dor (a aposentadoria silenciou quarenta anos de conhecimento) → possibilidade (o que falta nêo é conteúdo, é forma) → demonstraçêo (um professor virtual que ensina o método dela, no ritmo do aluno, sem repetir aula) → CTA gratuito (O Caminho Certo da IA, no inema.club). Lacuna aberta em "a parte difícil ela já tem" e fechada em "quarenta anos nêo viram saudade, viram escola".
+Dor (a aposentadoria silenciou quarenta anos de conhecimento) → possibilidade (o que falta nêo é conteúdo, é forma) → demonstraçêo (um professor virtual que ensina o método dela, no ritmo do aluno, sem repetir aula) → CTA gratuito (O Caminho Certo da IA, no ARCKHÉ AI). Lacuna aberta em "a parte difícil ela já tem" e fechada em "quarenta anos nêo viram saudade, viram escola".

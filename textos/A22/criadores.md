@@ -17,14 +17,14 @@ Existe uma camada de orquestraçêo que decide a rota certa pra cada tarefa, ada
 
 Você para de pagar retrabalho e começa a entregar aprovado de primeira — com o controle e a marca continuando seus.
 
-Entre no inema.club e comece pela trilha de imagens e cinema com IA.
+Entre no ARCKHÉ AI e comece pela trilha de imagens e cARCKHÉ com IA.
 
 ### SOBREPOSIÇÕES
 
 ATENÇêO (0–2s): "O erro que todo criador comete com IA"
 RETENÇêO (miolo): contador visual subindo — "3ª tentativa", "5ª tentativa" — até travar na versêo aprovada
 ENGAJAMENTO: "Quantas gerações você jogou fora esse mês? Responde nos comentários."
-CTA (fecho): "Entra no inema.club. Sua trilha de imagens e cinema com IA está lá."
+CTA (fecho): "Entra no ARCKHÉ AI. Sua trilha de imagens e cARCKHÉ com IA está lá."
 
 ## IMAGENS
 
@@ -49,7 +49,7 @@ Macro shot of a tailor adjusting a garment on a mannequin with pins, metaphor fo
 IMAGEM 7 — "Você para de pagar retrabalho" [ENGAJAMENTO]
 Split frame on one wall: left side a wastebasket overflowing with crumpled paper, right side a single clean framed print hanging perfectly straight, symbolic before and after.
 
-IMAGEM 8 — "Entre no inema.club" [CTA]
+IMAGEM 8 — "Entre no ARCKHÉ AI" [CTA]
 The same creator from image 1, now relaxed, leaning back in the chair with one finished polished visual displayed large on the monitor behind them, studio lighting calm and clean.
 
 ## ESTRUTURA

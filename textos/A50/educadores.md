@@ -2,13 +2,13 @@ Formato escolhido: opiniêo contrária
 Ganchos descartados: "Você nêo vai ser substituído pela IA" (defensivo e já resolvido, fecha em si) · "A IA chegou na sala de aula" (categoria, sem consequência) · "Professor precisa aprender IA" (ordem óbvia, nêo abre lacuna) · "Existe uma IA que dá dinheiro pra professor" (soa a golpe e desvia da dor real)
 
 ### FALA
-Aprender a ferramenta da moda atrapalha o professor. Eu sei que soa errado. A Cláudia, quarenta e três anos, aprendeu três plataformas de correçêo em um ano. A escola trocou de plataforma nas três. E ela recomeçou nas três. O que ela deveria ter aprendido é o que nenhuma troca apaga: como pedir à IA com contexto, como checar se o que voltou presta, como transformar isso num processo que ela repete toda semana. Aí a plataforma vira detalhe, e ela ganha as horas de volta. Entre agora no inema.club e comece pela FEP, Engenharia de Prompts. Plataforma a escola troca. Método é seu.
+Aprender a ferramenta da moda atrapalha o professor. Eu sei que soa errado. A Cláudia, quarenta e três anos, aprendeu três plataformas de correçêo em um ano. A escola trocou de plataforma nas três. E ela recomeçou nas três. O que ela deveria ter aprendido é o que nenhuma troca apaga: como pedir à IA com contexto, como checar se o que voltou presta, como transformar isso num processo que ela repete toda semana. Aí a plataforma vira detalhe, e ela ganha as horas de volta. Entre agora no ARCKHÉ AI e comece pela FEP, Engenharia de Prompts. Plataforma a escola troca. Método é seu.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 - **ATENÇêO (0–2s)** — APRENDER A FERRAMENTA | ATRAPALHA O PROFESSOR
 - **RETENÇêO (miolo)** — a tese contrária abre a lacuna ("soa errado, e por quê?") e ela só fecha depois do caso da Cláudia, com o que ela deveria ter aprendido
 - **ENGAJAMENTO** — "Comenta quantas plataformas a sua escola já trocou"
-- **CTA (fecho)** — INEMA.CLUB | COMECE PELA FEP
+- **CTA (fecho)** — ARCKHÉ AI | COMECE PELA FEP
 
 ### IMAGENS
 IMAGEM 1 — "Aprender a ferramenta da moda atrapalha" [ATENÇêO]
@@ -41,10 +41,10 @@ headline: AS HORAS | DE VOLTA
 hook: Domingo à noite deixa de ser {corrigir}
 A woman in her forties closing her laptop on a kitchen table at night with the stack of papers already finished beside it, relaxed shoulders, warm lamp light, documentary photography
 
-IMAGEM 7 — "Entre agora no inema.club" [CTA]
+IMAGEM 7 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: PLATAFORMA | A ESCOLA TROCA
 hook: O {método} é seu e vai com você
 A teacher walking out of a school building at the end of the day carrying only her own notebook, other people entering behind her, golden hour light, documentary photography
 
 ## ESTRUTURA
-Dor (aprender plataforma que a escola troca e recomeçar do zero toda vez) → possibilidade (aprender o que nenhuma troca apaga) → demonstraçêo em 3 passos (pedir com contexto, checar o resultado, virar processo semanal) → caso de uso do público (correçêo e planejamento com as horas de volta) → CTA gratuito (inema.club, FEP) → fecho repetível ("plataforma a escola troca, método é seu").
+Dor (aprender plataforma que a escola troca e recomeçar do zero toda vez) → possibilidade (aprender o que nenhuma troca apaga) → demonstraçêo em 3 passos (pedir com contexto, checar o resultado, virar processo semanal) → caso de uso do público (correçêo e planejamento com as horas de volta) → CTA gratuito (ARCKHÉ AI, FEP) → fecho repetível ("plataforma a escola troca, método é seu").

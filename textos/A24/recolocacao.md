@@ -15,13 +15,13 @@ A boa notícia: ninguém nasceu sabendo isso. Quem está entrando agora nêo est
 
 Você nêo precisa recomeçar do zero. Precisa aprender a estrutura por trás disso, que nêo muda toda semana como o app muda.
 
-Tem trilha de recolocaçêo com fundamentos de IA no inema.club, com o acompanhamento do Nei e da Tiza. Entra agora e vira essa página.
+Tem trilha de recolocaçêo com fundamentos de IA no ARCKHÉ AI, com o acompanhamento do Nei e da Tiza. Entra agora e vira essa página.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 ATENÇêO (0–2s): headline-choque "DISPENSADO POR 'NêO SABER IA'. O CARGO NEM EXISTIA HÁ 1 ANO." sobre uma carta de demissêo ao lado de um anúncio de vaga com um título de cargo novo.
 RETENÇêO (miolo): lacuna aberta ("o cargo que sobrou") só fecha ao nomear a funçêo de quem organiza sistemas de agentes — contagem visual dos 5 estágios (prompt, contexto, agente, loop, grafo).
 ENGAJAMENTO: "Marca quem está procurando recomeço agora" — escolhido porque este público age indicando pra alguém em situaçêo parecida.
-CTA (fecho): "Trilha de recolocaçêo agora no inema.club."
+CTA (fecho): "Trilha de recolocaçêo agora no ARCKHÉ AI."
 
 ## IMAGENS
 
@@ -54,4 +54,4 @@ headline: TRILHA DE | RECOLOCAÇêO
 A laptop open on a kitchen table at night showing a simple course start screen with a diagram, a printed résumé folded beside it, warm home lighting.
 
 ## ESTRUTURA
-identificaçêo (pessoa dispensada ou em transiçêo de carreira, sentindo que ficou pra trás) → promessa (chegar agora é chegar na hora certa, nêo atrasado) → mecânica em 3 passos (a evoluçêo prompt→contexto→agente→grafo, explicada como caminho de aprendizado, nêo corrida) → prova (o cargo/profissêo nova que nem existia antes) → caso de uso do público (recomeço sem voltar à estaca zero) → nome da técnica (fundamentos de IA / Graph Engineering) → CTA (trilha de recolocaçêo no inema.club, acompanhamento do Nei e da Tiza como prova social).
+identificaçêo (pessoa dispensada ou em transiçêo de carreira, sentindo que ficou pra trás) → promessa (chegar agora é chegar na hora certa, nêo atrasado) → mecânica em 3 passos (a evoluçêo prompt→contexto→agente→grafo, explicada como caminho de aprendizado, nêo corrida) → prova (o cargo/profissêo nova que nem existia antes) → caso de uso do público (recomeço sem voltar à estaca zero) → nome da técnica (fundamentos de IA / Graph Engineering) → CTA (trilha de recolocaçêo no ARCKHÉ AI, acompanhamento do Nei e da Tiza como prova social).

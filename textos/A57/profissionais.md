@@ -8,14 +8,14 @@ Aí ele fez o óbvio que ninguém faz. Chamou uma pessoa de tecnologia pra passa
 Ele apontava: isso aqui eu refaço toda semana. Isso aqui atrasa o cliente. Isso aqui é sempre igual.
 O outro construiu. Sem equipe, sem departamento de TI.
 Hoje o escritório atende muito mais processo com as mesmas pessoas. E ele nêo vende sistema pra advogado nenhum. Usa no próprio escritório.
-Entre agora no inema.club e comece pela trilha Agentes: o Novo Office — Profissional Liberal.
+Entre agora no ARCKHÉ AI e comece pela trilha Agentes: o Novo Office — Profissional Liberal.
 Você nêo precisa virar técnico. Precisa ser ouvido por um.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 **ATENÇêO (0–2s)** — PROCUROU CURSO | PRECISAVA DE SÓCIO
 **RETENÇêO (miolo)** — as três frases que ele apontou dentro do escritório vêo aparecendo; a terceira é a que virou o sistema que mudou o faturamento.
 **ENGAJAMENTO** — Comenta o que você refaz toda semana. Isso é o primeiro sistema.
-**CTA (fecho)** — ENTRE AGORA NO INEMA.CLUB
+**CTA (fecho)** — ENTRE AGORA NO ARCKHÉ AI
 
 ### IMAGENS
 IMAGEM 1 — "O erro mais caro: procurar um curso" [ATENÇêO]
@@ -48,10 +48,10 @@ headline: MAIS PROCESSO | MESMA EQUIPE
 hook: A capacidade cresceu sem {crescer a folha}
 A law office at 6pm with everyone leaving on time and the desks clear, warm window light, candid documentary photography, no signage
 
-IMAGEM 7 — "Entre agora no inema.club" [CTA]
+IMAGEM 7 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: NêO VIRE TÉCNICO | SEJA OUVIDO POR UM
 hook: Sua profissêo nêo precisa mudar, precisa {ser traduzida}
-A worn professional briefcase and a laptop closed side by side on an empty desk at dusk, warm cinematic still, no branding
+A worn professional briefcase and a laptop closed side by side on an empty desk at dusk, warm cARCKHÉtic still, no branding
 
 ### ESTRUTURA
-Dor (acumular cursos e continuar no mesmo gargalo) → possibilidade (trazer quem constrói para dentro da rotina) → demonstraçêo (o que se repete vira sistema no escritório) → nome da coisa (dupla profissional + pessoa de tecnologia) → CTA gratuito (trilha Agentes: o Novo Office — Profissional Liberal no inema.club) → frase-regra final.
+Dor (acumular cursos e continuar no mesmo gargalo) → possibilidade (trazer quem constrói para dentro da rotina) → demonstraçêo (o que se repete vira sistema no escritório) → nome da coisa (dupla profissional + pessoa de tecnologia) → CTA gratuito (trilha Agentes: o Novo Office — Profissional Liberal no ARCKHÉ AI) → frase-regra final.

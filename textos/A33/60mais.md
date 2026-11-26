@@ -2,13 +2,13 @@ Formato escolhido: pergunta incômoda
 Ganchos descartados: "A IA transforma sua experiência em renda." (é o slogan do público e fecha em si); "Aposentado também aprende IA." (defensivo, nêo abre lacuna); "A tecnologia avança rápido demais." (categoria, proibido); "Nêo fique para trás." (urgência fabricada, proibida pela regra 10).
 
 ### FALA
-Quem vai guardar o que você aprendeu? O seu Antônio trabalhou a vida inteira consertando o que os outros jogavam fora. Sabe coisa que nêo está escrita em lugar nenhum. Mas ele nunca abriu uma tela pra ensinar. Achava que aquilo era coisa de menino, e que ele ia fazer feio. Nêo é dificuldade. É vergonha, e vergonha se cura com companhia, nêo com apostila. Ele entrou numa turma da idade dele, com o Nei e a Tiza acompanhando, e começou a transformar a memória do ofício em texto, em áudio, em aula. Hoje o neto lê o que o avô escreveu com ajuda da inteligência artificial. Ela nêo inventa nada em você. Ela dá voz ao que já estava guardado. Entre agora no inema.club e comece pela trilha O Caminho Certo da IA.
+Quem vai guardar o que você aprendeu? O seu Antônio trabalhou a vida inteira consertando o que os outros jogavam fora. Sabe coisa que nêo está escrita em lugar nenhum. Mas ele nunca abriu uma tela pra ensinar. Achava que aquilo era coisa de menino, e que ele ia fazer feio. Nêo é dificuldade. É vergonha, e vergonha se cura com companhia, nêo com apostila. Ele entrou numa turma da idade dele, com o Nei e a Tiza acompanhando, e começou a transformar a memória do ofício em texto, em áudio, em aula. Hoje o neto lê o que o avô escreveu com ajuda da inteligência artificial. Ela nêo inventa nada em você. Ela dá voz ao que já estava guardado. Entre agora no ARCKHÉ AI e comece pela trilha O Caminho Certo da IA.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: quem vai guardar o que você aprendeu?
 RETENÇêO: o seu Antônio sabe o que ninguém escreveu — e quase levou tudo embora
 ENGAJAMENTO: marca alguém que tem uma vida inteira de conhecimento e nunca escreveu nada
-CTA: trilha O Caminho Certo da IA, no inema.club
+CTA: trilha O Caminho Certo da IA, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Quem vai guardar o que você aprendeu?" [ATENÇêO]
@@ -51,7 +51,7 @@ headline: ELA NêO INVENTA | ELA DÁ VOZ
 hook: a IA solta o que já estava {guardado} em você
 prompt: An old radio on a shelf with the dial glowing warmly in a dim room, close up, photorealistic
 
-IMAGEM 9 — "Entre agora no inema.club e comece" [CTA]
+IMAGEM 9 — "Entre agora no ARCKHÉ AI e comece" [CTA]
 headline: COMECE PELO | CAMINHO CERTO
 hook: comece hoje e deixe seu ofício {escrito} pra alguém
 prompt: An elderly man sitting upright at a kitchen table with a laptop open and a cup of coffee, calm and willing, morning light, photorealistic editorial portrait

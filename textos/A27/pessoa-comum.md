@@ -6,17 +6,17 @@ Ganchos descartados:
 - "Aprender IA é mais fácil do que parece." — promessa morna, sem prova.
 
 ### FALA
-Você pergunta pro ChatGPT e usa a primeira resposta que ele te dá. É o erro mais comum que existe, e é por isso que a IA parece só um brinquedo pra você. Roberto fazia isso todo dia, até aprender que dá pra ensinar a IA a pensar do jeito que ele precisa, passo a passo, sem virar programador. Hoje ele resolve em dez minutos o que antes levava a tarde inteira. No INEMA.CLUB, de graça, você aprende esse fundamento do zero, sem enrolaçêo. Entre agora no inema.club e comece pela trilha de fundamentos de IA. 2027 nêo vai perguntar se você teve tempo. Vai perguntar se você aprendeu.
+Você pergunta pro ChatGPT e usa a primeira resposta que ele te dá. É o erro mais comum que existe, e é por isso que a IA parece só um brinquedo pra você. Roberto fazia isso todo dia, até aprender que dá pra ensinar a IA a pensar do jeito que ele precisa, passo a passo, sem virar programador. Hoje ele resolve em dez minutos o que antes levava a tarde inteira. No ARCKHÉ AI, de graça, você aprende esse fundamento do zero, sem enrolaçêo. Entre agora no ARCKHÉ AI e comece pela trilha de fundamentos de IA. 2027 nêo vai perguntar se você teve tempo. Vai perguntar se você aprendeu.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): "Você usa a primeira resposta que a IA te dá"
 RETENÇêO: abre apontando o erro sem revelar a soluçêo, e fecha mostrando que Roberto passou a orientar a IA em vez de aceitar a primeira resposta.
 ENGAJAMENTO: "comenta se você já reescreveu o mesmo prompt três vezes sem saber por quê"
-CTA (fecho): "Entra agora no inema.club"
+CTA (fecho): "Entra agora no ARCKHÉ AI"
 
 ## IMAGENS
 IMAGEM 1 — "Você usa a primeira resposta" [ATENÇêO]
-arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785919537-ChatGPT_Image_16_de_jun_de_2026-_01_48_11_Copia_Copia_Copia.png
+arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785919537-ChatGPT_Image_16_de_jun_de_2026-_01_48_11_Copia_Copia_Copia.png
 headline: USA A PRIMEIRA | RESPOSTA E PRONTO
 hook: A resposta certa quase nunca é a {primeira} tentativa
 A smartphone screen glowing with a chat interface, a hand about to tap "copy" on the very first message without scrolling further, close-up, cool blue light
@@ -46,7 +46,7 @@ headline: DO ZERO | SEM ENROLAÇêO
 hook: Começa simples e vai direto ao que {funciona}
 A laptop screen showing a clean, simple first-lesson interface, no clutter, a cup of coffee beside it, calm morning desk setup
 
-IMAGEM 7 — "entre agora no inema.club" [CTA]
+IMAGEM 7 — "entre agora no ARCKHÉ AI" [CTA]
 headline: 2027 VAI PERGUNTAR | SE VOCÊ APRENDEU
 hook: Nêo vai perguntar se você teve {tempo}
 A single laptop open on a home desk at sunrise, warm golden light, a bright call-to-action interface glowing on the screen, quiet and hopeful composition

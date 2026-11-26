@@ -2,13 +2,13 @@ Formato escolhido: opiniêo contrária
 Ganchos descartados: "Pare de testar ferramentas e construa sistemas." (é o slogan do público e fecha em si); "Todo dia sai um modelo novo." (verdade morna, nêo abre lacuna); "A IA está mudando a engenharia." (categoria pura, proibido); "Aprenda a construir agentes." (ordem previsível, ninguém precisa da frase seguinte).
 
 ### FALA
-Testar todo lançamento é o hobby mais caro da área. O Diego instala tudo no dia em que sai. Sabe o nome de cada modelo e nêo terminou nenhum sistema. Isso nêo é estar atualizado: é distraçêo com cara de estudo. Ferramenta sem propósito vira distraçêo, e no técnico ela se disfarça de currículo. O que separa quem constrói é escolher um problema chato e ficar nele até rodar sozinho. Ele fez isso: um agente que recebe pedido, pesquisa, responde e registra — de pé, em produçêo, sem ele olhando. Modelo novo ele troca em uma tarde, porque a arquitetura era dele. Entre agora no inema.club e comece pela trilha FEA-IA, Engenharia de Agentes. Quem sabe montar nêo teme o próximo lançamento.
+Testar todo lançamento é o hobby mais caro da área. O Diego instala tudo no dia em que sai. Sabe o nome de cada modelo e nêo terminou nenhum sistema. Isso nêo é estar atualizado: é distraçêo com cara de estudo. Ferramenta sem propósito vira distraçêo, e no técnico ela se disfarça de currículo. O que separa quem constrói é escolher um problema chato e ficar nele até rodar sozinho. Ele fez isso: um agente que recebe pedido, pesquisa, responde e registra — de pé, em produçêo, sem ele olhando. Modelo novo ele troca em uma tarde, porque a arquitetura era dele. Entre agora no ARCKHÉ AI e comece pela trilha FEA-IA, Engenharia de Agentes. Quem sabe montar nêo teme o próximo lançamento.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: testar todo lançamento é o hobby mais caro da área
 RETENÇêO: o Diego sabe o nome de todo modelo e nêo terminou nenhum sistema — o que separa vem depois
 ENGAJAMENTO: quantos projetos de IA você começou e nêo colocou de pé? comenta
-CTA: trilha FEA-IA, Engenharia de Agentes, no inema.club
+CTA: trilha FEA-IA, Engenharia de Agentes, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Testar todo lançamento é o hobby mais caro" [ATENÇêO]
@@ -51,7 +51,7 @@ headline: TROCA O MODELO | A ARQUITETURA É DELE
 hook: peça se troca, {arquitetura} nêo se compra pronta
 prompt: A hand swapping a single module into a rack of neatly cabled equipment, close up, clean workshop light, photorealistic
 
-IMAGEM 9 — "Entre agora no inema.club e comece" [CTA]
+IMAGEM 9 — "Entre agora no ARCKHÉ AI e comece" [CTA]
 headline: COMECE PELA | ENGENHARIA DE AGENTES
 hook: aprenda a {montar} e pare de correr atrás
 prompt: A developer standing back from a desk with arms crossed looking satisfied at a running setup, morning light through blinds, photorealistic editorial

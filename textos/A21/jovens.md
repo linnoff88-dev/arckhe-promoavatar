@@ -10,21 +10,21 @@ Lucas abria a loja online todo dia e nêo vendia nada.
 Achava que o produto era ruim. Nêo era — ninguém achava o site dele no Google.
 Existe uma ferramenta gratuita que mostra isso: quantas vezes seu site apareceu na busca, quais palavras usaram, quantas clicaram.
 Chama Google Search Console.
-Foi assim que a gente descobriu, na comunidade, que muita gente buscava "inema clube" em vez de "inema club" — a busca certa nêo achava a gente.
+Foi assim que a gente descobriu, na comunidade, que muita gente buscava "ARCKHÉ clube" em vez de "ARCKHÉ club" — a busca certa nêo achava a gente.
 Cadastra o seu negócio ali.
-Na trilha de IA do seu perfil, no inema.club, eu mostro o passo a passo.
+Na trilha de IA do seu perfil, no ARCKHÉ AI, eu mostro o passo a passo.
 Quem aparece no Google nêo teve sorte. Mediu.
 
 ### SOBREPOSIÇÕES
 - **ATENÇêO (0–2s):** "Ele tinha loja. Ninguém achava." — sobre a imagem da loja vazia.
-- **RETENÇêO (miolo):** lacuna aberta em "ninguém achava o site dele" e fechada só quando a ferramenta é nomeada e a prova aparece ("inema clube" vs "inema club" — erro real, buscado de verdade).
+- **RETENÇêO (miolo):** lacuna aberta em "ninguém achava o site dele" e fechada só quando a ferramenta é nomeada e a prova aparece ("ARCKHÉ clube" vs "ARCKHÉ club" — erro real, buscado de verdade).
 - **ENGAJAMENTO:** pergunta fixa na tela perto do meio: "Você já cadastrou o seu?" — convite a responder nos comentários.
-- **CTA (fecho):** "Cadastra agora. Trilha grátis no inema.club." junto do CTA falado.
+- **CTA (fecho):** "Cadastra agora. Trilha grátis no ARCKHÉ AI." junto do CTA falado.
 
 ## IMAGENS
 
 IMAGEM 1 — "Lucas abria a loja" [ATENÇêO / capa]
-A teenage boy alone in a dim bedroom at night, lit only by the glow of his phone screen, staring at an e-commerce dashboard showing a flat zero-visits graph, unopened cardboard shipping boxes stacked untouched in the shadows behind him, expression of quiet doubt, cinematic low-key lighting, shallow depth of field, realistic photo style.
+A teenage boy alone in a dim bedroom at night, lit only by the glow of his phone screen, staring at an e-commerce dashboard showing a flat zero-visits graph, unopened cardboard shipping boxes stacked untouched in the shadows behind him, expression of quiet doubt, cARCKHÉtic low-key lighting, shallow depth of field, realistic photo style.
 
 IMAGEM 2 — "Achava que o produto era ruim"
 Close-up of hands nervously turning over a small packaged product on a bedroom desk, unopened taped boxes piled nearby, soft morning window light, a look of self-doubt implied by posture, realistic photo style.
@@ -41,7 +41,7 @@ Overhead close-up shot of fingers hovering over a laptop trackpad and keyboard, 
 IMAGEM 6 — "Chama Google Search Console" [RETENÇêO]
 A laptop screen glowing in a dark room, the boy leaning forward with sudden focus, one hand frozen mid-air near the trackpad, the moment of a discovery, dramatic side lighting, realistic photo style.
 
-IMAGEM 7 — "buscava inema clube em vez de inema club" [prova]
+IMAGEM 7 — "buscava ARCKHÉ clube em vez de ARCKHÉ club" [prova]
 Two identical shipping labels side by side on a wooden desk under a desk lamp, one has a single word circled in red pen by hand, the other is untouched, close-up macro shot, realistic photo style.
 
 IMAGEM 8 — "Cadastra o seu negócio ali" [ENGAJAMENTO]
@@ -52,8 +52,8 @@ Same bedroom desk as the opening shot but now during daytime, warm natural light
 
 ## ESTRUTURA
 Fórmula: identificaçêo (Lucas, loja sem visitas) → promessa (ferramenta gratuita mostra por quê) →
-mecânica em 3 passos (aparições, palavras buscadas, cliques) → prova (erro real "inema clube" vs
-"inema club") → caso de uso do público jovem (loja/negócio recém-aberto) → nome da técnica (Google
-Search Console) → CTA (trilha de IA do seu perfil, inema.club). Formato: erro comum. Elemento
+mecânica em 3 passos (aparições, palavras buscadas, cliques) → prova (erro real "ARCKHÉ clube" vs
+"ARCKHÉ club") → caso de uso do público jovem (loja/negócio recém-aberto) → nome da técnica (Google
+Search Console) → CTA (trilha de IA do seu perfil, ARCKHÉ AI). Formato: erro comum. Elemento
 demonstrável: a tela do Search Console com o termo de busca errado — a prova visual central do
 vídeo, citada no assunto original.

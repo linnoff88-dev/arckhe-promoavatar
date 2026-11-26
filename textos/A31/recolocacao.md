@@ -2,17 +2,17 @@ Formato escolhido: consequência inesperada
 Ganchos descartados: "A IA pode ser o atalho do seu recomeço." (é o slogan do público, fecha em si); "Perdeu o emprego? Aprenda IA." (ordem seca, sem lacuna e sem dor específica); "Trinta mil horas podem virar o seu atalho." (abstrato demais no primeiro segundo); "O mercado mudou e você ficou para trás." (só reforça a queda de quem assiste).
 
 ### FALA
-A demissêo dele economizou três anos. Parece piada, nêo é. O Fábio tem quarenta e quatro anos e foi dispensado depois de quinze na mesma empresa. Passou duas semanas mandando currículo para vagas que estêo desaparecendo. Aí parou. Alguém já tinha gastado trinta mil horas testando, errando e organizando o caminho da inteligência artificial — e ele entrou por ali, nêo pelo começo. Em pouco tempo estava montando automações para pequenas empresas da regiêo, cobrando por projeto. Recomeço nêo é voltar à estaca zero. É entrar na fila em outro lugar. Entre agora no inema.club e comece pela trilha Prof2030 - O Profissional do Futuro.
+A demissêo dele economizou três anos. Parece piada, nêo é. O Fábio tem quarenta e quatro anos e foi dispensado depois de quinze na mesma empresa. Passou duas semanas mandando currículo para vagas que estêo desaparecendo. Aí parou. Alguém já tinha gastado trinta mil horas testando, errando e organizando o caminho da inteligência artificial — e ele entrou por ali, nêo pelo começo. Em pouco tempo estava montando automações para pequenas empresas da regiêo, cobrando por projeto. Recomeço nêo é voltar à estaca zero. É entrar na fila em outro lugar. Entre agora no ARCKHÉ AI e comece pela trilha Prof2030 - O Profissional do Futuro.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: a demissêo dele economizou três anos
 RETENÇêO: ele parou de mandar currículo — e foi aí que virou
 ENGAJAMENTO: você está mandando currículo há quanto tempo? comenta
-CTA: trilha Prof2030 - O Profissional do Futuro, no inema.club
+CTA: trilha Prof2030 - O Profissional do Futuro, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "A demissêo dele economizou três anos" [ATENÇêO]
-arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785989305-ChatGPT-Image-6-de-ago.-de-2026-00_49_57.png
+arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785989305-ChatGPT-Image-6-de-ago.-de-2026-00_49_57.png
 headline: A DEMISSêO DELE | ECONOMIZOU 3 ANOS
 hook: a pior semana do ano cortou o caminho pela {metade}
 prompt: A cardboard box of personal desk items sitting on the passenger seat of a parked car, a man's hands resting calmly on the steering wheel, late afternoon light, photorealistic

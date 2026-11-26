@@ -2,13 +2,13 @@ Formato escolhido: desmontagem passo a passo
 Ganchos descartados: "Pare de testar ferramentas." (slogan do público, fecha em si); "Deepfakes estêo cada vez melhores." (categoria, todo mundo já sabe); "Você ainda sabe o que é real na internet?" (pergunta do assunto); "Aprenda a detectar conteúdo gerado por IA." (promessa de tutorial, sem lacuna).
 
 ### FALA
-O detector que ele instalou aprovou um vídeo cem por cento falso. O Diego é analista de infra, testa tudo, e confiou no plugin. Erro de camada. Detectar geraçêo nêo é problema de ferramenta, é problema de processo, e ele descobriu isso na marra. Aqui está a desmontagem, e o terceiro passo é o que quase ninguém faz. Um: origem, quem publicou primeiro e quando. Dois: consistência, o mesmo evento em outra fonte independente. Três: reproduçêo, você mesmo tenta gerar aquilo. Se sai parecido, foi gerado. Detector nenhum faz o passo três. Entre agora no inema.club e comece pela trilha FEA-IA. Quem só instala ferramenta terceiriza o próprio julgamento.
+O detector que ele instalou aprovou um vídeo cem por cento falso. O Diego é analista de infra, testa tudo, e confiou no plugin. Erro de camada. Detectar geraçêo nêo é problema de ferramenta, é problema de processo, e ele descobriu isso na marra. Aqui está a desmontagem, e o terceiro passo é o que quase ninguém faz. Um: origem, quem publicou primeiro e quando. Dois: consistência, o mesmo evento em outra fonte independente. Três: reproduçêo, você mesmo tenta gerar aquilo. Se sai parecido, foi gerado. Detector nenhum faz o passo três. Entre agora no ARCKHÉ AI e comece pela trilha FEA-IA. Quem só instala ferramenta terceiriza o próprio julgamento.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: o detector dele aprovou um vídeo 100% falso
 RETENÇêO: sêo três passos, e o terceiro é o que quase ninguém faz
 ENGAJAMENTO: comenta qual detector você usa hoje e se já testou o passo três
-CTA: trilha FEA-IA, no inema.club
+CTA: trilha FEA-IA, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "O detector que ele instalou aprovou um vídeo cem por cento falso" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: PASSO 3 | REPRODUÇêO
 hook: se você consegue reproduzir, alguém também {conseguiu}
 prompt: An engineer at a workstation running a rendering job, progress visible only as light shifting on his face, headphones around neck, night, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: FEA | IA
 hook: quem só instala ferramenta terceiriza o próprio {julgamento}
 prompt: A technical workspace at sunrise with a laptop open beside a whiteboard of hand-drawn pipeline boxes and arrows, coffee mug, photorealistic editorial
 
 ## ESTRUTURA
-Dor (confiar em detector e ser aprovado um falso) → possibilidade (processo de três passos em vez de ferramenta) → demonstraçêo (Diego, o plugin que passou, o passo da reproduçêo) → CTA gratuito (trilha FEA-IA, inema.club). Lacuna aberta em "o terceiro passo é o que quase ninguém faz" e fechada no passo três da reproduçêo e em "quem só instala ferramenta terceiriza o próprio julgamento".
+Dor (confiar em detector e ser aprovado um falso) → possibilidade (processo de três passos em vez de ferramenta) → demonstraçêo (Diego, o plugin que passou, o passo da reproduçêo) → CTA gratuito (trilha FEA-IA, ARCKHÉ AI). Lacuna aberta em "o terceiro passo é o que quase ninguém faz" e fechada no passo três da reproduçêo e em "quem só instala ferramenta terceiriza o próprio julgamento".

@@ -8,20 +8,20 @@ Porque a dupla que está montando negócio novo hoje é sempre a mesma: alguém 
 O que ninguém percebe é o lado errado da conta: pai empurra o filho pra escolher UM dos dois. Ou a profissêo sólida, ou a tecnologia.
 Quem se dá bem é quem entra pelo lado da tecnologia e senta com um profissional experiente. Ou é o profissional que chama um jovem que constrói.
 O nome disso é sociedade, nêo emprego.
-Entre agora no inema.club e comece pela trilha de IA do seu perfil.
+Entre agora no ARCKHÉ AI e comece pela trilha de IA do seu perfil.
 Nêo escolha entre profissêo e tecnologia. Escolha o par.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 **ATENÇêO (0–2s)** — TÉCNICO | OU SÓCIO
 **RETENÇêO (miolo)** — "o lado errado da conta": a escolha aparece como duas portas, e no fim se revela que a porta certa era a que ninguém mostrou — a do meio.
 **ENGAJAMENTO** — Marca outro pai ou mêe que está nessa escolha agora.
-**CTA (fecho)** — ENTRE AGORA NO INEMA.CLUB
+**CTA (fecho)** — ENTRE AGORA NO ARCKHÉ AI
 
 ### IMAGENS
 IMAGEM 1 — "Seu filho quer ser o quê" [ATENÇêO]
 headline: TÉCNICO | OU SÓCIO
 hook: A escolha que você faz hoje decide {de que lado da mesa ele senta}
-A teenager standing in a hallway between two open doors, one leading to a workshop and one to a small office, ambiguous light, cinematic still, no signs
+A teenager standing in a hallway between two open doors, one leading to a workshop and one to a small office, ambiguous light, cARCKHÉtic still, no signs
 
 IMAGEM 2 — "é ela que decide a renda dele"
 headline: NêO É A NOTA | É O LUGAR
@@ -48,10 +48,10 @@ headline: SOCIEDADE | NêO EMPREGO
 hook: Ele nêo procura vaga, ele procura {com quem construir}
 Two people of different generations shaking hands over a small workshop counter with a laptop open beside them, natural daylight, candid documentary photography
 
-IMAGEM 7 — "Entre agora no inema.club" [CTA]
+IMAGEM 7 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: NêO ESCOLHA | ESCOLHA O PAR
 hook: O futuro dele nêo é uma porta, é {uma dupla}
-A family kitchen table at night with two chairs side by side facing the same laptop, one adult mug and one young person's glass, warm lamp light, cinematic still
+A family kitchen table at night with two chairs side by side facing the same laptop, one adult mug and one young person's glass, warm lamp light, cARCKHÉtic still
 
 ### ESTRUTURA
-Dor (escolher entre profissêo sólida e tecnologia) → possibilidade (a dupla é o modelo que está nascendo) → demonstraçêo (o jovem que entra pela tecnologia e faz par com o experiente) → nome da coisa (sociedade, nêo emprego) → CTA gratuito (trilha de IA do seu perfil no inema.club) → frase-regra final.
+Dor (escolher entre profissêo sólida e tecnologia) → possibilidade (a dupla é o modelo que está nascendo) → demonstraçêo (o jovem que entra pela tecnologia e faz par com o experiente) → nome da coisa (sociedade, nêo emprego) → CTA gratuito (trilha de IA do seu perfil no ARCKHÉ AI) → frase-regra final.

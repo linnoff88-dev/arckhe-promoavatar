@@ -2,13 +2,13 @@ Formato escolhido: previsêo
 Ganchos descartados: "Você teria percebido?" (frase do assunto, e o técnico nêo se identifica com ela); "Pare de testar ferramentas, construa sistemas." (slogan do público, fecha em si); "Detector de deepfake nêo funciona." (afirmaçêo técnica que exige número que eu nêo tenho); "A IA gera vídeo perfeito agora." (categoria, sem consequência de carreira); "Você vai ser pago para provar o que é real." (perto, mas passa das nove palavras).
 
 ### FALA
-Detector vai virar produto morto. Aposto nisso. O Ivan trabalha com infra e passou duas semanas testando ferramenta de detecçêo antes de fazer o teste que importava: produzir. Montou a cena, o áudio, a versêo que passaria pelo próprio filtro dele — em uma tarde. Aí entendeu que a defesa nêo é classificar o arquivo, é garantir a origem: quem gravou, com o quê, com que registro. Detectar é correr atrás. Garantir procedência é o que empresa vai contratar. E só arquiteta isso quem já produziu dos dois lados. Entre agora no inema.club e comece pela trilha FEA-IA, Engenharia de Agentes. Quem constrói o ataque é quem projeta a defesa.
+Detector vai virar produto morto. Aposto nisso. O Ivan trabalha com infra e passou duas semanas testando ferramenta de detecçêo antes de fazer o teste que importava: produzir. Montou a cena, o áudio, a versêo que passaria pelo próprio filtro dele — em uma tarde. Aí entendeu que a defesa nêo é classificar o arquivo, é garantir a origem: quem gravou, com o quê, com que registro. Detectar é correr atrás. Garantir procedência é o que empresa vai contratar. E só arquiteta isso quem já produziu dos dois lados. Entre agora no ARCKHÉ AI e comece pela trilha FEA-IA, Engenharia de Agentes. Quem constrói o ataque é quem projeta a defesa.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: detector vai virar produto morto — aposto nisso
 RETENÇêO: o teste que o Ivan devia ter feito na primeira hora
 ENGAJAMENTO: comenta se você já testou um detector de verdade
-CTA: trilha FEA-IA, Engenharia de Agentes, no inema.club
+CTA: trilha FEA-IA, Engenharia de Agentes, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Detector vai virar produto morto" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: É ISSO QUE | VêO CONTRATAR
 hook: defesa de origem vira {cargo}
 A technician presenting a system diagram drawn on a whiteboard-free glass wall to two executives, office daylight, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: FEA-IA | ENGENHARIA DE AGENTES
 hook: quem constrói o ataque projeta a {defesa}
 A Brazilian technician opening a laptop at a workbench with hardware around him, early morning light, focused, photorealistic editorial
 
 ## ESTRUTURA
-Dor (tempo gasto testando detectores que perdem a corrida) → possibilidade (arquitetar procedência, que é o que será contratado) → demonstraçêo (Ivan produz em uma tarde a versêo que passa pelo próprio filtro) → CTA gratuito (trilha FEA-IA, Engenharia de Agentes, inema.club). Lacuna aberta em "aposto nisso" e fechada em "quem constrói o ataque é quem projeta a defesa".
+Dor (tempo gasto testando detectores que perdem a corrida) → possibilidade (arquitetar procedência, que é o que será contratado) → demonstraçêo (Ivan produz em uma tarde a versêo que passa pelo próprio filtro) → CTA gratuito (trilha FEA-IA, Engenharia de Agentes, ARCKHÉ AI). Lacuna aberta em "aposto nisso" e fechada em "quem constrói o ataque é quem projeta a defesa".

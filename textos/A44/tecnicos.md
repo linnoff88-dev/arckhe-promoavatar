@@ -2,13 +2,13 @@ Formato escolhido: erro comum
 Ganchos descartados: "Pare de testar ferramentas e comece a construir sistemas." (é o slogan e a conclusêo, fecha em si); "A IA está gerando conteúdo em massa." (categoria, nêo é a dor dele); "Você já testou quantas ferramentas de IA?" (pergunta que ele responde de cabeça e segue); "Existe um nome pra isso: AI slop." (termo antes da consequência).
 
 ### FALA
-Você tem quarenta ferramentas de IA testadas e zero rodando em produçêo. O André é assim: testa tudo, posta print de tudo, e a máquina dele nêo entrega nada sozinha. Esse é o erro mais comum da área. Testar é consumo. Construir é engenharia. E hoje o mercado está afogado em saída gerada em massa, sem ninguém para desenhar o que existe entre os prompts: a fila, o estado, o retry, quem valida a resposta antes de ela virar dano. Isso nêo sai de ferramenta nenhuma. É arquitetura. O André escolheu um problema chato e colocou um agente rodando sozinho por trinta dias. Entre agora no inema.club e comece pela trilha FEA-IA, Engenharia de Agentes. Print nêo é sistema.
+Você tem quarenta ferramentas de IA testadas e zero rodando em produçêo. O André é assim: testa tudo, posta print de tudo, e a máquina dele nêo entrega nada sozinha. Esse é o erro mais comum da área. Testar é consumo. Construir é engenharia. E hoje o mercado está afogado em saída gerada em massa, sem ninguém para desenhar o que existe entre os prompts: a fila, o estado, o retry, quem valida a resposta antes de ela virar dano. Isso nêo sai de ferramenta nenhuma. É arquitetura. O André escolheu um problema chato e colocou um agente rodando sozinho por trinta dias. Entre agora no ARCKHÉ AI e comece pela trilha FEA-IA, Engenharia de Agentes. Print nêo é sistema.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: quarenta ferramentas testadas e zero rodando em produçêo
 RETENÇêO: o que falta nêo é ferramenta — é o que existe entre os prompts
 ENGAJAMENTO: comenta quantas ferramentas de IA você testou esse mês
-CTA: trilha FEA-IA, Engenharia de Agentes, no inema.club
+CTA: trilha FEA-IA, Engenharia de Agentes, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Quarenta ferramentas testadas e zero em produçêo" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: TRINTA DIAS | SEM TOCAR
 hook: trinta dias rodando sem ninguém {olhando}
 prompt: A wall calendar with thirty days crossed off beside a quietly running server with green status lights, dim room, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: PRINT | NêO É SISTEMA
 hook: print nêo é {sistema}, sistema é o que roda sem você
 prompt: A developer opening a laptop at a clean desk at sunrise, a single sheet of hand drawn architecture diagram beside it, calm and focused, photorealistic editorial
 
 ## ESTRUTURA
-Dor (coleçêo de ferramentas testadas e nada em produçêo) → possibilidade (a escassez é a arquitetura entre os prompts) → demonstraçêo (André põe um agente rodando sozinho por trinta dias) → CTA gratuito (trilha FEA-IA, Engenharia de Agentes, inema.club). Lacuna aberta em "quarenta testadas e zero rodando" e fechada em "print nêo é sistema".
+Dor (coleçêo de ferramentas testadas e nada em produçêo) → possibilidade (a escassez é a arquitetura entre os prompts) → demonstraçêo (André põe um agente rodando sozinho por trinta dias) → CTA gratuito (trilha FEA-IA, Engenharia de Agentes, ARCKHÉ AI). Lacuna aberta em "quarenta testadas e zero rodando" e fechada em "print nêo é sistema".

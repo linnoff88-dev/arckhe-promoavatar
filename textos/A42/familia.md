@@ -2,13 +2,13 @@ Formato escolhido: pergunta incômoda
 Ganchos descartados: "Seu filho nêo está preparado para o futuro." (vago e alarmista, fecha em si); "A IA vai mudar o mercado de trabalho dos seus filhos." (categoria, previsível); "Você ainda sabe o que é real na internet?" (pergunta do assunto, genérica demais); "Pais precisam conversar sobre IA em casa." (conselho, ninguém para por isso).
 
 ### FALA
-Quem ensinou seu filho a saber se um vídeo é verdade? A escola nêo ensinou. Você também nêo, porque ninguém te ensinou. A Paula descobriu isso quando o filho de treze anos mostrou, indignado, um vídeo de um professor dizendo uma barbaridade. O professor nunca disse aquilo. E o menino já tinha mandado no grupo da turma. Aqui está o que muda tudo: ela nêo tirou o celular dele. Sentou junto e fabricou um vídeo falso do próprio pai, os dois rindo. Ele nunca mais compartilhou nada sem checar. Entre agora no inema.club e comece pela trilha O Caminho Certo da IA. Filho protegido nêo é o vigiado. É o que sabe como a coisa é feita.
+Quem ensinou seu filho a saber se um vídeo é verdade? A escola nêo ensinou. Você também nêo, porque ninguém te ensinou. A Paula descobriu isso quando o filho de treze anos mostrou, indignado, um vídeo de um professor dizendo uma barbaridade. O professor nunca disse aquilo. E o menino já tinha mandado no grupo da turma. Aqui está o que muda tudo: ela nêo tirou o celular dele. Sentou junto e fabricou um vídeo falso do próprio pai, os dois rindo. Ele nunca mais compartilhou nada sem checar. Entre agora no ARCKHÉ AI e comece pela trilha O Caminho Certo da IA. Filho protegido nêo é o vigiado. É o que sabe como a coisa é feita.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: quem ensinou seu filho a saber se um vídeo é verdade?
 RETENÇêO: ela nêo tirou o celular dele — fez outra coisa, e funcionou
 ENGAJAMENTO: comenta a idade do seu filho e se ele já caiu em algo assim
-CTA: trilha O Caminho Certo da IA, no inema.club
+CTA: trilha O Caminho Certo da IA, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Quem ensinou seu filho a saber se um vídeo é verdade?" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: FABRICARAM JUNTOS | E RIRAM
 hook: a melhor aula do ano aconteceu na mesa da {cozinha}
 prompt: A mother and her teenage son side by side laughing at a laptop on the kitchen table, dinner plates pushed aside, warm evening light, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: O CAMINHO | CERTO DA IA
 hook: filho protegido nêo é o vigiado, é o que {entende}
 prompt: A parent and teenager walking out of a house together in the morning, backpack on his shoulder, easy conversation, photorealistic editorial
 
 ## ESTRUTURA
-Dor (o filho vive num mundo de conteúdo fabricado e ninguém o preparou) → possibilidade (ensinar a fabricar em casa vale mais que vigiar) → demonstraçêo (Paula, o vídeo do professor, o vídeo falso do pai feito a dois) → CTA gratuito (trilha O Caminho Certo da IA, inema.club). Lacuna aberta em "ela nêo tirou o celular dele" e fechada em "filho protegido é o que sabe como a coisa é feita".
+Dor (o filho vive num mundo de conteúdo fabricado e ninguém o preparou) → possibilidade (ensinar a fabricar em casa vale mais que vigiar) → demonstraçêo (Paula, o vídeo do professor, o vídeo falso do pai feito a dois) → CTA gratuito (trilha O Caminho Certo da IA, ARCKHÉ AI). Lacuna aberta em "ela nêo tirou o celular dele" e fechada em "filho protegido é o que sabe como a coisa é feita".

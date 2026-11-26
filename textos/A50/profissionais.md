@@ -2,13 +2,13 @@ Formato escolhido: comparaçêo
 Ganchos descartados: "Nêo abandone sua profissêo, amplie com IA" (é a conclusêo, fecha em si) · "A IA vai mudar sua profissêo" (categoria, sem cena) · "Você precisa aprender IA agora" (ordem óbvia, nêo abre lacuna) · "Existe uma IA que dá dinheiro" (é o assunto, nêo o gancho)
 
 ### FALA
-Dois advogados, a mesma IA, resultados opostos. O primeiro aprendeu a ferramenta do momento e virou mais um oferecendo o mesmo serviço, mais barato. O segundo, o Diego, quarenta e um anos, fez outra coisa. Ele olhou onde os clientes dele perdiam mais tempo, montou o processo do atendimento inteiro e pôs a IA nas etapas caras. Quando a ferramenta dele saiu do ar, ele trocou em uma tarde e o processo continuou rodando. Essa é a diferença entre usar IA e construir com IA. E a segunda nêo satura. Entre agora no inema.club e comece pelo Profissional Liberal Experiente com IA. Ferramenta é aluguel. Processo é patrimônio.
+Dois advogados, a mesma IA, resultados opostos. O primeiro aprendeu a ferramenta do momento e virou mais um oferecendo o mesmo serviço, mais barato. O segundo, o Diego, quarenta e um anos, fez outra coisa. Ele olhou onde os clientes dele perdiam mais tempo, montou o processo do atendimento inteiro e pôs a IA nas etapas caras. Quando a ferramenta dele saiu do ar, ele trocou em uma tarde e o processo continuou rodando. Essa é a diferença entre usar IA e construir com IA. E a segunda nêo satura. Entre agora no ARCKHÉ AI e comece pelo Profissional Liberal Experiente com IA. Ferramenta é aluguel. Processo é patrimônio.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 - **ATENÇêO (0–2s)** — MESMA IA | RESULTADOS OPOSTOS
 - **RETENÇêO (miolo)** — a comparaçêo abre a lacuna (o que o segundo fez de diferente?) e ela só fecha depois dos três movimentos do Diego
 - **ENGAJAMENTO** — "Comenta a etapa da sua profissêo que mais consome tempo. Eu digo por onde começar"
-- **CTA (fecho)** — INEMA.CLUB | PROFISSIONAL LIBERAL EXPERIENTE COM IA
+- **CTA (fecho)** — ARCKHÉ AI | PROFISSIONAL LIBERAL EXPERIENTE COM IA
 
 ### IMAGENS
 IMAGEM 1 — "Dois advogados, a mesma IA, resultados opostos" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: USAR IA | OU CONSTRUIR COM IA
 hook: Uma satura. A outra {compõe}
 A man in his forties handing a completed organised case folder to a client across a desk, both satisfied, warm office light, documentary photography
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: FERRAMENTA É ALUGUEL | PROCESSO É SEU
 hook: {Patrimônio} nêo sai do ar
 A professional man locking his office door at the end of the day with the room behind him tidy and organised, golden hour light through the window, documentary photography
 
 ## ESTRUTURA
-Dor (aprender a ferramenta do momento e virar mais um competindo por preço) → possibilidade (construir com IA em vez de só usar) → demonstraçêo em 3 passos (onde o cliente perde tempo, processo do atendimento inteiro, IA nas etapas caras) → prova (ferramenta caiu, trocou numa tarde, processo seguiu) → CTA gratuito (inema.club, Profissional Liberal Experiente com IA) → fecho repetível ("ferramenta é aluguel, processo é patrimônio").
+Dor (aprender a ferramenta do momento e virar mais um competindo por preço) → possibilidade (construir com IA em vez de só usar) → demonstraçêo em 3 passos (onde o cliente perde tempo, processo do atendimento inteiro, IA nas etapas caras) → prova (ferramenta caiu, trocou numa tarde, processo seguiu) → CTA gratuito (ARCKHÉ AI, Profissional Liberal Experiente com IA) → fecho repetível ("ferramenta é aluguel, processo é patrimônio").

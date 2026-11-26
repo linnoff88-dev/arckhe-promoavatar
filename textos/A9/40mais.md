@@ -6,11 +6,11 @@ Essa é a ameaça de verdade. Nêo é o humanoide que parece gente. É o negóci
 
 Você tem experiência. Tem os anos que ninguém tira. O que falta é alguém preparado pra liderar essa virada — e essa pessoa pode ser você.
 
-Nêo precisa aprender tudo sozinho. No INEMA PRO e na Comunidade VIP, com acompanhamento dos gestores da comunidade, você se qualifica de verdade pra liderar a transformaçêo de IA na sua empresa.
+Nêo precisa aprender tudo sozinho. No ARCKHÉ PRO e na Comunidade VIP, com acompanhamento dos gestores da comunidade, você se qualifica de verdade pra liderar a transformaçêo de IA na sua empresa.
 
-Depois, leva sua equipe inteira pra começar de graça no INEMA.club.
+Depois, leva sua equipe inteira pra começar de graça no ARCKHÉ AI.
 
-Entre agora no INEMA PRO e prepare-se pra liderar antes que seja tarde.
+Entre agora no ARCKHÉ PRO e prepare-se pra liderar antes que seja tarde.
 
 ### SOBREPOSIÇÕES DE TELA
 
@@ -24,8 +24,8 @@ Contagem visual: "IA já escreve. Já atende. Já programa. Já analisa." — ca
 Pergunta nos comentários: "Sua empresa já tem alguém preparado pra liderar essa mudança?"
 
 #### CTA (fecho)
-"Entre agora no INEMA PRO e comece a liderar."
+"Entre agora no ARCKHÉ PRO e comece a liderar."
 
 ### ESTRUTURA
 
-Dor → possibilidade → demonstraçêo → trilha gratuita. Gatilho `40mais`: experiência que se multiplica com preparo, nêo idade como limite. CTA duplo: líder (INEMA PRO / Comunidade VIP) + equipe (INEMA.club gratuito).
+Dor → possibilidade → demonstraçêo → trilha gratuita. Gatilho `40mais`: experiência que se multiplica com preparo, nêo idade como limite. CTA duplo: líder (ARCKHÉ PRO / Comunidade VIP) + equipe (ARCKHÉ AI gratuito).

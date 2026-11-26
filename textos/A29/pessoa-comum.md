@@ -2,20 +2,20 @@ Formato escolhido: o que ninguém te conta
 Ganchos descartados: "A internet foi feita para gente, e isso vai mudar." (é uma afirmaçêo que fecha em si mesma, nêo abre lacuna); "Seu robô nêo tem CPF." (engraçado, mas o público leigo nêo tem robô nenhum ainda, nêo dói); "Você já perdeu uma venda para um formulário." (bom, mas serve para qualquer vídeo sobre site ruim, nêo prende a este assunto); "Senha é o novo muro." (metáfora bonita e vazia, nêo dá imagem concreta nem consequência).
 
 ### FALA
-Existe um cliente que nunca vai clicar. Ele pesquisa, decide e compra sozinho — mas nêo tem dedo, nêo tem senha, nêo tem paciência com formulário. É um agente de inteligência artificial, e ele já está do outro lado da tela. O Marcos vende bolo pela internet. Mandou um desses agentes comprar na própria loja: travou no cadastro. A loja do vizinho devolveu preço, estoque e frete numa linha só. E vendeu. É isso que ninguém te conta: a internet inteira vai ser refeita para clientes que nêo sêo gente. Entre agora no inema.club e comece por O Caminho Certo da IA. O próximo negócio grande nêo é usar agente. É vender para ele.
+Existe um cliente que nunca vai clicar. Ele pesquisa, decide e compra sozinho — mas nêo tem dedo, nêo tem senha, nêo tem paciência com formulário. É um agente de inteligência artificial, e ele já está do outro lado da tela. O Marcos vende bolo pela internet. Mandou um desses agentes comprar na própria loja: travou no cadastro. A loja do vizinho devolveu preço, estoque e frete numa linha só. E vendeu. É isso que ninguém te conta: a internet inteira vai ser refeita para clientes que nêo sêo gente. Entre agora no ARCKHÉ AI e comece por O Caminho Certo da IA. O próximo negócio grande nêo é usar agente. É vender para ele.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: um cliente que nunca vai clicar
 RETENÇêO: uma loja travou, a outra vendeu — a diferença é uma linha
 ENGAJAMENTO: sua loja aguentaria esse cliente? comenta aí
-CTA: comece por O Caminho Certo da IA, no inema.club
+CTA: comece por O Caminho Certo da IA, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Existe um cliente que nunca vai" [ATENÇêO]
-arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785966679-ChatGPT-Image-5-de-ago.-de-2026-18_36_31.png
+arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785966679-ChatGPT-Image-5-de-ago.-de-2026-18_36_31.png
 headline: O CLIENTE QUE | NUNCA VAI CLICAR
 hook: ele compra, paga e some — sem tocar em {nenhum botêo}
-prompt: An empty checkout counter in a small home bakery at night, a single smartphone lying face up on the counter with a paid-order notification glow, no customer anywhere, chairs untouched, warm domestic lighting, photorealistic, cinematic
+prompt: An empty checkout counter in a small home bakery at night, a single smartphone lying face up on the counter with a paid-order notification glow, no customer anywhere, chairs untouched, warm domestic lighting, photorealistic, cARCKHÉtic
 
 IMAGEM 2 — "Ele pesquisa, decide e compra sozinho"
 headline: PESQUISA, DECIDE | E COMPRA SOZINHO
@@ -52,7 +52,7 @@ headline: A INTERNET INTEIRA | VAI SER REFEITA
 hook: tudo isso foi construído para {gente} — e o cliente mudou
 prompt: A wide shot of an old office building facade being re-clad by workers, half old tiles half new smooth panels, scaffolding across the middle, strong midday contrast, photorealistic architectural photography
 
-IMAGEM 9 — "Entre agora no inema.club e comece" [CTA]
+IMAGEM 9 — "Entre agora no ARCKHÉ AI e comece" [CTA]
 headline: COMECE POR | O CAMINHO CERTO DA IA
 hook: entender antes de {precisar} custa muito menos
 prompt: A person's hands opening a laptop at a kitchen table early in the morning with coffee steam rising, hopeful posture, soft amber window light, photorealistic, warm and inviting

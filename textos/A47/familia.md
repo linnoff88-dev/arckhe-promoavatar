@@ -2,13 +2,13 @@ Formato escolhido: pergunta incômoda
 Ganchos descartados: "A escola nêo prepara seu filho para o futuro." (afirmaçêo que fecha em si e já virou lugar-comum); "Seu filho precisa aprender IA." (ordem vaga, sem cena); "Você já pensou no futuro do seu filho?" (abertura proibida e genérica); "Fundamentos dêo autonomia." (tese sem dor e sem pessoa).
 
 ### FALA
-Seu filho sabe usar IA. Mas sabe construir com ela? O Pedro tem dezesseis anos e faz a redaçêo em segundos. O Roberto, pai dele, achou ótimo — até perceber que o filho aprendeu a pedir e nêo aprendeu a montar. Pedir todo mundo vai saber. É como digitar. Montar é que separa. Um filho que entende a base constrói o próprio assistente de estudo, o próprio site, o próprio pequeno negócio. E isso nêo depende da moda do momento. Você nêo precisa entender de tecnologia pra colocar ele nesse caminho. Os fundamentos estêo de graça no inema.club. Entre agora e comece pela trilha de IA do perfil dele. Usar todo mundo vai. Construir, quase ninguém.
+Seu filho sabe usar IA. Mas sabe construir com ela? O Pedro tem dezesseis anos e faz a redaçêo em segundos. O Roberto, pai dele, achou ótimo — até perceber que o filho aprendeu a pedir e nêo aprendeu a montar. Pedir todo mundo vai saber. É como digitar. Montar é que separa. Um filho que entende a base constrói o próprio assistente de estudo, o próprio site, o próprio pequeno negócio. E isso nêo depende da moda do momento. Você nêo precisa entender de tecnologia pra colocar ele nesse caminho. Os fundamentos estêo de graça no ARCKHÉ AI. Entre agora e comece pela trilha de IA do perfil dele. Usar todo mundo vai. Construir, quase ninguém.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: seu filho sabe usar IA — mas sabe construir com ela?
 RETENÇêO: ele aprendeu a pedir; e pedir todo mundo vai saber
 ENGAJAMENTO: marca outro pai ou outra mêe que precisa ouvir isso
-CTA: comece pela trilha de IA do perfil dele, de graça no inema.club
+CTA: comece pela trilha de IA do perfil dele, de graça no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Seu filho sabe usar IA. Mas sabe construir com ela?" [ATENÇêO]
@@ -52,4 +52,4 @@ hook: a base é gratuita e é o que {separa}
 prompt: A teenager and his father walking together down a residential street in the morning, both relaxed, backpack on, golden light, photorealistic editorial
 
 ## ESTRUTURA
-Dor (o filho aprendeu a pedir à IA e o pai percebeu que isso nêo é preparo) → possibilidade (pedir vira habilidade comum; montar é o que separa) → demonstraçêo (assistente de estudo, site e pequeno negócio construídos pelo próprio adolescente) → CTA gratuito (a trilha de IA do perfil dele, no inema.club). Lacuna aberta em "até perceber" e fechada em "usar todo mundo vai, construir quase ninguém".
+Dor (o filho aprendeu a pedir à IA e o pai percebeu que isso nêo é preparo) → possibilidade (pedir vira habilidade comum; montar é o que separa) → demonstraçêo (assistente de estudo, site e pequeno negócio construídos pelo próprio adolescente) → CTA gratuito (a trilha de IA do perfil dele, no ARCKHÉ AI). Lacuna aberta em "até perceber" e fechada em "usar todo mundo vai, construir quase ninguém".

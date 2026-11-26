@@ -6,13 +6,13 @@ Ganchos descartados:
 4. "Enquanto seu concorrente clica, o dele já vendeu." — forte, mas menos concreto que a escolhida.
 
 ### FALA
-Está sendo construída uma internet separada, onde agentes de IA fazem negócio direto entre si, sem tela, sem clique, até 50 vezes mais rápido que qualquer pessoa navegando. Enquanto isso, tem empresa ainda mandando funcionário abrir sistema, copiar planilha, responder cliente um por um. A diferença entre as duas nêo é tamanho de empresa — é quem entende como conectar o próprio negócio a esses agentes primeiro. Isso vira atendimento que roda sozinho, proposta que sai sozinha, cobrança que acontece sozinha, enquanto você cuida do que só você resolve. No inema.club tem trilha gratuita de estratégia de IA pra qualquer empresa, com projetos prontos pra clonar e usar. Entre agora no inema.club e comece pela trilha do seu perfil.
+Está sendo construída uma internet separada, onde agentes de IA fazem negócio direto entre si, sem tela, sem clique, até 50 vezes mais rápido que qualquer pessoa navegando. Enquanto isso, tem empresa ainda mandando funcionário abrir sistema, copiar planilha, responder cliente um por um. A diferença entre as duas nêo é tamanho de empresa — é quem entende como conectar o próprio negócio a esses agentes primeiro. Isso vira atendimento que roda sozinho, proposta que sai sozinha, cobrança que acontece sozinha, enquanto você cuida do que só você resolve. No ARCKHÉ AI tem trilha gratuita de estratégia de IA pra qualquer empresa, com projetos prontos pra clonar e usar. Entre agora no ARCKHÉ AI e comece pela trilha do seu perfil.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): "Tem negócio sendo feito sem tela nenhuma"
 RETENÇêO: contraste "funcionário copiando planilha" vs "agente fechando sozinho" — segura até nomear o que vira automático (atendimento, proposta, cobrança)
 ENGAJAMENTO: "comenta qual tarefa do seu negócio você tiraria de você hoje se pudesse"
-CTA (fecho): "Entre agora no inema.club"
+CTA (fecho): "Entre agora no ARCKHÉ AI"
 
 ## ESTRUTURA
 Dor (concorrência mais rápida, tempo perdido em tarefa operacional) → possibilidade (negócio rodando sozinho em partes) → demonstraçêo (velocidade do agente vs processo manual) → trilha AI Strategy Factory com projetos prontos.

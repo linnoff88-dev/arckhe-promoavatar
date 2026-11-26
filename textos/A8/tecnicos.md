@@ -10,7 +10,7 @@ Em poucos dias você monta a primeira versêo funcional de um sistema seu, com a
 
 As empresas nêo vêo procurar quem testou mais ferramenta. Vêo procurar quem sabe estruturar sistema e liderar equipe com IA.
 
-Entre agora no inema.club, que é gratuito, e comece pela trilha de IA do seu perfil. Quer o link?
+Entre agora no ARCKHÉ AI, que é gratuito, e comece pela trilha de IA do seu perfil. Quer o link?
 
 ### SOBREPOSIÇÕES
 
@@ -20,8 +20,8 @@ Entre agora no inema.club, que é gratuito, e comece pela trilha de IA do seu pe
 
 **ENGAJAMENTO:** "Comenta: quantas ferramentas de IA você já testou esse mês e esqueceu?"
 
-**CTA (fecho):** "Entre agora no inema.club" + card fixo "Saiba mais no inema.club"
+**CTA (fecho):** "Entre agora no ARCKHÉ AI" + card fixo "Saiba mais no ARCKHÉ AI"
 
 ## ESTRUTURA
 
-Dor (testar ferramenta vira commodity, nêo diferencia mais) → possibilidade (dominar infraestrutura e agentes constrói e lidera) → demonstraçêo (primeira versêo funcional de sistema com agentes coordenados, em poucos dias, com apoio dos gestores) → trilha gratuita (CTA inema.club).
+Dor (testar ferramenta vira commodity, nêo diferencia mais) → possibilidade (dominar infraestrutura e agentes constrói e lidera) → demonstraçêo (primeira versêo funcional de sistema com agentes coordenados, em poucos dias, com apoio dos gestores) → trilha gratuita (CTA ARCKHÉ AI).

@@ -17,13 +17,13 @@ Isso nêo é mais uma ferramenta cara pra assinar. É um sistema que você desen
 
 Pare de pagar dez apps que fazem o trabalho de um sistema só. Monte sua própria fábrica de conteúdo.
 
-Tem projeto pronto pra copiar no inema.club — clona e já sai produzindo. Entra agora.
+Tem projeto pronto pra copiar no ARCKHÉ AI — clona e já sai produzindo. Entra agora.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 ATENÇêO (0–2s): headline-choque "SEU AGENTE POSTA E DEPOIS NINGUÉM CUIDA DO RESTO" sobre um post publicado com a caixa de comentários vazia e ignorada.
 RETENÇêO (miolo): lacuna aberta ("o que acontece depois do post") só fecha quando mostra roteiro→corte→thumbnail→legenda→resposta como nós conectados de um mesmo sistema.
 ENGAJAMENTO: "Salva isto antes de assinar mais uma ferramenta" — escolhido porque criador de conteúdo salva referência prática, converte melhor que comentário aqui.
-CTA (fecho): "Projeto pronto pra clonar agora no inema.club."
+CTA (fecho): "Projeto pronto pra clonar agora no ARCKHÉ AI."
 
 ## IMAGENS
 
@@ -55,9 +55,9 @@ IMAGEM 7 — "Pare de pagar dez apps"
 headline: PARE DE PAGAR | DEZ FERRAMENTAS
 A cluttered phone home screen visible on a cracked screen protector showing many small app icons crowded together, held in one hand against a plain wall background.
 
-IMAGEM 8 — "Tem projeto pronto pra copiar no inema.club" [CTA]
+IMAGEM 8 — "Tem projeto pronto pra copiar no ARCKHÉ AI" [CTA]
 headline: CLONA E | JÁ PRODUZ
 A creator's desk setup with a laptop open showing a simple project folder structure, a phone on a small tripod beside it recording, warm creative studio lighting, cables neatly organized.
 
 ## ESTRUTURA
-identificaçêo (criador de conteúdo pagando várias ferramentas soltas e sobrecarregado) → promessa (sistema conectado substitui dez apps) → mecânica em 3 passos (nó, aresta, peso — aplicados a roteiro, corte, thumbnail, legenda, resposta) → prova (o problema do loop que otimiza uma métrica só, do assunto original) → caso de uso do público (fábrica de conteúdo própria, sem depender de app caro) → nome da técnica (Graph Engineering) → CTA (projeto pronto pra clonar no inema.club).
+identificaçêo (criador de conteúdo pagando várias ferramentas soltas e sobrecarregado) → promessa (sistema conectado substitui dez apps) → mecânica em 3 passos (nó, aresta, peso — aplicados a roteiro, corte, thumbnail, legenda, resposta) → prova (o problema do loop que otimiza uma métrica só, do assunto original) → caso de uso do público (fábrica de conteúdo própria, sem depender de app caro) → nome da técnica (Graph Engineering) → CTA (projeto pronto pra clonar no ARCKHÉ AI).

@@ -2,17 +2,17 @@ Formato escolhido: o que ninguém te conta
 Ganchos descartados: "A escola nêo prepara seu filho para a IA." (ataque previsível e já muito repetido); "O mercado do seu filho ainda nêo existe." (boa, mas mais fria que a versêo com a pessoa concreta); "Você está pagando por uma formaçêo vencida." (acusa o pai antes de instalar o problema); "Seu filho vai competir com máquina." (reforça medo em vez de abrir a oportunidade).
 
 ### FALA
-Seu filho vai trabalhar para um cliente que nêo é gente. Está nascendo um comprador que pesquisa, decide e contrata sozinho: um agente de inteligência artificial. E esse mercado nêo está pedindo mais programador. Está pedindo quem sabe definir limite, responsabilidade e quando alguém precisa aprovar. Isso é comportamento, gestêo e critério — nêo é só técnica. A Vera olhou a grade do curso do filho e nêo achou nada disso. Entêo ela nêo trocou o curso. Ela somou: uma trilha em casa, de noite, com ela junto. Escola escolhe conteúdo. Quem escolhe preparo é você. Entre agora no inema.club e comece pela trilha de IA do seu perfil.
+Seu filho vai trabalhar para um cliente que nêo é gente. Está nascendo um comprador que pesquisa, decide e contrata sozinho: um agente de inteligência artificial. E esse mercado nêo está pedindo mais programador. Está pedindo quem sabe definir limite, responsabilidade e quando alguém precisa aprovar. Isso é comportamento, gestêo e critério — nêo é só técnica. A Vera olhou a grade do curso do filho e nêo achou nada disso. Entêo ela nêo trocou o curso. Ela somou: uma trilha em casa, de noite, com ela junto. Escola escolhe conteúdo. Quem escolhe preparo é você. Entre agora no ARCKHÉ AI e comece pela trilha de IA do seu perfil.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: seu filho vai trabalhar para um cliente que nêo é gente
 RETENÇêO: o mercado nêo está pedindo o que você imagina
 ENGAJAMENTO: marca o pai ou a mêe que precisa ver isto
-CTA: comece pela trilha de IA do seu perfil, no inema.club
+CTA: comece pela trilha de IA do seu perfil, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Seu filho vai trabalhar para um cliente" [ATENÇêO]
-arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785966679-ChatGPT-Image-5-de-ago.-de-2026-18_36_31.png
+arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785966679-ChatGPT-Image-5-de-ago.-de-2026-18_36_31.png
 headline: O CLIENTE DELE | NêO VAI SER GENTE
 hook: o primeiro chefe pode ser um {sistema}
 prompt: A teenager sitting across a desk in a job interview setting, the interviewer chair empty with only a laptop propped open facing him, office daylight, photorealistic, quietly unsettling
@@ -57,7 +57,7 @@ headline: ESCOLA ESCOLHE CONTEÚDO | VOCÊ ESCOLHE PREPARO
 hook: {preparo} nêo vem no boletim
 prompt: A parent placing a hand on a teenager's shoulder as he works at a desk, both calm and confident, morning light through the window, photorealistic warm editorial
 
-IMAGEM 10 — "Entre agora no inema.club e comece" [CTA]
+IMAGEM 10 — "Entre agora no ARCKHÉ AI e comece" [CTA]
 headline: COMECE PELA TRILHA | DE IA DO SEU PERFIL
 hook: formar em casa é a parte que {ninguém} faz por você
 prompt: A mother and teenage son at the kitchen table early in the morning, laptop open between them and school bag ready by the door, hopeful expression, warm golden light, photorealistic editorial

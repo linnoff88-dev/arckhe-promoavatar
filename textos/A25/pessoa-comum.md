@@ -17,7 +17,7 @@ Você nêo precisa entender tudo hoje. Precisa saber que existe mais — e que d
 
 Quem só pede fica na superfície. Quem entende a camada, vai fundo.
 
-A trilha de IA do seu perfil está no inema.club, gratuita. Acesse agora, ou se preferir, quero te mandar o link.
+A trilha de IA do seu perfil está no ARCKHÉ AI, gratuita. Acesse agora, ou se preferir, quero te mandar o link.
 
 Tem tempo pra aprender. Nêo tem tempo pra ficar só pedindo.
 
@@ -26,7 +26,7 @@ Tem tempo pra aprender. Nêo tem tempo pra ficar só pedindo.
 ATENÇêO (0–2s): "VOCÊ SÓ USA A PRIMEIRA CAMADA DA IA"
 RETENÇêO (miolo): um degrau aceso entre seis apagados, subindo um a um
 ENGAJAMENTO: "Comenta 'quero o link' que eu te mando"
-CTA (fecho): "Acesse o inema.club agora"
+CTA (fecho): "Acesse o ARCKHÉ AI agora"
 
 ## IMAGENS
 
@@ -38,7 +38,7 @@ A man in his late 30s sits on his couch at night, phone in hand glowing with a s
 IMAGEM 2 — "Mito. O que a maioria usa é a primeira camada"
 headline: MITO | ISSO É A IA INTEIRA
 hook: É só {a primeira de seis camadas}
-Six glowing translucent steps rising above the phone, only the bottom one lit, the other five dim and faint, dark living room. Photographic, cinematic, no text.
+Six glowing translucent steps rising above the phone, only the bottom one lit, the other five dim and faint, dark living room. Photographic, cARCKHÉtic, no text.
 
 IMAGEM 3 — "Depois do pedido vem o contexto"
 headline: DEPOIS DO PEDIDO | VEM O CONTEXTO
@@ -48,17 +48,17 @@ Close-up of the man now sitting up, typing a longer message on his phone with mo
 IMAGEM 4 — "a IA decidindo sozinha, testando e corrigindo" [RETENÇêO]
 headline: ELA TESTA | E SE CORRIGE SOZINHA
 hook: Ela erra e {ajusta} sem você perceber
-Abstract glowing loop of light circling above the phone screen, dark room, blue and amber tones reflecting on his face. Cinematic, no text.
+Abstract glowing loop of light circling above the phone screen, dark room, blue and amber tones reflecting on his face. CARCKHÉtic, no text.
 
 IMAGEM 5 — "um sistema que garante que ela nêo sai fazendo bobagem"
 headline: UM SISTEMA | QUE EVITA A BOBAGEM
 hook: Por cima de tudo, {alguém garante o limite}
-Wide shot of the six-step staircase from Image 2 now enclosed in a soft glowing shield, living room calm and warm. Photographic, cinematic, no lettering.
+Wide shot of the six-step staircase from Image 2 now enclosed in a soft glowing shield, living room calm and warm. Photographic, cARCKHÉtic, no lettering.
 
 IMAGEM 6 — "Você nêo precisa entender tudo hoje"
 headline: NêO PRECISA | ENTENDER TUDO HOJE
 hook: Só precisa saber {que existe mais}
-The man now sitting comfortably, phone resting on his knee, calm relaxed expression looking slightly upward as if realizing something, warm home light. Photographic, cinematic.
+The man now sitting comfortably, phone resting on his knee, calm relaxed expression looking slightly upward as if realizing something, warm home light. Photographic, cARCKHÉtic.
 
 IMAGEM 7 — "Tem tempo pra aprender" [ENGAJAMENTO]
 headline: TEM TEMPO | PRA APRENDER COM CALMA
@@ -68,8 +68,8 @@ A calendar on a side table with a single day softly circled (no legible numbers)
 IMAGEM 8 — "A trilha de IA do seu perfil" [CTA]
 headline: SUA TRILHA | TE ESPERA
 hook: Quem entende a camada, {vai fundo}
-The man standing up, phone in pocket, walking toward a bright window with morning light, sense of quiet resolve. Photographic, cinematic, no text.
+The man standing up, phone in pocket, walking toward a bright window with morning light, sense of quiet resolve. Photographic, cARCKHÉtic, no text.
 
 ## ESTRUTURA
 
-Fórmula: identificaçêo (só sabe pedir mensagem pronta) → mito vs realidade (isso é só a primeira de seis camadas) → mecânica em 3 blocos (prompt/contexto → agentic/loop → harness = proteçêo) → prova (evita bobagem) → caso de uso do público (nêo precisa entender tudo hoje, tem tempo) → nome da técnica (as seis camadas, com calma) → CTA (trilha gratuita no inema.club, oferta do link) → fecho repetível ("tem tempo pra aprender, nêo tem tempo pra ficar só pedindo").
+Fórmula: identificaçêo (só sabe pedir mensagem pronta) → mito vs realidade (isso é só a primeira de seis camadas) → mecânica em 3 blocos (prompt/contexto → agentic/loop → harness = proteçêo) → prova (evita bobagem) → caso de uso do público (nêo precisa entender tudo hoje, tem tempo) → nome da técnica (as seis camadas, com calma) → CTA (trilha gratuita no ARCKHÉ AI, oferta do link) → fecho repetível ("tem tempo pra aprender, nêo tem tempo pra ficar só pedindo").

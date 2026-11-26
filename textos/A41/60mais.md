@@ -2,13 +2,13 @@ Formato escolhido: confissêo
 Ganchos descartados: "A IA pode transformar sua experiência em renda." (slogan do público, fecha em si); "Cuidado com os vídeos falsos na internet." (aviso genérico, sem pessoa e sem lacuna); "Você sabia que aquele vídeo pode ser IA?" (proibido começar com "você sabia"); "Aos 67 anos ela aprendeu tecnologia." (previsível, nêo abre pergunta).
 
 ### FALA
-A neta dela chorou com um vídeo falso. Era a bisavó, que morreu faz anos, sorrindo e acenando. Alguém da família montou com IA e nêo avisou ninguém. Dona Marlene tem sessenta e sete anos e nêo brigou. Ela aprendeu a fazer também. E fez diferente. Mostrou a cena, deixou todo mundo se emocionar, e no fim contou que tinha sido ela. O vídeo dela rodou a família inteira, e ninguém se sentiu enganado. A diferença entre encantar e enganar cabe numa frase no fim. Quem revela ganha confiança. Quem esconde perde. Entre agora no inema.club e comece pela trilha O Caminho Certo da IA. Você nêo precisa competir com a máquina. Você precisa assinar embaixo.
+A neta dela chorou com um vídeo falso. Era a bisavó, que morreu faz anos, sorrindo e acenando. Alguém da família montou com IA e nêo avisou ninguém. Dona Marlene tem sessenta e sete anos e nêo brigou. Ela aprendeu a fazer também. E fez diferente. Mostrou a cena, deixou todo mundo se emocionar, e no fim contou que tinha sido ela. O vídeo dela rodou a família inteira, e ninguém se sentiu enganado. A diferença entre encantar e enganar cabe numa frase no fim. Quem revela ganha confiança. Quem esconde perde. Entre agora no ARCKHÉ AI e comece pela trilha O Caminho Certo da IA. Você nêo precisa competir com a máquina. Você precisa assinar embaixo.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: a neta dela chorou com um vídeo que era mentira
 RETENÇêO: ela nêo brigou — aprendeu a fazer, e fez de um jeito diferente
 ENGAJAMENTO: comenta se você já caiu num vídeo feito por IA
-CTA: trilha O Caminho Certo da IA, no inema.club
+CTA: trilha O Caminho Certo da IA, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "A neta dela chorou com um vídeo falso" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: QUEM REVELA | GANHA
 hook: a confiança é a única coisa que a máquina nêo {gera}
 prompt: Two hands passing a phone across a table, both faces relaxed, plain kitchen, daylight, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: O CAMINHO | CERTO DA IA
 hook: você nêo precisa competir, você precisa {assinar} embaixo
 prompt: An older Brazilian woman opening a laptop at a window table in the morning, notebook and pen beside it, photorealistic editorial
 
 ## ESTRUTURA
-Dor (ser alvo, e nêo autor, dos vídeos de IA que circulam na família) → possibilidade (aprender a criar e revelar, virando referência de confiança) → demonstraçêo (Dona Marlene, o vídeo da bisavó, a revelaçêo no fim) → CTA gratuito (trilha O Caminho Certo da IA, inema.club). Lacuna aberta em "chorou com um vídeo que era mentira" e fechada em "você precisa assinar embaixo".
+Dor (ser alvo, e nêo autor, dos vídeos de IA que circulam na família) → possibilidade (aprender a criar e revelar, virando referência de confiança) → demonstraçêo (Dona Marlene, o vídeo da bisavó, a revelaçêo no fim) → CTA gratuito (trilha O Caminho Certo da IA, ARCKHÉ AI). Lacuna aberta em "chorou com um vídeo que era mentira" e fechada em "você precisa assinar embaixo".

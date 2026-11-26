@@ -14,13 +14,13 @@ Mudou quando ela parou de testar ferramenta e passou a montar sistema.
 
 Um pedido chega pelo Telegram, entra numa fila, um agente de IA executa sozinho, o resultado volta pronto — sem ela no meio, sem madrugada acordada.
 
-Isso é o INEMA Agentes Hub V: cinco dias, gravados, pra você ver quando puder — arquitetura, atendimento, filas, agentes e entrega, na ordem que o sistema realmente roda.
+Isso é o ARCKHÉ Agentes Hub V: cinco dias, gravados, pra você ver quando puder — arquitetura, atendimento, filas, agentes e entrega, na ordem que o sistema realmente roda.
 
 Em cinco dias você nêo sai dominando tudo. Sai com a primeira versêo do seu sistema rodando.
 
 Enquanto todo mundo testa uma IA de cada vez, você monta o time que trabalha por você.
 
-Vai até o inema.club e entra na trilha do INEMA Agentes Hub V.
+Vai até o ARCKHÉ AI e entra na trilha do ARCKHÉ Agentes Hub V.
 
 Autonomia nêo é fazer mais — é o sistema fazer enquanto você vive.
 
@@ -28,14 +28,14 @@ Autonomia nêo é fazer mais — é o sistema fazer enquanto você vive.
 ATENÇêO: Enquanto ela dormia, o sistema trabalhou sozinho
 RETENÇêO: 5 dias — do primeiro pedido até a entrega pronta
 ENGAJAMENTO: marca aqui a mulher que devia parar de testar e começar a montar
-CTA: entra na trilha agora — inema.club
+CTA: entra na trilha agora — ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Enquanto ela dormia, o sistema" [ATENÇêO]
-arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785920313-inemaagenteshubv.jpg
+arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785920313-ARCKHÉagenteshubv.jpg
 headline: ELA DORMIU | O SISTEMA NêO
 hook: enquanto você {descansa} o pedido já virou entrega
-A softly lit bedroom at night, a smartphone lying on the nightstand glowing faintly with a notification, a woman asleep in soft focus in the background, warm lamp off, cool blue screen light casting a sharp contrast across the room, cinematic, shallow depth of field, no visible text on any surface
+A softly lit bedroom at night, a smartphone lying on the nightstand glowing faintly with a notification, a woman asleep in soft focus in the background, warm lamp off, cool blue screen light casting a sharp contrast across the room, cARCKHÉtic, shallow depth of field, no visible text on any surface
 
 IMAGEM 2 — "cuida da casa, do emprego, dos filhos"
 headline: CASA, TRABALHO | E TENTAR APRENDER
@@ -77,10 +77,10 @@ headline: VOCÊ NêO ESTÁ | SOZINHA NISSO
 hook: marca quem precisa {começar} a montar o dela
 A woman standing confidently in a doorway with warm light behind her, silhouettes of small abstract glowing icons floating around her like an invisible team, symbolic and warm, no readable text or labels
 
-IMAGEM 10 — "entra na trilha do INEMA Agentes Hub V" [CTA]
-headline: A TRILHA | ESTÁ NO INEMA.CLUB
+IMAGEM 10 — "entra na trilha do ARCKHÉ Agentes Hub V" [CTA]
+headline: A TRILHA | ESTÁ NO ARCKHÉ AI
 hook: {autonomia} começa com o primeiro passo hoje
-A close-up of a hand tapping a smartphone screen with a warm amber glow emanating from it, confident gesture, blurred cozy home background, cinematic lighting, no readable text or words visible
+A close-up of a hand tapping a smartphone screen with a warm amber glow emanating from it, confident gesture, blurred cozy home background, cARCKHÉtic lighting, no readable text or words visible
 
 ## ESTRUTURA
-Fórmula dor (rotina sobrecarregada, testar ferramenta sem sobrar tempo/renda) → possibilidade (montar sistema, nêo testar ferramenta) → demonstraçêo (fluxo Telegram → fila → agente → entrega, sem humano no meio) → CTA (trilha no inema.club). Ângulo escolhido para mulheres: autonomia vem de ter algo rodando SEM ela precisar estar acordada pra isso — o oposto do "mais uma coisa pra fazer", que é o medo real de quem já cuida de tudo.
+Fórmula dor (rotina sobrecarregada, testar ferramenta sem sobrar tempo/renda) → possibilidade (montar sistema, nêo testar ferramenta) → demonstraçêo (fluxo Telegram → fila → agente → entrega, sem humano no meio) → CTA (trilha no ARCKHÉ AI). Ângulo escolhido para mulheres: autonomia vem de ter algo rodando SEM ela precisar estar acordada pra isso — o oposto do "mais uma coisa pra fazer", que é o medo real de quem já cuida de tudo.

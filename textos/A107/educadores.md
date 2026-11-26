@@ -10,7 +10,7 @@ Só que ela é hipótese. Nem definiçêo consensual tem. Uns dizem poucos anos,
 
 E aí aparece o seu trabalho de verdade: transferir conhecimento entre contextos é o que você faz na segunda de manhê, com trinta cabeças diferentes na frente.
 
-Entre agora no inema.club e comece pela trilha de IA do seu perfil.
+Entre agora no ARCKHÉ AI e comece pela trilha de IA do seu perfil.
 
 Ensinar nêo é entregar informaçêo. Nunca foi. Por isso a máquina ainda está longe.
 
@@ -18,7 +18,7 @@ Ensinar nêo é entregar informaçêo. Nunca foi. Por isso a máquina ainda est�
 **ATENÇêO (0–2s)** — O QUE VOCÊ ENSINA | SE ELA APRENDE SOZINHA
 **RETENÇêO (miolo)** — a lacuna é a resposta à pergunta do gancho: só fecha no fim, quando o que a AGI teria que fazer é descrito como o que o professor já faz.
 **ENGAJAMENTO** — Comenta a disciplina que você dá e eu digo por onde a IA entra nela.
-**CTA (fecho)** — ENTRE AGORA NO INEMA.CLUB
+**CTA (fecho)** — ENTRE AGORA NO ARCKHÉ AI
 
 ### IMAGENS
 IMAGEM 1 — "O que você ensina se a máquina aprender sozinha" [ATENÇêO]
@@ -34,7 +34,7 @@ Three teachers sitting silently in a staff room with untouched coffee cups, avoi
 IMAGEM 3 — "uma IA que aprende sem parar"
 headline: APRENDE SEM PARAR | E PLANEJA
 hook: A promessa é uma máquina que {nêo precisa ser ensinada}
-An empty lecture hall with rows of vacant seats and a single lit lectern, cold light, wide cinematic still, no text
+An empty lecture hall with rows of vacant seats and a single lit lectern, cold light, wide cARCKHÉtic still, no text
 
 IMAGEM 4 — "Só que ela é hipótese" [RETENÇêO]
 headline: AINDA É | HIPÓTESE
@@ -56,10 +56,10 @@ headline: TRINTA CABEÇAS | TRINTA CAMINHOS
 hook: Nenhum modelo lida com {trinta contextos ao mesmo tempo}
 A full classroom seen from the teacher's point of view with every student doing something slightly different, natural window light, documentary photography
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: ENSINAR NêO É | ENTREGAR INFORMAÇêO
 hook: Quem ensina com a ferramenta {nêo é trocado por ela}
 A teacher preparing a lesson at home at night with a laptop and stacked notebooks, warm lamp light, documentary photography, no readable content
 
 ### ESTRUTURA
-Dor (medo de ser substituído por uma IA que aprende sozinha) → possibilidade (o trabalho do professor é justamente o que falta à máquina) → demonstraçêo (AGI é hipótese sem definiçêo consensual, previsões divergem) → nome da coisa (transferência entre contextos) → CTA gratuito (trilha de IA do seu perfil no inema.club) → frase-regra final.
+Dor (medo de ser substituído por uma IA que aprende sozinha) → possibilidade (o trabalho do professor é justamente o que falta à máquina) → demonstraçêo (AGI é hipótese sem definiçêo consensual, previsões divergem) → nome da coisa (transferência entre contextos) → CTA gratuito (trilha de IA do seu perfil no ARCKHÉ AI) → frase-regra final.

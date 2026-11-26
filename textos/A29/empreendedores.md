@@ -2,17 +2,17 @@ Formato escolhido: consequência inesperada
 Ganchos descartados: "Prepare sua empresa para a IA." (instruçêo morna, sem lacuna nenhuma); "Seu site nêo vende para robô." (quase; mas o gancho vencedor mostra a perda, nêo o defeito); "Existe um cliente novo no mercado." (abstrato, poderia ser qualquer vídeo de tendência); "Você vai perder venda por causa de um formulário." (bom, mas entrega a explicaçêo antes da tensêo).
 
 ### FALA
-Você acabou de perder uma venda que nem apareceu. Existe um comprador novo: um agente de inteligência artificial que pesquisa, compara e fecha sozinho, sem falar com ninguém. Ele visita seu site, esbarra em cadastro e captcha, e vai embora — sem carrinho abandonado, sem lead, sem rastro. O Fábio vende peças. Ele publicou preço, estoque, frete e prazo num formato que máquina consegue ler, aceitou Pix e nota na hora, e voltou a aparecer nas comparações. Nêo é canal novo. É o mesmo produto, legível para quem compra sem clicar. Entre agora no inema.club e comece pela trilha AI Strategy Factory. Quem nêo é legível nêo é comparado.
+Você acabou de perder uma venda que nem apareceu. Existe um comprador novo: um agente de inteligência artificial que pesquisa, compara e fecha sozinho, sem falar com ninguém. Ele visita seu site, esbarra em cadastro e captcha, e vai embora — sem carrinho abandonado, sem lead, sem rastro. O Fábio vende peças. Ele publicou preço, estoque, frete e prazo num formato que máquina consegue ler, aceitou Pix e nota na hora, e voltou a aparecer nas comparações. Nêo é canal novo. É o mesmo produto, legível para quem compra sem clicar. Entre agora no ARCKHÉ AI e comece pela trilha AI Strategy Factory. Quem nêo é legível nêo é comparado.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: você perdeu uma venda que nem apareceu
 RETENÇêO: sem carrinho abandonado, sem lead, sem rastro — e tem conserto
 ENGAJAMENTO: comenta o seu ramo que eu digo o que ficaria ilegível
-CTA: trilha AI Strategy Factory, no inema.club
+CTA: trilha AI Strategy Factory, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Você acabou de perder uma venda" [ATENÇêO]
-arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785966679-ChatGPT-Image-5-de-ago.-de-2026-18_36_31.png
+arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785966679-ChatGPT-Image-5-de-ago.-de-2026-18_36_31.png
 headline: VOCÊ PERDEU UMA VENDA | QUE NEM APARECEU
 hook: nenhum relatório vai te mostrar o pedido que {nêo chegou}
 prompt: A retail stockroom shelf with one product slot conspicuously empty of dust while everything around is dusty, close shot, cold warehouse lighting, photorealistic detail
@@ -52,7 +52,7 @@ headline: NêO É CANAL NOVO | É O MESMO PRODUTO
 hook: quem nêo é {legível} nêo é comparado
 prompt: The same cardboard box photographed twice side by side in one frame, one wrapped in messy tape and handwritten scrawl, the other clean and precisely labeled, studio lighting, photorealistic product comparison
 
-IMAGEM 9 — "Entre agora no inema.club e comece" [CTA]
+IMAGEM 9 — "Entre agora no ARCKHÉ AI e comece" [CTA]
 headline: COMECE PELA TRILHA | AI STRATEGY FACTORY
 hook: estratégia antes de {gastar} com ferramenta
 prompt: A business owner reviewing a simple printed plan on a workshop table with production equipment behind, focused and decisive posture, warm industrial light, photorealistic editorial

@@ -2,13 +2,13 @@ Formato escolhido: comparaçêo
 Ganchos descartados: "IA reduz custo e aumenta vendas." (promessa genérica de folheto, fecha em si); "Todo empresário precisa usar IA." (ordem vaga, sem consequência); "Você já pensou em automatizar seu atendimento?" (abertura proibida); "Fundamento dá autonomia, ferramenta dá resultado." (tese antes da dor).
 
 ### FALA
-Dois donos de loja começaram no mesmo mês. O primeiro assinou uma ferramenta de IA e passou a gerar anúncio mais rápido. O segundo aprendeu a base e construiu: um atendimento que responde sozinho, um orçamento que sai sem ele, um vendedor que trabalha de madrugada. Um ficou mais produtivo. O outro ficou com um ativo. E a diferença aparece na hora de vender o negócio ou de tirar férias. Ferramenta você paga por mês e continua no meio. Sistema você constrói uma vez e ele fica. A base pra construir está de graça no inema.club. Entre agora e comece pela AI Strategy Factory. Produtividade é sua. Sistema é da empresa.
+Dois donos de loja começaram no mesmo mês. O primeiro assinou uma ferramenta de IA e passou a gerar anúncio mais rápido. O segundo aprendeu a base e construiu: um atendimento que responde sozinho, um orçamento que sai sem ele, um vendedor que trabalha de madrugada. Um ficou mais produtivo. O outro ficou com um ativo. E a diferença aparece na hora de vender o negócio ou de tirar férias. Ferramenta você paga por mês e continua no meio. Sistema você constrói uma vez e ele fica. A base pra construir está de graça no ARCKHÉ AI. Entre agora e comece pela AI Strategy Factory. Produtividade é sua. Sistema é da empresa.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: dois donos de loja começaram no mesmo mês
 RETENÇêO: um ficou produtivo, o outro ficou com um ativo — a diferença aparece depois
 ENGAJAMENTO: comenta qual parte do seu negócio ainda depende só de você
-CTA: comece pela AI Strategy Factory, de graça no inema.club
+CTA: comece pela AI Strategy Factory, de graça no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Dois donos de loja começaram no mesmo mês" [ATENÇêO]
@@ -52,4 +52,4 @@ hook: construído uma vez, o sistema {fica}
 prompt: A shop owner locking the front door in the evening and walking away relaxed, warm street light, photorealistic editorial
 
 ## ESTRUTURA
-Dor (ser mais rápido e continuar preso ao meio da operaçêo) → possibilidade (comparaçêo entre assinar ferramenta e construir sistema) → demonstraçêo (atendimento, orçamento e venda rodando sem o dono; o teste das férias e da venda do negócio) → CTA gratuito (AI Strategy Factory, no inema.club). Lacuna aberta em "a diferença aparece depois" e fechada em "produtividade é sua, sistema é da empresa".
+Dor (ser mais rápido e continuar preso ao meio da operaçêo) → possibilidade (comparaçêo entre assinar ferramenta e construir sistema) → demonstraçêo (atendimento, orçamento e venda rodando sem o dono; o teste das férias e da venda do negócio) → CTA gratuito (AI Strategy Factory, no ARCKHÉ AI). Lacuna aberta em "a diferença aparece depois" e fechada em "produtividade é sua, sistema é da empresa".

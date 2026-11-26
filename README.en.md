@@ -2,13 +2,13 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-**Domain** repo for the `/promoavatar` flow in inemaccbot: promotional reels
+**Domain** repo for the `/promoavatar` flow in ARCKHÉccbot: promotional reels
 for 12 audiences, with a human gate in the middle.
 
 > ## Unfrozen on 2026-08-09
 >
 > Between 2026-08-06 and 2026-08-09, this repo was **frozen** (“untouchable”), and
-> all work went to [`promoavatar3`](https://github.com/inematds/promoavatar3).
+> all work went to [`promoavatar3`](https://github.com/linnoff88-dev/promoavatar3).
 > The owner gave the green light: **both are evolving again**.
 >
 > This does **not** make them one system. They remain separate systems—each with
@@ -31,7 +31,7 @@ for 12 audiences, with a human gate in the middle.
 ## 📖 User guide
 
 Complete guide (landing page + step-by-step instructions):
-**https://inematds.github.io/promoavatar/guia/en/**
+**https://linnoff88-dev.github.io/arckhe-/guia/en/**
 
 The bot writes the scripts and STOPS. You record the avatars in HeyGen; when
 you’re done, you release them and it downloads them, assembles the reels, and
@@ -223,7 +223,7 @@ The design, decisions, and where to change the color and format are in
 > repo (`scripts/legendas.py`, layer in `montar.py`, node in the template,
 > `--sem-legenda` in `preparar.py`/`montar-reel.py`). The bot **flag isn’t**:
 > `| legenda=nao` only takes effect after the change in
-> `inemaccbot/src/gateway/comandos-fluxo.ts` (`:282`, `:182-186`, `:336`) and
+> `ARCKHÉccbot/src/gateway/comandos-fluxo.ts` (`:282`, `:182-186`, `:336`) and
 > a restart—which requires an empty queue. Until then, running from the command
 > line includes captions; running through the bot doesn’t yet.
 
@@ -244,7 +244,7 @@ no removal, masking, or inpainting step in the pipeline.
 | `caption_url` | standalone captions (file), when available | no |
 
 The bot’s download prefers `video_url_caption` and falls back to `video_url`
-when it isn’t available (`escolherUrl`, `inemaccbot/src/fila/tarefas/heygen.ts`).
+when it isn’t available (`escolherUrl`, `ARCKHÉccbot/src/fila/tarefas/heygen.ts`).
 In other words, record with captions in the studio and the reel includes them;
 record without captions and it doesn’t.
 
@@ -307,9 +307,9 @@ EVERY reel, including those started directly in chat.
 | **what this flow asks the reel to do** | `prompts/reel-regras.md` + `templates/*.json` | domain |
 | **the closing CTA clip** | `cta/cta-9x16.mp4`—replace the file | domain |
 | chat help | `HELP.md` | domain |
-| **how the reel is ASSEMBLED** (colors, fonts, positions, SFX, modes) | `~/.claude/skills/reel-edita-inema/SKILL.md` | skill (global) |
-| what the agent receives before calling the skill | `inemaccbot/prompts/reel.md` | bot |
-| queues, timeouts, model, and effort | `inemaccbot/config/skills.json` | bot |
+| **how the reel is ASSEMBLED** (colors, fonts, positions, SFX, modes) | `~/.claude/skills/reel-edita-ARCKHÉ/SKILL.md` | skill (global) |
+| what the agent receives before calling the skill | `ARCKHÉccbot/prompts/reel.md` | bot |
+| queues, timeouts, model, and effort | `ARCKHÉccbot/config/skills.json` | bot |
 
 ### The text prompt (`prompts/fase1-texto.md`)
 
@@ -369,7 +369,7 @@ What THIS pipeline asks of the reel lives in `prompts/reel-regras.md` and
 `templates/*.json`: the four triggers, the headline based on the audience’s
 `{gatilho}`, and each layout’s bands.
 
-The `reel-edita-inema` skill knows how to assemble it: stacked 9:16
+The `reel-edita-ARCKHÉ` skill knows how to assemble it: stacked 9:16
 composition, colors, fonts, silence trimming, word-by-word captions, SFX.
 Changing that changes the entire brand.
 
@@ -377,21 +377,21 @@ Changing that changes the entire brand.
 `cta/`; adjust `prompts/reel-regras.md` or `templates/*.json`; only then change
 the skill.
 
-## What is NOT in this repo (it’s in inemaccbot)
+## What is NOT in this repo (it’s in ARCKHÉccbot)
 
-This repo is the **domain**: it *declares* the pipeline. `inemaccbot` is what
+This repo is the **domain**: it *declares* the pipeline. `ARCKHÉccbot` is what
 **runs** it. Looking here for something that belongs there is the most common
 waste of time, so here’s what is **not** in this repo:
 
 | what | where it actually lives |
 |---|---|
 | chat commands (`/promoavatar`, `/status`, `/aprovar`, `/refazer`, `/cancelar`) and the `\|` and `--` parser | the bot. Only the `HELP.md` is here—the **help text**, not its code |
-| phase engine: queues, retries, timeouts, freezing at creation, the concept of a gate itself | `inemaccbot/config/skills.json`. `flow.json` only declares it; the bot follows it |
-| the `heygen.gerar`, `heygen.estudio`, `heygen.baixar` tasks—and `escolherUrl`, which decides between the captioned and clean MP4 | `inemaccbot/src/fila/tarefas/heygen.ts` |
+| phase engine: queues, retries, timeouts, freezing at creation, the concept of a gate itself | `ARCKHÉccbot/config/skills.json`. `flow.json` only declares it; the bot follows it |
+| the `heygen.gerar`, `heygen.estudio`, `heygen.baixar` tasks—and `escolherUrl`, which decides between the captioned and clean MP4 | `ARCKHÉccbot/src/fila/tarefas/heygen.ts` |
 | flow state and downloaded avatars (`state/artefatos/fluxos/A<N>/`) | the bot repo |
 | channel folders `~/projetos/yt-pub-<canal>/imports/videos` | a rule derived by the bot; only the **channel name** is here |
-| **how the reel is ASSEMBLED** (colors, fonts, positions, silence trimming, SFX) | the global skill `~/.claude/skills/reel-edita-inema/SKILL.md`—changing it affects EVERY reel for the brand |
-| the prompt the agent receives before calling the reel skill | `inemaccbot/prompts/reel.md` |
+| **how the reel is ASSEMBLED** (colors, fonts, positions, silence trimming, SFX) | the global skill `~/.claude/skills/reel-edita-ARCKHÉ/SKILL.md`—changing it affects EVERY reel for the brand |
+| the prompt the agent receives before calling the reel skill | `ARCKHÉccbot/prompts/reel.md` |
 
 **Rule of thumb:** if a change affects *all* flows, it doesn’t belong here. If it
 affects only promoavatar, it does.
@@ -408,9 +408,9 @@ These are two different files, and confusing them is common:
 | **how it’s written** (tone, rules, hooks, images) | `prompts/fase1-texto.md` |
 | **an audience’s problem/angle** | `flow.json` → `alvos.<publico>.gatilho` |
 | **which channel it goes to** | `flow.json` → `alvos.<publico>.canal` |
-| **the output file format** (SPOKEN LINES / OVERLAYS / IMAGES / STRUCTURE) | the `inemaclub-textos` skill |
+| **the output file format** (SPOKEN LINES / OVERLAYS / IMAGES / STRUCTURE) | the `ARCKHÉclub-textos` skill |
 
-`prompts/fase1-texto.md` tells the agent to use the `inemaclub-textos` skill
+`prompts/fase1-texto.md` tells the agent to use the `ARCKHÉclub-textos` skill
 (line 1), but **overrides** its formula: “WRITING RULES (take precedence over
 the skill’s default formula).” In other words, the skill provides the structure;
 the flow prompt provides the rules.
@@ -450,7 +450,7 @@ Five variables are injected by the bot and **must not be removed**: `{{input}}`
 (the topic), `{{publicos}}` (the flow’s actual targets), `{{pasta}}` (where to
 save the file, absolute path), `{{ref}}`, and `{{saida}}`.
 
-How it works with the skill: `inemaclub-textos` provides the file **structure**
+How it works with the skill: `ARCKHÉclub-textos` provides the file **structure**
 (SPOKEN LINES / OVERLAYS / IMAGES / STRUCTURE); this prompt provides the
 **rules** and overrides the skill where they disagree. Changed the file
 structure? Do that in the skill, and it applies to everyone—not only promoavatar.

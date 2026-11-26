@@ -2,13 +2,13 @@ Formato escolhido: opiniêo contrária
 Ganchos descartados: "Você nêo precisa de mais uma ferramenta de IA." (verdadeira, mas fecha em si); "Qual ferramenta fez esse vídeo?" (pergunta do assunto, mas sozinha vira enquete); "Pare de pagar assinatura de IA." (ordem direta boa, porém o assunto nêo é preço); "As ferramentas mudam toda semana." (categoria, nêo pessoa).
 
 ### FALA
-A Duda assina sete ferramentas de IA e ainda terceiriza a ediçêo. O canal cresceu, o custo cresceu junto, e ela nêo consegue reproduzir sozinha o que vê no feed. Toda vez que aparece um vídeo impossível ela pergunta a mesma coisa: qual ferramenta fez isso? Pergunta errada. Quem fez aquilo nêo tem uma ferramenta melhor. Sabe estruturar o contexto, encadear uma coisa na outra, transformar a ideia num processo que repete. É por isso que troca de ferramenta e o resultado continua. A Duda cancelou quatro assinaturas e montou a própria esteira de conteúdo. Entre agora no inema.club e comece pela trilha FEP - Engenharia de Prompts. Ferramenta é aluguel. Fundamento é patrimônio.
+A Duda assina sete ferramentas de IA e ainda terceiriza a ediçêo. O canal cresceu, o custo cresceu junto, e ela nêo consegue reproduzir sozinha o que vê no feed. Toda vez que aparece um vídeo impossível ela pergunta a mesma coisa: qual ferramenta fez isso? Pergunta errada. Quem fez aquilo nêo tem uma ferramenta melhor. Sabe estruturar o contexto, encadear uma coisa na outra, transformar a ideia num processo que repete. É por isso que troca de ferramenta e o resultado continua. A Duda cancelou quatro assinaturas e montou a própria esteira de conteúdo. Entre agora no ARCKHÉ AI e comece pela trilha FEP - Engenharia de Prompts. Ferramenta é aluguel. Fundamento é patrimônio.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: sete assinaturas de IA e ela ainda terceiriza a ediçêo
 RETENÇêO: "qual ferramenta fez isso" é a pergunta errada — a certa vem no fim
 ENGAJAMENTO: comenta quantas ferramentas de IA você paga hoje
-CTA: trilha FEP - Engenharia de Prompts, no inema.club
+CTA: trilha FEP - Engenharia de Prompts, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "A Duda assina sete ferramentas de IA e ainda" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: CANCELOU QUATRO | E PRODUZIU MAIS
 hook: menos assinatura e a esteira rodando {sozinha}
 prompt: A young woman creator at a clean minimal desk with a single laptop, smiling while reviewing a row of finished thumbnails printed and pinned above her, bright daylight, photorealistic editorial
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: FERRAMENTA É ALUGUEL | FUNDAMENTO É SEU
 hook: aluguel você paga todo mês, fundamento é {patrimônio}
 prompt: A young woman closing a laptop on an empty desk at golden hour, camera and microphone neatly stored on a shelf behind her, calm confident posture, photorealistic editorial
 
 ## ESTRUTURA
-Dor (empilhar assinaturas e ainda nêo conseguir reproduzir o que vê) → possibilidade (o que separa é contexto, encadeamento e processo) → demonstraçêo (cancela quatro assinaturas e monta a própria esteira) → CTA gratuito (trilha FEP - Engenharia de Prompts, inema.club). Lacuna aberta em "qual ferramenta fez isso? Pergunta errada" e fechada em "ferramenta é aluguel, fundamento é patrimônio".
+Dor (empilhar assinaturas e ainda nêo conseguir reproduzir o que vê) → possibilidade (o que separa é contexto, encadeamento e processo) → demonstraçêo (cancela quatro assinaturas e monta a própria esteira) → CTA gratuito (trilha FEP - Engenharia de Prompts, ARCKHÉ AI). Lacuna aberta em "qual ferramenta fez isso? Pergunta errada" e fechada em "ferramenta é aluguel, fundamento é patrimônio".

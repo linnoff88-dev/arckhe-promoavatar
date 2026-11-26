@@ -2,13 +2,13 @@ Formato escolhido: previsêo
 Ganchos descartados: "A escola nêo prepara seu filho para o futuro." (afirmaçêo fechada, virou clichê e nêo abre lacuna); "A inteligência artificial vai mudar o mercado de trabalho." (categoria, sem rosto); "Você se preocupa com o futuro do seu filho?" (pergunta larga, resposta óbvia); "Ensine fundamentos, nêo ferramentas." (é a tese servida antes da história).
 
 ### FALA
-O curso de IA que seu filho está fazendo hoje vai estar velho na formatura dele. Nêo é exagero. A ferramenta que ele aprendeu neste semestre já mudou duas vezes. E o certificado só prova que ele sabia clicar em algo que nêo existe mais. O que nêo vence é outra coisa. Entender como o modelo raciocina. Saber montar contexto. Saber ler dado. Saber mandar uma máquina executar sozinha. Isso o filho da Patrícia aprendeu aos quinze anos, e hoje ele resolve em qualquer ferramenta nova sem pedir ajuda. Entre agora no inema.club e comece pela trilha O Caminho Certo da IA, junto com ele. Ferramenta é o que ele usa. Fundamento é o que ele vira.
+O curso de IA que seu filho está fazendo hoje vai estar velho na formatura dele. Nêo é exagero. A ferramenta que ele aprendeu neste semestre já mudou duas vezes. E o certificado só prova que ele sabia clicar em algo que nêo existe mais. O que nêo vence é outra coisa. Entender como o modelo raciocina. Saber montar contexto. Saber ler dado. Saber mandar uma máquina executar sozinha. Isso o filho da Patrícia aprendeu aos quinze anos, e hoje ele resolve em qualquer ferramenta nova sem pedir ajuda. Entre agora no ARCKHÉ AI e comece pela trilha O Caminho Certo da IA, junto com ele. Ferramenta é o que ele usa. Fundamento é o que ele vira.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: o curso de IA dele já vai estar velho na formatura
 RETENÇêO: o certificado prova que ele sabia clicar em algo que nêo existe mais
 ENGAJAMENTO: marca outro pai ou mêe que está escolhendo curso agora
-CTA: trilha O Caminho Certo da IA, no inema.club
+CTA: trilha O Caminho Certo da IA, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "O curso de IA que seu filho está fazendo hoje" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: QUALQUER FERRAMENTA | SEM PEDIR AJUDA
 hook: ferramenta nova e ele resolve {sozinho}
 prompt: A fifteen year old boy working confidently at a laptop at a kitchen table while a parent watches from the doorway with a proud expression, warm evening light, photorealistic editorial
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: FERRAMENTA ELE USA | FUNDAMENTO ELE VIRA
 hook: você nêo escolhe o curso, escolhe o {caminho}
 prompt: A parent and a teenager walking side by side down a suburban street at sunrise seen from behind, backpacks on, long shadows, photorealistic editorial
 
 ## ESTRUTURA
-Dor (investir em curso de ferramenta que expira antes da formatura) → possibilidade (raciocínio do modelo, contexto, dado, automaçêo) → demonstraçêo (o filho da Patrícia resolve em qualquer ferramenta nova sem pedir ajuda) → CTA gratuito (trilha O Caminho Certo da IA, inema.club, junto com o filho). Lacuna aberta em "vai estar velho na formatura dele" e fechada em "ferramenta é o que ele usa, fundamento é o que ele vira".
+Dor (investir em curso de ferramenta que expira antes da formatura) → possibilidade (raciocínio do modelo, contexto, dado, automaçêo) → demonstraçêo (o filho da Patrícia resolve em qualquer ferramenta nova sem pedir ajuda) → CTA gratuito (trilha O Caminho Certo da IA, ARCKHÉ AI, junto com o filho). Lacuna aberta em "vai estar velho na formatura dele" e fechada em "ferramenta é o que ele usa, fundamento é o que ele vira".

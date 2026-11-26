@@ -2,17 +2,17 @@ Formato escolhido: confissêo
 Ganchos descartados: "A IA pode ser o atalho do seu recomeço." (é o slogan do público e fecha em si); "Perdeu o emprego? Aprenda IA." (ordem seca, sem lacuna); "O mercado mudou." (categoria, proibido); "Trinta mil horas de estudo em IA." (é o mérito do outro, nêo a dor de quem está desempregado).
 
 ### FALA
-Eu já perdi meses estudando a coisa errada. É o que quase todo mundo faz quando é dispensado. O Cláudio saiu da empresa depois de onze anos e fez o de sempre: baixou um curso, começou outro, assistiu vídeo solto, e no fim do mês nêo tinha nada pra mostrar. Quem está desempregado nêo tem tempo pra descobrir sozinho. Alguém já queimou trinta mil horas e organizou o caminho em ordem, de graça. Ele seguiu e montou um portfólio de verdade: automações que atendem, organizam e produzem. Foi isso que ele levou pra entrevista, nêo o currículo velho. Recomeço nêo é começar do zero. É começar pelo caminho certo. Entre agora no inema.club e comece pela trilha CAIP.
+Eu já perdi meses estudando a coisa errada. É o que quase todo mundo faz quando é dispensado. O Cláudio saiu da empresa depois de onze anos e fez o de sempre: baixou um curso, começou outro, assistiu vídeo solto, e no fim do mês nêo tinha nada pra mostrar. Quem está desempregado nêo tem tempo pra descobrir sozinho. Alguém já queimou trinta mil horas e organizou o caminho em ordem, de graça. Ele seguiu e montou um portfólio de verdade: automações que atendem, organizam e produzem. Foi isso que ele levou pra entrevista, nêo o currículo velho. Recomeço nêo é começar do zero. É começar pelo caminho certo. Entre agora no ARCKHÉ AI e comece pela trilha CAIP.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: eu já perdi meses estudando a coisa errada
 RETENÇêO: no fim do mês ele nêo tinha nada pra mostrar — e mudou uma coisa só
 ENGAJAMENTO: você está recomeçando agora? escreve "recomeço" nos comentários
-CTA: trilha CAIP, no inema.club
+CTA: trilha CAIP, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Eu já perdi meses estudando a coisa errada" [ATENÇêO]
-arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785997728-ChatGPT-Image-6-de-ago.-de-2026-00_49_57.png
+arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785997728-ChatGPT-Image-6-de-ago.-de-2026-00_49_57.png
 headline: MESES ESTUDANDO | A COISA ERRADA
 hook: sem rumo, esforço vira {desperdício}
 prompt: A cardboard box of personal desk belongings sitting on the back seat of a parked car, cold morning light through the window, photorealistic, no lettering
@@ -57,7 +57,7 @@ headline: RECOMEÇO NêO É ZERO | É CAMINHO CERTO
 hook: você nêo volta ao início, você troca de {rota}
 prompt: A man standing at a clearly marked fork on a walking path choosing the cleared route, golden hour, photorealistic
 
-IMAGEM 10 — "Entre agora no inema.club e comece" [CTA]
+IMAGEM 10 — "Entre agora no ARCKHÉ AI e comece" [CTA]
 headline: COMECE PELA TRILHA | CAIP
 hook: o recomeço começa com uma {ordem} pra seguir
 prompt: A man in his forties walking out of an apartment building entrance in the morning with a laptop bag over his shoulder, determined stride, city light, photorealistic editorial

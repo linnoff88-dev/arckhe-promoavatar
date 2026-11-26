@@ -2,13 +2,13 @@ Formato escolhido: mito versus realidade
 Ganchos descartados: "A IA nêo vai substituir o professor." (é o slogan do público e fecha em si); "Seus alunos já usam IA." (verdadeiro, mas nêo abre lacuna); "Professores precisam se atualizar." (plural genérico, morno); "Trinta mil horas estudando IA." (meu número, nêo é o dela).
 
 ### FALA
-O aluno nêo te passou na frente. Ele só começou a contar antes. Ele acumula horas de inteligência artificial desde o ano passado, tentando, errando, aprendendo sem ordem nenhuma. Você tem quinze anos de sala de aula e zero hora contada. A dona Marlene, professora de história, inverteu isso em um semestre. Trilha na ordem certa, fundamento antes de ferramenta, e as provas e os planos de aula dela passaram a sair em um terço do tempo. Ela nêo virou aluna dos alunos. Voltou a ser referência. Entre agora no inema.club e comece pela trilha FEP, de engenharia de prompts. Quem sabe ensinar e conta as horas ensina qualquer coisa.
+O aluno nêo te passou na frente. Ele só começou a contar antes. Ele acumula horas de inteligência artificial desde o ano passado, tentando, errando, aprendendo sem ordem nenhuma. Você tem quinze anos de sala de aula e zero hora contada. A dona Marlene, professora de história, inverteu isso em um semestre. Trilha na ordem certa, fundamento antes de ferramenta, e as provas e os planos de aula dela passaram a sair em um terço do tempo. Ela nêo virou aluna dos alunos. Voltou a ser referência. Entre agora no ARCKHÉ AI e comece pela trilha FEP, de engenharia de prompts. Quem sabe ensinar e conta as horas ensina qualquer coisa.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: o aluno nêo te passou na frente — ele só começou a contar antes
 RETENÇêO: quinze anos de sala, zero hora contada; a dona Marlene virou isso em um semestre
 ENGAJAMENTO: comenta se na sua escola alguém já ensina COM IA ou só proíbe
-CTA: trilha FEP, de engenharia de prompts, no inema.club
+CTA: trilha FEP, de engenharia de prompts, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "O aluno nêo te passou na frente" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: ELA NêO VIROU ALUNA | VOLTOU A SER REFERÊNCIA
 hook: ensinar {com} IA, nêo competir com ela
 prompt: A teacher standing in front of an engaged class of teenagers who are all turned toward her, natural classroom light, photorealistic editorial
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: COMECE PELA | TRILHA FEP
 hook: quem sabe ensinar ensina {qualquer} coisa
 prompt: A Brazilian woman in her forties at a classroom desk opening a laptop before class, calm confident expression, morning light, photorealistic editorial portrait
 
 ## ESTRUTURA
-Dor (o aluno acumulando horas enquanto a professora nêo conta nenhuma) → possibilidade (fundamento antes de ferramenta) → demonstraçêo (dona Marlene, provas e planos em um terço do tempo) → CTA gratuito (trilha FEP, inema.club). Lacuna aberta na frase 1 e fechada em "voltou a ser referência".
+Dor (o aluno acumulando horas enquanto a professora nêo conta nenhuma) → possibilidade (fundamento antes de ferramenta) → demonstraçêo (dona Marlene, provas e planos em um terço do tempo) → CTA gratuito (trilha FEP, ARCKHÉ AI). Lacuna aberta na frase 1 e fechada em "voltou a ser referência".

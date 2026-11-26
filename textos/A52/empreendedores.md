@@ -2,13 +2,13 @@ Formato escolhido: consequência inesperada
 Ganchos descartados: "IA reduz custo no seu negócio" (promessa genérica, fecha em si) · "Você está usando IA como brinquedo" (acusa e nêo promete) · "Todo concorrente seu tem as mesmas ferramentas" (verdadeiro, mas sem tensêo) · "Automatize seu atendimento com IA" (soa anúncio) · "A diferença nêo é acesso, é conhecimento" (é a tese inteira entregue no segundo um)
 
 ### FALA
-O concorrente do Cláudio assinou a mesma IA no mesmo mês. Quarenta e quatro anos, loja de material de construçêo. O Cláudio passou o semestre testando ferramenta e mostrando pro cunhado. O concorrente escolheu um problema só: orçamento demorava dois dias pra sair. Botou a IA pra montar o rascunho a partir da lista do cliente e devolver em vinte minutos. Nêo é mágica, é ele saber onde o dinheiro vazava. Em três meses tirou clientes do Cláudio que estavam com ele há dez anos. Mesma ferramenta. Mesmo preço. Um brincou, o outro escolheu onde doía. Entre agora no inema.club e comece pela FEP, Engenharia de Prompts. Quem nêo escolhe o problema nêo colhe o resultado.
+O concorrente do Cláudio assinou a mesma IA no mesmo mês. Quarenta e quatro anos, loja de material de construçêo. O Cláudio passou o semestre testando ferramenta e mostrando pro cunhado. O concorrente escolheu um problema só: orçamento demorava dois dias pra sair. Botou a IA pra montar o rascunho a partir da lista do cliente e devolver em vinte minutos. Nêo é mágica, é ele saber onde o dinheiro vazava. Em três meses tirou clientes do Cláudio que estavam com ele há dez anos. Mesma ferramenta. Mesmo preço. Um brincou, o outro escolheu onde doía. Entre agora no ARCKHÉ AI e comece pela FEP, Engenharia de Prompts. Quem nêo escolhe o problema nêo colhe o resultado.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 - **ATENÇêO (0–2s)** — O CONCORRENTE ASSINOU | NO MESMO MÊS
 - **RETENÇêO (miolo)** — a lacuna abre na primeira frase (mesma assinatura, mesmo mês) e só fecha quando aparece o que o concorrente fez com ela — e o que isso custou ao Cláudio
 - **ENGAJAMENTO** — "Comenta qual processo do teu negócio trava mais. Esse é o teu primeiro alvo"
-- **CTA (fecho)** — INEMA.CLUB | COMECE PELA FEP
+- **CTA (fecho)** — ARCKHÉ AI | COMECE PELA FEP
 
 ### IMAGENS
 IMAGEM 1 — "O concorrente do Cláudio assinou" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: CLIENTES DE DEZ ANOS | MUDARAM DE LOJA
 hook: A conta chega pra quem só {testou}
 A delivery truck loaded with construction material pulling away from one store while a man watches from the doorway of the store across the street, late afternoon light, documentary photography
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: QUEM NêO ESCOLHE | NêO COLHE
 hook: A ferramenta é a alavanca. O {ponto de apoio} é seu
 A heavy crowbar resting against a pallet of bricks in a store yard, unused, strong side light, documentary photography
 
 ## ESTRUTURA
-Dor (semestre testando IA enquanto o concorrente resolvia) → possibilidade (escolher um problema real do negócio) → demonstraçêo (orçamento de dois dias para vinte minutos; clientes migraram em três meses) → caso de uso do público (onde o dinheiro vaza no dia a dia da loja) → CTA gratuito (inema.club, FEP) → fecho repetível ("quem nêo escolhe o problema nêo colhe o resultado").
+Dor (semestre testando IA enquanto o concorrente resolvia) → possibilidade (escolher um problema real do negócio) → demonstraçêo (orçamento de dois dias para vinte minutos; clientes migraram em três meses) → caso de uso do público (onde o dinheiro vaza no dia a dia da loja) → CTA gratuito (ARCKHÉ AI, FEP) → fecho repetível ("quem nêo escolhe o problema nêo colhe o resultado").

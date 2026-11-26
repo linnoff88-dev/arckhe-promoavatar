@@ -2,13 +2,13 @@ Formato escolhido: desmontagem passo a passo
 Ganchos descartados: "Você pode entrar numa profissêo que está nascendo" (promessa boa, mas fecha em si) · "IA vai acabar com os empregos de entrada" (medo já batido) · "Experiência nêo é mais barreira" (afirmaçêo, sem lacuna) · "Aprenda a ferramenta que está bombando" (é exatamente o contrário da tese)
 
 ### FALA
-Ele nêo tinha experiência. Foi ele quem entregou. Você olha vaga que pede anos de prática, e vê gente dizendo que a IA vai fechar até essas portas. Só que quem constrói de tudo com IA domina quatro fundamentos: conversar com a IA, dar contexto, estruturar a tarefa e transformar ideia em resultado. E o terceiro é o que quase ninguém faz. Estruturar é quebrar o pedido em passos e dizer o que conta como pronto. É por isso que dois usam a mesma IA e um entrega projeto, o outro entrega texto solto. Aqui você nêo compete por tempo de casa. Compete por resultado. Entre agora no inema.club e comece pela FEP, Engenharia de Prompts. Ferramenta muda. Fundamento fica.
+Ele nêo tinha experiência. Foi ele quem entregou. Você olha vaga que pede anos de prática, e vê gente dizendo que a IA vai fechar até essas portas. Só que quem constrói de tudo com IA domina quatro fundamentos: conversar com a IA, dar contexto, estruturar a tarefa e transformar ideia em resultado. E o terceiro é o que quase ninguém faz. Estruturar é quebrar o pedido em passos e dizer o que conta como pronto. É por isso que dois usam a mesma IA e um entrega projeto, o outro entrega texto solto. Aqui você nêo compete por tempo de casa. Compete por resultado. Entre agora no ARCKHÉ AI e comece pela FEP, Engenharia de Prompts. Ferramenta muda. Fundamento fica.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 - **ATENÇêO (0–2s)** — SEM EXPERIÊNCIA | FOI ELE QUEM ENTREGOU
 - **RETENÇêO (miolo)** — quatro fundamentos numerados; o 3 aparece coberto como "o que quase ninguém faz" e abre no fim
 - **ENGAJAMENTO** — "Marca quem está travado na vaga que pede experiência"
-- **CTA (fecho)** — INEMA.CLUB | COMECE PELA FEP
+- **CTA (fecho)** — ARCKHÉ AI | COMECE PELA FEP
 
 ## IMAGENS
 IMAGEM 1 — "Ele nêo tinha experiência. Foi ele quem entregou" [ATENÇêO]
@@ -41,10 +41,10 @@ headline: NêO SE COMPETE POR TEMPO | SE COMPETE POR RESULTADO
 hook: O que você {entrega} vale mais que o seu currículo
 A young person handing a laptop across a desk to an interviewer who is already looking at the screen instead of the printed resume lying face down, office daylight, documentary photography
 
-IMAGEM 7 — "Entre agora no inema.club" [CTA]
+IMAGEM 7 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: COMECE HOJE | DE GRAÇA
 hook: O primeiro projeto vale mais que o primeiro {diploma}
 A young person working on a laptop at a small bedroom desk at dawn, curtains just opened, calm focused posture, warm early light, documentary photography
 
 ## ESTRUTURA
-Dor (falta de experiência e medo das portas fechando) → possibilidade (fundamento em vez de ferramenta) → demonstraçêo (quatro fundamentos, o terceiro dramatizado) → caso de uso do público (dois usam a mesma IA, um entrega projeto) → CTA gratuito (inema.club, FEP) → fecho repetível.
+Dor (falta de experiência e medo das portas fechando) → possibilidade (fundamento em vez de ferramenta) → demonstraçêo (quatro fundamentos, o terceiro dramatizado) → caso de uso do público (dois usam a mesma IA, um entrega projeto) → CTA gratuito (ARCKHÉ AI, FEP) → fecho repetível.

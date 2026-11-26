@@ -10,7 +10,7 @@ OpenAI, Google DeepMind e Anthropic já discutem a chegada. Uns dizem poucos ano
 
 E enquanto você espera o dia certo, tem uma IA no seu celular que você usa como buscador cansado.
 
-Entre agora no inema.club e comece pela trilha de IA do seu perfil.
+Entre agora no ARCKHÉ AI e comece pela trilha de IA do seu perfil.
 
 A data ninguém marca. O que dá pra aprender hoje, sim.
 
@@ -18,7 +18,7 @@ A data ninguém marca. O que dá pra aprender hoje, sim.
 **ATENÇêO (0–2s)** — VOCÊ ESPERA UMA COISA | QUE NINGUÉM DEFINIU
 **RETENÇêO (miolo)** — a lacuna é "o que exatamente falta pra ser AGI": abre na primeira frase e só fecha quando aparece que nem quem constrói concorda com a definiçêo.
 **ENGAJAMENTO** — Comenta: pra você, o que a IA teria que fazer pra ser chamada de inteligente de verdade?
-**CTA (fecho)** — ENTRE AGORA NO INEMA.CLUB
+**CTA (fecho)** — ENTRE AGORA NO ARCKHÉ AI
 
 ### IMAGENS
 IMAGEM 1 — "Você está esperando uma coisa" [ATENÇêO]
@@ -44,14 +44,14 @@ Three empty office chairs turned to face different directions around a round tab
 IMAGEM 5 — "Uns dizem poucos anos" [RETENÇêO]
 headline: UNS DIZEM ANOS | OUTROS DIZEM NUNCA
 hook: A previsêo muda conforme {quem está falando}
-A wall of many clocks each showing a different time in a public hall, wide shot, cinematic light, no numbers legible
+A wall of many clocks each showing a different time in a public hall, wide shot, cARCKHÉtic light, no numbers legible
 
 IMAGEM 6 — "tem uma IA no seu celular"
 headline: NO SEU BOLSO | JÁ AGORA
 hook: A ferramenta que você mal usa {já faz mais que você pede}
 A phone lying on a kitchen table next to a cold cup of coffee and a handwritten shopping list turned face down, evening light, intimate still life, no readable text
 
-IMAGEM 7 — "Entre agora no inema.club" [ENGAJAMENTO]
+IMAGEM 7 — "Entre agora no ARCKHÉ AI" [ENGAJAMENTO]
 headline: PARE DE ESPERAR | COMECE HOJE
 hook: O que dá pra aprender hoje {nêo depende de previsêo nenhuma}
 An adult sitting at a kitchen table at night with a laptop open and a notebook beside it, focused, warm lamp light, documentary photography, no visible screen content
@@ -62,4 +62,4 @@ hook: Você nêo controla a chegada dela, controla {o seu começo}
 A blank wall calendar hanging in a bright empty kitchen with no marks on it, morning light, minimal still photograph, no numbers or lettering
 
 ### ESTRUTURA
-Dor (esperar um marco que ninguém definiu) → possibilidade (aprender o que já existe) → demonstraçêo (as previsões contraditórias das próprias empresas) → nome da coisa (AGI é conceito, nêo data) → CTA gratuito (trilha de IA do seu perfil no inema.club) → frase-regra final.
+Dor (esperar um marco que ninguém definiu) → possibilidade (aprender o que já existe) → demonstraçêo (as previsões contraditórias das próprias empresas) → nome da coisa (AGI é conceito, nêo data) → CTA gratuito (trilha de IA do seu perfil no ARCKHÉ AI) → frase-regra final.

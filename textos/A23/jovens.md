@@ -19,19 +19,19 @@ Essa é a profissêo nascendo: arquiteto de sistemas de IA. Nêo é usar ferrame
 
 E o segredo nêo é correr atrás de cada lançamento — é dominar o fundamento por trás de todos eles. Isso nêo fica velho.
 
-Tem curso disso agora no inema.club e no inema.pro. Entra e começa pelo fundamento, antes que virem moda.
+Tem curso disso agora no ARCKHÉ AI e no ARCKHÉ.pro. Entra e começa pelo fundamento, antes que virem moda.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 ATENÇêO (0–2s): headline-choque "ENQUANTO VOCÊ ESPERA A IA 'PARAR', ELA JÁ MUDOU DE NOVO" — cronologia acelerando prompt→contexto→agente→loop→grafo passando rápido na tela.
 RETENÇêO (miolo): contagem visual dos 5 estágios acendendo um a um (prompt, contexto, agente, loop, grafo), o último brilhando mais forte — lacuna: "qual profissêo nasce disso" só fecha perto do fim.
 ENGAJAMENTO: pergunta direta em texto — "Você já ouviu falar em Graph Engineering antes de hoje? Comenta." — escolhido por ser público jovem, ativo em comentário e curioso pra testar conhecimento.
-CTA (fecho): "Entra agora no inema.club e no inema.pro."
+CTA (fecho): "Entra agora no ARCKHÉ AI e no ARCKHÉ.pro."
 
 ## IMAGENS
 
 IMAGEM 1 — "Enquanto você espera" [ATENÇêO]
 headline: A IA JÁ MUDOU | DE NOVO
-A teenager's hand holding a phone showing a chat app frozen mid-typing "consolidando...", while outside the phone screen, behind them, a wall calendar shows torn-off pages piling up on the floor, each page stamped with a different tech buzzword fading into the next. Cinematic side lighting, shallow depth of field, warm indoor tones contrasted with cool phone glow.
+A teenager's hand holding a phone showing a chat app frozen mid-typing "consolidando...", while outside the phone screen, behind them, a wall calendar shows torn-off pages piling up on the floor, each page stamped with a different tech buzzword fading into the next. CARCKHÉtic side lighting, shallow depth of field, warm indoor tones contrasted with cool phone glow.
 
 IMAGEM 2 — "Primeiro foi prompt. Depois contexto."
 headline: PROMPT | CONTEXTO
@@ -57,9 +57,9 @@ IMAGEM 7 — "o segredo nêo é correr atrás de cada lançamento"
 headline: PARE DE CORRER | ATRÁS DE MODA
 A cracked, worn pair of running shoes left stationary on a track, while in the foreground an open notebook with a hand-drawn diagram sits calmly on the grass beside them, morning light.
 
-IMAGEM 8 — "Tem curso disso agora no inema.club" [CTA]
-headline: COMEÇA AGORA | NO INEMA.CLUB
+IMAGEM 8 — "Tem curso disso agora no ARCKHÉ AI" [CTA]
+headline: COMEÇA AGORA | NO ARCKHÉ AI
 A laptop open on a study desk at night, screen glowing softly with a simple diagram of connected nodes, a cup of coffee steaming beside it, a young person's silhouette reflected faintly in the dark window behind the desk.
 
 ## ESTRUTURA
-identificaçêo (jovem que acha que perdeu o momento certo de entrar) → promessa (o fundamento vale mais que a corrida) → mecânica em 3 passos (grafo = tarefas conectadas, pesos, agentes em paralelo) → prova (a evoluçêo prompt→contexto→agente→loop→grafo, real e citada no assunto) → caso de uso do público (profissêo nascendo: arquiteto de sistemas de IA) → nome da técnica (Graph Engineering) → CTA (inema.club + inema.pro).
+identificaçêo (jovem que acha que perdeu o momento certo de entrar) → promessa (o fundamento vale mais que a corrida) → mecânica em 3 passos (grafo = tarefas conectadas, pesos, agentes em paralelo) → prova (a evoluçêo prompt→contexto→agente→loop→grafo, real e citada no assunto) → caso de uso do público (profissêo nascendo: arquiteto de sistemas de IA) → nome da técnica (Graph Engineering) → CTA (ARCKHÉ AI + ARCKHÉ.pro).

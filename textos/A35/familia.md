@@ -2,13 +2,13 @@ Formato escolhido: consequência inesperada
 Ganchos descartados: "Seu filho nêo está preparado para o mundo que vem." (previsível e fecha em si); "Existem sete níveis de consciência." (categoria); "A escola nêo ensina IA." (crítica gratuita, ataca em vez de somar); "O que seu filho vai fazer daqui a dez anos?" (pergunta vaga, sem lacuna).
 
 ### FALA
-Seu filho usa IA melhor que você. E é justamente por isso que ele está travado. Usar rápido nêo é entender. Existem sete níveis de consciência, e ele está no primeiro: o de quem acha que já basta. O Téo, dezesseis anos, fazia redaçêo em segundos e se achava avançado. O pai nêo brigou. Sentou junto e mostrou o degrau seguinte. Em quatro meses o menino nêo pedia mais texto — ele montava sistemas que rodam sozinhos. Entre agora no inema.club e comecem juntos pela trilha O Caminho Certo da IA. Quem só usa depende. Quem entende, constrói. Essa é a diferença que vai valer a carreira dele.
+Seu filho usa IA melhor que você. E é justamente por isso que ele está travado. Usar rápido nêo é entender. Existem sete níveis de consciência, e ele está no primeiro: o de quem acha que já basta. O Téo, dezesseis anos, fazia redaçêo em segundos e se achava avançado. O pai nêo brigou. Sentou junto e mostrou o degrau seguinte. Em quatro meses o menino nêo pedia mais texto — ele montava sistemas que rodam sozinhos. Entre agora no ARCKHÉ AI e comecem juntos pela trilha O Caminho Certo da IA. Quem só usa depende. Quem entende, constrói. Essa é a diferença que vai valer a carreira dele.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: seu filho usa IA melhor que você — e está travado
 RETENÇêO: o pai nêo brigou; o que ele fez em vez disso mudou tudo
 ENGAJAMENTO: marca o pai ou a mêe que precisa ver isso hoje
-CTA: trilha O Caminho Certo da IA, no inema.club
+CTA: trilha O Caminho Certo da IA, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Seu filho usa IA melhor que você" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: QUEM SÓ USA | DEPENDE
 hook: uma família decide de que {lado} o filho fica
 prompt: A door key and a set of small tools lying side by side on a wooden family table, warm daylight, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: O CAMINHO | CERTO DA IA
 hook: comecem {juntos}, no mesmo degrau
 prompt: A father and teenage son walking up a staircase together in a sunlit home, seen from behind, photorealistic editorial
 
 ## ESTRUTURA
-Dor (filho rápido na IA mas parado no nível um) → possibilidade (subir de degrau em casa, junto) → demonstraçêo (o Téo, de redaçêo a sistemas em quatro meses) → CTA gratuito (trilha O Caminho Certo da IA, inema.club). Lacuna aberta em "é justamente por isso que ele está travado" e fechada em "quem só usa depende, quem entende constrói".
+Dor (filho rápido na IA mas parado no nível um) → possibilidade (subir de degrau em casa, junto) → demonstraçêo (o Téo, de redaçêo a sistemas em quatro meses) → CTA gratuito (trilha O Caminho Certo da IA, ARCKHÉ AI). Lacuna aberta em "é justamente por isso que ele está travado" e fechada em "quem só usa depende, quem entende constrói".

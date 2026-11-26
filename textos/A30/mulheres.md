@@ -2,17 +2,17 @@ Formato escolhido: consequência inesperada
 Ganchos descartados: "A IA pode te dar mais autonomia." (promessa genérica, fecha em si); "Você faz tudo sozinha e ninguém vê." (dói, mas é desabafo, nêo abre curiosidade); "Aprender IA muda a sua vida." (categoria pura, serviria pra qualquer vídeo); "Ela cortou seis horas da semana." (número que o assunto nêo sustenta — regra 9).
 
 ### FALA
-A parte que te prende nêo é a técnica. É a repetiçêo. A Fernanda atende sozinha: orçamento, agenda, cobrança, post. Tudo na mêo dela, todo dia, do zero. Ela nêo precisava de mais uma ferramenta. Precisava tirar o processo da cabeça e colocar num lugar que trabalha por ela. Descreveu o próprio jeito de atender uma única vez. Agora o orçamento sai no padrêo dela, o cliente é lembrado sem ela lembrar, e a agenda anda sozinha. Autonomia nêo é dar conta de tudo. É parar de refazer. E monta sem programar nada. Entre agora no inema.club e comece pelo curso Construa seu AI OS. Quem organiza o processo compra tempo de volta.
+A parte que te prende nêo é a técnica. É a repetiçêo. A Fernanda atende sozinha: orçamento, agenda, cobrança, post. Tudo na mêo dela, todo dia, do zero. Ela nêo precisava de mais uma ferramenta. Precisava tirar o processo da cabeça e colocar num lugar que trabalha por ela. Descreveu o próprio jeito de atender uma única vez. Agora o orçamento sai no padrêo dela, o cliente é lembrado sem ela lembrar, e a agenda anda sozinha. Autonomia nêo é dar conta de tudo. É parar de refazer. E monta sem programar nada. Entre agora no ARCKHÉ AI e comece pelo curso Construa seu AI OS. Quem organiza o processo compra tempo de volta.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: o que te prende nêo é a técnica
 RETENÇêO: ela fez uma coisa uma vez só — e essa vez mudou a semana inteira
 ENGAJAMENTO: comenta qual tarefa você refaz toda semana
-CTA: curso Construa seu AI OS, no inema.club
+CTA: curso Construa seu AI OS, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "A parte que te prende nêo é" [ATENÇêO]
-arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785988341-ChatGPT-Image-5-de-ago.-de-2026-23_58_41.png
+arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785988341-ChatGPT-Image-5-de-ago.-de-2026-23_58_41.png
 headline: NêO É A TÉCNICA | QUE TE PRENDE
 hook: o que rouba a sua semana tem outro {nome}
 prompt: A woman at a kitchen table with her phone, a notebook and a calculator all open at once, hands full, half finished coffee, late night domestic light, candid photorealistic
@@ -52,7 +52,7 @@ headline: AUTONOMIA NêO É | DAR CONTA DE TUDO
 hook: qual tarefa você {refaz} toda semana sem precisar
 prompt: A woman sitting calmly with an empty desk in front of her while organized work sits finished on the shelf behind, clean home office, warm light, photorealistic
 
-IMAGEM 9 — "Entre agora no inema.club e comece" [CTA]
+IMAGEM 9 — "Entre agora no ARCKHÉ AI e comece" [CTA]
 headline: COMECE PELO CURSO | CONSTRUA SEU AI OS
 hook: quem organiza o processo compra {tempo} de volta
 prompt: A woman closing a laptop early in the day and picking up a book instead, warm sunlight through the window, hopeful documentary photorealistic

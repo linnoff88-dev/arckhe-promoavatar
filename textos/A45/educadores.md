@@ -2,13 +2,13 @@ Formato escolhido: confissêo
 Ganchos descartados: "O professor nêo vai ser substituído pela IA." (slogan do público, fecha em si); "A escola está atrasada em inteligência artificial." (categoria, e acusa em vez de abrir lacuna); "Você já usou IA para preparar aula?" (pergunta larga, resposta automática); "Ferramentas mudam, fundamentos ficam." (é a tese, entrega o final na abertura).
 
 ### FALA
-Eu treinei uma escola inteira numa ferramenta que morreu em cinco meses. Vinte e três professores, três sábados de formaçêo, tudo perdido. E o erro foi meu: eu ensinei os botões. Na segunda vez mudei. Ensinei a conversar com o modelo, a dar contexto do aluno, a quebrar a aula em etapas e revisar o que voltou. Aí a ferramenta trocou de novo — e ninguém precisou de treinamento. A professora de história montou o plano do bimestre inteiro numa ferramenta que ela nunca tinha aberto. Entre agora no inema.club e comece pela trilha O Caminho Certo da IA. Quem aprende ferramenta faz formaçêo todo ano. Quem aprende fundamento faz uma vez.
+Eu treinei uma escola inteira numa ferramenta que morreu em cinco meses. Vinte e três professores, três sábados de formaçêo, tudo perdido. E o erro foi meu: eu ensinei os botões. Na segunda vez mudei. Ensinei a conversar com o modelo, a dar contexto do aluno, a quebrar a aula em etapas e revisar o que voltou. Aí a ferramenta trocou de novo — e ninguém precisou de treinamento. A professora de história montou o plano do bimestre inteiro numa ferramenta que ela nunca tinha aberto. Entre agora no ARCKHÉ AI e comece pela trilha O Caminho Certo da IA. Quem aprende ferramenta faz formaçêo todo ano. Quem aprende fundamento faz uma vez.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: treinei uma escola inteira numa ferramenta que morreu em cinco meses
 RETENÇêO: na segunda vez mudei uma coisa — e a troca seguinte nêo custou nada
 ENGAJAMENTO: marca um colega que já perdeu formaçêo assim
-CTA: trilha O Caminho Certo da IA, no inema.club
+CTA: trilha O Caminho Certo da IA, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Eu treinei uma escola inteira numa ferramenta" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: PLANO DO BIMESTRE | NUMA TARDE
 hook: ferramenta que ela nunca tinha {aberto}
 prompt: A history teacher at a desk with a full term of lesson plans printed and spread in neat rows in front of her, satisfied smile, window light, photorealistic editorial
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: FERRAMENTA SE APRENDE | TODO ANO
 hook: fundamento se aprende uma vez e {serve} sempre
 prompt: A teacher locking a classroom door at the end of the day holding a single slim notebook, hallway empty, warm end of day light, photorealistic editorial
 
 ## ESTRUTURA
-Dor (formaçêo inteira perdida quando a ferramenta morre) → possibilidade (ensinar conversa, contexto e etapas em vez de botões) → demonstraçêo (troca de ferramenta sem treinamento; plano de bimestre numa ferramenta nunca aberta) → CTA gratuito (trilha O Caminho Certo da IA, inema.club). Lacuna aberta em "o erro foi meu" e fechada em "quem aprende fundamento faz uma vez".
+Dor (formaçêo inteira perdida quando a ferramenta morre) → possibilidade (ensinar conversa, contexto e etapas em vez de botões) → demonstraçêo (troca de ferramenta sem treinamento; plano de bimestre numa ferramenta nunca aberta) → CTA gratuito (trilha O Caminho Certo da IA, ARCKHÉ AI). Lacuna aberta em "o erro foi meu" e fechada em "quem aprende fundamento faz uma vez".

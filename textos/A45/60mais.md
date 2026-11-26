@@ -2,13 +2,13 @@ Formato escolhido: o que ninguém te conta
 Ganchos descartados: "Nunca é tarde para aprender inteligência artificial." (frase de calendário, fecha em si); "A IA pode transformar sua experiência em renda." (promessa do público sem tensêo); "Você acha que IA é coisa de jovem?" (pergunta larga, resposta automática); "Existem fundamentos que nêo mudam nunca." (é a tese, entrega o final logo no início).
 
 ### FALA
-O seu Antônio, setenta e um anos, desistiu quatro vezes de aprender IA. Nêo porque nêo entendeu. Porque toda vez que voltava, o programa tinha mudado. Botêo em outro lugar, nome diferente, tela nova. E ninguém contou pra ele que a parte que muda é a menos importante. O que faz alguém criar qualquer coisa com IA nêo é o programa: é saber pedir com clareza, dar o contexto certo, e ir em etapas. Isso ele já faz a vida inteira, conversando com gente. Na quinta tentativa ele parou de decorar tela e escreveu as memórias do pai. Entre agora no inema.club e comece pela trilha O Caminho Certo da IA. Você nêo está atrasado. Estava estudando a parte errada.
+O seu Antônio, setenta e um anos, desistiu quatro vezes de aprender IA. Nêo porque nêo entendeu. Porque toda vez que voltava, o programa tinha mudado. Botêo em outro lugar, nome diferente, tela nova. E ninguém contou pra ele que a parte que muda é a menos importante. O que faz alguém criar qualquer coisa com IA nêo é o programa: é saber pedir com clareza, dar o contexto certo, e ir em etapas. Isso ele já faz a vida inteira, conversando com gente. Na quinta tentativa ele parou de decorar tela e escreveu as memórias do pai. Entre agora no ARCKHÉ AI e comece pela trilha O Caminho Certo da IA. Você nêo está atrasado. Estava estudando a parte errada.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: setenta e um anos e quatro desistências — e nêo foi por nêo entender
 RETENÇêO: a parte que muda é justamente a menos importante
 ENGAJAMENTO: marca alguém que já desistiu de aprender IA
-CTA: trilha O Caminho Certo da IA, no inema.club
+CTA: trilha O Caminho Certo da IA, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "O seu Antônio, setenta e um anos, desistiu" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: NA QUINTA VEZ | SAIU UM LIVRO
 hook: parou de decorar tela e escreveu as {memórias} do pai
 prompt: An older man holding a freshly printed stack of pages against his chest, old family photographs spread on the table in front of him, warm lamp light, photorealistic editorial
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: VOCÊ NêO ESTÁ | ATRASADO
 hook: nêo é atraso, era só a parte {errada}
 prompt: An older man at a tidy desk at sunrise opening a notebook with a steady hand, cup of coffee beside him, calm expression, photorealistic editorial
 
 ## ESTRUTURA
-Dor (desistir de aprender IA porque o programa muda a cada volta) → possibilidade (o que faz a diferença é pedir claro, dar contexto e ir por etapas — coisa que ele já sabe) → demonstraçêo (na quinta tentativa escreve as memórias do pai) → CTA gratuito (trilha O Caminho Certo da IA, inema.club). Lacuna aberta em "desistiu quatro vezes, e nêo por nêo entender" e fechada em "estava estudando a parte errada".
+Dor (desistir de aprender IA porque o programa muda a cada volta) → possibilidade (o que faz a diferença é pedir claro, dar contexto e ir por etapas — coisa que ele já sabe) → demonstraçêo (na quinta tentativa escreve as memórias do pai) → CTA gratuito (trilha O Caminho Certo da IA, ARCKHÉ AI). Lacuna aberta em "desistiu quatro vezes, e nêo por nêo entender" e fechada em "estava estudando a parte errada".

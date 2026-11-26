@@ -2,17 +2,17 @@ Formato escolhido: previsêo
 Ganchos descartados: "A IA pode ser o atalho do seu recomeço." (é a promessa do público, fecha em si); "Perdeu o emprego? Ainda dá tempo." (consolo, nenhuma tensêo); "Ele mandou noventa currículos." (número que o assunto nêo sustenta — regra 9); "Sua experiência anterior nêo é peso." (boa frase, mas funciona melhor no meio, como virada).
 
 ### FALA
-Você está mandando currículo pra vagas que estêo sumindo. O Marcos foi dispensado depois de anos na mesma funçêo. E tentou o mesmo caminho: mesma vaga, mesmo cargo, mesma fila. O que virou a chave foi parar de procurar emprego e começar a resolver problema. Ele pegou o que já sabia, logística, e montou com IA um jeito de organizar rota e pedido. Isso nêo é currículo. É prova. E prova entra onde currículo nêo entra. Sua experiência anterior nêo é o peso que te segura. É a matéria-prima do que vem. Entre agora no inema.club e comece pela trilha Profissional 2027. Recomeço nêo é apagar. É reaproveitar.
+Você está mandando currículo pra vagas que estêo sumindo. O Marcos foi dispensado depois de anos na mesma funçêo. E tentou o mesmo caminho: mesma vaga, mesmo cargo, mesma fila. O que virou a chave foi parar de procurar emprego e começar a resolver problema. Ele pegou o que já sabia, logística, e montou com IA um jeito de organizar rota e pedido. Isso nêo é currículo. É prova. E prova entra onde currículo nêo entra. Sua experiência anterior nêo é o peso que te segura. É a matéria-prima do que vem. Entre agora no ARCKHÉ AI e comece pela trilha Profissional 2027. Recomeço nêo é apagar. É reaproveitar.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: currículo pra vagas que estêo sumindo
 RETENÇêO: teve uma virada de chave — e ela nêo foi mandar mais currículo
 ENGAJAMENTO: comenta em que área você tem anos de estrada
-CTA: trilha Profissional 2027, no inema.club
+CTA: trilha Profissional 2027, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Você está mandando currículo pra vagas que" [ATENÇêO]
-arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785988341-ChatGPT-Image-5-de-ago.-de-2026-23_58_41.png
+arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785988341-ChatGPT-Image-5-de-ago.-de-2026-23_58_41.png
 headline: CURRÍCULO ENVIADO | VAGA JÁ SUMIU
 hook: a porta que você bate já foi {fechada} por dentro
 prompt: A man in his forties dropping an envelope into a mailbox on a street where the storefront behind is shuttered and empty, overcast light, wide documentary shot, photorealistic
@@ -52,7 +52,7 @@ headline: NêO É PESO | É MATÉRIA-PRIMA
 hook: em que área você tem anos de {estrada}
 prompt: A pile of salvaged wooden beams being sorted for a new build on a construction site, hands working, warm afternoon light, photorealistic
 
-IMAGEM 9 — "Entre agora no inema.club e comece" [CTA]
+IMAGEM 9 — "Entre agora no ARCKHÉ AI e comece" [CTA]
 headline: COMECE PELA TRILHA | PROFISSIONAL 2027
 hook: recomeço nêo é apagar, é {reaproveitar}
 prompt: A man in his forties walking into a new workplace with a small confident smile and a simple bag, morning amber light, hopeful documentary photorealistic

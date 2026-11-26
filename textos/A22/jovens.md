@@ -15,14 +15,14 @@ Essa profissêo está nascendo agora: quem monta o sistema por trás da geraçê
 
 Você pode ser dessa primeira turma.
 
-Entre agora no inema.club e comece pela trilha de imagens e cinema com IA.
+Entre agora no ARCKHÉ AI e comece pela trilha de imagens e cARCKHÉ com IA.
 
 ### SOBREPOSIÇÕES
 
 ATENÇêO (0–2s): "Prompt bonito nêo te dá emprego"
 RETENÇêO (miolo): a virada — "escolher a rota certa, sim" — abrindo a curiosidade de o que é essa rota
 ENGAJAMENTO: "Comenta 'eu quero' se você topa ser dessa primeira turma."
-CTA (fecho): "Entra agora no inema.club. Sua trilha te espera."
+CTA (fecho): "Entra agora no ARCKHÉ AI. Sua trilha te espera."
 
 ## IMAGENS
 
@@ -47,7 +47,7 @@ A young person standing confidently in front of a translucent layered control pa
 IMAGEM 7 — "quem monta o sistema por" [ENGAJAMENTO]
 Close-up of the same young person from image 1, now at a clean desk in daylight, multiple monitors showing organized workflow diagrams, confident focused expression.
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 Wide shot of the young person walking out of a building into bright morning light, phone in hand showing a job offer notification, energetic and hopeful mood.
 
 ## ESTRUTURA

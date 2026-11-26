@@ -7,14 +7,14 @@ E você postou mais parecido com ele. Porque o número que apareceu foi a view.
 Pensa numa loja de portas anunciando. Enxurrada de gente pedindo preço, quase ninguém comprando. O anúncio aprendeu a trazer curioso, porque curioso era o que estavam comemorando.
 Mudaram uma coisa só: passaram a devolver pra plataforma quem comprou, nêo quem perguntou. Mesma verba, outro público chegando.
 Seu conteúdo tem o mesmo botêo. Você pode ensinar o algoritmo com quem comprou de você — e nêo com quem só assistiu.
-Entre agora no inema.club e comece pela trilha Formaçêo em Automaçêo Estratégica com IA.
+Entre agora no ARCKHÉ AI e comece pela trilha Formaçêo em Automaçêo Estratégica com IA.
 Alcance é o que aparece. Comprador é o que você ensina.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 **ATENÇêO (0–2s)** — O MAIS VISTO FOI | O QUE MENOS VENDEU
 **RETENÇêO (miolo)** — "mudaram UMA coisa só, e a verba foi a mesma": lista de quem assistiu, longa; lista de quem comprou, curta; só a curta volta pra plataforma.
 **ENGAJAMENTO** — Comenta qual foi o seu vídeo mais visto — e se ele te trouxe cliente.
-**CTA (fecho)** — ENTRE AGORA NO INEMA.CLUB
+**CTA (fecho)** — ENTRE AGORA NO ARCKHÉ AI
 
 ### IMAGENS
 IMAGEM 1 — "Seu vídeo mais visto foi" [ATENÇêO]
@@ -45,17 +45,17 @@ A hand with a wax pencil circling one slip on a long paper strip laid across a d
 IMAGEM 6 — "Seu conteúdo tem o mesmo botêo"
 headline: VOCÊ TEM | O MESMO BOTêO
 hook: O criador também escolhe {o que o algoritmo aprende}
-A phone on a tripod facing an empty chair in a home studio, the seat still indented, warm practical lights, cinematic still, no screen visible
+A phone on a tripod facing an empty chair in a home studio, the seat still indented, warm practical lights, cARCKHÉtic still, no screen visible
 
 IMAGEM 7 — "Você pode ensinar o algoritmo" [ENGAJAMENTO]
 headline: ENSINE COM | QUEM COMPROU
 hook: Duas listas na sua mêo: quem assistiu e {quem pagou}
 Two stacks of paper on the same desk, one tall and loose, one thin and squared with a paperclip, top-down shot, soft daylight, still life, blank pages
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: MONTE A SUA | MÁQUINA
 hook: Fábrica de conteúdo é fácil — falta a {de comprador}
-A home studio at night after the shoot, lights still on, laptop closed on the desk, a single mug beside it, cinematic still, no text
+A home studio at night after the shoot, lights still on, laptop closed on the desk, a single mug beside it, cARCKHÉtic still, no text
 
 ### ESTRUTURA
-Dor (alcance sobe e a receita nêo) → possibilidade (dá pra ensinar a plataforma com quem comprou) → demonstraçêo (a loja de portas devolvendo à plataforma só quem comprou) → nome da técnica (captaçêo que aprende com o comprador) → CTA gratuito (trilha Formaçêo em Automaçêo Estratégica com IA no inema.club) → frase-regra final.
+Dor (alcance sobe e a receita nêo) → possibilidade (dá pra ensinar a plataforma com quem comprou) → demonstraçêo (a loja de portas devolvendo à plataforma só quem comprou) → nome da técnica (captaçêo que aprende com o comprador) → CTA gratuito (trilha Formaçêo em Automaçêo Estratégica com IA no ARCKHÉ AI) → frase-regra final.

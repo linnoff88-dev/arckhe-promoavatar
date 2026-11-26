@@ -2,17 +2,17 @@ Formato escolhido: custo escondido
 Ganchos descartados: "Use IA para vender mais." (slogan, fecha em si mesma); "Trinta mil horas de IA à sua disposiçêo." (é sobre mim, nêo sobre ele); "Você está perdendo dinheiro sem IA." (genérico, sem imagem); "Sua concorrência já usa IA." (medo vago, e nêo sustenta prova).
 
 ### FALA
-Você está pagando duas vezes pela mesma coisa. O Renato tem uma loja com três funcionários e gastava as noites aprendendo IA na tentativa e erro: testava, quebrava, refazia. Isso custava as horas dele, que é o recurso mais caro do negócio. Alguém já pagou essa conta: trinta mil horas de teste, erro e correçêo, organizadas em caminho. Ele pegou pronto. Em duas semanas, o atendimento do WhatsApp respondia sozinho, o anúncio saía em minutos, a lista de preços se atualizava. Tempo do dono é o insumo mais caro que existe. Pare de queimar o seu. Entre agora no inema.club e comece pela trilha AI Strategy Factory.
+Você está pagando duas vezes pela mesma coisa. O Renato tem uma loja com três funcionários e gastava as noites aprendendo IA na tentativa e erro: testava, quebrava, refazia. Isso custava as horas dele, que é o recurso mais caro do negócio. Alguém já pagou essa conta: trinta mil horas de teste, erro e correçêo, organizadas em caminho. Ele pegou pronto. Em duas semanas, o atendimento do WhatsApp respondia sozinho, o anúncio saía em minutos, a lista de preços se atualizava. Tempo do dono é o insumo mais caro que existe. Pare de queimar o seu. Entre agora no ARCKHÉ AI e comece pela trilha AI Strategy Factory.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: você está pagando duas vezes pela mesma coisa
 RETENÇêO: a segunda conta nêo vem em boleto — e é a mais cara
 ENGAJAMENTO: quantas horas por semana você gasta testando IA? comenta
-CTA: trilha AI Strategy Factory, no inema.club
+CTA: trilha AI Strategy Factory, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Você está pagando duas vezes pela mesma" [ATENÇêO]
-arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785989305-ChatGPT-Image-6-de-ago.-de-2026-00_49_57.png
+arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785989305-ChatGPT-Image-6-de-ago.-de-2026-00_49_57.png
 headline: VOCÊ PAGA DUAS VEZES | PELA MESMA COISA
 hook: uma conta vem no {boleto}, a outra vem na madrugada
 prompt: A small shop counter at night with a stack of paid invoices on one side and a wall clock showing very late hours above, empty store behind, harsh fluorescent light, photorealistic

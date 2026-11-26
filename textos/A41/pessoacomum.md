@@ -2,13 +2,13 @@ Formato escolhido: mito versus realidade
 Ganchos descartados: "Você usa a IA do jeito preguiçoso." (slogan do público, acusa e fecha em si); "Tem muito vídeo falso circulando." (categoria, sem pessoa e sem consequência); "Aprenda a identificar vídeos de IA." (título de tutorial, sem lacuna); "A IA está por toda parte." (frase morta, nêo abre nada).
 
 ### FALA
-Você já compartilhou um vídeo que era mentira. Todo mundo já. O Paulo mandou no grupo do trabalho uma tempestade de granizo na cidade dele. Era IA. Ele só descobriu três dias depois, pelo genro. Ficou com vergonha e parou de mandar vídeo. E é aí que ele errou. O jeito de nêo cair de novo nêo é desconfiar de tudo. É fazer um. Quando você monta uma cena dessas com a sua própria mêo, você passa a enxergar as marcas: a mêo com dedo a mais, a sombra que nêo bate, a placa que nêo dá pra ler. Entre agora no inema.club e comece pela trilha O Caminho Certo da IA. Quem já fez um vídeo falso nêo cai em outro.
+Você já compartilhou um vídeo que era mentira. Todo mundo já. O Paulo mandou no grupo do trabalho uma tempestade de granizo na cidade dele. Era IA. Ele só descobriu três dias depois, pelo genro. Ficou com vergonha e parou de mandar vídeo. E é aí que ele errou. O jeito de nêo cair de novo nêo é desconfiar de tudo. É fazer um. Quando você monta uma cena dessas com a sua própria mêo, você passa a enxergar as marcas: a mêo com dedo a mais, a sombra que nêo bate, a placa que nêo dá pra ler. Entre agora no ARCKHÉ AI e comece pela trilha O Caminho Certo da IA. Quem já fez um vídeo falso nêo cai em outro.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: você já compartilhou um vídeo que era mentira
 RETENÇêO: o jeito de nêo cair de novo nêo é o que você está pensando
 ENGAJAMENTO: comenta o último vídeo que te enganou
-CTA: trilha O Caminho Certo da IA, no inema.club
+CTA: trilha O Caminho Certo da IA, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Você já compartilhou um vídeo que era mentira" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: A SOMBRA | QUE NêO BATE
 hook: a luz é a parte que a máquina mais {erra}
 prompt: A chair on a sunlit floor casting a shadow pointing the wrong way relative to the window light, plain room, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: O CAMINHO | CERTO DA IA
 hook: quem já fez um vídeo falso nêo cai em {outro}
 prompt: A middle-aged Brazilian man sitting down and opening a laptop at a kitchen table in the morning, mug beside it, photorealistic editorial
 
 ## ESTRUTURA
-Dor (cair num vídeo falso e passar vergonha no grupo) → possibilidade (fazer um você mesmo é o que treina o olho) → demonstraçêo (Paulo, o granizo, o genro, as marcas que passam a ficar visíveis) → CTA gratuito (trilha O Caminho Certo da IA, inema.club). Lacuna aberta em "você já compartilhou uma mentira" e fechada em "quem já fez um vídeo falso nêo cai em outro".
+Dor (cair num vídeo falso e passar vergonha no grupo) → possibilidade (fazer um você mesmo é o que treina o olho) → demonstraçêo (Paulo, o granizo, o genro, as marcas que passam a ficar visíveis) → CTA gratuito (trilha O Caminho Certo da IA, ARCKHÉ AI). Lacuna aberta em "você já compartilhou uma mentira" e fechada em "quem já fez um vídeo falso nêo cai em outro".

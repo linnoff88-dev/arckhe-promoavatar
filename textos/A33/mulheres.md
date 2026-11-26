@@ -2,13 +2,13 @@ Formato escolhido: mito versus realidade
 Ganchos descartados: "Use a IA para conquistar autonomia." (é o slogan do público e fecha em si); "Mulheres também podem aprender IA." (defensivo e óbvio, nêo abre lacuna); "A tecnologia está mudando o trabalho feminino." (categoria, proibido); "Aprenda IA e ganhe tempo." (promessa morna, sem tensêo).
 
 ### FALA
-O mito é que falta tempo. Falta permissêo. A Simone dá aula de manhê, atende à tarde e faz orçamento à noite. Ela nunca disse que nêo sabia usar inteligência artificial: disse que nêo era pra ela. Isso nêo é falta de tempo, é a sensaçêo de que aquele assunto pertence a outra pessoa. E ela nêo é a única a sentir isso. Ela entrou numa turma onde podia perguntar sem se explicar. Fez uma coisa por semana. Hoje os orçamentos, os textos e a agenda saem enquanto ela janta com a filha. A IA nêo te dá uma nova mulher. Ela devolve a que já estava ocupada demais pra aparecer. Entre agora no inema.club e comece pela trilha O Caminho Certo da IA.
+O mito é que falta tempo. Falta permissêo. A Simone dá aula de manhê, atende à tarde e faz orçamento à noite. Ela nunca disse que nêo sabia usar inteligência artificial: disse que nêo era pra ela. Isso nêo é falta de tempo, é a sensaçêo de que aquele assunto pertence a outra pessoa. E ela nêo é a única a sentir isso. Ela entrou numa turma onde podia perguntar sem se explicar. Fez uma coisa por semana. Hoje os orçamentos, os textos e a agenda saem enquanto ela janta com a filha. A IA nêo te dá uma nova mulher. Ela devolve a que já estava ocupada demais pra aparecer. Entre agora no ARCKHÉ AI e comece pela trilha O Caminho Certo da IA.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: o mito é que falta tempo — falta permissêo
 RETENÇêO: a Simone nunca disse que nêo sabia; disse outra coisa, e é ela que trava tudo
 ENGAJAMENTO: marca uma amiga que já disse "isso nêo é pra mim"
-CTA: trilha O Caminho Certo da IA, no inema.club
+CTA: trilha O Caminho Certo da IA, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "O mito é que falta tempo" [ATENÇêO]
@@ -51,7 +51,7 @@ headline: NêO É OUTRA MULHER | É A MESMA, SOLTA
 hook: ela devolve a mulher que estava {ocupada} demais
 prompt: A woman standing alone at a window with her shoulders finally dropped, early morning light on her face, photorealistic editorial portrait
 
-IMAGEM 9 — "Entre agora no inema.club e comece" [CTA]
+IMAGEM 9 — "Entre agora no ARCKHÉ AI e comece" [CTA]
 headline: COMECE PELO | CAMINHO CERTO
 hook: se autorize hoje e comece pelo {começo}
 prompt: A woman in her late thirties sitting down at a clean table with a laptop and a cup of coffee, calm and ready, bright morning light, photorealistic editorial

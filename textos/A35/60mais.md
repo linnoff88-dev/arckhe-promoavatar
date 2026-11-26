@@ -2,13 +2,13 @@ Formato escolhido: mito versus realidade
 Ganchos descartados: "Nunca é tarde para aprender IA." (frase de cartêo, fecha em si); "Aposentado também pode usar IA." (permissêo, nêo tensêo); "Existem sete níveis de consciência." (categoria); "A IA nêo é só para jovens." (nega e acalma, nêo puxa a próxima frase).
 
 ### FALA
-Dizem que aos setenta você nêo acompanha mais. Mentira. O Seu Antônio, setenta e dois anos, acompanhava — só nêo sabia onde estava. Ele mandava mensagem pro ChatGPT e achava que já bastava. Esse é o nível um: o de quem nem percebe que tem um problema. Nêo é idade. É falta de saber o degrau. Quando entendeu os fundamentos, transformou quarenta anos de oficina num guia que hoje ensina gente na internet inteira. E rende. Entre agora no inema.club e comece pela trilha O Caminho Certo da IA. O que falta aos setenta nêo é tempo. É alguém dizer em que degrau você está.
+Dizem que aos setenta você nêo acompanha mais. Mentira. O Seu Antônio, setenta e dois anos, acompanhava — só nêo sabia onde estava. Ele mandava mensagem pro ChatGPT e achava que já bastava. Esse é o nível um: o de quem nem percebe que tem um problema. Nêo é idade. É falta de saber o degrau. Quando entendeu os fundamentos, transformou quarenta anos de oficina num guia que hoje ensina gente na internet inteira. E rende. Entre agora no ARCKHÉ AI e comece pela trilha O Caminho Certo da IA. O que falta aos setenta nêo é tempo. É alguém dizer em que degrau você está.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: dizem que aos setenta você nêo acompanha mais
 RETENÇêO: ele acompanhava — o que faltava era outra coisa
 ENGAJAMENTO: marca alguém acima dos sessenta que acha que ficou pra trás
-CTA: trilha O Caminho Certo da IA, no inema.club
+CTA: trilha O Caminho Certo da IA, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Dizem que aos setenta você nêo acompanha" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: ENSINA | E RENDE
 hook: experiência de vida também vira {renda}
 prompt: A weathered hand placing a folded stack of Brazilian banknotes into an old tin box on a workbench, warm light, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: O CAMINHO | CERTO DA IA
 hook: falta alguém dizer em que {degrau} você está
 prompt: An older man's hand on a wooden handrail at the bottom of a sunlit staircase in an old house, photorealistic
 
 ## ESTRUTURA
-Dor (crença de que aos 60+ nêo dá para acompanhar) → possibilidade (o problema é o degrau, nêo a idade) → demonstraçêo (Seu Antônio, oficina virou guia que rende) → CTA gratuito (trilha O Caminho Certo da IA, inema.club). Lacuna aberta no mito inicial e fechada em "falta alguém dizer em que degrau você está".
+Dor (crença de que aos 60+ nêo dá para acompanhar) → possibilidade (o problema é o degrau, nêo a idade) → demonstraçêo (Seu Antônio, oficina virou guia que rende) → CTA gratuito (trilha O Caminho Certo da IA, ARCKHÉ AI). Lacuna aberta no mito inicial e fechada em "falta alguém dizer em que degrau você está".

@@ -7,14 +7,14 @@ Nêo foi porque desistiu. Foi porque descobriu que corria atrás da pessoa errad
 Pensa numa loja de portas. O telefone tocava o dia inteiro, todo mundo pedindo preço, quase ninguém comprando.
 Mudaram uma coisa só: passaram a avisar o anúncio quem tinha comprado, e nêo quem tinha perguntado. Mesma verba. Começou a chegar quem estava com a obra pronta.
 Você já sabe reconhecer quem tem intençêo de verdade. Levou uma vida pra aprender isso. Agora dá pra ensinar isso a um sistema.
-Entre agora no inema.club e comece pela trilha de IA do seu perfil.
+Entre agora no ARCKHÉ AI e comece pela trilha de IA do seu perfil.
 Correr menos e acertar mais é experiência, nêo sorte.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 **ATENÇêO (0–2s)** — ELE PAROU DE CORRER | AOS 63
 **RETENÇêO (miolo)** — "mudaram UMA coisa só, e a verba foi a mesma": a lista de quem pediu preço aparece longa, a de quem comprou curta; só a curta volta pro anúncio.
 **ENGAJAMENTO** — Salva isto e mostra pra alguém que ainda acha que ligaçêo demais é sinal de negócio bom.
-**CTA (fecho)** — ENTRE AGORA NO INEMA.CLUB
+**CTA (fecho)** — ENTRE AGORA NO ARCKHÉ AI
 
 ### IMAGENS
 IMAGEM 1 — "Ele parou de correr atrás" [ATENÇêO]
@@ -52,10 +52,10 @@ headline: VOCÊ JÁ SABE | RECONHECER
 hook: Levou uma vida pra aprender e agora {vira o critério da máquina}
 An older person and a younger person seated at a kitchen table with a laptop between them, both leaning in, evening lamp light, candid photography, no screen content
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: COMECE PELA | SUA TRILHA
 hook: Sua experiência vira {método}, nêo lembrança
-A quiet kitchen table at night with an open laptop turned slightly away, reading glasses folded beside it, warm light, cinematic still, no text on screen
+A quiet kitchen table at night with an open laptop turned slightly away, reading glasses folded beside it, warm light, cARCKHÉtic still, no text on screen
 
 ### ESTRUTURA
-Dor (esforço demais atrás de quem nunca compra) → possibilidade (a intuiçêo de uma vida pode virar critério de um sistema) → demonstraçêo (a loja de portas avisando o anúncio quem comprou) → nome da técnica (captaçêo que aprende com o comprador) → CTA gratuito (a trilha de IA do seu perfil no inema.club) → frase-regra final.
+Dor (esforço demais atrás de quem nunca compra) → possibilidade (a intuiçêo de uma vida pode virar critério de um sistema) → demonstraçêo (a loja de portas avisando o anúncio quem comprou) → nome da técnica (captaçêo que aprende com o comprador) → CTA gratuito (a trilha de IA do seu perfil no ARCKHÉ AI) → frase-regra final.

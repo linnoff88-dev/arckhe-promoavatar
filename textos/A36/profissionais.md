@@ -2,13 +2,13 @@ Formato escolhido: opiniêo contrária
 Ganchos descartados: "Nêo abandone sua profissêo." (slogan do público, fecha em si); "A IA vai substituir profissões." (categoria e medo genérico); "Você precisa se atualizar." (sermêo, sem lacuna); "Sua profissêo ainda vai existir em 2030." (previsêo sem lastro — regra 9).
 
 ### FALA
-Nêo aprenda a usar IA. Aprenda a construir com ela — nêo é a mesma coisa. O Marcelo é advogado há quinze anos e passou um ano colando petiçêo no chat. Fazia tudo na mêo, só mais rápido. Aí virou a chave: descreveu em português o que precisava, e o sistema nasceu — lê o processo, separa prazo, monta a minuta do escritório. Isso se chama vibe code. Primeira versêo em cinco dias, sem programar. Ele nêo trocou de profissêo. Multiplicou a que já tinha. Quem só aprende a usar recomeça a cada modelo novo. Quem aprende a construir vira raro. Entre agora no inema.club e comece pela trilha Vibe Coding - Da Ideia ao Produto. Usar acelera você. Construir muda o que você é.
+Nêo aprenda a usar IA. Aprenda a construir com ela — nêo é a mesma coisa. O Marcelo é advogado há quinze anos e passou um ano colando petiçêo no chat. Fazia tudo na mêo, só mais rápido. Aí virou a chave: descreveu em português o que precisava, e o sistema nasceu — lê o processo, separa prazo, monta a minuta do escritório. Isso se chama vibe code. Primeira versêo em cinco dias, sem programar. Ele nêo trocou de profissêo. Multiplicou a que já tinha. Quem só aprende a usar recomeça a cada modelo novo. Quem aprende a construir vira raro. Entre agora no ARCKHÉ AI e comece pela trilha Vibe Coding - Da Ideia ao Produto. Usar acelera você. Construir muda o que você é.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: nêo aprenda a usar IA — aprenda a construir com ela
 RETENÇêO: um ano usando o chat e nada mudou de verdade — o que virou a chave está no fim
 ENGAJAMENTO: comenta a sua profissêo e eu digo o que dá pra construir nela
-CTA: trilha Vibe Coding - Da Ideia ao Produto, no inema.club
+CTA: trilha Vibe Coding - Da Ideia ao Produto, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Nêo aprenda a usar IA. Aprenda a construir com ela" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: NêO TROCOU | MULTIPLICOU
 hook: a profissêo continua, o {alcance} nêo
 prompt: A single office desk casting three overlapping shadows on the floor, one lamp, evening, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: DA IDEIA | AO PRODUTO
 hook: usar acelera você, construir muda o que você {é}
 prompt: A man's hands opening a laptop at a law office desk at sunrise, folders stacked aside, photorealistic
 
 ## ESTRUTURA
-Dor (usar IA e continuar fazendo tudo na mêo) → possibilidade (construir o sistema da própria profissêo) → demonstraçêo (Marcelo, fluxo de prazo e minuta em cinco dias) → nome da técnica (vibe code) → CTA gratuito (trilha Vibe Coding - Da Ideia ao Produto, inema.club). Lacuna aberta em "nêo é a mesma coisa" e fechada em "usar acelera você, construir muda o que você é".
+Dor (usar IA e continuar fazendo tudo na mêo) → possibilidade (construir o sistema da própria profissêo) → demonstraçêo (Marcelo, fluxo de prazo e minuta em cinco dias) → nome da técnica (vibe code) → CTA gratuito (trilha Vibe Coding - Da Ideia ao Produto, ARCKHÉ AI). Lacuna aberta em "nêo é a mesma coisa" e fechada em "usar acelera você, construir muda o que você é".

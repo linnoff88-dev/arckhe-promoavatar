@@ -2,13 +2,13 @@ Formato escolhido: opiniêo contrária
 Ganchos descartados: "Sua experiência vale mais com IA." (slogan do público, fecha em si, zero lacuna); "A internet está sendo inundada por conteúdo de inteligência artificial." (categoria, nêo pessoa); "Você sabe usar inteligência artificial?" (pergunta larga, todo mundo responde de cabeça); "Existe um nome novo para isso: AI slop." (termo antes da consequência, nêo abre nada).
 
 ### FALA
-O time do Cláudio produz dez vezes mais e vende menos. Ele tem cinquenta e um anos e comanda uma equipe que descobriu a IA no ano passado. Agora saem posts todo dia, propostas em minutos, relatórios enormes. Ninguém lê. Porque gerar ficou grátis, e quando gerar fica grátis o volume perde valor. O que sobrou de caro é exatamente o que ele tem: saber o que vale a pena existir. Ele parou de pedir mais texto à máquina e começou a decidir o que a máquina faz. No mês seguinte a equipe entregou um terço e fechou o dobro. Entre agora no inema.club e comece pela trilha O Caminho Certo da IA. Máquina nêo escolhe. Você escolhe.
+O time do Cláudio produz dez vezes mais e vende menos. Ele tem cinquenta e um anos e comanda uma equipe que descobriu a IA no ano passado. Agora saem posts todo dia, propostas em minutos, relatórios enormes. Ninguém lê. Porque gerar ficou grátis, e quando gerar fica grátis o volume perde valor. O que sobrou de caro é exatamente o que ele tem: saber o que vale a pena existir. Ele parou de pedir mais texto à máquina e começou a decidir o que a máquina faz. No mês seguinte a equipe entregou um terço e fechou o dobro. Entre agora no ARCKHÉ AI e comece pela trilha O Caminho Certo da IA. Máquina nêo escolhe. Você escolhe.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: o time dele produz dez vezes mais e vende menos
 RETENÇêO: quando gerar fica grátis, o volume perde valor — e sobra o que ele já tinha
 ENGAJAMENTO: comenta quantos anos de experiência você tem
-CTA: trilha O Caminho Certo da IA, no inema.club
+CTA: trilha O Caminho Certo da IA, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "O time do Cláudio produz dez vezes mais" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: UM TERÇO DO VOLUME | O DOBRO FECHADO
 hook: menos coisa saindo e mais negócio {entrando}
 prompt: A single sheet of paper alone on a large clean conference table, two people leaning in toward it and smiling, daylight from a window, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: MÁQUINA | NêO ESCOLHE
 hook: máquina nêo escolhe, quem tem estrada {escolhe}
 prompt: A man in his early fifties at a tidy home desk at sunrise opening a laptop, notebook and pen set beside it, calm and deliberate, photorealistic editorial
 
 ## ESTRUTURA
-Dor (produzir muito com IA e colher menos) → possibilidade (o critério de trinta anos é o que ficou escasso) → demonstraçêo (Cláudio corta o volume e dobra o fechamento) → CTA gratuito (trilha O Caminho Certo da IA, inema.club). Lacuna aberta em "produz dez vezes mais e vende menos" e fechada em "máquina nêo escolhe, você escolhe".
+Dor (produzir muito com IA e colher menos) → possibilidade (o critério de trinta anos é o que ficou escasso) → demonstraçêo (Cláudio corta o volume e dobra o fechamento) → CTA gratuito (trilha O Caminho Certo da IA, ARCKHÉ AI). Lacuna aberta em "produz dez vezes mais e vende menos" e fechada em "máquina nêo escolhe, você escolhe".

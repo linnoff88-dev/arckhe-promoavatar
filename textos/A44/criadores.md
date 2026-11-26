@@ -2,13 +2,13 @@ Formato escolhido: erro comum
 Ganchos descartados: "Monte sua fábrica de conteúdo com IA." (promessa fechada, slogan); "O feed está cheio de conteúdo gerado por inteligência artificial." (categoria, ninguém para por isso); "Você posta todo dia?" (pergunta óbvia, resposta automática); "Existe um nome pra isso: AI slop." (termo antes da dor, nêo abre lacuna).
 
 ### FALA
-O Bruno triplicou os posts e perdeu metade do alcance. Ele criou noventa peças num mês com inteligência artificial. Bonitas, rápidas, todas iguais às de mais dez mil pessoas usando o mesmo botêo. Esse é o erro: ele automatizou a saída e nêo automatizou o critério. Volume nêo é escassez. Ponto de vista é. Entêo ele mudou a ordem. Primeiro decidiu o que só ele podia dizer. Depois montou o sistema pra produzir aquilo em escala. Mesma ferramenta, resultado oposto: doze peças no mês seguinte, três viralizaram. Entre agora no inema.club e comece pela trilha Design + Video com IA. IA multiplica o que você já é. Se nêo é nada, multiplica nada.
+O Bruno triplicou os posts e perdeu metade do alcance. Ele criou noventa peças num mês com inteligência artificial. Bonitas, rápidas, todas iguais às de mais dez mil pessoas usando o mesmo botêo. Esse é o erro: ele automatizou a saída e nêo automatizou o critério. Volume nêo é escassez. Ponto de vista é. Entêo ele mudou a ordem. Primeiro decidiu o que só ele podia dizer. Depois montou o sistema pra produzir aquilo em escala. Mesma ferramenta, resultado oposto: doze peças no mês seguinte, três viralizaram. Entre agora no ARCKHÉ AI e comece pela trilha Design + Video com IA. IA multiplica o que você já é. Se nêo é nada, multiplica nada.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: ele triplicou os posts e perdeu metade do alcance
 RETENÇêO: o erro nêo foi a ferramenta — foi a ordem em que ele usou
 ENGAJAMENTO: comenta quantas peças você postou essa semana
-CTA: trilha Design + Video com IA, no inema.club
+CTA: trilha Design + Video com IA, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "O Bruno triplicou os posts e perdeu alcance" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: DOZE PEÇAS | TRÊS ESTOURARAM
 hook: menos coisa no ar e mais gente {olhando}
 prompt: A phone propped on a desk with notification lights glowing, a creator leaning in with a surprised grin, night, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: IA MULTIPLICA | O QUE VOCÊ É
 hook: se nêo tem ponto de vista, multiplica {nada}
 prompt: A tidy creator desk at dawn with a laptop opening, camera and microphone pushed to the side, calm and deliberate, photorealistic editorial
 
 ## ESTRUTURA
-Dor (produzir mais com IA e sumir no feed) → possibilidade (o ponto de vista é a escassez, nêo a produçêo) → demonstraçêo (Bruno inverte a ordem: critério antes da esteira) → CTA gratuito (trilha Design + Video com IA, inema.club). Lacuna aberta em "triplicou e perdeu alcance" e fechada em "IA multiplica o que você já é".
+Dor (produzir mais com IA e sumir no feed) → possibilidade (o ponto de vista é a escassez, nêo a produçêo) → demonstraçêo (Bruno inverte a ordem: critério antes da esteira) → CTA gratuito (trilha Design + Video com IA, ARCKHÉ AI). Lacuna aberta em "triplicou e perdeu alcance" e fechada em "IA multiplica o que você já é".

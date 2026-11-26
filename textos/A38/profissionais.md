@@ -2,13 +2,13 @@ Formato escolhido: erro comum
 Ganchos descartados: "Nêo abandone sua profissêo, amplie com IA." (slogan do público, fecha em si); "A IA nêo vai te substituir." (frase de consolo, sem lacuna); "Aprender IA é como alfabetizaçêo." (é a tese, nêo é gancho); "Profissionais estêo ficando para trás." (categoria, e urgência fabricada).
 
 ### FALA
-A Renata usa IA todo dia e continua fazendo tudo igual. Advogada, doze anos de banca. O erro é comum: ela aprendeu três prompts que funcionam e parou ali. É como quem lê só as três palavras que decorou — dá pra fingir, nêo dá pra escrever. Renata voltou pras letras. Entendeu como a IA lê contexto e por que ela erra. Aí escreveu do zero um pedido com o jeito da banca dela, os precedentes que ela usa, a linguagem do cliente. O que era rascunho genérico virou primeira versêo aproveitável. Entre agora no inema.club e comece pela trilha Prof2030, o Profissional do Futuro. Três prompts te fazem usuário. As letras te fazem autor.
+A Renata usa IA todo dia e continua fazendo tudo igual. Advogada, doze anos de banca. O erro é comum: ela aprendeu três prompts que funcionam e parou ali. É como quem lê só as três palavras que decorou — dá pra fingir, nêo dá pra escrever. Renata voltou pras letras. Entendeu como a IA lê contexto e por que ela erra. Aí escreveu do zero um pedido com o jeito da banca dela, os precedentes que ela usa, a linguagem do cliente. O que era rascunho genérico virou primeira versêo aproveitável. Entre agora no ARCKHÉ AI e comece pela trilha Prof2030, o Profissional do Futuro. Três prompts te fazem usuário. As letras te fazem autor.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: usa IA todo dia e continua fazendo tudo igual
 RETENÇêO: os três prompts que travam o profissional no lugar
 ENGAJAMENTO: comenta quantos prompts você repete há meses
-CTA: trilha Prof2030 — o Profissional do Futuro, no inema.club
+CTA: trilha Prof2030 — o Profissional do Futuro, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "usa IA todo dia e continua fazendo tudo igual" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: RASCUNHO GENÉRICO | VIROU MINUTA
 hook: da folha que se joga fora à que se {usa}
 prompt: Two printed documents on a desk, one in a wastebasket and one clean under the woman's hand with a pen, overhead shot, daylight, photorealistic, text illegible
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: TRÊS PROMPTS: USUÁRIO | AS LETRAS: AUTOR
 hook: quem entende a base escreve o {próprio} pedido
 prompt: A professional woman opening a laptop at a tidy office desk at sunrise, coffee beside it, determined expression, photorealistic editorial
 
 ## ESTRUTURA
-Dor (usar IA diariamente sem mudar nada no trabalho) → possibilidade (fundamento em vez de três prompts decorados) → demonstraçêo (Renata escreve o pedido com o método da banca e o rascunho vira minuta aproveitável) → CTA gratuito (trilha Prof2030, inema.club). Lacuna aberta em "continua fazendo tudo igual" e fechada em "as letras te fazem autor".
+Dor (usar IA diariamente sem mudar nada no trabalho) → possibilidade (fundamento em vez de três prompts decorados) → demonstraçêo (Renata escreve o pedido com o método da banca e o rascunho vira minuta aproveitável) → CTA gratuito (trilha Prof2030, ARCKHÉ AI). Lacuna aberta em "continua fazendo tudo igual" e fechada em "as letras te fazem autor".

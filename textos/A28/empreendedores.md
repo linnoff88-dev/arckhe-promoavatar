@@ -14,7 +14,7 @@ Aí ele montou um sistema próprio de agentes de IA rodando o atendimento: o ped
 
 Em 5 dias você entende a lógica e monta a primeira versêo de um sistema assim, do seu jeito, sem virar programador.
 
-Vem pra trilha do INEMA Agentes Hub V, no inema.club.
+Vem pra trilha do ARCKHÉ Agentes Hub V, no ARCKHÉ AI.
 
 Quem monta sistema nêo compete por hora — compete por escala.
 
@@ -22,21 +22,21 @@ Quem monta sistema nêo compete por hora — compete por escala.
 ATENÇêO: O orçamento saiu sozinho às 3 da manhê
 RETENÇêO: 5 dias pra montar a primeira versêo
 ENGAJAMENTO: você responde cliente rápido ou perde a venda?
-CTA: trilha INEMA Agentes Hub V no inema.club
+CTA: trilha ARCKHÉ Agentes Hub V no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "O orçamento saiu sozinho enquanto" [ATENÇêO]
-arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785920313-inemaagenteshubv.jpg
+arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785920313-ARCKHÉagenteshubv.jpg
 headline: O PEDIDO CHEGOU ÀS 3H | E SAIU PRONTO
 hook: enquanto o dono dormia o {orçamento} já estava fechado
 esperando ninguém pra apertar o botêo
-Prompt: A small print shop office at 3am, dark and empty, owner's chair pushed back and unattended, desk lamp off, but a printer is actively spitting out a finished quote sheet onto a neat stack, phone screen glowing on the desk showing a notification, quiet nocturnal tension, cinematic low light, shallow depth of field, photorealistic
+Prompt: A small print shop office at 3am, dark and empty, owner's chair pushed back and unattended, desk lamp off, but a printer is actively spitting out a finished quote sheet onto a neat stack, phone screen glowing on the desk showing a notification, quiet nocturnal tension, cARCKHÉtic low light, shallow depth of field, photorealistic
 
 IMAGEM 2 — "Ricardo tem uma gráfica rápida"
 headline: PERDER VENDA | POR DEMORAR PRA RESPONDER
 hook: cada minuto de silêncio é um {cliente} indo pro concorrente
 a demora custa mais caro que qualquer ferramenta
-Prompt: A small graphic design/print shop storefront at night, OPEN sign glowing but no one behind the counter, a customer outside peering through the glass phone in hand looking impatient, contrast between warm shop light and empty interior, photorealistic, cinematic
+Prompt: A small graphic design/print shop storefront at night, OPEN sign glowing but no one behind the counter, a customer outside peering through the glass phone in hand looking impatient, contrast between warm shop light and empty interior, photorealistic, cARCKHÉtic
 
 IMAGEM 3 — "Contratar gente pra atender de"
 headline: MAIS GENTE | NêO CABIA NO CAIXA
@@ -66,7 +66,7 @@ IMAGEM 7 — "sem ninguém acordado pra isso" [ENGAJAMENTO]
 headline: VOCÊ DORME | O NEGÓCIO CONTINUA
 hook: escalar sem {contratar} muda a conta inteira do negócio
 essa é a pergunta que separa quem cresce
-Prompt: Wide shot of a small business owner asleep in bed at night, bedroom dark, through the open door a faint warm glow from an office down the hall where a screen is still active, quiet suggestion of work happening unattended, photorealistic, cinematic
+Prompt: Wide shot of a small business owner asleep in bed at night, bedroom dark, through the open door a faint warm glow from an office down the hall where a screen is still active, quiet suggestion of work happening unattended, photorealistic, cARCKHÉtic
 
 IMAGEM 8 — "Em 5 dias você entende a"
 headline: 5 DIAS | PRA PRIMEIRA VERSêO
@@ -74,9 +74,9 @@ hook: nêo é dominar tudo, é ter algo {rodando} de verdade
 o suficiente pra sair do zero é pouco tempo
 Prompt: Calendar on a wall with five days circled in warm marker, next to a laptop showing a simple diagram, workshop desk with print samples nearby, warm daylight, photorealistic, shallow depth of field
 
-IMAGEM 9 — "Vem pra trilha do INEMA" [CTA]
-headline: TRILHA INEMA | AGENTES HUB V
-hook: o caminho guiado fica em {inema.club} esperando você
+IMAGEM 9 — "Vem pra trilha do ARCKHÉ" [CTA]
+headline: TRILHA ARCKHÉ | AGENTES HUB V
+hook: o caminho guiado fica em {ARCKHÉ AI} esperando você
 comece pela primeira versêo, nêo pela versêo perfeita
 Prompt: A laptop open on a print shop counter displaying a clean course dashboard interface, warm amber accent tones, printing tools and paper rolls softly out of focus in background, inviting composition, photorealistic
 

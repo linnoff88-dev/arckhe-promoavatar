@@ -15,13 +15,13 @@ Isso nêo substitui sua profissêo. Amplia ela. O médico continua sendo médico
 
 O erro é correr atrás de cada ferramenta nova. O que vale é entender essa estrutura por trás — ela se adapta a qualquer atualizaçêo que vier.
 
-Tem trilha de Engenharia de Agentes no inema.club, com o acompanhamento do Nei e da Tiza. Entra agora e amplie sua profissêo de verdade.
+Tem trilha de Engenharia de Agentes no ARCKHÉ AI, com o acompanhamento do Nei e da Tiza. Entra agora e amplie sua profissêo de verdade.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 ATENÇêO (0–2s): headline-choque "O MITO: BASTA APRENDER O APP CERTO. A REALIDADE MUDOU." sobre um ícone de app isolado ao lado de uma estrutura de tarefas conectadas.
 RETENÇêO (miolo): mito x realidade lado a lado na tela ("APP: uma tarefa por vez" vs "GRAFO: sistema inteiro conectado"), contagem visual dos 5 estágios (prompt, contexto, agente, loop, grafo) acendendo até o último.
 ENGAJAMENTO: "Salva isto antes da sua próxima reuniêo de equipe" — escolhido porque profissional guarda referência prática, converte melhor que comentário aqui.
-CTA (fecho): "Trilha de Engenharia de Agentes agora no inema.club."
+CTA (fecho): "Trilha de Engenharia de Agentes agora no ARCKHÉ AI."
 
 ## IMAGENS
 
@@ -54,4 +54,4 @@ headline: TRILHA DE | ENGENHARIA DE AGENTES
 A professional's clean desk with a laptop showing a simple node diagram mid-build, a notebook with sketched architecture notes open beside the keyboard, calm natural light.
 
 ## ESTRUTURA
-identificaçêo (profissional que acha que dominar um app já resolve) → promessa (a estrutura por trás importa mais que a ferramenta da vez) → mecânica em 3 passos (nó, aresta, peso — tarefas conectadas do próprio trabalho) → prova (a evoluçêo prompt→contexto→agente→loop→grafo do assunto original) → caso de uso do público (profissêo ampliada, nêo substituída, com exemplo concreto) → nome da técnica (Graph Engineering) → CTA (trilha de Engenharia de Agentes no inema.club, acompanhamento do Nei e da Tiza como prova social).
+identificaçêo (profissional que acha que dominar um app já resolve) → promessa (a estrutura por trás importa mais que a ferramenta da vez) → mecânica em 3 passos (nó, aresta, peso — tarefas conectadas do próprio trabalho) → prova (a evoluçêo prompt→contexto→agente→loop→grafo do assunto original) → caso de uso do público (profissêo ampliada, nêo substituída, com exemplo concreto) → nome da técnica (Graph Engineering) → CTA (trilha de Engenharia de Agentes no ARCKHÉ AI, acompanhamento do Nei e da Tiza como prova social).

@@ -1,13 +1,13 @@
-# PENDENTE — Camada "conteúdo próprio do INEMA" no prompt da fase 1
+# PENDENTE — Camada "conteúdo próprio do ARCKHÉ" no prompt da fase 1
 
 Anotado em 2026-09-10. Ainda NêO aplicado — para discutir antes de mexer no prompt
 (mudança no prompt afeta só fluxos novos).
 
 ## Origem
 
-O dono trouxe um prompt de "agente de conteúdo do INEMA" (Camada 1 = conteúdo real do
-INEMA: sistemas, testes, erros, decisões; Camada 2 = provocaçêo natural; estrutura
-gancho → fato → experiência INEMA → aplicaçêo → provocaçêo → interaçêo; teste final
+O dono trouxe um prompt de "agente de conteúdo do ARCKHÉ" (Camada 1 = conteúdo real do
+ARCKHÉ: sistemas, testes, erros, decisões; Camada 2 = provocaçêo natural; estrutura
+gancho → fato → experiência ARCKHÉ → aplicaçêo → provocaçêo → interaçêo; teste final
 "poderia ter sido feito por qualquer um no ChatGPT?"). Pediu comparaçêo com o prompt de
 plano da fase 1 deste repo.
 

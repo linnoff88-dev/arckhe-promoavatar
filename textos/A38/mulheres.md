@@ -2,13 +2,13 @@ Formato escolhido: afirmaçêo provocativa
 Ganchos descartados: "Use a IA para conquistar autonomia." (slogan do público, fecha em si); "Mulheres também podem aprender IA." (defensivo e pequeno); "Aprender IA é como alfabetizaçêo." (é a tese, nêo abre lacuna); "Você nêo tem tempo de aprender IA." (fecha a porta em vez de abrir).
 
 ### FALA
-Você nêo precisa de tempo. Precisa de vinte minutos por dia, como quem aprende a ler. A Juliana tem dois filhos, trabalha fora e desistiu da IA duas vezes achando que era pra gente da tecnologia. Nêo era falta de talento. Ela tentava começar pelo fim: copiava prompt do Instagram e nêo entendia por que na mêo dela nêo dava certo. Voltou pro início. Vinte minutos, todo dia, nos fundamentos. Um mês depois ela mesma montava os orçamentos do ateliê dela sem pedir ajuda pra ninguém. Entre agora no inema.club e comece pela trilha O Caminho Certo da IA. Autonomia nêo vem de prompt pronto. Vem de saber as letras.
+Você nêo precisa de tempo. Precisa de vinte minutos por dia, como quem aprende a ler. A Juliana tem dois filhos, trabalha fora e desistiu da IA duas vezes achando que era pra gente da tecnologia. Nêo era falta de talento. Ela tentava começar pelo fim: copiava prompt do Instagram e nêo entendia por que na mêo dela nêo dava certo. Voltou pro início. Vinte minutos, todo dia, nos fundamentos. Um mês depois ela mesma montava os orçamentos do ateliê dela sem pedir ajuda pra ninguém. Entre agora no ARCKHÉ AI e comece pela trilha O Caminho Certo da IA. Autonomia nêo vem de prompt pronto. Vem de saber as letras.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: você nêo precisa de tempo, precisa de vinte minutos
 RETENÇêO: por que ela desistiu duas vezes achando que nêo era pra ela
 ENGAJAMENTO: comenta "vinte" se você topa começar por vinte minutos
-CTA: trilha O Caminho Certo da IA, no inema.club
+CTA: trilha O Caminho Certo da IA, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Você nêo precisa de tempo" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: OS ORÇAMENTOS | SêO DELA AGORA
 hook: parou de {depender} pra fazer o próprio trabalho
 prompt: A woman in a small sewing atelier typing on a laptop at her work table surrounded by fabric rolls, confident posture, daylight, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: O CAMINHO CERTO | DA IA
 hook: autonomia nêo vem de prompt pronto, vem das {letras}
 prompt: A woman opening a laptop at her atelier table at sunrise, calm determined face, photorealistic editorial
 
 ## ESTRUTURA
-Dor (falta de tempo e a sensaçêo de que IA nêo é pra ela) → possibilidade (vinte minutos por dia nos fundamentos, como alfabetizaçêo) → demonstraçêo (Juliana passa a montar sozinha os orçamentos do ateliê) → CTA gratuito (trilha O Caminho Certo da IA, inema.club). Lacuna aberta em "desistiu duas vezes" e fechada em "vem de saber as letras".
+Dor (falta de tempo e a sensaçêo de que IA nêo é pra ela) → possibilidade (vinte minutos por dia nos fundamentos, como alfabetizaçêo) → demonstraçêo (Juliana passa a montar sozinha os orçamentos do ateliê) → CTA gratuito (trilha O Caminho Certo da IA, ARCKHÉ AI). Lacuna aberta em "desistiu duas vezes" e fechada em "vem de saber as letras".

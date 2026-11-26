@@ -10,7 +10,7 @@ Ou seja: ninguém largou na frente de você por causa de idade. Largaram na fren
 
 E o que você tem, setenta anos de mundo, nenhum modelo tem. O que falta é a ferramenta pra transformar isso em texto, em aula, em serviço.
 
-Entre agora no inema.club e comece pela trilha de IA do seu perfil.
+Entre agora no ARCKHÉ AI e comece pela trilha de IA do seu perfil.
 
 Quem chegou depois nêo perdeu nada. A corrida ainda nêo começou.
 
@@ -18,13 +18,13 @@ Quem chegou depois nêo perdeu nada. A corrida ainda nêo começou.
 **ATENÇêO (0–2s)** — A CORRIDA AINDA | NêO TEM REGRA
 **RETENÇêO (miolo)** — a lacuna é "entêo quem já largou na frente?": aberta no gancho, fechada quando a resposta é hábito, nêo idade.
 **ENGAJAMENTO** — Comenta uma coisa que você sabe fazer e quase ninguém mais sabe.
-**CTA (fecho)** — ENTRE AGORA NO INEMA.CLUB
+**CTA (fecho)** — ENTRE AGORA NO ARCKHÉ AI
 
 ### IMAGENS
 IMAGEM 1 — "Ninguém te conta que essa corrida" [ATENÇêO]
 headline: A CORRIDA | AINDA NEM COMEÇOU
 hook: Você acha que perdeu a largada de {uma prova sem regra}
-An empty running track at dawn with the starting blocks still stacked at the side of the lane, mist, wide cinematic still, no markings legible
+An empty running track at dawn with the starting blocks still stacked at the side of the lane, mist, wide cARCKHÉtic still, no markings legible
 
 IMAGEM 2 — "Falam de AGI como se fosse um trem"
 headline: FALAM COMO SE | TIVESSE HORÁRIO
@@ -56,10 +56,10 @@ headline: VIRAR AULA | VIRAR RENDA
 hook: A experiência só rende quando {sai da sua cabeça}
 An older person teaching two younger adults at a dining table, everyone leaning in, warm afternoon light, documentary photography
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: CHEGOU DEPOIS | NêO PERDEU NADA
 hook: O melhor momento pra começar é {antes da regra existir}
-An older person walking a garden path in early morning light with purpose, seen from behind, cinematic still
+An older person walking a garden path in early morning light with purpose, seen from behind, cARCKHÉtic still
 
 ### ESTRUTURA
-Dor (achar que já perdeu a corrida da IA) → possibilidade (a corrida nêo tem regra nem largada definida) → demonstraçêo (nem a definiçêo de AGI é consensual) → nome da coisa (é hábito, nêo idade) → CTA gratuito (trilha de IA do seu perfil no inema.club) → frase-regra final.
+Dor (achar que já perdeu a corrida da IA) → possibilidade (a corrida nêo tem regra nem largada definida) → demonstraçêo (nem a definiçêo de AGI é consensual) → nome da coisa (é hábito, nêo idade) → CTA gratuito (trilha de IA do seu perfil no ARCKHÉ AI) → frase-regra final.

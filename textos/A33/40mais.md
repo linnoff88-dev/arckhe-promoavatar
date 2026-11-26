@@ -2,13 +2,13 @@ Formato escolhido: afirmaçêo provocativa
 Ganchos descartados: "Sua experiência vale mais com IA." (é o slogan do público e fecha em si); "Nunca é tarde para aprender." (frase de cartêo, sem tensêo); "A IA veio para todas as idades." (categoria pura, proibido); "Aprenda IA aos quarenta." (anúncio, ninguém precisa da próxima frase).
 
 ### FALA
-O mais experiente é quem mais trava. Nêo por dificuldade. Por medo de parecer perdido na frente de gente mais nova. A Elaine tem quarenta e sete anos, gerencia uma equipe inteira, e pedia pro estagiário mexer no computador dela. Ela sabia o negócio de cor. Só nêo se dava licença pra errar em público. Antes de aprender comando, ela precisou recuperar a confiança — e isso nêo vem de vídeo, vem de errar num lugar seguro, com gente do lado. Foi o que ela fez. Hoje ela prepara em uma tarde a proposta que o time levava a semana toda pra montar. A IA amplia o que já existe em você. E na sua idade já existe muita coisa. Entre agora no inema.club e comece pela trilha Profissional Liberal Experiente com IA.
+O mais experiente é quem mais trava. Nêo por dificuldade. Por medo de parecer perdido na frente de gente mais nova. A Elaine tem quarenta e sete anos, gerencia uma equipe inteira, e pedia pro estagiário mexer no computador dela. Ela sabia o negócio de cor. Só nêo se dava licença pra errar em público. Antes de aprender comando, ela precisou recuperar a confiança — e isso nêo vem de vídeo, vem de errar num lugar seguro, com gente do lado. Foi o que ela fez. Hoje ela prepara em uma tarde a proposta que o time levava a semana toda pra montar. A IA amplia o que já existe em você. E na sua idade já existe muita coisa. Entre agora no ARCKHÉ AI e comece pela trilha Profissional Liberal Experiente com IA.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: o mais experiente é quem mais trava
 RETENÇêO: a Elaine sabia o negócio de cor e pedia pro estagiário mexer — o motivo nêo é o que parece
 ENGAJAMENTO: você já deixou alguém mais novo mexer pra nêo passar vergonha? comenta
-CTA: trilha Profissional Liberal Experiente com IA, no inema.club
+CTA: trilha Profissional Liberal Experiente com IA, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "O mais experiente é quem mais trava" [ATENÇêO]
@@ -51,7 +51,7 @@ headline: ELA AMPLIA | O QUE JÁ EXISTE
 hook: na sua idade já existe muita {coisa} pra ampliar
 prompt: A single strong tree with a wide root system exposed on a riverbank, late afternoon light, wide shot, photorealistic
 
-IMAGEM 9 — "Entre agora no inema.club e comece" [CTA]
+IMAGEM 9 — "Entre agora no ARCKHÉ AI e comece" [CTA]
 headline: COMECE PELA TRILHA | DO PROFISSIONAL EXPERIENTE
 hook: use sua {experiência} como vantagem, nêo como peso
 prompt: A woman in her late forties sitting at her own desk with both hands on the keyboard, focused and unhurried, morning light, photorealistic editorial

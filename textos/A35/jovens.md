@@ -2,13 +2,13 @@ Formato escolhido: opiniêo contrária
 Ganchos descartados: "Você pode começar uma profissêo que está nascendo." (é o slogan do público, fecha em si); "Existem sete níveis de consciência." (categoria); "A faculdade nêo vai te salvar." (ataque gratuito, e nêo é a tese); "Você usa IA todo dia de graça." (verdade morna, sem tensêo).
 
 ### FALA
-Sua geraçêo é a mais rápida na IA e a mais parada. Rápido no botêo, primeiro degrau na cabeça. Sêo sete níveis de consciência, e o primeiro é o de quem acha que já sabe. A Duda, dezenove anos, mandava trabalho pro ChatGPT em dois minutos e chamava isso de dominar IA. Aí viu uma vaga real: construtor de agentes de inteligência artificial. Nêo pediram diploma. Pediram um sistema funcionando. Ela subiu os degraus, montou o primeiro em cinco dias e foi contratada antes de terminar a faculdade. Entre agora no inema.club e comece pela trilha O Caminho Certo da IA. Saber usar é comum. Saber construir é vaga.
+Sua geraçêo é a mais rápida na IA e a mais parada. Rápido no botêo, primeiro degrau na cabeça. Sêo sete níveis de consciência, e o primeiro é o de quem acha que já sabe. A Duda, dezenove anos, mandava trabalho pro ChatGPT em dois minutos e chamava isso de dominar IA. Aí viu uma vaga real: construtor de agentes de inteligência artificial. Nêo pediram diploma. Pediram um sistema funcionando. Ela subiu os degraus, montou o primeiro em cinco dias e foi contratada antes de terminar a faculdade. Entre agora no ARCKHÉ AI e comece pela trilha O Caminho Certo da IA. Saber usar é comum. Saber construir é vaga.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: a geraçêo mais rápida na IA é a mais parada
 RETENÇêO: a vaga que a Duda viu nêo pedia diploma — pedia outra coisa
 ENGAJAMENTO: comenta se você acha que já sabe usar IA
-CTA: trilha O Caminho Certo da IA, no inema.club
+CTA: trilha O Caminho Certo da IA, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Sua geraçêo é a mais rápida na IA e a mais parada" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: CONTRATADA ANTES | DE SE FORMAR
 hook: ela pulou a {fila} inteira
 prompt: A young Brazilian woman walking out of a modern office building with a laptop bag and a wide genuine smile, morning light, photorealistic editorial
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: O CAMINHO | CERTO DA IA
 hook: saber usar é comum, saber {construir} é vaga
 prompt: Young hands opening a laptop on a bedroom desk at sunrise, curtains open, photorealistic
 
 ## ESTRUTURA
-Dor (velocidade na IA confundida com domínio) → possibilidade (subir os níveis e chegar em construir) → demonstraçêo (a Duda, contratada como construtora de agentes antes de se formar) → CTA gratuito (trilha O Caminho Certo da IA, inema.club). Lacuna aberta em "a mais rápida e a mais parada" e fechada em "saber usar é comum, saber construir é vaga".
+Dor (velocidade na IA confundida com domínio) → possibilidade (subir os níveis e chegar em construir) → demonstraçêo (a Duda, contratada como construtora de agentes antes de se formar) → CTA gratuito (trilha O Caminho Certo da IA, ARCKHÉ AI). Lacuna aberta em "a mais rápida e a mais parada" e fechada em "saber usar é comum, saber construir é vaga".

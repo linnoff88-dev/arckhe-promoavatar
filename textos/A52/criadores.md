@@ -2,13 +2,13 @@ Formato escolhido: erro comum
 Ganchos descartados: "Pare de pagar ferramenta cara" (ordem boa, mas o público já ouviu mil vezes) · "IA nêo vai fazer você viralizar sozinha" (nega sem abrir curiosidade) · "Todo criador tem acesso às mesmas ferramentas" (constataçêo) · "Você posta demais e converte de menos" (acusaçêo sem promessa) · "A ferramenta é a alavanca" (entrega a conclusêo de cara)
 
 ### FALA
-A Bia postou noventa vídeos em três meses. Vinte e quatro anos, todas as ferramentas pagas, nenhuma delas faltando. Nada colou. Aí ela parou de gerar e foi olhar por que um vídeo prende: o que abre uma lacuna nos dois primeiros segundos, o que faz alguém esperar o final. Reescreveu só a primeira frase de dez vídeos antigos e regravou. Os mesmos temas. A mesma ediçêo. A mesma IA. Três daqueles dez passaram de cem mil. O que mudou nêo foi a ferramenta, foi ela saber o que estava construindo. Ferramenta gera. Fundamento decide o que vale gerar. Entre agora no inema.club e comece pela FEP, Engenharia de Prompts.
+A Bia postou noventa vídeos em três meses. Vinte e quatro anos, todas as ferramentas pagas, nenhuma delas faltando. Nada colou. Aí ela parou de gerar e foi olhar por que um vídeo prende: o que abre uma lacuna nos dois primeiros segundos, o que faz alguém esperar o final. Reescreveu só a primeira frase de dez vídeos antigos e regravou. Os mesmos temas. A mesma ediçêo. A mesma IA. Três daqueles dez passaram de cem mil. O que mudou nêo foi a ferramenta, foi ela saber o que estava construindo. Ferramenta gera. Fundamento decide o que vale gerar. Entre agora no ARCKHÉ AI e comece pela FEP, Engenharia de Prompts.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 - **ATENÇêO (0–2s)** — NOVENTA VÍDEOS | NENHUM COLOU
 - **RETENÇêO (miolo)** — a contagem segura: 90 vídeos → 10 reescritos → 3 acima de cem mil; o número final só aparece depois da metade
 - **ENGAJAMENTO** — "Salva isto e reescreve a primeira frase do teu último vídeo hoje"
-- **CTA (fecho)** — INEMA.CLUB | COMECE PELA FEP
+- **CTA (fecho)** — ARCKHÉ AI | COMECE PELA FEP
 
 ### IMAGENS
 IMAGEM 1 — "A Bia postou noventa vídeos" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: GERAR É FÁCIL | DECIDIR NêO
 hook: A máquina produz. Você escolhe o {quê}
 A conveyor line of identical blank canvases in a small workshop with one canvas pulled aside on an easel, workshop daylight, documentary photography
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: PARE DE BRINCAR | COMECE A CONSTRUIR
 hook: Fundamento é o que sobra quando a {ferramenta} muda
 A single sturdy tripod standing alone in an empty studio room with soft daylight through a large window, documentary photography
 
 ## ESTRUTURA
-Dor (noventa vídeos, todas as ferramentas pagas, nenhum resultado) → possibilidade (parar de gerar e entender o que prende) → demonstraçêo (dez primeiras frases reescritas, três passaram de cem mil, mesma IA) → caso de uso do público (o criador que já produz muito e converte pouco) → CTA gratuito (inema.club, FEP) → fecho repetível ("ferramenta gera, fundamento decide o que vale gerar").
+Dor (noventa vídeos, todas as ferramentas pagas, nenhum resultado) → possibilidade (parar de gerar e entender o que prende) → demonstraçêo (dez primeiras frases reescritas, três passaram de cem mil, mesma IA) → caso de uso do público (o criador que já produz muito e converte pouco) → CTA gratuito (ARCKHÉ AI, FEP) → fecho repetível ("ferramenta gera, fundamento decide o que vale gerar").

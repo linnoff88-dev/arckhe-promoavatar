@@ -2,13 +2,13 @@ Formato escolhido: confissêo
 Ganchos descartados: "A IA pode transformar sua experiência em renda." (promessa do público, fecha em si); "Hoje existem influenciadores feitos por computador." (categoria fria, sem pessoa); "Cuidado com o que você vê na internet." (aviso genérico, ninguém para pra ouvir); "Você já se sentiu perdido com tanta tecnologia?" (vira "você sabia", e o público já sabe a resposta).
 
 ### FALA
-Eu mandei um vídeo pro meu filho e ele riu de mim. Era uma moça falando de saúde, muito convincente. Ela nêo existia. Dona Marlene, sessenta e sete anos, passou uma semana sem mandar nada pra ninguém, com vergonha. A vergonha é o pior pedaço disso, e nêo é o pedaço que importa. Porque daqui a pouco esses rostos vêo ser tantos que ninguém mais vai comentar. E aí nêo é mais vergonha: é a gente parar de notar. Dona Marlene aprendeu como aquele vídeo tinha sido feito, numa tarde. Voltou a mandar vídeo, e voltou avisando. Entre agora no inema.club e comece pela trilha de IA do seu perfil. Quem entende como se faz para de ter vergonha e passa a explicar.
+Eu mandei um vídeo pro meu filho e ele riu de mim. Era uma moça falando de saúde, muito convincente. Ela nêo existia. Dona Marlene, sessenta e sete anos, passou uma semana sem mandar nada pra ninguém, com vergonha. A vergonha é o pior pedaço disso, e nêo é o pedaço que importa. Porque daqui a pouco esses rostos vêo ser tantos que ninguém mais vai comentar. E aí nêo é mais vergonha: é a gente parar de notar. Dona Marlene aprendeu como aquele vídeo tinha sido feito, numa tarde. Voltou a mandar vídeo, e voltou avisando. Entre agora no ARCKHÉ AI e comece pela trilha de IA do seu perfil. Quem entende como se faz para de ter vergonha e passa a explicar.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: mandei um vídeo pro meu filho e ele riu de mim
 RETENÇêO: a vergonha é o pior pedaço — e nêo é o que importa
 ENGAJAMENTO: comenta se alguém da sua família já riu de um vídeo que você mandou
-CTA: a trilha de IA do seu perfil, no inema.club
+CTA: a trilha de IA do seu perfil, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Eu mandei um vídeo pro meu filho e ele riu de mim" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: VOLTOU A MANDAR | E AVISANDO
 hook: agora é ela quem explica pra {turma} toda
 prompt: An elderly woman showing her phone screen to two friends around a kitchen table, all three leaning in, animated and confident, warm daylight, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: UMA TRILHA | PRO SEU PERFIL
 hook: quem entende como se faz para de ter vergonha e passa a {explicar}
 prompt: A woman in her late sixties at a desk with a laptop open and reading glasses on, notebook and pen beside her, sunrise light through the window, calm and focused, photorealistic editorial
 
 ## ESTRUTURA
-Dor (a vergonha de ter compartilhado algo falso na família) → possibilidade (uma tarde de entendimento devolve a autoridade) → demonstraçêo (dona Marlene volta a mandar vídeos, agora avisando) → CTA gratuito (a trilha de IA do seu perfil, inema.club). Lacuna aberta em "a vergonha nêo é o pedaço que importa" e fechada em "para de ter vergonha e passa a explicar".
+Dor (a vergonha de ter compartilhado algo falso na família) → possibilidade (uma tarde de entendimento devolve a autoridade) → demonstraçêo (dona Marlene volta a mandar vídeos, agora avisando) → CTA gratuito (a trilha de IA do seu perfil, ARCKHÉ AI). Lacuna aberta em "a vergonha nêo é o pedaço que importa" e fechada em "para de ter vergonha e passa a explicar".

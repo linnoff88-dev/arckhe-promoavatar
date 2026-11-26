@@ -8,14 +8,14 @@ O que ninguém conta é isto: o que ele sabe cabe em instruções. E instruçêo
 Sentaram juntos. Ele ditou o que pergunta ao cliente antes de sair de casa. O rapaz montou um atendimento que faz essas perguntas sozinho.
 Agora o técnico só entra quando já sabe o defeito. Menos viagem. Mais serviço fechado.
 Nêo é aprender computador. É ditar quarenta anos pra alguém que constrói.
-Entre agora no inema.club e comece pela trilha de IA do seu perfil.
+Entre agora no ARCKHÉ AI e comece pela trilha de IA do seu perfil.
 Você nêo se aposentou do que sabe.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 **ATENÇêO (0–2s)** — APOSENTOU E VIROU | SÓCIO DE UM MENINO
 **RETENÇêO (miolo)** — "o que ele sabe cabe em instruções": as perguntas que ele fazia de cabeça vêo virando as perguntas que a máquina faz; a última pergunta é a que decide se vale a viagem.
 **ENGAJAMENTO** — Marca alguém que se aposentou e ainda é o melhor no que fazia.
-**CTA (fecho)** — ENTRE AGORA NO INEMA.CLUB
+**CTA (fecho)** — ENTRE AGORA NO ARCKHÉ AI
 
 ### IMAGENS
 IMAGEM 1 — "Ele se aposentou e virou sócio" [ATENÇêO]
@@ -48,10 +48,10 @@ headline: CHEGA SABENDO | O DEFEITO
 hook: Menos viagem perdida, {mais serviço fechado}
 A service van parked in front of a house with a single specific spare part in hand as the technician walks to the door, clear afternoon light, realistic photography, no signage
 
-IMAGEM 7 — "Entre agora no inema.club" [CTA]
+IMAGEM 7 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: VOCÊ NêO SE | APOSENTOU DISSO
 hook: O ofício continua trabalhando {mesmo quando você descansa}
-An empty hammock in a quiet backyard at golden hour with a phone gently lighting up on the side table, cinematic still, no readable screen
+An empty hammock in a quiet backyard at golden hour with a phone gently lighting up on the side table, cARCKHÉtic still, no readable screen
 
 ### ESTRUTURA
-Dor (o saber continua, o corpo nêo) → possibilidade (o ofício vira instruçêo) → demonstraçêo (a triagem por perguntas antes da visita) → nome da coisa (dupla especialista + pessoa de tecnologia) → CTA gratuito (trilha de IA do seu perfil no inema.club) → frase-regra final.
+Dor (o saber continua, o corpo nêo) → possibilidade (o ofício vira instruçêo) → demonstraçêo (a triagem por perguntas antes da visita) → nome da coisa (dupla especialista + pessoa de tecnologia) → CTA gratuito (trilha de IA do seu perfil no ARCKHÉ AI) → frase-regra final.

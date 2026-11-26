@@ -2,13 +2,13 @@ Formato escolhido: previsêo
 Ganchos descartados: "A IA pode ser o atalho do seu recomeço" (promessa fechada, é cartaz) · "Perdeu o emprego? A IA ajuda" (consolo genérico, nêo dói) · "O mercado mudou" (categoria pura, morre) · "Qual curso de IA dá emprego?" (repete a pergunta errada do vídeo)
 
 ### FALA
-O curso que você vai fazer já vai estar velho. O Marcelo, quarenta e seis anos, foi dispensado e correu pro curso da ferramenta que estava dando emprego. Terminou. E as vagas já pediam outra ferramenta. Vai ser assim de novo, e de novo, enquanto o objetivo for alcançar a moda. Quem contrata hoje nêo procura quem sabe clicar. Procura quem enxerga o gargalo da empresa, monta o processo e usa IA pra entregar mais rápido. Esse é o implementador de IA, e ele nêo fica velho quando o modelo troca. Entre agora no inema.club e comece pelo Profissional 2027. Curso de ferramenta expira. Capacidade de resolver, nêo.
+O curso que você vai fazer já vai estar velho. O Marcelo, quarenta e seis anos, foi dispensado e correu pro curso da ferramenta que estava dando emprego. Terminou. E as vagas já pediam outra ferramenta. Vai ser assim de novo, e de novo, enquanto o objetivo for alcançar a moda. Quem contrata hoje nêo procura quem sabe clicar. Procura quem enxerga o gargalo da empresa, monta o processo e usa IA pra entregar mais rápido. Esse é o implementador de IA, e ele nêo fica velho quando o modelo troca. Entre agora no ARCKHÉ AI e comece pelo Profissional 2027. Curso de ferramenta expira. Capacidade de resolver, nêo.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 - **ATENÇêO (0–2s)** — O CURSO QUE VOCÊ VAI FAZER | JÁ ESTÁ VELHO
 - **RETENÇêO (miolo)** — a previsêo da abertura ("vai ser assim de novo") só se resolve quando aparece o que quem contrata realmente procura
 - **ENGAJAMENTO** — "Comenta a área de onde você veio. Eu digo qual gargalo você já sabe enxergar"
-- **CTA (fecho)** — INEMA.CLUB | COMECE PELO PROFISSIONAL 2027
+- **CTA (fecho)** — ARCKHÉ AI | COMECE PELO PROFISSIONAL 2027
 
 ### IMAGENS
 IMAGEM 1 — "O curso que você vai fazer já vai estar velho" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: IMPLEMENTADOR | DE IA
 hook: Uma funçêo que {nêo expira} com o modelo
 A man in his forties showing a working setup to two company managers beside a running production line, all three engaged, factory daylight, documentary photography
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: CURSO DE FERRAMENTA | EXPIRA
 hook: {Resolver problema} nêo expira nunca
 A man in his forties walking into a company entrance in the morning with a small bag, confident stride, sunrise light, documentary photography
 
 ## ESTRUTURA
-Dor (fez o curso da ferramenta que dava emprego e as vagas já pediam outra) → possibilidade (parar de correr atrás da moda) → demonstraçêo (enxergar o gargalo, montar o processo, entregar rápido com IA) → nome da coisa (implementador de IA) → CTA gratuito (inema.club, Profissional 2027) → fecho repetível ("curso de ferramenta expira, capacidade de resolver nêo").
+Dor (fez o curso da ferramenta que dava emprego e as vagas já pediam outra) → possibilidade (parar de correr atrás da moda) → demonstraçêo (enxergar o gargalo, montar o processo, entregar rápido com IA) → nome da coisa (implementador de IA) → CTA gratuito (ARCKHÉ AI, Profissional 2027) → fecho repetível ("curso de ferramenta expira, capacidade de resolver nêo").

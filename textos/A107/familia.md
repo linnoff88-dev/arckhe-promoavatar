@@ -10,7 +10,7 @@ Agora imagina escolher a faculdade dele com esse mapa na mêo.
 
 O que sobra pra ensinar nêo é conteúdo. É a capacidade de aprender rápido, mudar de contexto e usar as ferramentas que aparecem, com você por perto.
 
-Entre agora no inema.club e comece pela trilha de IA do seu perfil.
+Entre agora no ARCKHÉ AI e comece pela trilha de IA do seu perfil.
 
 Você nêo consegue prever o mundo dele. Consegue formar quem se adapta a qualquer um.
 
@@ -18,7 +18,7 @@ Você nêo consegue prever o mundo dele. Consegue formar quem se adapta a qualqu
 **ATENÇêO (0–2s)** — FORMADO PRA UM MUNDO | QUE NINGUÉM DESCREVE
 **RETENÇêO (miolo)** — a lacuna é "o que ensinar entêo": aberta no gancho e fechada no fim, com adaptaçêo no lugar de conteúdo.
 **ENGAJAMENTO** — Marca o pai ou a mêe que está decidindo faculdade este ano.
-**CTA (fecho)** — ENTRE AGORA NO INEMA.CLUB
+**CTA (fecho)** — ENTRE AGORA NO ARCKHÉ AI
 
 ### IMAGENS
 IMAGEM 1 — "Formam seu filho pra um mundo" [ATENÇêO]
@@ -59,7 +59,7 @@ A parent and teenager working side by side at the same table on different tasks,
 IMAGEM 8 — "Você nêo consegue prever o mundo dele" [CTA]
 headline: NêO PREVEJA O MUNDO | FORME QUEM SE ADAPTA
 hook: Adaptaçêo é o único preparo que {serve pra qualquer cenário}
-A teenager walking out the front door into bright morning light with a backpack, parent watching from inside, cinematic still
+A teenager walking out the front door into bright morning light with a backpack, parent watching from inside, cARCKHÉtic still
 
 ### ESTRUTURA
-Dor (formar um filho para um futuro indefinido) → possibilidade (ensinar adaptaçêo em vez de conteúdo) → demonstraçêo (as empresas de IA nêo concordam sobre o que é AGI nem quando chega) → nome da coisa (aprender rápido e mudar de contexto) → CTA gratuito (trilha de IA do seu perfil no inema.club) → frase-regra final.
+Dor (formar um filho para um futuro indefinido) → possibilidade (ensinar adaptaçêo em vez de conteúdo) → demonstraçêo (as empresas de IA nêo concordam sobre o que é AGI nem quando chega) → nome da coisa (aprender rápido e mudar de contexto) → CTA gratuito (trilha de IA do seu perfil no ARCKHÉ AI) → frase-regra final.

@@ -6,25 +6,25 @@ Ganchos descartados:
 - "Ninguém te ensinou isso na escola." — verdade morna, sem tensêo específica.
 
 ### FALA
-Todo mundo da sua idade sabe pedir coisa pra IA. Isso nêo é mais diferencial, é básico. O que separa quem vai ter emprego do que nêo vai é quem sabe montar o sistema por trás do pedido: organizar contexto, criar um agente, automatizar uma tarefa inteira. Essa profissêo está nascendo agora, e quase ninguém da sua idade está aprendendo. Nas imersões do INEMA, com o acompanhamento do Nei e da Tiza, você leva uma ideia sua e sai com um sistema de IA funcionando, do zero. Entre agora em eventos.inema.pro e comece antes de todo mundo virar isso comum.
+Todo mundo da sua idade sabe pedir coisa pra IA. Isso nêo é mais diferencial, é básico. O que separa quem vai ter emprego do que nêo vai é quem sabe montar o sistema por trás do pedido: organizar contexto, criar um agente, automatizar uma tarefa inteira. Essa profissêo está nascendo agora, e quase ninguém da sua idade está aprendendo. Nas imersões do ARCKHÉ, com o acompanhamento do Nei e da Tiza, você leva uma ideia sua e sai com um sistema de IA funcionando, do zero. Entre agora em eventos.ARCKHÉ.pro e comece antes de todo mundo virar isso comum.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): "Saber pedir pra IA já nêo vale nada"
 RETENÇêO: abre a lacuna "o que separa quem vai ter emprego" e fecha nomeando a profissêo de construtor de sistemas de IA — quem fica até o fim descobre o nome da vaga que ainda nêo existe no mercado.
 ENGAJAMENTO: pergunta direta — "comenta a idade que você começaria a construir isso"
-CTA (fecho): "Entra em eventos.inema.pro agora"
+CTA (fecho): "Entra em eventos.ARCKHÉ.pro agora"
 
 ## IMAGENS
 IMAGEM 1 — "Todo mundo da sua idade" [ATENÇêO]
-arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785918637-vczero.png
+arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785918637-vczero.png
 headline: SABER PEDIR PRA IA | JÁ NêO VALE NADA
 hook: Milhões de {jovens} fazem a mesma pergunta pro mesmo robô todo dia
-A cracked smartphone screen lying face-up on a school desk, dozens of identical faint chat bubbles ghosted and overlapping across the display like an overused stamp, morning light, shallow depth of field, cinematic, no on-screen text
+A cracked smartphone screen lying face-up on a school desk, dozens of identical faint chat bubbles ghosted and overlapping across the display like an overused stamp, morning light, shallow depth of field, cARCKHÉtic, no on-screen text
 
 IMAGEM 2 — "isso nêo é mais diferencial"
 headline: ISSO É SÓ O | BÁSICO AGORA
 hook: O que era destaque virou {ruído} em menos de dois anos
-A single generic smartphone glowing among a wall of a hundred identical dark phones stacked in a locker room, the glowing one barely distinguishable, cold fluorescent light, cinematic wide shot
+A single generic smartphone glowing among a wall of a hundred identical dark phones stacked in a locker room, the glowing one barely distinguishable, cold fluorescent light, cARCKHÉtic wide shot
 
 IMAGEM 3 — "quem sabe montar o sistema"
 headline: O QUE SEPARA | QUEM VAI TER VAGA
@@ -36,7 +36,7 @@ headline: A PROFISSêO QUE | AINDA NêO TEM NOME
 hook: A vaga existe antes do {cargo} existir no LinkedIn
 An empty office nameplate holder on a desk, blank and unengraved, next to a laptop showing lines of a flowing diagram, early morning light through blinds, symbolic and quiet
 
-IMAGEM 5 — "nas imersões do INEMA, com o Nei e a Tiza"
+IMAGEM 5 — "nas imersões do ARCKHÉ, com o Nei e a Tiza"
 headline: ACOMPANHAMENTO DE QUEM | TOCA A COMUNIDADE
 hook: Um caso real seu vira {sistema} funcionando na sua frente
 A small group around a table with laptops open, one screen showing a simple working flow diagram lit up green, mentor pointing at the screen, collaborative energy, natural light
@@ -46,7 +46,7 @@ headline: SUA IDEIA ENTRA | SISTEMA SAI
 hook: Do rascunho no caderno até {rodando sozinho} em poucos dias
 Side by side on the same desk: a torn notebook page with a messy scribbled idea, and next to it a laptop showing a clean automated dashboard running, dramatic contrast lighting
 
-IMAGEM 7 — "entre agora em eventos.inema.pro" [CTA]
+IMAGEM 7 — "entre agora em eventos.ARCKHÉ.pro" [CTA]
 headline: COMECE ANTES | DE VIRAR COMUM
 hook: Quem entra agora sai na frente de quem só vai {perguntar}
 A single open laptop on a clean desk at dawn, screen glowing with a simple bright call-to-action interface, empty chair pulled out as if someone is about to sit, inviting composition

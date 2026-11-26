@@ -7,14 +7,14 @@ Vinte anos de estrada pra receber a mesma lista de contato que o menino de vinte
 Pensa numa loja de portas. Enxurrada de pedido de orçamento, e quase nenhuma venda. O anúncio aprendeu a trazer curioso.
 Mudaram uma coisa só: passaram a devolver pro Google quem comprou, em vez de quem pediu preço. Mesma verba. Chegou gente com obra pra fechar.
 Quem sabe separar comprador de curioso é você. A IA só faz isso na velocidade que você nunca teve.
-Entre agora no inema.club e comece pela trilha Profissional Liberal Experiente com IA.
+Entre agora no ARCKHÉ AI e comece pela trilha Profissional Liberal Experiente com IA.
 Sua estrada nêo é currículo. É filtro.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 **ATENÇêO (0–2s)** — VOCÊ FECHA MELHOR | E NINGUÉM MEDE
 **RETENÇêO (miolo)** — "mudaram UMA coisa só, e a verba foi a mesma": a lista de quem pediu preço aparece longa, a de quem comprou curta; só a curta volta pro anúncio.
 **ENGAJAMENTO** — Comenta quantos anos de estrada você tem. Isso é o seu filtro.
-**CTA (fecho)** — ENTRE AGORA NO INEMA.CLUB
+**CTA (fecho)** — ENTRE AGORA NO ARCKHÉ AI
 
 ### IMAGENS
 IMAGEM 1 — "Você fecha melhor que o time" [ATENÇêO]
@@ -52,10 +52,10 @@ headline: SEPARAR COMPRADOR | DE CURIOSO
 hook: Isso você já faz de olho — falta {a velocidade}
 An experienced salesperson mid-handshake with a customer at a counter, a second customer already drifting toward the exit in the background, natural store light, candid photography, no text
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: SUA ESTRADA | VIRA FILTRO
 hook: A experiência que ninguém mediu vira {o critério da máquina}
-A desk at dusk with an open notebook full of handwriting-shaped marks, reading glasses folded on top, laptop closed beside it, warm window light, cinematic still, no legible writing
+A desk at dusk with an open notebook full of handwriting-shaped marks, reading glasses folded on top, laptop closed beside it, warm window light, cARCKHÉtic still, no legible writing
 
 ### ESTRUTURA
-Dor (experiência tratada igual a quem está começando) → possibilidade (o critério de quem fecha pode virar o critério da máquina) → demonstraçêo (a loja de portas devolvendo ao anúncio só quem comprou) → nome da técnica (captaçêo que aprende com o comprador) → CTA gratuito (trilha Profissional Liberal Experiente com IA no inema.club) → frase-regra final.
+Dor (experiência tratada igual a quem está começando) → possibilidade (o critério de quem fecha pode virar o critério da máquina) → demonstraçêo (a loja de portas devolvendo ao anúncio só quem comprou) → nome da técnica (captaçêo que aprende com o comprador) → CTA gratuito (trilha Profissional Liberal Experiente com IA no ARCKHÉ AI) → frase-regra final.

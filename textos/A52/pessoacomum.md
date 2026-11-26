@@ -2,13 +2,13 @@ Formato escolhido: o que ninguém te conta
 Ganchos descartados: "Você usa IA do jeito preguiçoso" (acusa e fecha em si) · "A IA pode fazer muito mais por você" (promessa vaga) · "Todo mundo tem acesso às mesmas ferramentas" (constataçêo sem tensêo) · "Você já pagou por algo que nêo usa" (bom custo, mas genérico demais aqui) · "IA nêo é só pra quem é da área" (consolo, sem pergunta)
 
 ### FALA
-Ninguém te conta que o problema nunca foi a ferramenta. O Sérgio, quarenta e um anos, motorista de aplicativo, tinha as mesmas três IAs que o vizinho. Passava o dia pedindo piada e imagem engraçada. O vizinho pedia outra coisa: uma planilha do gasto de combustível por corrida, um texto de reclamaçêo pro seguro, uma rota melhor pro fim de tarde. Mesmo aplicativo, mesma tela, mesmo celular. Um se distraiu, o outro economizou trezentos reais no mês. A diferença é saber o que pedir — e isso se aprende uma vez e vale pra sempre, igual ler. Entre agora no inema.club e comece pela FEP, Engenharia de Prompts. A ferramenta é a alavanca. Quem escolhe onde apoiar é você.
+Ninguém te conta que o problema nunca foi a ferramenta. O Sérgio, quarenta e um anos, motorista de aplicativo, tinha as mesmas três IAs que o vizinho. Passava o dia pedindo piada e imagem engraçada. O vizinho pedia outra coisa: uma planilha do gasto de combustível por corrida, um texto de reclamaçêo pro seguro, uma rota melhor pro fim de tarde. Mesmo aplicativo, mesma tela, mesmo celular. Um se distraiu, o outro economizou trezentos reais no mês. A diferença é saber o que pedir — e isso se aprende uma vez e vale pra sempre, igual ler. Entre agora no ARCKHÉ AI e comece pela FEP, Engenharia de Prompts. A ferramenta é a alavanca. Quem escolhe onde apoiar é você.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 - **ATENÇêO (0–2s)** — O PROBLEMA | NUNCA FOI A FERRAMENTA
 - **RETENÇêO (miolo)** — o vizinho é apresentado cedo mas o que ele conseguiu só aparece perto do fim, com o número
 - **ENGAJAMENTO** — "Comenta a coisa mais chata da tua semana. Ela tem soluçêo hoje"
-- **CTA (fecho)** — INEMA.CLUB | COMECE PELA FEP
+- **CTA (fecho)** — ARCKHÉ AI | COMECE PELA FEP
 
 ### IMAGENS
 IMAGEM 1 — "Ninguém te conta que o problema nunca foi a ferramenta" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: TREZENTOS REAIS | NO MESMO MÊS
 hook: Sobrou dinheiro sem trabalhar {mais}
 A man's hands counting cash on a kitchen table beside a small stack of receipts, warm evening light, documentary photography
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: A ALAVANCA É DELA | O APOIO É SEU
 hook: Aprende {uma vez}, serve a vida toda
 A long steel bar resting against a heavy crate in a garage, unused, strong side light through a half-open door, documentary photography
 
 ## ESTRUTURA
-Dor (usar IA só pra diversêo e nêo mudar nada) → possibilidade (o vizinho com o mesmo aparelho resolvendo problemas reais) → demonstraçêo (gasto de combustível, reclamaçêo do seguro, rota; trezentos reais no mês) → caso de uso do público (o dia a dia de quem dirige e vê o dinheiro sumir) → CTA gratuito (inema.club, FEP) → fecho repetível ("a ferramenta é a alavanca, quem escolhe onde apoiar é você").
+Dor (usar IA só pra diversêo e nêo mudar nada) → possibilidade (o vizinho com o mesmo aparelho resolvendo problemas reais) → demonstraçêo (gasto de combustível, reclamaçêo do seguro, rota; trezentos reais no mês) → caso de uso do público (o dia a dia de quem dirige e vê o dinheiro sumir) → CTA gratuito (ARCKHÉ AI, FEP) → fecho repetível ("a ferramenta é a alavanca, quem escolhe onde apoiar é você").

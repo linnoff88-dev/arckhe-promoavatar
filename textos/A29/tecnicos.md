@@ -2,17 +2,17 @@ Formato escolhido: desmontagem passo a passo
 Ganchos descartados: "Pare de testar ferramenta e construa sistema." (ordem certa, mas já é o clichê do público; nêo abre lacuna); "Agentes precisam de identidade." (afirmaçêo técnica que fecha em si mesma); "Seu agente nêo tem CPF." (engraçado e curto, mas o problema real é permissêo, nêo cadastro); "O gargalo nêo é o modelo." (quase venceu; perdeu porque nêo diz onde dói primeiro).
 
 ### FALA
-Seu agente está usando a sua credencial. E isso nêo é detalhe: é a peça que falta no mercado inteiro. Um agente que pesquisa, compra e opera sistema precisa de quatro coisas que quase ninguém entrega ainda. Identidade própria, dizendo por quem ele responde. Procuraçêo com limite e alçada, em vez de acesso irrestrito. Canal próprio de contato, com registro e transferência para humano. E carteira com teto por compra e por finalidade. Quem constrói essa camada nêo está usando o mercado. Está vendendo para ele. Entre agora no inema.club e comece pela trilha FEA-IA - Engenharia de Agentes. Ferramenta você troca. Camada de confiança você cobra.
+Seu agente está usando a sua credencial. E isso nêo é detalhe: é a peça que falta no mercado inteiro. Um agente que pesquisa, compra e opera sistema precisa de quatro coisas que quase ninguém entrega ainda. Identidade própria, dizendo por quem ele responde. Procuraçêo com limite e alçada, em vez de acesso irrestrito. Canal próprio de contato, com registro e transferência para humano. E carteira com teto por compra e por finalidade. Quem constrói essa camada nêo está usando o mercado. Está vendendo para ele. Entre agora no ARCKHÉ AI e comece pela trilha FEA-IA - Engenharia de Agentes. Ferramenta você troca. Camada de confiança você cobra.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: seu agente está usando a sua credencial
 RETENÇêO: quatro peças faltando — a quarta é a que vira produto
 ENGAJAMENTO: qual dessas quatro você já resolveu? comenta o número
-CTA: trilha FEA-IA - Engenharia de Agentes, no inema.club
+CTA: trilha FEA-IA - Engenharia de Agentes, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Seu agente está usando a sua credencial" [ATENÇêO]
-arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785966679-ChatGPT-Image-5-de-ago.-de-2026-18_36_31.png
+arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785966679-ChatGPT-Image-5-de-ago.-de-2026-18_36_31.png
 headline: ELE ESTÁ USANDO | A SUA CREDENCIAL
 hook: o log vai dizer que foi {você} quem fez
 prompt: A single employee access badge left plugged into a card reader on an empty locked office door at night, corridor dark, red status light, photorealistic close up, tense
@@ -52,7 +52,7 @@ headline: FERRAMENTA VOCÊ TROCA | CAMADA VOCÊ COBRA
 hook: modelo vira commodity, {infraestrutura} vira contrato
 prompt: A shelf of interchangeable machine heads next to one heavy permanent base bolted to the floor, workshop setting, strong directional light, photorealistic
 
-IMAGEM 9 — "Entre agora no inema.club e comece" [CTA]
+IMAGEM 9 — "Entre agora no ARCKHÉ AI e comece" [CTA]
 headline: COMECE PELA TRILHA | FEA-IA
 hook: engenharia de agentes é {construir}, nêo testar
 prompt: An engineer in a small home lab reviewing a whiteboard covered in simple box and arrow diagrams, multiple monitors dark behind, focused expression, warm desk lamp light, photorealistic

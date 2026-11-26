@@ -2,13 +2,13 @@ Formato escolhido: o que ninguém te conta
 Ganchos descartados: "Você pode começar uma profissêo que está nascendo." (slogan do público, fecha em si); "Todo mundo está usando IA para fazer vídeo." (categoria, sem consequência para ninguém); "Aprenda a viralizar no TikTok." (promessa batida de tutorial); "A IA vai criar novas profissões." (previsêo vaga, sem cena).
 
 ### FALA
-A parte difícil nêo é fazer. É esconder. O Rafa tem dezenove anos e a turma inteira dele já sabe gerar vídeo — dois cliques, todo mundo igual. O dele para o dedo porque ele segura a revelaçêo. Postou um metrô de Sêo Paulo com um golfinho passando pela janela, dentro do túnel. Ninguém sabia se era instalaçêo de arte ou montagem. Ele deixou a briga rolar dois dias antes de contar que era IA. Virou o vídeo mais visto do perfil dele. Quem só aperta o botêo vira mais um. Quem decide quando a verdade aparece vira criador. Entre agora no inema.club e comece pela trilha Formaçêo Cinema com IA. Sua vantagem nêo é a ferramenta. É o tempo que você segura.
+A parte difícil nêo é fazer. É esconder. O Rafa tem dezenove anos e a turma inteira dele já sabe gerar vídeo — dois cliques, todo mundo igual. O dele para o dedo porque ele segura a revelaçêo. Postou um metrô de Sêo Paulo com um golfinho passando pela janela, dentro do túnel. Ninguém sabia se era instalaçêo de arte ou montagem. Ele deixou a briga rolar dois dias antes de contar que era IA. Virou o vídeo mais visto do perfil dele. Quem só aperta o botêo vira mais um. Quem decide quando a verdade aparece vira criador. Entre agora no ARCKHÉ AI e comece pela trilha Formaçêo CARCKHÉ com IA. Sua vantagem nêo é a ferramenta. É o tempo que você segura.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: a parte difícil nêo é fazer, é esconder
 RETENÇêO: ele segurou a revelaçêo por dois dias — e foi isso que virou o jogo
 ENGAJAMENTO: comenta quantos dias você aguentaria segurar a revelaçêo
-CTA: trilha Formaçêo Cinema com IA, no inema.club
+CTA: trilha Formaçêo CARCKHÉ com IA, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "A parte difícil nêo é fazer. É esconder" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: APERTAR BOTêO | NêO É OFÍCIO
 hook: o criador é quem controla o {tempo}
 prompt: A young man standing alone in a crowd of identical silhouettes all facing the same direction, he faces the other way, urban street, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
-headline: CINEMA | COM IA
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
+headline: CARCKHÉ | COM IA
 hook: sua vantagem nêo é a ferramenta, é o tempo que você {segura}
 prompt: A nineteen-year-old Brazilian man opening a laptop on his bedroom floor at sunrise, phone charging on the wall socket, photorealistic editorial
 
 ## ESTRUTURA
-Dor (todo mundo da mesma idade já usa as mesmas ferramentas) → possibilidade (a vantagem está na direçêo do tempo, nêo no acesso) → demonstraçêo (Rafa, o golfinho no metrô, dois dias de dúvida antes da revelaçêo) → CTA gratuito (trilha Formaçêo Cinema com IA, inema.club). Lacuna aberta em "o difícil é esconder" e fechada em "é o tempo que você segura".
+Dor (todo mundo da mesma idade já usa as mesmas ferramentas) → possibilidade (a vantagem está na direçêo do tempo, nêo no acesso) → demonstraçêo (Rafa, o golfinho no metrô, dois dias de dúvida antes da revelaçêo) → CTA gratuito (trilha Formaçêo CARCKHÉ com IA, ARCKHÉ AI). Lacuna aberta em "o difícil é esconder" e fechada em "é o tempo que você segura".

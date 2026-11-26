@@ -2,13 +2,13 @@ Formato escolhido: consequência inesperada
 Ganchos descartados: "Sua experiência vale mais com IA." (slogan do público, fecha em si); "Você nêo sabe mais o que é real." (categoria, nêo consequência); "A IA está ficando impossível de identificar." (é o tema, nêo abre lacuna sobre alguém); "Cuidado com vídeos falsos." (aviso genérico, sem lacuna).
 
 ### FALA
-Ele aprovou uma peça que ninguém tinha filmado. Marcelo, quarenta e sete anos, vinte de mercado, olho treinado. Aprovou um vídeo de apresentaçêo inteiro gerado por IA. Nenhuma câmera, nenhum ator, nenhuma diária. E ninguém no time percebeu. Nêo foi descuido. O olho dele foi treinado num mundo onde imagem era prova. Esse mundo acabou. Já existe gente famosa na internet que simplesmente nêo existe. O que devolveu o comando pra ele foi aprender a fazer. Quem sabe montar a cena, reconhece a cena montada. Aí os vinte anos de leitura de mercado voltam a valer, agora com olho novo. Entre agora no inema.club e comece pela trilha Prompt Director, Imagens e Cinema com IA. Seu olho nêo está velho. Está desatualizado, e isso se atualiza.
+Ele aprovou uma peça que ninguém tinha filmado. Marcelo, quarenta e sete anos, vinte de mercado, olho treinado. Aprovou um vídeo de apresentaçêo inteiro gerado por IA. Nenhuma câmera, nenhum ator, nenhuma diária. E ninguém no time percebeu. Nêo foi descuido. O olho dele foi treinado num mundo onde imagem era prova. Esse mundo acabou. Já existe gente famosa na internet que simplesmente nêo existe. O que devolveu o comando pra ele foi aprender a fazer. Quem sabe montar a cena, reconhece a cena montada. Aí os vinte anos de leitura de mercado voltam a valer, agora com olho novo. Entre agora no ARCKHÉ AI e comece pela trilha Prompt Director, Imagens e CARCKHÉ com IA. Seu olho nêo está velho. Está desatualizado, e isso se atualiza.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: ele aprovou uma peça que ninguém filmou
 RETENÇêO: o que devolveu o comando pra ele nêo foi desconfiar — foi outra coisa
 ENGAJAMENTO: comenta se você já aprovou ou compartilhou algo que era gerado
-CTA: trilha Prompt Director — Imagens e Cinema com IA, no inema.club
+CTA: trilha Prompt Director — Imagens e CARCKHÉ com IA, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Ele aprovou uma peça que ninguém tinha filmado" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: A EXPERIÊNCIA VOLTA | COM OLHO NOVO
 hook: vinte anos de leitura de mercado agora com ferramenta {nova}
 prompt: An experienced man reviewing frames on a wide desk with young colleagues leaning in to listen, agency room, warm afternoon light, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: PROMPT | DIRECTOR
 hook: seu olho nêo está velho, está {desatualizado}
 prompt: A man in his late forties opening a laptop at a tidy home office desk at sunrise, coffee beside it, calm determined expression, photorealistic editorial
 
 ## ESTRUTURA
-Dor (a experiência visual de vinte anos deixou de proteger) → possibilidade (aprender a produzir devolve a leitura) → demonstraçêo (Marcelo aprova uma peça inteiramente gerada e ninguém percebe) → CTA gratuito (trilha Prompt Director — Imagens e Cinema com IA, inema.club). Lacuna aberta em "ele aprovou uma peça que ninguém filmou" e fechada em "quem sabe montar a cena reconhece a cena montada".
+Dor (a experiência visual de vinte anos deixou de proteger) → possibilidade (aprender a produzir devolve a leitura) → demonstraçêo (Marcelo aprova uma peça inteiramente gerada e ninguém percebe) → CTA gratuito (trilha Prompt Director — Imagens e CARCKHÉ com IA, ARCKHÉ AI). Lacuna aberta em "ele aprovou uma peça que ninguém filmou" e fechada em "quem sabe montar a cena reconhece a cena montada".

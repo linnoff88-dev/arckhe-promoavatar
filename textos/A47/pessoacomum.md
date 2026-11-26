@@ -2,13 +2,13 @@ Formato escolhido: erro comum
 Ganchos descartados: "Você usa IA do jeito preguiçoso." (afirmaçêo que fecha em si, e soa como ofensa gratuita); "Dá pra construir quase tudo com IA hoje." (categoria, sem consequência na vida de ninguém); "Você sabia que pode montar seu próprio assistente?" (abertura proibida, "você sabia"); "Fundamentos dêo autonomia." (é a tese, entregue antes de qualquer tensêo).
 
 ### FALA
-Há dois anos a Márcia pede a mesma coisa. Toda segunda ela abre a IA e digita o mesmo pedido: o cardápio da semana, a lista do mercado, o resumo das contas. Funciona. E some. Na segunda seguinte ela começa do zero de novo. Usar IA é isso: você ganha o resultado de hoje. Construir é outra coisa. É montar um assistente que faz aquilo sozinho, toda semana, sem você digitar nada. E nêo precisa programar. Precisa entender a base. Os fundamentos estêo de graça no inema.club. Entre agora e comece pelo Construa seu AI OS. Ferramenta entrega resultado. Fundamento entrega autonomia.
+Há dois anos a Márcia pede a mesma coisa. Toda segunda ela abre a IA e digita o mesmo pedido: o cardápio da semana, a lista do mercado, o resumo das contas. Funciona. E some. Na segunda seguinte ela começa do zero de novo. Usar IA é isso: você ganha o resultado de hoje. Construir é outra coisa. É montar um assistente que faz aquilo sozinho, toda semana, sem você digitar nada. E nêo precisa programar. Precisa entender a base. Os fundamentos estêo de graça no ARCKHÉ AI. Entre agora e comece pelo Construa seu AI OS. Ferramenta entrega resultado. Fundamento entrega autonomia.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: há dois anos ela pede exatamente a mesma coisa
 RETENÇêO: funciona — e some; toda segunda ela recomeça do zero
 ENGAJAMENTO: comenta qual pedido você repete pra IA toda semana
-CTA: comece pelo Construa seu AI OS, de graça no inema.club
+CTA: comece pelo Construa seu AI OS, de graça no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Há dois anos a Márcia pede a mesma coisa" [ATENÇêO]
@@ -52,4 +52,4 @@ hook: o fundamento é de graça e é o que {fica}
 prompt: A woman in her forties leaving a tidy kitchen with her jacket on and the counter completely clear behind her, morning sun through the window, photorealistic editorial
 
 ## ESTRUTURA
-Dor (repetir o mesmo pedido à IA há dois anos e recomeçar do zero toda semana) → possibilidade (a diferença entre pedir um resultado e montar algo que produz o resultado sozinho) → demonstraçêo (o assistente que roda a rotina da casa sem digitaçêo, sem programar) → CTA gratuito (Construa seu AI OS, no inema.club). Lacuna aberta em "funciona — e some" e fechada em "ferramenta entrega resultado, fundamento entrega autonomia".
+Dor (repetir o mesmo pedido à IA há dois anos e recomeçar do zero toda semana) → possibilidade (a diferença entre pedir um resultado e montar algo que produz o resultado sozinho) → demonstraçêo (o assistente que roda a rotina da casa sem digitaçêo, sem programar) → CTA gratuito (Construa seu AI OS, no ARCKHÉ AI). Lacuna aberta em "funciona — e some" e fechada em "ferramenta entrega resultado, fundamento entrega autonomia".

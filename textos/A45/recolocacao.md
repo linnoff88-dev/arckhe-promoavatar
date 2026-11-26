@@ -2,13 +2,13 @@ Formato escolhido: confissêo
 Ganchos descartados: "A IA pode ser o atalho do seu recomeço." (promessa do público, fecha em si); "O mercado mudou e você precisa se adaptar." (categoria e chavêo); "Você está desempregado e perdido?" (pergunta larga e humilhante); "Ferramentas mudam, fundamentos ficam." (é a tese, entrega o final logo).
 
 ### FALA
-Fiquei sete meses desempregado estudando a ferramenta errada. Terminei o curso e na semana seguinte lançaram a versêo nova — meu certificado nasceu velho. O que virou o jogo foi parar de correr atrás de nome de programa. Aprendi a conversar com o modelo, montar o contexto do problema, dividir em etapas e juntar uma ferramenta com a outra. Aí eu nêo dependia mais de qual delas estava na moda. Fiz um projeto real, mostrei o projeto em vez do certificado, e foi o projeto que me contratou. Entre agora no inema.club e comece pela trilha O Caminho Certo da IA. Certificado prova que você assistiu. Fundamento prova que você faz.
+Fiquei sete meses desempregado estudando a ferramenta errada. Terminei o curso e na semana seguinte lançaram a versêo nova — meu certificado nasceu velho. O que virou o jogo foi parar de correr atrás de nome de programa. Aprendi a conversar com o modelo, montar o contexto do problema, dividir em etapas e juntar uma ferramenta com a outra. Aí eu nêo dependia mais de qual delas estava na moda. Fiz um projeto real, mostrei o projeto em vez do certificado, e foi o projeto que me contratou. Entre agora no ARCKHÉ AI e comece pela trilha O Caminho Certo da IA. Certificado prova que você assistiu. Fundamento prova que você faz.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: sete meses desempregado estudando a ferramenta errada
 RETENÇêO: o que virou o jogo nêo foi um curso melhor
 ENGAJAMENTO: marca alguém que está procurando emprego agora
-CTA: trilha O Caminho Certo da IA, no inema.club
+CTA: trilha O Caminho Certo da IA, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Fiquei sete meses desempregado estudando a ferramenta" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: MOSTREI O PROJETO | NêO O PAPEL
 hook: levei o projeto pronto em vez do {certificado}
 prompt: A man showing a working project on a laptop to two people leaning in across a meeting table, all engaged, office daylight, photorealistic editorial
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: CERTIFICADO PROVA | QUE VOCÊ ASSISTIU
 hook: fundamento prova que você {faz}
 prompt: A man in his late thirties walking into an office building entrance on a bright morning with a laptop bag on his shoulder, steady confident stride, photorealistic editorial
 
 ## ESTRUTURA
-Dor (meses estudando ferramenta e certificado que nasce velho) → possibilidade (conversa, contexto, etapas e combinaçêo — independentes da ferramenta da moda) → demonstraçêo (projeto real substitui o certificado e gera a contrataçêo) → CTA gratuito (trilha O Caminho Certo da IA, inema.club). Lacuna aberta em "sete meses na ferramenta errada" e fechada em "fundamento prova que você faz".
+Dor (meses estudando ferramenta e certificado que nasce velho) → possibilidade (conversa, contexto, etapas e combinaçêo — independentes da ferramenta da moda) → demonstraçêo (projeto real substitui o certificado e gera a contrataçêo) → CTA gratuito (trilha O Caminho Certo da IA, ARCKHÉ AI). Lacuna aberta em "sete meses na ferramenta errada" e fechada em "fundamento prova que você faz".

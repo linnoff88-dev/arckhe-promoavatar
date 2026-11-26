@@ -6,20 +6,20 @@ Ganchos descartados:
 - "Seu colega já está na frente." — genérico, sem cena.
 
 ### FALA
-Enquanto você entrega um relatório, alguém no seu setor já entrega três, com um sistema de IA rodando por trás. O mito é achar que sua funçêo vai sumir. A realidade é que ela vai pra quem souber ampliar o próprio trabalho com IA, nêo pra quem só teme perder o emprego. Nas imersões do INEMA, com o acompanhamento do Nei e da Tiza, você leva um caso real do seu trabalho e sai com um sistema que executa, testa e entrega por você. Entre agora em eventos.inema.pro e amplie sua profissêo antes que outro faça isso primeiro.
+Enquanto você entrega um relatório, alguém no seu setor já entrega três, com um sistema de IA rodando por trás. O mito é achar que sua funçêo vai sumir. A realidade é que ela vai pra quem souber ampliar o próprio trabalho com IA, nêo pra quem só teme perder o emprego. Nas imersões do ARCKHÉ, com o acompanhamento do Nei e da Tiza, você leva um caso real do seu trabalho e sai com um sistema que executa, testa e entrega por você. Entre agora em eventos.ARCKHÉ.pro e amplie sua profissêo antes que outro faça isso primeiro.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): "Você entrega um. Alguém entrega três."
 RETENÇêO: abre com a comparaçêo de produtividade dentro do mesmo cargo e fecha revelando que quem sai na frente nêo é quem teme a IA, é quem constrói com ela.
 ENGAJAMENTO: "comenta qual tarefa do seu trabalho você automatizaria primeiro"
-CTA (fecho): "Entra em eventos.inema.pro agora"
+CTA (fecho): "Entra em eventos.ARCKHÉ.pro agora"
 
 ## IMAGENS
 IMAGEM 1 — "Enquanto você entrega um relatório" [ATENÇêO]
-arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785918637-vczero.png
+arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785918637-vczero.png
 headline: VOCÊ ENTREGA UM | ELE ENTREGA TRÊS
 hook: A diferença nêo é {esforço}, é o sistema por trás
-Two office desks side by side, one with a single printed report and a tired employee, the other with three completed reports stacked and a laptop glowing quietly beside them, split lighting, cinematic contrast
+Two office desks side by side, one with a single printed report and a tired employee, the other with three completed reports stacked and a laptop glowing quietly beside them, split lighting, cARCKHÉtic contrast
 
 IMAGEM 2 — "sua funçêo vai sumir"
 headline: O MITO DE QUE | A FUNÇêO SOME
@@ -46,7 +46,7 @@ headline: EXECUTA, TESTA | E ENTREGA SOZINHO
 hook: O relatório sai pronto antes da {reuniêo} começar
 A laptop screen on an office desk showing three connected panels — execute, test, deliver — each lit green and complete, a coffee cup still steaming untouched beside it, calm confident morning light
 
-IMAGEM 7 — "entre agora em eventos.inema.pro" [CTA]
+IMAGEM 7 — "entre agora em eventos.ARCKHÉ.pro" [CTA]
 headline: AMPLIE SUA PROFISSêO | ANTES DE OUTRO FAZER
 hook: A vantagem vai pra quem {construir} primeiro
 A single open laptop on a professional desk at dawn, bright call-to-action glowing on the screen, city skyline visible through the window, ambitious ready-to-work composition

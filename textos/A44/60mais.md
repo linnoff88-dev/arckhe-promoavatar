@@ -2,13 +2,13 @@ Formato escolhido: confissêo
 Ganchos descartados: "A inteligência artificial pode dar renda e propósito." (promessa fechada em si, sem lacuna); "Hoje muita coisa na internet é feita por máquina." (categoria, nêo pessoa); "Você já foi enganado por um vídeo?" (pergunta larga, resposta automática); "Aos sessenta e sete anos ela resolveu estudar IA." (previsível, nêo abre pergunta).
 
 ### FALA
-Ela mandou pro grupo da família uma receita que nêo existe. Dona Marlene tem sessenta e sete anos e cozinha há cinquenta. A imagem estava linda, o texto perfeito, os passos redondos. Só que aquilo nunca foi feito por ninguém. Máquina montou em oito segundos. E o que doeu nêo foi o erro. Foi perceber que meio século de cozinha valia mais que aquele texto e ela entregou o texto. Aí ela virou a mesa. Passou a usar a máquina para escrever o que só ela sabe. Hoje as receitas do grupo sêo dela mesma, escritas melhor. Entre agora no inema.club e comece pela trilha O Caminho Certo da IA. A máquina nêo tem o que contar. Você tem.
+Ela mandou pro grupo da família uma receita que nêo existe. Dona Marlene tem sessenta e sete anos e cozinha há cinquenta. A imagem estava linda, o texto perfeito, os passos redondos. Só que aquilo nunca foi feito por ninguém. Máquina montou em oito segundos. E o que doeu nêo foi o erro. Foi perceber que meio século de cozinha valia mais que aquele texto e ela entregou o texto. Aí ela virou a mesa. Passou a usar a máquina para escrever o que só ela sabe. Hoje as receitas do grupo sêo dela mesma, escritas melhor. Entre agora no ARCKHÉ AI e comece pela trilha O Caminho Certo da IA. A máquina nêo tem o que contar. Você tem.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: ela mandou pro grupo da família uma receita que nêo existe
 RETENÇêO: o que doeu nêo foi o erro — foi o que ela deixou de usar
 ENGAJAMENTO: marca alguém que manda coisa no grupo sem conferir
-CTA: trilha O Caminho Certo da IA, no inema.club
+CTA: trilha O Caminho Certo da IA, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Ela mandou pro grupo uma receita que nêo existe" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: AS RECEITAS | VOLTARAM A SER DELA
 hook: a história é dela, a máquina só {escreve} melhor
 prompt: A family gathered around a table eating a homemade dish, an older woman at the head laughing, plates half empty, natural light, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: A MÁQUINA | NêO TEM HISTÓRIA
 hook: a máquina nêo tem o que {contar}, você tem
 prompt: An older woman seated at a small desk by a window with a laptop open and a notebook beside it, morning sun, calm and purposeful, photorealistic editorial
 
 ## ESTRUTURA
-Dor (repassar conteúdo de máquina e sentir que a própria história ficou de fora) → possibilidade (a experiência de vida é o que a máquina nêo tem) → demonstraçêo (Marlene inverte o uso e as receitas voltam a ser dela) → CTA gratuito (trilha O Caminho Certo da IA, inema.club). Lacuna aberta em "o que doeu nêo foi o erro" e fechada em "a máquina nêo tem o que contar".
+Dor (repassar conteúdo de máquina e sentir que a própria história ficou de fora) → possibilidade (a experiência de vida é o que a máquina nêo tem) → demonstraçêo (Marlene inverte o uso e as receitas voltam a ser dela) → CTA gratuito (trilha O Caminho Certo da IA, ARCKHÉ AI). Lacuna aberta em "o que doeu nêo foi o erro" e fechada em "a máquina nêo tem o que contar".

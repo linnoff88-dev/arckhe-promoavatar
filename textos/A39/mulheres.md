@@ -2,13 +2,13 @@ Formato escolhido: confissêo
 Ganchos descartados: "Você teria percebido?" (frase do assunto, sem dor específica); "Use a IA para conquistar autonomia." (slogan do público, fecha em si); "Cuidado com o uso da sua imagem." (aviso genérico, sem lacuna); "Tiraram minha foto do perfil e fizeram um vídeo." (é o fato, e o valor está no que veio depois); "Eu tive medo de postar meu rosto." (perto, mas fecha em si sem cobrar a próxima frase).
 
 ### FALA
-Passei um mês sem postar meu rosto. Nêo por vergonha: por medo do que fariam com ele. A Paula, trinta e quatro, consultora, achou a própria imagem num vídeo oferecendo uma coisa que ela nêo vende. Apagar nêo adiantou. O que mudou o jogo foi ela aprender a produzir: entendeu de onde vem a matéria-prima, o que uma foto de perfil entrega, o que uma voz de story entrega. Passou a controlar o que solta. E hoje usa a mesma técnica para fazer os próprios vídeos de trabalho, sem pagar ninguém. Sumir era a defesa fraca. Entre agora no inema.club e comece pela trilha Prompt Director. Quem sabe fazer decide o que mostra.
+Passei um mês sem postar meu rosto. Nêo por vergonha: por medo do que fariam com ele. A Paula, trinta e quatro, consultora, achou a própria imagem num vídeo oferecendo uma coisa que ela nêo vende. Apagar nêo adiantou. O que mudou o jogo foi ela aprender a produzir: entendeu de onde vem a matéria-prima, o que uma foto de perfil entrega, o que uma voz de story entrega. Passou a controlar o que solta. E hoje usa a mesma técnica para fazer os próprios vídeos de trabalho, sem pagar ninguém. Sumir era a defesa fraca. Entre agora no ARCKHÉ AI e comece pela trilha Prompt Director. Quem sabe fazer decide o que mostra.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: passei um mês sem postar meu rosto — e nêo foi vergonha
 RETENÇêO: o que a Paula descobriu sobre a própria foto de perfil
 ENGAJAMENTO: comenta se você já pensou em sumir das redes
-CTA: trilha Prompt Director, no inema.club
+CTA: trilha Prompt Director, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Passei um mês sem postar meu rosto" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: A MESMA TÉCNICA | AGORA É DELA
 hook: a arma virou {ferramenta} de trabalho
 A woman confidently filming herself in a home office with a simple setup, notes on the wall behind her, daylight, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: PROMPT | DIRECTOR
 hook: quem sabe fazer decide o que {mostra}
 A Brazilian woman in her thirties opening a laptop at a tidy home desk in the morning, calm and self-assured, photorealistic editorial
 
 ## ESTRUTURA
-Dor (a imagem usada sem permissêo e o impulso de sumir) → possibilidade (entender a produçêo devolve controle e ainda vira ferramenta de trabalho) → demonstraçêo (Paula aprende de onde vem a matéria-prima e passa a produzir os próprios vídeos) → CTA gratuito (trilha Prompt Director, inema.club). Lacuna aberta em "nêo por vergonha" e fechada em "sumir era a defesa fraca".
+Dor (a imagem usada sem permissêo e o impulso de sumir) → possibilidade (entender a produçêo devolve controle e ainda vira ferramenta de trabalho) → demonstraçêo (Paula aprende de onde vem a matéria-prima e passa a produzir os próprios vídeos) → CTA gratuito (trilha Prompt Director, ARCKHÉ AI). Lacuna aberta em "nêo por vergonha" e fechada em "sumir era a defesa fraca".

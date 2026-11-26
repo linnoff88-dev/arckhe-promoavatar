@@ -2,13 +2,13 @@ Formato escolhido: previsêo
 Ganchos descartados: "Você pode começar uma profissêo que está nascendo." (slogan do público, fecha em si); "A IA vai mudar o mercado de trabalho." (categoria, e todo mundo já ouviu); "Estude enquanto é tempo." (sermêo, sem lacuna); "Seu estágio paga oitocentos reais." (número inventado — proibido pela regra 9).
 
 ### FALA
-Em três anos ninguém contrata pelo que você usa. Contratam pelo que você já construiu. O Léo, vinte anos, mandava trabalho da facul pro chat e achava que dominava IA. Aí descobriu que dava pra descrever em português um sistema inteiro e ele nascer funcionando. Isso se chama vibe code. Ele montou um app que organiza a escala dos entregadores do bairro. Primeira versêo em cinco dias. Hoje ele mostra isso numa entrevista, e ninguém pergunta o período da faculdade. Quem só aprende a usar refaz tudo a cada modelo novo. Quem aprende a construir só acumula. Entre agora no inema.club e comece pela trilha Vibe Coding - Da Ideia ao Produto. Currículo se lê. Sistema se abre.
+Em três anos ninguém contrata pelo que você usa. Contratam pelo que você já construiu. O Léo, vinte anos, mandava trabalho da facul pro chat e achava que dominava IA. Aí descobriu que dava pra descrever em português um sistema inteiro e ele nascer funcionando. Isso se chama vibe code. Ele montou um app que organiza a escala dos entregadores do bairro. Primeira versêo em cinco dias. Hoje ele mostra isso numa entrevista, e ninguém pergunta o período da faculdade. Quem só aprende a usar refaz tudo a cada modelo novo. Quem aprende a construir só acumula. Entre agora no ARCKHÉ AI e comece pela trilha Vibe Coding - Da Ideia ao Produto. Currículo se lê. Sistema se abre.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: em três anos ninguém contrata pelo que você sabe usar
 RETENÇêO: o Léo levou uma coisa pra entrevista que derrubou a pergunta do diploma — falta dizer qual
 ENGAJAMENTO: marca alguém que ainda acha que basta saber usar o chat
-CTA: trilha Vibe Coding - Da Ideia ao Produto, no inema.club
+CTA: trilha Vibe Coding - Da Ideia ao Produto, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Em três anos ninguém contrata pelo que você usa" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: NINGUÉM PERGUNTOU | O PERÍODO
 hook: o projeto respondeu pela {matrícula}
 prompt: A young Brazilian man across a table from two interviewers, laptop turned toward them, all three leaning in, office daylight, photorealistic editorial
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: DA IDEIA | AO PRODUTO
 hook: currículo se lê, {sistema} se abre
 prompt: Young hands opening a laptop on a bedroom desk at sunrise, window open behind, photorealistic
 
 ## ESTRUTURA
-Dor (falta de experiência e medo de escolher errado) → possibilidade (construir sistema sem saber programar) → demonstraçêo (Léo, app de escala de entregadores em cinco dias, entrevista) → nome da técnica (vibe code) → CTA gratuito (trilha Vibe Coding - Da Ideia ao Produto, inema.club). Lacuna aberta na previsêo dos três anos e fechada em "currículo se lê, sistema se abre".
+Dor (falta de experiência e medo de escolher errado) → possibilidade (construir sistema sem saber programar) → demonstraçêo (Léo, app de escala de entregadores em cinco dias, entrevista) → nome da técnica (vibe code) → CTA gratuito (trilha Vibe Coding - Da Ideia ao Produto, ARCKHÉ AI). Lacuna aberta na previsêo dos três anos e fechada em "currículo se lê, sistema se abre".

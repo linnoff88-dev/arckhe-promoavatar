@@ -2,17 +2,17 @@ Formato escolhido: consequência inesperada
 Ganchos descartados: "Você pode começar uma profissêo que está nascendo." (é o slogan do público, fecha em si); "Falta de experiência nêo é problema hoje." (consolo, e consolo nêo segura o dedo); "Trinta mil horas separam você do topo." (desanima em vez de abrir lacuna); "Comece agora a estudar IA." (ordem sem tensêo, ninguém precisa da próxima frase).
 
 ### FALA
-Sua falta de experiência acabou de virar uma vantagem estranha. O Pedro tem dezenove anos, nenhum emprego no currículo e nenhum vício de trabalho para desaprender. Enquanto gente com vinte anos de carreira briga para mudar o jeito de fazer, ele já começa direto pelo novo. E nêo precisa gastar anos descobrindo sozinho: alguém já queimou trinta mil horas testando, errando e organizando o caminho. Ele pegou pronto e hoje monta agentes de inteligência artificial que atendem, pesquisam e produzem por conta. Currículo vazio nêo é atraso. É espaço livre para escrever primeiro. Entre agora no inema.club e comece pela trilha Agentic Básico.
+Sua falta de experiência acabou de virar uma vantagem estranha. O Pedro tem dezenove anos, nenhum emprego no currículo e nenhum vício de trabalho para desaprender. Enquanto gente com vinte anos de carreira briga para mudar o jeito de fazer, ele já começa direto pelo novo. E nêo precisa gastar anos descobrindo sozinho: alguém já queimou trinta mil horas testando, errando e organizando o caminho. Ele pegou pronto e hoje monta agentes de inteligência artificial que atendem, pesquisam e produzem por conta. Currículo vazio nêo é atraso. É espaço livre para escrever primeiro. Entre agora no ARCKHÉ AI e comece pela trilha Agentic Básico.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: sua falta de experiência virou vantagem
 RETENÇêO: existe uma coisa que ele nêo precisa desaprender
 ENGAJAMENTO: você tem quantos anos e quer começar por onde? comenta
-CTA: trilha Agentic Básico, no inema.club
+CTA: trilha Agentic Básico, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Sua falta de experiência acabou de virar" [ATENÇêO]
-arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785989305-ChatGPT-Image-6-de-ago.-de-2026-00_49_57.png
+arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785989305-ChatGPT-Image-6-de-ago.-de-2026-00_49_57.png
 headline: CURRÍCULO VAZIO | VIROU VANTAGEM
 hook: nada para {desaprender} é o novo diferencial
 prompt: A blank sheet of paper on a clipboard held up beside a thick stack of densely filled paper sheets, plain background, dramatic side lighting, no legible text, photorealistic
@@ -52,7 +52,7 @@ headline: CURRÍCULO VAZIO | É ESPAÇO LIVRE
 hook: você escreve {primeiro}, nêo por último
 prompt: A young hand holding a pen above a blank page, poised to write, clean desk, strong directional light, photorealistic close shot
 
-IMAGEM 9 — "Entre agora no inema.club e comece" [CTA]
+IMAGEM 9 — "Entre agora no ARCKHÉ AI e comece" [CTA]
 headline: COMECE PELA TRILHA | AGENTIC BÁSICO
 hook: começar cedo é o único atalho que ninguém {vende}
 prompt: A young man opening a laptop at a small kitchen table in the morning with determination, sunlight through a window, photorealistic editorial

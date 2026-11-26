@@ -2,13 +2,13 @@ Formato escolhido: comparaçêo
 Ganchos descartados: "Sua experiência vale mais com IA" (fecha em si, é cartaz, nêo abre lacuna) · "Hoje todo mundo tem as mesmas ferramentas" (constataçêo, ninguém precisa da próxima frase) · "IA nêo substitui quem tem estrada" (consolo morno) · "Você está testando ferramenta demais" (acusa sem prometer nada) · "A ferramenta é só a alavanca" (metáfora bonita, mas já entrega a conclusêo)
 
 ### FALA
-Dois gerentes, a mesma assinatura, quarenta reais por mês. O Ricardo, quarenta e sete anos, vendas. Passou seis meses abrindo ferramenta nova toda semana e nêo entregou nada. O colega usou uma só e montou um resumo de reuniêo que hoje a diretoria inteira lê. Mesma assinatura. Mesmo acesso. A diferença nêo estava na ferramenta, e é isso que quase ninguém percebe a tempo: um sabia o que queria produzir antes de abrir a tela, o outro só queria ver o que a tela fazia. Sua estrada de vinte anos é exatamente isso — saber o que precisa existir. Entre agora no inema.club e comece pela FEP, Engenharia de Prompts. Ferramenta sem destino é passatempo caro.
+Dois gerentes, a mesma assinatura, quarenta reais por mês. O Ricardo, quarenta e sete anos, vendas. Passou seis meses abrindo ferramenta nova toda semana e nêo entregou nada. O colega usou uma só e montou um resumo de reuniêo que hoje a diretoria inteira lê. Mesma assinatura. Mesmo acesso. A diferença nêo estava na ferramenta, e é isso que quase ninguém percebe a tempo: um sabia o que queria produzir antes de abrir a tela, o outro só queria ver o que a tela fazia. Sua estrada de vinte anos é exatamente isso — saber o que precisa existir. Entre agora no ARCKHÉ AI e comece pela FEP, Engenharia de Prompts. Ferramenta sem destino é passatempo caro.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 - **ATENÇêO (0–2s)** — MESMA ASSINATURA | RESULTADO OPOSTO
 - **RETENÇêO (miolo)** — a lacuna abre no primeiro segundo (mesma ferramenta, por que um entregou e o outro nêo) e só fecha depois da metade, quando aparece o que um sabia antes de abrir a tela
 - **ENGAJAMENTO** — "Comenta quantas ferramentas de IA você abriu esse mês. Sem vergonha"
-- **CTA (fecho)** — INEMA.CLUB | COMECE PELA FEP
+- **CTA (fecho)** — ARCKHÉ AI | COMECE PELA FEP
 
 ### IMAGENS
 IMAGEM 1 — "Dois gerentes, a mesma assinatura" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: VINTE ANOS | VIRAM VANTAGEM
 hook: Você já sabe o que a empresa {precisa}
 A pair of well-worn leather shoes next to a brand new pair on the same office floor, both facing the same direction, warm indoor light, documentary photography
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: FERRAMENTA SEM DESTINO | É PASSATEMPO
 hook: Fundamento você aprende {uma vez} só
 An old brass compass resting on a modern desk next to a closed laptop, both clearly in daily use, warm lamp light, documentary photography
 
 ## ESTRUTURA
-Dor (seis meses testando ferramenta e nada entregue) → possibilidade (o colega com o mesmo acesso entregou) → demonstraçêo (mesma assinatura, dois resultados; o que separa é saber o que produzir antes de abrir a tela) → caso de uso do público (vinte anos de estrada = saber o que precisa existir) → CTA gratuito (inema.club, FEP) → fecho repetível ("ferramenta sem destino é passatempo caro").
+Dor (seis meses testando ferramenta e nada entregue) → possibilidade (o colega com o mesmo acesso entregou) → demonstraçêo (mesma assinatura, dois resultados; o que separa é saber o que produzir antes de abrir a tela) → caso de uso do público (vinte anos de estrada = saber o que precisa existir) → CTA gratuito (ARCKHÉ AI, FEP) → fecho repetível ("ferramenta sem destino é passatempo caro").

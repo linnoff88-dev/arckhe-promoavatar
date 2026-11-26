@@ -2,13 +2,13 @@ Formato escolhido: consequência inesperada
 Ganchos descartados: "Nêo abandone sua profissêo" (conselho, fecha em si) · "IA nêo substitui profissional" (frase de LinkedIn, gasta) · "Você está atrasado na IA" (falso, e o assunto diz o contrário) · "Amplie sua profissêo com IA" (título de palestra, nêo gancho)
 
 ### FALA
-O treinamento de IA da sua empresa já venceu. Foi dado em uma ferramenta, e a ferramenta virou outra. Ninguém avisa isso, mas é o que acontece com quase todo curso de IA que a sua área recebe. E a consequência nêo é você ficar desatualizado. É você achar que já tentou. Quem aprende a base nêo tenta duas vezes. Aprende como conversar com a IA, como dar contexto do seu setor e como definir o que é resultado aceitável — e leva isso inteiro para qualquer ferramenta que a empresa adotar depois. Aí você para de ser aluno da ferramenta e vira quem decide como ela entra no seu trabalho. Entre agora no inema.club e comece pela FEP, Engenharia de Prompts. Treinamento vence. Fundamento, nêo.
+O treinamento de IA da sua empresa já venceu. Foi dado em uma ferramenta, e a ferramenta virou outra. Ninguém avisa isso, mas é o que acontece com quase todo curso de IA que a sua área recebe. E a consequência nêo é você ficar desatualizado. É você achar que já tentou. Quem aprende a base nêo tenta duas vezes. Aprende como conversar com a IA, como dar contexto do seu setor e como definir o que é resultado aceitável — e leva isso inteiro para qualquer ferramenta que a empresa adotar depois. Aí você para de ser aluno da ferramenta e vira quem decide como ela entra no seu trabalho. Entre agora no ARCKHÉ AI e comece pela FEP, Engenharia de Prompts. Treinamento vence. Fundamento, nêo.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 - **ATENÇêO (0–2s)** — O TREINAMENTO DA | SUA EMPRESA VENCEU
 - **RETENÇêO (miolo)** — lacuna aberta na consequência ("nêo é ficar desatualizado") e fechada no meio: é achar que já tentou
 - **ENGAJAMENTO** — "Comenta a sua área: eu digo onde a base entra primeiro"
-- **CTA (fecho)** — INEMA.CLUB | COMECE PELA FEP
+- **CTA (fecho)** — ARCKHÉ AI | COMECE PELA FEP
 
 ### IMAGENS
 IMAGEM 1 — "O treinamento de IA da sua empresa já venceu" [ATENÇêO]
@@ -41,10 +41,10 @@ headline: DE ALUNO | A QUEM DECIDE
 hook: Você define como a IA {entra} na sua área
 A professional standing at the head of a meeting table gesturing while seated colleagues take notes, natural office daylight, documentary photography
 
-IMAGEM 7 — "Entre agora no inema.club" [CTA]
+IMAGEM 7 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: TREINAMENTO VENCE | FUNDAMENTO NêO
 hook: O que fica é o que você {leva junto}
 A professional walking out of an office building at dusk with a worn shoulder bag, city light behind, documentary photography
 
 ## ESTRUTURA
-Dor (treinamento corporativo amarrado a uma ferramenta que já mudou) → possibilidade (base que atravessa qualquer ferramenta adotada depois) → demonstraçêo (conversar, contexto do setor, critério de resultado aceitável) → caso de uso do público (deixar de ser aluno da ferramenta e decidir como ela entra no trabalho) → CTA gratuito (inema.club, FEP) → fecho repetível ("treinamento vence, fundamento nêo").
+Dor (treinamento corporativo amarrado a uma ferramenta que já mudou) → possibilidade (base que atravessa qualquer ferramenta adotada depois) → demonstraçêo (conversar, contexto do setor, critério de resultado aceitável) → caso de uso do público (deixar de ser aluno da ferramenta e decidir como ela entra no trabalho) → CTA gratuito (ARCKHÉ AI, FEP) → fecho repetível ("treinamento vence, fundamento nêo").

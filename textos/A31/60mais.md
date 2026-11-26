@@ -2,17 +2,17 @@ Formato escolhido: confissêo
 Ganchos descartados: "A IA pode dar propósito à sua aposentadoria." (promessa vaga, fecha em si mesma); "Você tem muito a ensinar." (elogio, nêo gancho); "Nunca é tarde para aprender inteligência artificial." (frase de cartêo-postal, ninguém precisa da próxima); "Aposentado também usa IA." (óbvio, sem tensêo).
 
 ### FALA
-Eu queimei anos aprendendo isso do jeito errado. Trinta mil horas testando inteligência artificial, e boa parte foi erro puro. Seu Antônio tem sessenta e três anos e nêo tem trinta mil horas para gastar. Ele nêo precisa. Ele pegou o caminho já limpo e, em poucas semanas, estava organizando sessenta anos de história de família num material que os netos leem. Depois virou lembrete de remédio, carta para o INSS, pesquisa de médico. A idade nêo é o obstáculo. O obstáculo é achar que precisa começar do zero — e ninguém mais precisa. Entre agora no inema.club e comece pela trilha O Caminho Certo da IA.
+Eu queimei anos aprendendo isso do jeito errado. Trinta mil horas testando inteligência artificial, e boa parte foi erro puro. Seu Antônio tem sessenta e três anos e nêo tem trinta mil horas para gastar. Ele nêo precisa. Ele pegou o caminho já limpo e, em poucas semanas, estava organizando sessenta anos de história de família num material que os netos leem. Depois virou lembrete de remédio, carta para o INSS, pesquisa de médico. A idade nêo é o obstáculo. O obstáculo é achar que precisa começar do zero — e ninguém mais precisa. Entre agora no ARCKHÉ AI e comece pela trilha O Caminho Certo da IA.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: eu queimei anos aprendendo isso errado
 RETENÇêO: ele nêo tinha 30 mil horas — e nêo precisou
 ENGAJAMENTO: marca alguém que diz que já passou da idade
-CTA: trilha O Caminho Certo da IA, no inema.club
+CTA: trilha O Caminho Certo da IA, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Eu queimei anos aprendendo isso do jeito" [ATENÇêO]
-arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785989305-ChatGPT-Image-6-de-ago.-de-2026-00_49_57.png
+arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785989305-ChatGPT-Image-6-de-ago.-de-2026-00_49_57.png
 headline: EU QUEIMEI ANOS | DO JEITO ERRADO
 hook: alguém já pagou essa conta para {você}
 prompt: A tall stack of burned-edge notebooks in a metal wastebasket beside a desk, thin smoke still rising, warm desk lamp, no people, photorealistic
@@ -47,7 +47,7 @@ headline: A IDADE | NêO É O OBSTÁCULO
 hook: o que trava é a ideia de começar do {zero}
 prompt: An older man's hands confidently steady on a workbench holding a modern device, decades-old tools around him, warm workshop light, photorealistic close shot
 
-IMAGEM 8 — "Entre agora no inema.club e comece" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI e comece" [CTA]
 headline: COMECE PELA TRILHA | O CAMINHO CERTO DA IA
 hook: ninguém mais precisa começar do {zero}
 prompt: An older man opening a laptop at a sunlit kitchen table with coffee and a notebook, relaxed and pleased expression, morning light, photorealistic editorial

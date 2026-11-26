@@ -2,13 +2,13 @@ Formato escolhido: consequência inesperada
 Ganchos descartados: "Transforme IA em vendas." (slogan do público, fecha em si); "Toda empresa vai usar IA." (categoria); "Você está perdendo dinheiro sem saber." (vago demais, nêo abre cena); "Corte custos com inteligência artificial." (parece anúncio nos dois primeiros segundos).
 
 ### FALA
-O orçamento do sistema chegou. Ele fez sozinho antes de responder. O Rafael tem uma distribuidora pequena e pediu um sistema de pedidos. Enquanto esperava a proposta, ele descreveu em português o que precisava — quem pediu o quê, quanto tem em estoque, quem está devendo. E nasceu funcionando. Isso se chama vibe code. Primeira versêo em cinco dias, feita por ele, que nunca programou. A consequência nêo foi economizar. Foi outra: agora ele muda o sistema no mesmo dia em que a operaçêo muda. Quem só aprende a usar continua pedindo orçamento. Quem aprende a construir vira fornecedor de si mesmo. Entre agora no inema.club e comece pela trilha Vibe Coding - Da Ideia ao Produto. Software deixou de ser compra. Virou decisêo.
+O orçamento do sistema chegou. Ele fez sozinho antes de responder. O Rafael tem uma distribuidora pequena e pediu um sistema de pedidos. Enquanto esperava a proposta, ele descreveu em português o que precisava — quem pediu o quê, quanto tem em estoque, quem está devendo. E nasceu funcionando. Isso se chama vibe code. Primeira versêo em cinco dias, feita por ele, que nunca programou. A consequência nêo foi economizar. Foi outra: agora ele muda o sistema no mesmo dia em que a operaçêo muda. Quem só aprende a usar continua pedindo orçamento. Quem aprende a construir vira fornecedor de si mesmo. Entre agora no ARCKHÉ AI e comece pela trilha Vibe Coding - Da Ideia ao Produto. Software deixou de ser compra. Virou decisêo.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: o orçamento chegou — ele já tinha feito sozinho
 RETENÇêO: a economia nêo foi o maior ganho — o maior ganho vem no fim
 ENGAJAMENTO: comenta qual sistema a sua empresa nunca conseguiu comprar
-CTA: trilha Vibe Coding - Da Ideia ao Produto, no inema.club
+CTA: trilha Vibe Coding - Da Ideia ao Produto, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "O orçamento do sistema chegou. Ele fez sozinho antes" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: A OPERAÇêO MUDA | O SISTEMA MUDA JUNTO
 hook: velocidade de mudança virou {vantagem}
 prompt: A warehouse being physically rearranged mid-day, pallets in motion, workers shifting shelves, one laptop open on a crate, photorealistic documentary
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: DA IDEIA | AO PRODUTO
 hook: software deixou de ser compra, virou {decisêo}
 prompt: A man's hands opening a laptop on a crate in a warehouse at sunrise, shutter half open behind, photorealistic
 
 ## ESTRUTURA
-Dor (depender de orçamento e fornecedor pra ter sistema) → possibilidade (descrever e o sistema nascer) → demonstraçêo (Rafael, sistema de pedidos e estoque em cinco dias) → nome da técnica (vibe code) → consequência inesperada (mudar o sistema no ritmo da operaçêo) → CTA gratuito (trilha Vibe Coding - Da Ideia ao Produto, inema.club). Lacuna aberta no orçamento e fechada em "software virou decisêo".
+Dor (depender de orçamento e fornecedor pra ter sistema) → possibilidade (descrever e o sistema nascer) → demonstraçêo (Rafael, sistema de pedidos e estoque em cinco dias) → nome da técnica (vibe code) → consequência inesperada (mudar o sistema no ritmo da operaçêo) → CTA gratuito (trilha Vibe Coding - Da Ideia ao Produto, ARCKHÉ AI). Lacuna aberta no orçamento e fechada em "software virou decisêo".

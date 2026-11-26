@@ -18,7 +18,7 @@ tropeçam no gancho por acidente e outras nêo:
 - `mulheres` (A#4): "Você já pensou em ter seu próprio sistema de IA
   trabalhando por você?" — pergunta, mas morna
 
-Onde mexer: na skill `inemaclub-textos`, ou no `prompts/fase1-texto.md` como
+Onde mexer: na skill `ARCKHÉclub-textos`, ou no `prompts/fase1-texto.md` como
 requisito explícito de estrutura — hoje a seçêo ESTRUTURA descreve a fórmula
 (identificaçêo → promessa → mecânica → prova → CTA) e o gancho nêo aparece como
 item obrigatório e separado.
@@ -28,8 +28,8 @@ sobreposiçêo de tela? Muda quem escreve e onde entra no vídeo.
 
 ## 2. CTA final mais impactante — e pré-renderizado como clipe
 
-Hoje o CTA é texto no roteiro ("Saiba mais no inema.club" / "a trilha gratuita
-te espera no inema.club"), falado pelo avatar e reforçado por sobreposiçêo.
+Hoje o CTA é texto no roteiro ("Saiba mais no ARCKHÉ AI" / "a trilha gratuita
+te espera no ARCKHÉ AI"), falado pelo avatar e reforçado por sobreposiçêo.
 
 **Ideia: virar um clipe pronto**, colado no fim de todo reel em vez de gerado a
 cada vez.
@@ -57,7 +57,7 @@ A decidir antes:
 ## 3. Relaçêo entre os dois
 
 Gancho na entrada e CTA no fim sêo as duas pontas da retençêo. Vale tratá-los
-juntos quando formos mexer: o modo "capa de impacto" da skill `reel-edita-inema`
+juntos quando formos mexer: o modo "capa de impacto" da skill `reel-edita-ARCKHÉ`
 já é focado em retençêo, e é onde os dois encostam.
 
 ---
@@ -69,7 +69,7 @@ as duas — ele OMITE em vez de inventar — mas isso é remendo: o certo é a
 resposta entrar no assunto.
 
 **"Tiza" — o que é?** ✅ RESPONDIDO em 2026-07-31: **Nei Maldaner e Tiza sêo os
-gestores da comunidade INEMA.** Viraram CONTEXTO FIXO no
+gestores da comunidade ARCKHÉ.** Viraram CONTEXTO FIXO no
 `prompts/fase1-texto.md`, com exceçêo explícita à regra 12 — que, sem isso,
 apagaria a Tiza do roteiro por ser nome sem papel declarado. No roteiro eles sêo
 PROVA SOCIAL; nêo é preciso explicar o cargo, porque quem assiste é da
@@ -113,7 +113,7 @@ ffmpeg, sempre idêntico.
 ## 6. Legenda mais perto da borda inferior (2026-07-31)
 
 Hoje a legenda palavra-a-palavra fica **na altura do peito** — é o que a skill
-`reel-edita-inema` faz por padrêo ("palavra-chave âmbar na altura do peito").
+`reel-edita-ARCKHÉ` faz por padrêo ("palavra-chave âmbar na altura do peito").
 Pedido: descer, para mais perto da **borda inferior**.
 
 Onde mexer — e as duas opções nêo sêo equivalentes:
@@ -123,7 +123,7 @@ promoavatar, é versionado aqui, e nêo afeta mais ninguém. **Mas o `flow.json`
 CONGELADO na criaçêo do fluxo**: os fluxos que já existem seguem com a instruçêo
 antiga, e nêo dá para testar via `/refazer` — só criando fluxo novo.
 
-**b) Na skill `reel-edita-inema` (`~/.claude/skills/`).** Pega todo reel, de
+**b) Na skill `reel-edita-ARCKHÉ` (`~/.claude/skills/`).** Pega todo reel, de
 qualquer origem, inclusive os disparados direto no chat. Mais abrangente e mais
 arriscado: muda o padrêo de coisas que ninguém está olhando agora.
 

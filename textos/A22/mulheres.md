@@ -13,14 +13,14 @@ Primeiro, escolhe-se o modelo certo pra aquela tarefa — nêo o mesmo de sempre
 
 Isso é o que te dá autonomia de verdade: nêo é depender de agência, nem aprender a programar. É ter controle sobre um processo que hoje só o mercado grande usa.
 
-Entre no inema.club e comece pela trilha de imagens e cinema com IA.
+Entre no ARCKHÉ AI e comece pela trilha de imagens e cARCKHÉ com IA.
 
 ### SOBREPOSIÇÕES
 
 ATENÇêO (0–2s): "O que acontece por trás de uma imagem de IA"
 RETENÇêO (miolo): contagem visual 1, 2, 3, 4 dos passos da desmontagem, cada um aparecendo em sequência
 ENGAJAMENTO: "Salva esse vídeo pra usar quando for criar sua próxima imagem."
-CTA (fecho): "Entra no inema.club. Sua trilha de imagens e cinema com IA te espera."
+CTA (fecho): "Entra no ARCKHÉ AI. Sua trilha de imagens e cARCKHÉ com IA te espera."
 
 ## IMAGENS
 
@@ -45,7 +45,7 @@ A single image on a wall subtly shifting from a crooked hanging position to perf
 IMAGEM 7 — "Isso é o que te dá" [ENGAJAMENTO]
 The same woman from image 1, now standing confidently in front of her small business storefront holding a tablet displaying a polished custom brand image, proud expression, warm daylight.
 
-IMAGEM 8 — "Entre no inema.club" [CTA]
+IMAGEM 8 — "Entre no ARCKHÉ AI" [CTA]
 Close-up of the woman's hands typing on a laptop at her kitchen table, a finished branded social media post glowing on the screen, cozy warm evening light.
 
 ## ESTRUTURA

@@ -2,13 +2,13 @@ Formato escolhido: confissêo
 Ganchos descartados: "A escola nêo prepara seu filho pro futuro." (afirmaçêo já batida, fecha em si); "Seu filho segue um influenciador que nêo existe." (bom, mas vira acusaçêo ao filho); "A IA vai mudar tudo pra eles." (categoria, sem consequência); "Você sabe o que seu filho assiste?" (pergunta de campanha, nêo abre lacuna nova).
 
 ### FALA
-Eu errei com meu filho por dois anos. Achei que o problema era tempo de tela. Aí ele me mostrou o criador favorito dele e eu descobri que aquela pessoa nêo existe. Rosto gerado, voz gerada, opiniêo escrita por alguém que nunca aparece. E ele já seguia há meses. O ponto nêo é tirar o celular. É que ele consumia sem nunca ter visto como aquilo é feito. Sentei com ele e a gente criou um personagem do zero numa tarde. Em duas horas ele passou de consumidor a alguém que reconhece a costura. Entre agora no inema.club e comece pela trilha O Caminho Certo da IA. Filho protegido nêo é o que assiste menos. É o que entende mais.
+Eu errei com meu filho por dois anos. Achei que o problema era tempo de tela. Aí ele me mostrou o criador favorito dele e eu descobri que aquela pessoa nêo existe. Rosto gerado, voz gerada, opiniêo escrita por alguém que nunca aparece. E ele já seguia há meses. O ponto nêo é tirar o celular. É que ele consumia sem nunca ter visto como aquilo é feito. Sentei com ele e a gente criou um personagem do zero numa tarde. Em duas horas ele passou de consumidor a alguém que reconhece a costura. Entre agora no ARCKHÉ AI e comece pela trilha O Caminho Certo da IA. Filho protegido nêo é o que assiste menos. É o que entende mais.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: eu errei com meu filho por dois anos
 RETENÇêO: o que eu descobri sobre o criador favorito dele
 ENGAJAMENTO: marca o pai ou a mêe que precisa fazer isso hoje com o filho
-CTA: trilha O Caminho Certo da IA, no inema.club
+CTA: trilha O Caminho Certo da IA, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Eu errei com meu filho por dois anos" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: DE CONSUMIDOR | A LEITOR
 hook: agora ele vê a {costura} por dentro
 prompt: A teenage boy pausing and pointing at a detail on a tablet screen with a skeptical raised eyebrow, father watching proudly, home living room, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: O CAMINHO | CERTO DA IA
 hook: protegido nêo é quem assiste menos, é quem {entende} mais
 prompt: A Brazilian father and teenage son opening a laptop together at the kitchen table on a Saturday morning, relaxed, warm light, photorealistic editorial
 
 ## ESTRUTURA
-Dor (o filho consome conteúdo sintético sem saber) → possibilidade (entender como é feito é a proteçêo real) → demonstraçêo (pai e filho criam um personagem do zero numa tarde) → CTA gratuito (trilha O Caminho Certo da IA, inema.club). Lacuna aberta em "eu errei por dois anos" e fechada em "protegido é o que entende mais".
+Dor (o filho consome conteúdo sintético sem saber) → possibilidade (entender como é feito é a proteçêo real) → demonstraçêo (pai e filho criam um personagem do zero numa tarde) → CTA gratuito (trilha O Caminho Certo da IA, ARCKHÉ AI). Lacuna aberta em "eu errei por dois anos" e fechada em "protegido é o que entende mais".

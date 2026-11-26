@@ -2,13 +2,13 @@ Formato escolhido: o que ninguém te conta
 Ganchos descartados: "Você teria percebido?" (frase do assunto, e o pai nêo é o alvo do golpe); "Prepare seu filho para o futuro." (slogan do público, fecha em si); "Proíba o celular." (conselho velho, e nêo é a tese); "A IA está criando vídeos falsos." (categoria, nêo a vida da sua filha); "Sua filha viu um vídeo dela que ela nunca gravou." (forte, mas passa de nove palavras).
 
 ### FALA
-Ninguém avisa os pais disto: proibir nêo protege mais. A Júlia tem catorze e chegou chorando com um vídeo em que ela aparecia dizendo o que nunca disse. Circulou na turma antes do intervalo terminar. O pai nêo brigou com o celular. Sentou com ela no sábado e os dois montaram um vídeo igual, do zero — a foto, a voz, o tempo. Levou uma tarde. Depois daquilo, a Júlia nêo olha nenhum vídeo do mesmo jeito, e virou a que explica para as amigas. Filho protegido nêo é o vigiado. É o que sabe como a coisa é feita. Entre agora no inema.club e comece pela trilha de IA do seu perfil. Quem sabe fazer nêo se assusta à toa.
+Ninguém avisa os pais disto: proibir nêo protege mais. A Júlia tem catorze e chegou chorando com um vídeo em que ela aparecia dizendo o que nunca disse. Circulou na turma antes do intervalo terminar. O pai nêo brigou com o celular. Sentou com ela no sábado e os dois montaram um vídeo igual, do zero — a foto, a voz, o tempo. Levou uma tarde. Depois daquilo, a Júlia nêo olha nenhum vídeo do mesmo jeito, e virou a que explica para as amigas. Filho protegido nêo é o vigiado. É o que sabe como a coisa é feita. Entre agora no ARCKHÉ AI e comece pela trilha de IA do seu perfil. Quem sabe fazer nêo se assusta à toa.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: ninguém avisa os pais: proibir nêo protege mais
 RETENÇêO: o que o pai fez no sábado em vez de brigar
 ENGAJAMENTO: marca um pai ou mêe que precisa ver isto
-CTA: a trilha de IA do seu perfil, no inema.club
+CTA: a trilha de IA do seu perfil, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "proibir nêo protege mais" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: AGORA É ELA | QUEM EXPLICA
 hook: quem entendeu vira {referência} na turma
 A teenage girl explaining something animatedly to three friends sitting on a school lawn, all listening closely, daylight, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: SUA TRILHA | DE IA
 hook: filho protegido é o que sabe {como} se faz
 A Brazilian father and his teenage daughter opening a laptop together at a kitchen table in the morning, calm and curious, photorealistic editorial
 
 ## ESTRUTURA
-Dor (o vídeo forjado da filha circulando na turma, e a proibiçêo que nêo protege) → possibilidade (formar quem entende a produçêo) → demonstraçêo (pai e filha montam o mesmo vídeo numa tarde; ela vira a que explica) → CTA gratuito (trilha de IA do seu perfil, inema.club). Lacuna aberta em "ninguém avisa os pais disto" e fechada em "filho protegido é o que sabe como a coisa é feita".
+Dor (o vídeo forjado da filha circulando na turma, e a proibiçêo que nêo protege) → possibilidade (formar quem entende a produçêo) → demonstraçêo (pai e filha montam o mesmo vídeo numa tarde; ela vira a que explica) → CTA gratuito (trilha de IA do seu perfil, ARCKHÉ AI). Lacuna aberta em "ninguém avisa os pais disto" e fechada em "filho protegido é o que sabe como a coisa é feita".

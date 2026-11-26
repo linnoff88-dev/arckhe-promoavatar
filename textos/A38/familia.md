@@ -2,13 +2,13 @@ Formato escolhido: pergunta incômoda
 Ganchos descartados: "A escola nêo prepara seu filho para a IA." (ataque, e vira categoria); "Você quer o melhor para seu filho." (fecha em si, nêo abre nada); "Aprender IA é como alfabetizaçêo." (é a tese, nêo é gancho); "Seu filho já usa IA e você nêo sabe." (medo fabricado sem base no assunto).
 
 ### FALA
-Quem ensinou seu filho a ler? Você lembra, foi um ano inteiro de letra, sílaba, palavra. Agora responde: quem está ensinando ele a usar IA? Ninguém. Ele copia prompt de vídeo, cola resposta no trabalho da escola e acha que sabe. É o mesmo que decorar frase sem nunca ter aprendido as letras. A Cláudia sentou com o filho de treze anos e fizeram juntos o caminho do começo: como a IA entende contexto, por que ela erra, como escrever um pedido próprio. Em um mês ele parou de colar e começou a construir. Entre agora no inema.club e comece pela trilha O Caminho Certo da IA. Alfabetizar de novo é com você.
+Quem ensinou seu filho a ler? Você lembra, foi um ano inteiro de letra, sílaba, palavra. Agora responde: quem está ensinando ele a usar IA? Ninguém. Ele copia prompt de vídeo, cola resposta no trabalho da escola e acha que sabe. É o mesmo que decorar frase sem nunca ter aprendido as letras. A Cláudia sentou com o filho de treze anos e fizeram juntos o caminho do começo: como a IA entende contexto, por que ela erra, como escrever um pedido próprio. Em um mês ele parou de colar e começou a construir. Entre agora no ARCKHÉ AI e comece pela trilha O Caminho Certo da IA. Alfabetizar de novo é com você.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: quem está ensinando seu filho a usar IA?
 RETENÇêO: a resposta é ninguém — e o que isso está formando
 ENGAJAMENTO: marca o pai ou a mêe que precisa ouvir esta pergunta
-CTA: trilha O Caminho Certo da IA, no inema.club
+CTA: trilha O Caminho Certo da IA, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Quem ensinou seu filho a ler?" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: PAROU DE COLAR | COMEÇOU A CRIAR
 hook: agora ele faz algo que ninguém {mandou}
 prompt: A teenager showing a laptop screen to his mother with a proud grin at a kitchen table, mother leaning in impressed, evening light, photorealistic, screen not readable
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: O CAMINHO CERTO | DA IA
 hook: alfabetizar de novo é com {você}
 prompt: A parent and teenager opening a laptop together at a kitchen table in the morning, breakfast plates pushed aside, photorealistic editorial
 
 ## ESTRUTURA
-Dor (o filho usando IA sem ninguém ensinando) → possibilidade (repetir a alfabetizaçêo, agora em IA, junto) → demonstraçêo (Cláudia e o filho de treze anos, do copiar ao construir em um mês) → CTA gratuito (trilha O Caminho Certo da IA, inema.club). Lacuna aberta na pergunta "quem está ensinando ele" e fechada em "alfabetizar de novo é com você".
+Dor (o filho usando IA sem ninguém ensinando) → possibilidade (repetir a alfabetizaçêo, agora em IA, junto) → demonstraçêo (Cláudia e o filho de treze anos, do copiar ao construir em um mês) → CTA gratuito (trilha O Caminho Certo da IA, ARCKHÉ AI). Lacuna aberta na pergunta "quem está ensinando ele" e fechada em "alfabetizar de novo é com você".

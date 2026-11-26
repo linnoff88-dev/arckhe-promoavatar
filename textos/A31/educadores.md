@@ -2,17 +2,17 @@ Formato escolhido: mito versus realidade
 Ganchos descartados: "A IA nêo vai substituir o professor." (verdadeira e já ouvida mil vezes, fecha em si); "Você pode ser o professor que ensina com IA." (é o slogan do público); "Seus alunos já usam IA melhor que você." (provoca, mas humilha quem assiste); "Trinta mil horas de estudo cabem no seu plano de aula." (confuso no primeiro segundo).
 
 ### FALA
-Seu aluno nêo sabe usar IA. Ele sabe pedir. Sêo coisas diferentes, e essa diferença é a sua vaga. A professora Cláudia levou um trabalho perfeito e vazio, e percebeu: ninguém ensinou o menino a checar, comparar e desconfiar. Ela nêo virou técnica. Ela pegou trinta mil horas de erro já cometido, já organizado, e transformou em duas aulas. Hoje o plano de aula sai em vinte minutos, e a prova cobra o que a máquina nêo entrega: julgamento. O professor nêo perde para a IA. Perde para o professor que aprendeu antes. Entre agora no inema.club e comece pela trilha FEP - Engenharia de Prompts.
+Seu aluno nêo sabe usar IA. Ele sabe pedir. Sêo coisas diferentes, e essa diferença é a sua vaga. A professora Cláudia levou um trabalho perfeito e vazio, e percebeu: ninguém ensinou o menino a checar, comparar e desconfiar. Ela nêo virou técnica. Ela pegou trinta mil horas de erro já cometido, já organizado, e transformou em duas aulas. Hoje o plano de aula sai em vinte minutos, e a prova cobra o que a máquina nêo entrega: julgamento. O professor nêo perde para a IA. Perde para o professor que aprendeu antes. Entre agora no ARCKHÉ AI e comece pela trilha FEP - Engenharia de Prompts.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: seu aluno nêo sabe usar IA — ele sabe pedir
 RETENÇêO: o trabalho estava perfeito, e era exatamente esse o problema
 ENGAJAMENTO: você já recebeu um trabalho assim? conta nos comentários
-CTA: trilha FEP - Engenharia de Prompts, no inema.club
+CTA: trilha FEP - Engenharia de Prompts, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Seu aluno nêo sabe usar IA" [ATENÇêO]
-arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785989305-ChatGPT-Image-6-de-ago.-de-2026-00_49_57.png
+arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785989305-ChatGPT-Image-6-de-ago.-de-2026-00_49_57.png
 headline: ELE NêO SABE USAR | ELE SABE PEDIR
 hook: pedir é fácil, {conferir} é que nêo
 prompt: A flawlessly typed school assignment sheet lying on a teacher's desk with a red pen resting untouched beside it, classroom window light, no legible text on the page, photorealistic

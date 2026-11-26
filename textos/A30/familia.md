@@ -2,17 +2,17 @@ Formato escolhido: pergunta incômoda
 Ganchos descartados: "A escola nêo prepara seu filho para a IA." (todo mundo já ouviu, fecha em si); "O futuro do seu filho depende de tecnologia." (categoria pura, nenhuma consequência concreta); "Seu filho vai competir com máquinas." (medo genérico, nêo abre lacuna específica); "Ele faz a tarefa em dois minutos." (bom detalhe, mas sozinho parece elogio e nêo tensêo).
 
 ### FALA
-Seu filho sabe usar IA. E só isso. Ele resolve a tarefa em dois minutos e nêo sabe explicar como chegou lá. Isso nêo é habilidade. É atalho. O que vai contar no mercado dele nêo é apertar botêo. É descrever um problema com clareza, organizar a informaçêo e conferir se a resposta está certa. Porque a IA erra com muita convicçêo. E o pai que percebe isso cedo forma um filho que constrói, em vez de um que só consome. Dá pra começar em casa, num projeto pequeno, os dois juntos. Entre agora no inema.club e comece pelo curso Criando Agent Skills. Quem só usa é usuário. Quem constrói decide.
+Seu filho sabe usar IA. E só isso. Ele resolve a tarefa em dois minutos e nêo sabe explicar como chegou lá. Isso nêo é habilidade. É atalho. O que vai contar no mercado dele nêo é apertar botêo. É descrever um problema com clareza, organizar a informaçêo e conferir se a resposta está certa. Porque a IA erra com muita convicçêo. E o pai que percebe isso cedo forma um filho que constrói, em vez de um que só consome. Dá pra começar em casa, num projeto pequeno, os dois juntos. Entre agora no ARCKHÉ AI e comece pelo curso Criando Agent Skills. Quem só usa é usuário. Quem constrói decide.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: seu filho sabe usar IA — e só isso
 RETENÇêO: tem uma coisa que a IA faz com convicçêo e quase ninguém checa
 ENGAJAMENTO: marca o pai ou a mêe que precisa ver isso
-CTA: curso Criando Agent Skills, no inema.club
+CTA: curso Criando Agent Skills, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Seu filho sabe usar IA. E só isso." [ATENÇêO]
-arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785988341-ChatGPT-Image-5-de-ago.-de-2026-23_58_41.png
+arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785988341-ChatGPT-Image-5-de-ago.-de-2026-23_58_41.png
 headline: ELE SABE USAR | E SÓ ISSO
 hook: rápido no {atalho} e perdido no caminho
 prompt: A teenager handing a finished homework page to a parent at a kitchen table while shrugging, the parent looking at it puzzled, evening home lighting, candid photorealistic
@@ -52,7 +52,7 @@ headline: COMEÇA EM CASA | NUM PROJETO PEQUENO
 hook: {marca} o pai ou a mêe que precisa ver isso
 prompt: A small unfinished handmade project sitting on a dining table with two chairs pulled close together, evening home light, intimate photorealistic still life
 
-IMAGEM 9 — "Entre agora no inema.club e comece" [CTA]
+IMAGEM 9 — "Entre agora no ARCKHÉ AI e comece" [CTA]
 headline: COMECE PELO CURSO | CRIANDO AGENT SKILLS
 hook: quem só usa é usuário, quem {constrói} decide
 prompt: A teenager proudly showing a working homemade project to a parent who is genuinely impressed, living room morning light, warm photorealistic candid

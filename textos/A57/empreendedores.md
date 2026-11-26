@@ -8,14 +8,14 @@ Antes de abrir as vagas, ela sentou com uma pessoa de tecnologia. Nêo pra compr
 Cada vazamento virou um sistema interno. Feito por duas pessoas, nêo por um departamento.
 A consequência inesperada é essa: ela cresceu sem inchar. E a margem, que sempre sumia no crescimento, ficou.
 Especialista do setor mais pessoa de tecnologia. É essa a dupla que está montando negócio novo.
-Entre agora no inema.club e comece pela trilha AI Strategy Factory.
+Entre agora no ARCKHÉ AI e comece pela trilha AI Strategy Factory.
 Crescer nêo é aumentar a folha. É aumentar a capacidade.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 **ATENÇêO (0–2s)** — ELA CANCELOU | CINCO CONTRATAÇÕES
 **RETENÇêO (miolo)** — os três vazamentos de dinheiro aparecem numerados; o terceiro é o que quase nenhum dono enxerga porque nêo aparece em nota fiscal.
 **ENGAJAMENTO** — Comenta onde o dinheiro vaza no seu negócio. Eu aponto por onde começar.
-**CTA (fecho)** — ENTRE AGORA NO INEMA.CLUB
+**CTA (fecho)** — ENTRE AGORA NO ARCKHÉ AI
 
 ### IMAGENS
 IMAGEM 1 — "Ela demitiu o plano de contratar" [ATENÇêO]
@@ -41,17 +41,17 @@ Close-up of the same order form being typed twice on two different screens on th
 IMAGEM 5 — "Cada vazamento virou um sistema interno"
 headline: CADA VAZAMENTO | VIROU SISTEMA
 hook: Feito por {duas pessoas}, nêo por um departamento
-A quiet office after hours where a single screen keeps processing while the room is empty and tidy, cinematic wide shot, monitor glow abstract
+A quiet office after hours where a single screen keeps processing while the room is empty and tidy, cARCKHÉtic wide shot, monitor glow abstract
 
 IMAGEM 6 — "ela cresceu sem inchar" [ENGAJAMENTO]
 headline: CRESCEU | SEM INCHAR
 hook: Mais clientes atendidos com {a mesma equipe}
 A loading dock with many more packages going out than before while the same two employees work calmly, morning light, documentary photography, boxes unbranded
 
-IMAGEM 7 — "Entre agora no inema.club" [CTA]
+IMAGEM 7 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: NêO É FOLHA | É CAPACIDADE
 hook: Margem que sempre sumia no crescimento {ficou}
-A small business owner locking up the shop early with the lights of the operation still running softly inside, dusk, cinematic still, no signage
+A small business owner locking up the shop early with the lights of the operation still running softly inside, dusk, cARCKHÉtic still, no signage
 
 ### ESTRUTURA
-Dor (crescer significa inchar e perder margem) → possibilidade (dupla especialista do setor + pessoa de tecnologia) → demonstraçêo (os vazamentos viram sistemas internos) → nome da coisa (sistema interno feito a dois, nêo departamento) → CTA gratuito (trilha AI Strategy Factory no inema.club) → frase-regra final.
+Dor (crescer significa inchar e perder margem) → possibilidade (dupla especialista do setor + pessoa de tecnologia) → demonstraçêo (os vazamentos viram sistemas internos) → nome da coisa (sistema interno feito a dois, nêo departamento) → CTA gratuito (trilha AI Strategy Factory no ARCKHÉ AI) → frase-regra final.

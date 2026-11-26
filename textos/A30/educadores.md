@@ -2,17 +2,17 @@ Formato escolhido: mito versus realidade
 Ganchos descartados: "A IA nêo vai substituir o professor." (frase já batida, todo mundo fecha o sentido sozinho); "Você pode ser o professor que ensina com IA." (é a promessa, nêo gancho, e fecha em si); "Seus alunos já usam IA melhor que você." (provoca, mas ataca o público em vez de abrir lacuna); "Pedir nota pro chatbot nêo corrige nada." (bom, porém entrega a conclusêo antes da história).
 
 ### FALA
-A professora que usa IA nêo corrige mais rápido. A Cláudia tentou. Colou a redaçêo do aluno, pediu uma nota, e veio um parecer bonito e genérico que nêo servia pra aquela turma. Faltava o que só ela tem: o critério dela, o que a turma já estudou, onde aquele aluno trava sempre. Quando isso entra escrito, junto do texto, a devolutiva sai no nível da sala dela. E aí sim o tempo aparece. O mito é que a IA substitui o professor. A realidade é que ela amplifica quem tem método e denuncia quem nêo tem. Entre agora no inema.club e comece pela trilha de Engenharia de Contexto. Sem o seu critério, sobra opiniêo bem escrita.
+A professora que usa IA nêo corrige mais rápido. A Cláudia tentou. Colou a redaçêo do aluno, pediu uma nota, e veio um parecer bonito e genérico que nêo servia pra aquela turma. Faltava o que só ela tem: o critério dela, o que a turma já estudou, onde aquele aluno trava sempre. Quando isso entra escrito, junto do texto, a devolutiva sai no nível da sala dela. E aí sim o tempo aparece. O mito é que a IA substitui o professor. A realidade é que ela amplifica quem tem método e denuncia quem nêo tem. Entre agora no ARCKHÉ AI e comece pela trilha de Engenharia de Contexto. Sem o seu critério, sobra opiniêo bem escrita.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: usar IA nêo faz você corrigir mais rápido
 RETENÇêO: faltava uma coisa que só o professor tem — e ela é dita no meio
 ENGAJAMENTO: marca um professor que precisa ouvir isso
-CTA: trilha de Engenharia de Contexto, no inema.club
+CTA: trilha de Engenharia de Contexto, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "A professora que usa IA nêo corrige" [ATENÇêO]
-arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785988341-ChatGPT-Image-5-de-ago.-de-2026-23_58_41.png
+arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785988341-ChatGPT-Image-5-de-ago.-de-2026-23_58_41.png
 headline: USOU IA | E A PILHA CONTINUA
 hook: a tecnologia entrou e a {pilha} nêo diminuiu
 prompt: A tall stack of handwritten student essays on a teacher's kitchen table late at night, red pen resting on top, only two pages marked, warm lamp light, photorealistic
@@ -52,7 +52,7 @@ headline: AMPLIFICA QUEM TEM | DENUNCIA QUEM NêO
 hook: {marca} um professor que precisa ouvir isso hoje
 prompt: A teacher's voice reaching a large auditorium of listeners through simple speakers on stands, wide interior, warm stage light, photorealistic
 
-IMAGEM 9 — "Entre agora no inema.club e comece" [CTA]
+IMAGEM 9 — "Entre agora no ARCKHÉ AI e comece" [CTA]
 headline: COMECE PELA TRILHA | ENGENHARIA DE CONTEXTO
 hook: sem o seu critério sobra {opiniêo} bem escrita
 prompt: A teacher closing a much smaller stack of corrected papers with a calm satisfied expression, morning classroom light, hopeful documentary photorealistic

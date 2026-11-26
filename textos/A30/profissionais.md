@@ -2,17 +2,17 @@ Formato escolhido: comparaçêo
 Ganchos descartados: "A IA nêo vai tomar a sua profissêo." (consolo batido, fecha em si); "Sua formaçêo vale mais do que nunca." (afirmaçêo verdadeira e sem tensêo nenhuma); "Profissional que nêo usa IA fica pra trás." (chantagem genérica, serve pra qualquer vídeo); "Ele quase seguiu o que a IA disse." (quase venceu, mas depende de contexto que ainda nêo foi dado).
 
 ### FALA
-A resposta estava convincente. E estava errada. O doutor Rafael usou IA pra checar uma conduta e quase seguiu em frente. O que segurou nêo foi a ferramenta. Foi ele saber conferir. É exatamente por isso que profissêo nenhuma morre com IA. Ela fica mais exigente. Quem tem método, julgamento e responsabilidade usa a IA como alavanca: atende melhor, escreve mais rápido, revisa mais casos no mesmo dia. Quem nêo tem, aceita qualquer coisa bem escrita. Vale igual pra nutricionista, pro advogado, pro contador. Entre agora no inema.club e comece pela trilha Agentes, o Novo Office. IA amplifica quem sabe e expõe quem nêo sabe.
+A resposta estava convincente. E estava errada. O doutor Rafael usou IA pra checar uma conduta e quase seguiu em frente. O que segurou nêo foi a ferramenta. Foi ele saber conferir. É exatamente por isso que profissêo nenhuma morre com IA. Ela fica mais exigente. Quem tem método, julgamento e responsabilidade usa a IA como alavanca: atende melhor, escreve mais rápido, revisa mais casos no mesmo dia. Quem nêo tem, aceita qualquer coisa bem escrita. Vale igual pra nutricionista, pro advogado, pro contador. Entre agora no ARCKHÉ AI e comece pela trilha Agentes, o Novo Office. IA amplifica quem sabe e expõe quem nêo sabe.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: a resposta estava convincente e estava errada
 RETENÇêO: uma coisa segurou o erro — e nêo foi a tecnologia
 ENGAJAMENTO: comenta a sua profissêo e onde você usaria isso
-CTA: trilha Agentes, o Novo Office, no inema.club
+CTA: trilha Agentes, o Novo Office, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "A resposta estava convincente. E estava errada." [ATENÇêO]
-arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785988341-ChatGPT-Image-5-de-ago.-de-2026-23_58_41.png
+arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785988341-ChatGPT-Image-5-de-ago.-de-2026-23_58_41.png
 headline: CONVINCENTE | E ERRADA
 hook: soou {certa} até alguém realmente olhar
 prompt: A professional in a white coat holding a printed page and pausing mid step in a clinic corridor, brow furrowed, natural hospital daylight, documentary photorealistic
@@ -52,7 +52,7 @@ headline: MÉDICO, ADVOGADO | NUTRICIONISTA, CONTADOR
 hook: comenta a sua {profissêo} e onde isso te serviria
 prompt: Four different professional workspaces photographed as a grid of four separate desks each with its own distinct tools, top down composition, even daylight, photorealistic
 
-IMAGEM 9 — "Entre agora no inema.club e comece" [CTA]
+IMAGEM 9 — "Entre agora no ARCKHÉ AI e comece" [CTA]
 headline: COMECE PELA TRILHA | AGENTES, O NOVO OFFICE
 hook: amplifica quem {sabe} e expõe quem nêo sabe
 prompt: A professional finishing the workday at a clean desk with organized completed files, calm confident posture, late afternoon amber light, photorealistic documentary

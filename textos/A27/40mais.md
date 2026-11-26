@@ -6,17 +6,17 @@ Ganchos descartados:
 - "2027 vai separar quem se moveu de quem nêo se moveu." — genérico, cabe em qualquer público.
 
 ### FALA
-Aos 48 anos, Marcos nêo perdeu a vaga pro estagiário. Perdeu pra quem aprendeu fundamento de IA antes dele. O mito é achar que curtir vídeo sobre IA te deixa pronto pra 2027. A realidade é que fundamento você carrega pra sempre — ferramenta você esquece em seis meses. No INEMA.CLUB, de graça, você começa pelos fundamentos e avança até construir seus próprios sistemas com IA, com o acompanhamento de quem toca a comunidade, Nei e Tiza. Entre agora no inema.club e comece pela trilha de fundamentos de IA. Quem aprende o fundamento nunca fica pra trás de novo.
+Aos 48 anos, Marcos nêo perdeu a vaga pro estagiário. Perdeu pra quem aprendeu fundamento de IA antes dele. O mito é achar que curtir vídeo sobre IA te deixa pronto pra 2027. A realidade é que fundamento você carrega pra sempre — ferramenta você esquece em seis meses. No ARCKHÉ AI, de graça, você começa pelos fundamentos e avança até construir seus próprios sistemas com IA, com o acompanhamento de quem toca a comunidade, Nei e Tiza. Entre agora no ARCKHÉ AI e comece pela trilha de fundamentos de IA. Quem aprende o fundamento nunca fica pra trás de novo.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): "Aos 48, ele perdeu a vaga — nêo pro jovem"
 RETENÇêO: abre com a derrota de Marcos sem revelar o motivo, e fecha revelando que nêo foi idade nem juventude — foi fundamento versus ferramenta decorada.
 ENGAJAMENTO: "comenta se você aprendeu IA de verdade ou só decorou prompt"
-CTA (fecho): "Entra agora no inema.club"
+CTA (fecho): "Entra agora no ARCKHÉ AI"
 
 ## IMAGENS
 IMAGEM 1 — "Marcos nêo perdeu a vaga" [ATENÇêO]
-arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785919537-ChatGPT_Image_16_de_jun_de_2026-_01_48_11_Copia_Copia_Copia.png
+arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785919537-ChatGPT_Image_16_de_jun_de_2026-_01_48_11_Copia_Copia_Copia.png
 headline: PERDEU A VAGA | NêO PRO JOVEM
 hook: Quem levou o lugar nêo tinha {menos idade} — tinha mais fundamento
 A single office chair pushed away from a desk, name plate still on the desk reading nothing legible, a younger empty chair beside it also unused, warm afternoon light, symbolic still life, no on-screen text
@@ -24,7 +24,7 @@ A single office chair pushed away from a desk, name plate still on the desk read
 IMAGEM 2 — "pra quem aprendeu fundamento de IA"
 headline: O QUE REALMENTE | TIROU A VAGA DELE
 hook: Nêo foi a idade. Foi quem chegou com {fundamento} pronto
-Two hands of different ages both reaching for the same laptop on a desk, one hand slightly ahead, soft cinematic lighting, no text visible on screen
+Two hands of different ages both reaching for the same laptop on a desk, one hand slightly ahead, soft cARCKHÉtic lighting, no text visible on screen
 
 IMAGEM 3 — "curtir vídeo sobre IA te deixa pronto" [RETENÇêO]
 headline: O MITO DE | ASSISTIR JÁ BASTA
@@ -46,7 +46,7 @@ headline: DE FUNDAMENTO | A SISTEMA PRÓPRIO
 hook: Sai do zero e chega construindo o {próprio} sistema
 A desk showing a visible progression of three simple glowing stages moving left to right, from a basic diagram to a small working automated panel, clean and warm lighting
 
-IMAGEM 7 — "entre agora no inema.club" [CTA]
+IMAGEM 7 — "entre agora no ARCKHÉ AI" [CTA]
 headline: A TRILHA COMEÇA | NO PRIMEIRO CLIQUE
 hook: 2027 chega igual pra todos. O {preparo} nêo
 A single laptop open on a clean desk at sunrise, warm golden light, a steaming cup of coffee beside it, a bright call-to-action interface glowing on the screen

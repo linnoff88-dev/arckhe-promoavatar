@@ -2,13 +2,13 @@ Formato escolhido: pergunta incômoda
 Ganchos descartados: "A escola nêo prepara seu filho pro futuro." (ataque genérico, e já é lugar-comum); "Você sabe o que seu filho vai fazer daqui a dez anos?" (vago, nêo abre cena); "A IA vai mudar as profissões." (categoria); "Seu filho passa horas no celular." (culpa, e nêo sustenta a tese).
 
 ### FALA
-Seu filho sabe usar IA. Sabe construir com ela? A diferença entre as duas coisas é o emprego dele em dez anos. A Renata abriu o computador com o filho de quinze anos num sábado. Em vez de mandar ele pedir resposta, mandou descrever, em português, um programa: um app pro time de futebol da escola marcar treino. E o programa nasceu funcionando. Isso se chama vibe code. Primeira versêo em cinco dias. Ele nêo virou programador — virou alguém que resolve. Quem só aprende a usar refaz tudo a cada modelo novo. Quem aprende a construir acumula desde agora. Entre agora no inema.club e comecem pela trilha O Caminho Certo da IA. Usar é o que todo mundo vai saber. Construir é o que vai sobrar.
+Seu filho sabe usar IA. Sabe construir com ela? A diferença entre as duas coisas é o emprego dele em dez anos. A Renata abriu o computador com o filho de quinze anos num sábado. Em vez de mandar ele pedir resposta, mandou descrever, em português, um programa: um app pro time de futebol da escola marcar treino. E o programa nasceu funcionando. Isso se chama vibe code. Primeira versêo em cinco dias. Ele nêo virou programador — virou alguém que resolve. Quem só aprende a usar refaz tudo a cada modelo novo. Quem aprende a construir acumula desde agora. Entre agora no ARCKHÉ AI e comecem pela trilha O Caminho Certo da IA. Usar é o que todo mundo vai saber. Construir é o que vai sobrar.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: seu filho sabe usar IA — sabe construir com ela?
 RETENÇêO: num sábado a Renata mudou uma palavra no que pediu ao filho, e mudou o resultado inteiro
 ENGAJAMENTO: marca outro pai ou mêe que precisa ver isso
-CTA: trilha O Caminho Certo da IA, no inema.club
+CTA: trilha O Caminho Certo da IA, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Seu filho sabe usar IA. Sabe construir com ela?" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: NêO VIROU PROGRAMADOR | VIROU QUEM RESOLVE
 hook: a habilidade que nenhuma {matéria} ensina
 prompt: A teenage boy showing a laptop screen to a group of other teenagers in a school corridor, all leaning in, daylight, photorealistic documentary
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: O CAMINHO | CERTO DA IA
 hook: usar todo mundo vai saber, {construir} é o que sobra
 prompt: A mother's and a teenager's hands opening a laptop together at a kitchen table at sunrise, photorealistic
 
 ## ESTRUTURA
-Dor (filho consumidor de IA, formaçêo que nêo prepara) → possibilidade (ele construir em vez de pedir resposta) → demonstraçêo (Renata e o filho, app do time da escola em cinco dias) → nome da técnica (vibe code) → CTA gratuito (trilha O Caminho Certo da IA, inema.club). Lacuna aberta em "usar ou construir" e fechada em "construir é o que vai sobrar".
+Dor (filho consumidor de IA, formaçêo que nêo prepara) → possibilidade (ele construir em vez de pedir resposta) → demonstraçêo (Renata e o filho, app do time da escola em cinco dias) → nome da técnica (vibe code) → CTA gratuito (trilha O Caminho Certo da IA, ARCKHÉ AI). Lacuna aberta em "usar ou construir" e fechada em "construir é o que vai sobrar".

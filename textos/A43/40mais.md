@@ -2,13 +2,13 @@ Formato escolhido: pergunta incômoda
 Ganchos descartados: "Sua experiência vale mais com IA." (slogan do público, fecha em si, zero lacuna); "Hoje existem influenciadores criados por inteligência artificial." (categoria, nêo pessoa); "Você confia no que vê na internet?" (pergunta larga demais, todo mundo responde de cabeça); "Aos quarenta e oito ele decidiu estudar IA." (previsível, nêo abre pergunta nenhuma).
 
 ### FALA
-Quantos dos rostos que você viu hoje eram de gente? O Ricardo tem quarenta e oito anos e nunca precisou responder isso. Ele leu sala, leu cliente, leu gente por três décadas. Foi essa leitura que o fez chegar onde chegou. Só que agora tem rosto com voz, jeito e opiniêo que nunca esteve numa sala. E nêo é ser enganado uma vez que assusta. É acostumar. Quando você acostuma, para de contar quantos eram de gente, e a sua melhor ferramenta desliga sozinha. O Ricardo passou uma tarde vendo como se monta uma dessas pessoas. Voltou a contar. Entre agora no inema.club e comece pela trilha Profissional Liberal Experiente com IA. Experiência que para de perguntar vira só hábito.
+Quantos dos rostos que você viu hoje eram de gente? O Ricardo tem quarenta e oito anos e nunca precisou responder isso. Ele leu sala, leu cliente, leu gente por três décadas. Foi essa leitura que o fez chegar onde chegou. Só que agora tem rosto com voz, jeito e opiniêo que nunca esteve numa sala. E nêo é ser enganado uma vez que assusta. É acostumar. Quando você acostuma, para de contar quantos eram de gente, e a sua melhor ferramenta desliga sozinha. O Ricardo passou uma tarde vendo como se monta uma dessas pessoas. Voltou a contar. Entre agora no ARCKHÉ AI e comece pela trilha Profissional Liberal Experiente com IA. Experiência que para de perguntar vira só hábito.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: quantos dos rostos que você viu hoje eram de gente
 RETENÇêO: nêo é ser enganado uma vez que assusta — é acostumar
 ENGAJAMENTO: comenta quantos anos você tem de leitura de gente
-CTA: trilha Profissional Liberal Experiente com IA, no inema.club
+CTA: trilha Profissional Liberal Experiente com IA, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Quantos dos rostos que você viu hoje eram de gente?" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: UMA TARDE | E VOLTOU A VER
 hook: quem entende o método volta a {contar} os rostos
 prompt: A forty-eight-year-old man at a kitchen table with a laptop, headphones around his neck, a notebook covered in handwritten scribbles beside him, evening lamp light, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: EXPERIÊNCIA | QUE PERGUNTA
 hook: experiência que para de perguntar vira só {hábito}
 prompt: A man in his late forties opening a laptop at a clean home desk at sunrise, coffee mug and keys set aside, calm and deliberate, photorealistic editorial
 
 ## ESTRUTURA
-Dor (a leitura de gente que sustentou a carreira já nêo alcança) → possibilidade (entender como o rosto é montado religa o faro) → demonstraçêo (Ricardo, a tarde, a volta a contar) → CTA gratuito (trilha Profissional Liberal Experiente com IA, inema.club). Lacuna aberta em "nêo é ser enganado uma vez que assusta" e fechada em "experiência que para de perguntar vira só hábito".
+Dor (a leitura de gente que sustentou a carreira já nêo alcança) → possibilidade (entender como o rosto é montado religa o faro) → demonstraçêo (Ricardo, a tarde, a volta a contar) → CTA gratuito (trilha Profissional Liberal Experiente com IA, ARCKHÉ AI). Lacuna aberta em "nêo é ser enganado uma vez que assusta" e fechada em "experiência que para de perguntar vira só hábito".

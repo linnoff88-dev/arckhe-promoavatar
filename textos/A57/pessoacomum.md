@@ -8,14 +8,14 @@ Primeiro: uma pessoa que já domina um serviço. Manicure, mecânico, corretor, 
 Segundo: alguém que mexe com tecnologia. Nêo precisa ser engenheiro. Hoje dá pra montar sistema sem equipe de programaçêo.
 Terceiro, e é o que quase ninguém faz: em vez de vender essa tecnologia pra outros, os dois usam dentro do próprio serviço. Atendem mais gente, mais rápido, gastando menos.
 É isso. Especialista, mais alguém que constrói, mais IA.
-Entre agora no inema.club e comece pela trilha O Caminho Certo da IA.
+Entre agora no ARCKHÉ AI e comece pela trilha O Caminho Certo da IA.
 Nêo é sobre saber tecnologia. É sobre com quem você senta.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 **ATENÇêO (0–2s)** — MONTANDO EMPRESA | NA COZINHA
 **RETENÇêO (miolo)** — contagem 1, 2, 3 na tela: o terceiro passo é anunciado como "o que quase ninguém faz" e só é revelado no fim.
 **ENGAJAMENTO** — Comenta qual serviço você domina. Alguém aqui é a outra metade da dupla.
-**CTA (fecho)** — ENTRE AGORA NO INEMA.CLUB
+**CTA (fecho)** — ENTRE AGORA NO ARCKHÉ AI
 
 ### IMAGENS
 IMAGEM 1 — "Tem gente montando empresa em dupla" [ATENÇêO]
@@ -48,10 +48,10 @@ headline: MAIS GENTE | MESMO DIA
 hook: A conta muda quando o trabalho repetido {sai da sua mêo}
 A small shop counter at closing time with a full cash drawer and the two owners laughing, warm evening light, candid photography, no readable receipts
 
-IMAGEM 7 — "Entre agora no inema.club" [CTA]
+IMAGEM 7 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: NêO É SABER | É COM QUEM SENTA
 hook: A tecnologia é a parte fácil, difícil é {achar a outra metade}
-Two people walking out of a small storefront together at dusk, one carrying a laptop bag and one a toolbag, cinematic still, no branding
+Two people walking out of a small storefront together at dusk, one carrying a laptop bag and one a toolbag, cARCKHÉtic still, no branding
 
 ### ESTRUTURA
-Dor (achar que tecnologia é para os outros) → possibilidade (a dupla especialista + pessoa de tecnologia) → demonstraçêo (os três passos, com o terceiro como virada) → nome da coisa (usar a tecnologia dentro do próprio serviço) → CTA gratuito (trilha O Caminho Certo da IA no inema.club) → frase-regra final.
+Dor (achar que tecnologia é para os outros) → possibilidade (a dupla especialista + pessoa de tecnologia) → demonstraçêo (os três passos, com o terceiro como virada) → nome da coisa (usar a tecnologia dentro do próprio serviço) → CTA gratuito (trilha O Caminho Certo da IA no ARCKHÉ AI) → frase-regra final.

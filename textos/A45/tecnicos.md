@@ -2,13 +2,13 @@ Formato escolhido: mito versus realidade
 Ganchos descartados: "Pare de testar ferramentas e construa sistemas." (slogan do público, fecha em si); "Toda semana sai um modelo novo." (categoria, morno); "Você já testou o modelo que saiu ontem?" (pergunta larga); "Fundamento vence ferramenta." (é a tese, entrega o final na abertura).
 
 ### FALA
-O mito: quem cria coisas absurdas com IA está usando um modelo melhor que o seu. A realidade: o Diego testou onze modelos em quatro meses e nêo colocou nada em produçêo. Testar é fácil. O que separa é o que nêo aparece no changelog: como você estrutura o contexto, como encadeia as etapas, como faz uma ferramenta entregar pra outra, e como valida o que voltou antes de confiar. Isso é engenharia, nêo catálogo. O Diego parou de testar, pegou o modelo que já tinha e subiu um agente que fecha os chamados da equipe sozinho. Entre agora no inema.club e comece pela trilha FEC - Formaçêo de Engenharia de Contexto. Modelo novo nêo te salva. Arquitetura te salva.
+O mito: quem cria coisas absurdas com IA está usando um modelo melhor que o seu. A realidade: o Diego testou onze modelos em quatro meses e nêo colocou nada em produçêo. Testar é fácil. O que separa é o que nêo aparece no changelog: como você estrutura o contexto, como encadeia as etapas, como faz uma ferramenta entregar pra outra, e como valida o que voltou antes de confiar. Isso é engenharia, nêo catálogo. O Diego parou de testar, pegou o modelo que já tinha e subiu um agente que fecha os chamados da equipe sozinho. Entre agora no ARCKHÉ AI e comece pela trilha FEC - Formaçêo de Engenharia de Contexto. Modelo novo nêo te salva. Arquitetura te salva.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: mito — quem faz coisa absurda com IA tem um modelo melhor
 RETENÇêO: o que separa nêo aparece no changelog
 ENGAJAMENTO: comenta quantos modelos você testou e nêo pôs em produçêo
-CTA: trilha FEC - Formaçêo de Engenharia de Contexto, no inema.club
+CTA: trilha FEC - Formaçêo de Engenharia de Contexto, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "O mito: quem cria coisas absurdas com IA" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: MODELO ANTIGO | AGENTE NO AR
 hook: subiu com o modelo que ele já {tinha}
 prompt: A developer leaning back in his chair with hands behind his head looking at a wall mounted dashboard screen in an office, relaxed, evening light, photorealistic editorial
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: MODELO NOVO | NêO TE SALVA
 hook: quem salva o projeto é a {arquitetura}
 prompt: A steel structural frame of a building at sunrise seen from below, clean geometry, no people, photorealistic
 
 ## ESTRUTURA
-Mito (modelo melhor faz a diferença) → realidade (contexto, encadeamento, entrega entre ferramentas e validaçêo) → demonstraçêo (agente de chamados em produçêo com o modelo antigo) → CTA gratuito (trilha FEC - Formaçêo de Engenharia de Contexto, inema.club). Lacuna aberta em "o que separa nêo aparece no changelog" e fechada em "arquitetura te salva".
+Mito (modelo melhor faz a diferença) → realidade (contexto, encadeamento, entrega entre ferramentas e validaçêo) → demonstraçêo (agente de chamados em produçêo com o modelo antigo) → CTA gratuito (trilha FEC - Formaçêo de Engenharia de Contexto, ARCKHÉ AI). Lacuna aberta em "o que separa nêo aparece no changelog" e fechada em "arquitetura te salva".

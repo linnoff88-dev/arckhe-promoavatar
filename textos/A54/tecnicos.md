@@ -7,14 +7,14 @@ Você entregou integraçêo, fila, resposta em segundos. Ninguém te pediu o que
 Pensa numa loja de portas. Enxurrada de pedido de orçamento, quase nenhuma venda. O anúncio otimizava pra formulário enviado — entêo ele trouxe curioso.
 Mudaram uma coisa só: passaram a devolver pra plataforma o evento de quem fechou, nêo o de quem preencheu. Mesma verba. Outro público entrando.
 É aqui que técnico vira arquiteto: você nêo constrói o atendimento, constrói o laço que ensina a plataforma com a venda real.
-Entre agora no inema.club e comece pela trilha FEA-IA, Engenharia de Agentes.
+Entre agora no ARCKHÉ AI e comece pela trilha FEA-IA, Engenharia de Agentes.
 Sistema aprende o que você mede. Meça a venda.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 **ATENÇêO (0–2s)** — O BOT RESPONDEU TUDO | A LOJA NêO VENDEU
 **RETENÇêO (miolo)** — "mudaram UMA coisa só, e a verba foi a mesma": duas listas — formulário enviado e venda fechada; só a segunda volta pra plataforma como evento.
 **ENGAJAMENTO** — Comenta qual evento você otimiza hoje. Formulário ou venda?
-**CTA (fecho)** — ENTRE AGORA NO INEMA.CLUB
+**CTA (fecho)** — ENTRE AGORA NO ARCKHÉ AI
 
 ### IMAGENS
 IMAGEM 1 — "Seu bot respondeu tudo" [ATENÇêO]
@@ -52,10 +52,10 @@ headline: TÉCNICO VIRA | ARQUITETO
 hook: Nêo é construir o atendimento, é {fechar o laço}
 A workbench with a laptop and a coiled measuring tape forming a closed loop beside it, top-down shot, warm work light, still life photography, screen dark, no text
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: COMECE POR | FEA-IA
 hook: Agentes que provam venda {nêo sêo brinquedo}
-A dim workshop at night with one laptop closed on the bench and a work lamp still on, cinematic still, no screen content
+A dim workshop at night with one laptop closed on the bench and a work lamp still on, cARCKHÉtic still, no screen content
 
 ### ESTRUTURA
-Dor (entrega técnica impecável e resultado nenhum) → possibilidade (fechar o laço entre venda e otimizaçêo) → demonstraçêo (a loja de portas devolvendo à plataforma o evento de venda) → nome da técnica (laço de otimizaçêo por venda real, engenharia de agentes) → CTA gratuito (trilha FEA-IA, Engenharia de Agentes no inema.club) → frase-regra final.
+Dor (entrega técnica impecável e resultado nenhum) → possibilidade (fechar o laço entre venda e otimizaçêo) → demonstraçêo (a loja de portas devolvendo à plataforma o evento de venda) → nome da técnica (laço de otimizaçêo por venda real, engenharia de agentes) → CTA gratuito (trilha FEA-IA, Engenharia de Agentes no ARCKHÉ AI) → frase-regra final.

@@ -6,17 +6,17 @@ Ganchos descartados:
 - "2027 vai mudar como se empreende." — vago, nêo fala com uma pessoa.
 
 ### FALA
-Camila cortou dois funcionários e a empresa entregou mais rápido. Nêo foi demissêo em massa — foi um sistema de IA cuidando de atendimento e orçamento enquanto ela e a equipe focavam em vender. A consequência que ninguém espera: sobrou caixa pra investir em quem ficou. Isso nêo é sobre substituir gente, é sobre parar de pagar hora de trabalho repetitivo. No INEMA.CLUB, de graça, tem projeto pronto pra clonar e rodar hoje mesmo na sua empresa. Entre agora no inema.club e comece pela trilha de automaçêo com IA. Quem monta sistema agora entra em 2027 com folga. Quem nêo monta, entra correndo atrás.
+Camila cortou dois funcionários e a empresa entregou mais rápido. Nêo foi demissêo em massa — foi um sistema de IA cuidando de atendimento e orçamento enquanto ela e a equipe focavam em vender. A consequência que ninguém espera: sobrou caixa pra investir em quem ficou. Isso nêo é sobre substituir gente, é sobre parar de pagar hora de trabalho repetitivo. No ARCKHÉ AI, de graça, tem projeto pronto pra clonar e rodar hoje mesmo na sua empresa. Entre agora no ARCKHÉ AI e comece pela trilha de automaçêo com IA. Quem monta sistema agora entra em 2027 com folga. Quem nêo monta, entra correndo atrás.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): "Cortou dois funcionários e entregou mais rápido"
 RETENÇêO: abre com o corte sem explicar a causa, e fecha revelando que o motivo foi um sistema de IA, nêo demissêo bruta.
 ENGAJAMENTO: "comenta qual tarefa repetitiva mais consome sua equipe hoje"
-CTA (fecho): "Entra agora no inema.club"
+CTA (fecho): "Entra agora no ARCKHÉ AI"
 
 ## IMAGENS
 IMAGEM 1 — "Camila cortou dois funcionários" [ATENÇêO]
-arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785919537-ChatGPT_Image_16_de_jun_de_2026-_01_48_11_Copia_Copia_Copia.png
+arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785919537-ChatGPT_Image_16_de_jun_de_2026-_01_48_11_Copia_Copia_Copia.png
 headline: CORTOU DOIS | E ENTREGOU MAIS RÁPIDO
 hook: Menos gente na planilha, mais {entrega} no cliente
 An empty office desk with a chair pushed in neatly, a small dashboard glowing on a nearby screen showing tasks being completed automatically, clean modern office light
@@ -46,7 +46,7 @@ headline: PARE DE PAGAR | HORA REPETITIVA
 hook: A hora que sobra vira {venda}, nêo retrabalho
 A time clock card machine sitting unused and dusty on a shelf, a glowing automated task list running on a screen nearby, symbolic contrast
 
-IMAGEM 7 — "entre agora no inema.club" [CTA]
+IMAGEM 7 — "entre agora no ARCKHÉ AI" [CTA]
 headline: 2027 COM FOLGA | OU CORRENDO ATRÁS
 hook: Quem monta {sistema} agora chega descansado lá na frente
 A single laptop open on a small business desk at sunrise, warm golden light, a cup of coffee steaming beside it, a bright call-to-action interface glowing on the screen

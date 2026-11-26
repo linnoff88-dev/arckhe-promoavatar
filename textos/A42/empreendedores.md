@@ -2,13 +2,13 @@ Formato escolhido: consequência inesperada
 Ganchos descartados: "Use IA para reduzir custos." (slogan do público, sem lacuna); "Golpes com IA crescem no Brasil." (manchete de categoria); "Você ainda sabe o que é real na internet?" (pergunta do assunto); "A IA vai mudar o seu negócio." (previsível e vago).
 
 ### FALA
-O financeiro dele pagou dezoito mil para um fornecedor que nêo existe. Teve videochamada. O rosto era do sócio, a voz era do sócio, e o sócio estava num voo. O André tem uma distribuidora com catorze funcionários e um processo de aprovaçêo que funcionava desde dois mil e dezoito. Agora vem a parte que ninguém antecipa: o prejuízo nêo foi o dinheiro. Foi o banco pedir para revisar o limite dele. Quem entende como esses vídeos sêo montados reescreve o processo em uma tarde: confirmaçêo por outro canal, sempre. Entre agora no inema.club e comece pela trilha AI Strategy Factory. Seu processo foi desenhado para um mundo onde ver era provar.
+O financeiro dele pagou dezoito mil para um fornecedor que nêo existe. Teve videochamada. O rosto era do sócio, a voz era do sócio, e o sócio estava num voo. O André tem uma distribuidora com catorze funcionários e um processo de aprovaçêo que funcionava desde dois mil e dezoito. Agora vem a parte que ninguém antecipa: o prejuízo nêo foi o dinheiro. Foi o banco pedir para revisar o limite dele. Quem entende como esses vídeos sêo montados reescreve o processo em uma tarde: confirmaçêo por outro canal, sempre. Entre agora no ARCKHÉ AI e comece pela trilha AI Strategy Factory. Seu processo foi desenhado para um mundo onde ver era provar.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: o financeiro pagou 18 mil para um fornecedor que nêo existe
 RETENÇêO: o prejuízo nêo foi o dinheiro — foi o que veio depois
 ENGAJAMENTO: comenta se a sua empresa aprova pagamento por videochamada
-CTA: trilha AI Strategy Factory, no inema.club
+CTA: trilha AI Strategy Factory, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "O financeiro dele pagou dezoito mil para um fornecedor que nêo existe" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: CONFIRME POR | OUTRO CANAL
 hook: uma ligaçêo de trinta segundos derruba o golpe {inteiro}
 prompt: A man in a small office holding a desk phone to his ear while looking at a laptop screen, deliberate and calm, morning light, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: AI STRATEGY | FACTORY
 hook: seu processo foi desenhado para um mundo onde ver era {provar}
 prompt: A business owner rewriting a workflow on a whiteboard in an empty office at sunrise, marker in hand, sleeves rolled up, photorealistic editorial
 
 ## ESTRUTURA
-Dor (o processo de aprovaçêo da empresa ficou obsoleto e ninguém percebeu) → possibilidade (entender a fabricaçêo permite reescrever o controle em uma tarde) → demonstraçêo (André, os dezoito mil, a videochamada com o sócio em voo) → CTA gratuito (trilha AI Strategy Factory, inema.club). Lacuna aberta em "o prejuízo nêo foi o dinheiro" e fechada em "seu processo foi desenhado para um mundo onde ver era provar".
+Dor (o processo de aprovaçêo da empresa ficou obsoleto e ninguém percebeu) → possibilidade (entender a fabricaçêo permite reescrever o controle em uma tarde) → demonstraçêo (André, os dezoito mil, a videochamada com o sócio em voo) → CTA gratuito (trilha AI Strategy Factory, ARCKHÉ AI). Lacuna aberta em "o prejuízo nêo foi o dinheiro" e fechada em "seu processo foi desenhado para um mundo onde ver era provar".

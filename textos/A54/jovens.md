@@ -7,14 +7,14 @@ Ele nêo vendeu nada. Ele consertou o que fazia a loja perder dinheiro.
 A loja anunciava e chegava enxurrada de pedido de orçamento. Quase nenhuma venda. O anúncio tinha aprendido a trazer curioso.
 Ele mudou uma coisa só: fez a loja devolver pro Google quem comprou, em vez de quem só perguntou. Mesma verba. Chegou quem tinha obra pra fechar.
 Isso tem nome: construtor de máquina de captaçêo com IA. Nenhuma faculdade forma isso ainda, e todo comércio da sua cidade precisa.
-Entre agora no inema.club e comece pela trilha Agentes: o Novo Office.
+Entre agora no ARCKHÉ AI e comece pela trilha Agentes: o Novo Office.
 Nêo é experiência que te contrata. É o problema que você resolve.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 **ATENÇêO (0–2s)** — SEM EXPERIÊNCIA | E CONTRATADO
 **RETENÇêO (miolo)** — "ele mudou UMA coisa só, e a verba foi a mesma": lista de quem pediu preço, longa; de quem comprou, curta — só a curta volta pro anúncio.
 **ENGAJAMENTO** — Comenta o nome de um comércio da sua cidade que precisa disso.
-**CTA (fecho)** — ENTRE AGORA NO INEMA.CLUB
+**CTA (fecho)** — ENTRE AGORA NO ARCKHÉ AI
 
 ### IMAGENS
 IMAGEM 1 — "Sem experiência, e já contratado" [ATENÇêO]
@@ -45,17 +45,17 @@ A van being loaded with a full stack of doors, a rolled blueprint on the passeng
 IMAGEM 6 — "Isso tem nome: construtor de máquina"
 headline: ISSO TEM | NOME
 hook: Construtor de {máquina de captaçêo} com IA
-A young person sitting on the tailgate of a work van with a laptop on their knees, doors stacked behind, golden hour, cinematic portrait, no screen content
+A young person sitting on the tailgate of a work van with a laptop on their knees, doors stacked behind, golden hour, cARCKHÉtic portrait, no screen content
 
 IMAGEM 7 — "todo comércio da sua cidade precisa" [ENGAJAMENTO]
 headline: TODO COMÉRCIO | DA SUA CIDADE
 hook: A rua inteira tem {o mesmo problema} e ninguém resolve
 A street of small shopfronts at dusk, lights on inside, sidewalk empty, wide documentary photography, no readable signage
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: COMECE POR | AGENTES
 hook: A profissêo que nenhuma faculdade forma {já está pagando}
-A bedroom desk at night with an open laptop, a bus pass and house keys tossed beside it, warm lamp light, cinematic still, no screen content
+A bedroom desk at night with an open laptop, a bus pass and house keys tossed beside it, warm lamp light, cARCKHÉtic still, no screen content
 
 ### ESTRUTURA
-Dor (sem experiência, ninguém contrata) → possibilidade (resolver um problema caro vale mais que currículo) → demonstraçêo (a loja de portas que passou a devolver ao anúncio quem comprou) → nome da profissêo (construtor de máquina de captaçêo com IA) → CTA gratuito (trilha Agentes: o Novo Office no inema.club) → frase-regra final.
+Dor (sem experiência, ninguém contrata) → possibilidade (resolver um problema caro vale mais que currículo) → demonstraçêo (a loja de portas que passou a devolver ao anúncio quem comprou) → nome da profissêo (construtor de máquina de captaçêo com IA) → CTA gratuito (trilha Agentes: o Novo Office no ARCKHÉ AI) → frase-regra final.

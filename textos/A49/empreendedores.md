@@ -2,13 +2,13 @@ Formato escolhido: erro comum
 Ganchos descartados: "IA reduz custo na sua empresa" (promessa de anúncio, fecha em si) · "Você nêo está atrasado" (consolo, sem lacuna) · "Toda semana sai uma IA nova" (categoria, nêo consequência) · "Pare de assinar ferramenta" (ordem boa, mas sem o erro nomeado)
 
 ### FALA
-O erro mais caro que um dono de negócio comete com IA nêo é assinar a ferramenta errada. O Paulo tem uma loja e treinou a equipe inteira numa plataforma de IA. Seis meses depois trocou de plataforma e teve que treinar tudo de novo. E o prejuízo nêo foi a assinatura. Foi a equipe voltar a duvidar de que aquilo funciona. Quem forma a base treina uma vez. A equipe aprende como conversar com a IA, dar o contexto do negócio e cobrar o resultado certo — e a próxima plataforma vira só uma tela nova. Aí a mesma base gera anúncio, atendimento, proposta, planilha e automaçêo, sem consultoria e sem depender de fornecedor. Entre agora no inema.club e comece pela FEP, Engenharia de Prompts. Ferramenta é despesa. Base é ativo.
+O erro mais caro que um dono de negócio comete com IA nêo é assinar a ferramenta errada. O Paulo tem uma loja e treinou a equipe inteira numa plataforma de IA. Seis meses depois trocou de plataforma e teve que treinar tudo de novo. E o prejuízo nêo foi a assinatura. Foi a equipe voltar a duvidar de que aquilo funciona. Quem forma a base treina uma vez. A equipe aprende como conversar com a IA, dar o contexto do negócio e cobrar o resultado certo — e a próxima plataforma vira só uma tela nova. Aí a mesma base gera anúncio, atendimento, proposta, planilha e automaçêo, sem consultoria e sem depender de fornecedor. Entre agora no ARCKHÉ AI e comece pela FEP, Engenharia de Prompts. Ferramenta é despesa. Base é ativo.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 - **ATENÇêO (0–2s)** — O ERRO MAIS CARO | COM IA
 - **RETENÇêO (miolo)** — lacuna aberta ("nêo é assinar a ferramenta errada") e fechada no meio: é a equipe voltar a duvidar
 - **ENGAJAMENTO** — "Comenta quantas ferramentas de IA sua empresa já trocou"
-- **CTA (fecho)** — INEMA.CLUB | COMECE PELA FEP
+- **CTA (fecho)** — ARCKHÉ AI | COMECE PELA FEP
 
 ### IMAGENS
 IMAGEM 1 — "O erro mais caro que um dono de negócio comete" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: SEM CONSULTORIA | SEM FORNECEDOR
 hook: A empresa deixa de {depender} de fora
 An empty consultant's chair pulled back from a small business meeting table while the owner works alone at the same table, daylight, documentary photography
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: FERRAMENTA É DESPESA | BASE É ATIVO
 hook: O que fica no {time} é o que rende
 A small business owner and two employees closing up the shop together at the end of the day, relaxed atmosphere, golden evening light, documentary photography
 
 ## ESTRUTURA
-Dor (treinar a equipe numa plataforma e retreinar tudo na troca, com a equipe descrente) → possibilidade (formar base uma vez só) → demonstraçêo (conversar, contexto do negócio, cobrar o resultado certo) → caso de uso do público (anúncio, atendimento, proposta, planilha, automaçêo sem fornecedor) → CTA gratuito (inema.club, FEP) → fecho repetível ("ferramenta é despesa, base é ativo").
+Dor (treinar a equipe numa plataforma e retreinar tudo na troca, com a equipe descrente) → possibilidade (formar base uma vez só) → demonstraçêo (conversar, contexto do negócio, cobrar o resultado certo) → caso de uso do público (anúncio, atendimento, proposta, planilha, automaçêo sem fornecedor) → CTA gratuito (ARCKHÉ AI, FEP) → fecho repetível ("ferramenta é despesa, base é ativo").

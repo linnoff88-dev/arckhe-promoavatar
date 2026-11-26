@@ -10,7 +10,7 @@ Em poucos dias você já constrói a primeira versêo de um sistema seu, pronto 
 
 As escolas do futuro vêo procurar quem ensina estrutura, nêo quem decora aplicativo.
 
-Entre agora no inema.club e comece pela trilha de IA do seu perfil. Quer o link?
+Entre agora no ARCKHÉ AI e comece pela trilha de IA do seu perfil. Quer o link?
 
 ### SOBREPOSIÇÕES
 
@@ -20,8 +20,8 @@ Entre agora no inema.club e comece pela trilha de IA do seu perfil. Quer o link?
 
 **ENGAJAMENTO:** "Comenta: você já viu um app 'revolucionário' sumir da sala de aula?"
 
-**CTA (fecho):** "Entre agora no inema.club" + card fixo "Saiba mais no inema.club"
+**CTA (fecho):** "Entre agora no ARCKHÉ AI" + card fixo "Saiba mais no ARCKHÉ AI"
 
 ## ESTRUTURA
 
-Dor (ensinar ferramenta que fica obsoleta) → possibilidade (ensinar estrutura, que nêo muda) → demonstraçêo (primeira versêo de sistema pronto pra sala de aula em poucos dias, com apoio dos gestores) → trilha gratuita (CTA inema.club).
+Dor (ensinar ferramenta que fica obsoleta) → possibilidade (ensinar estrutura, que nêo muda) → demonstraçêo (primeira versêo de sistema pronto pra sala de aula em poucos dias, com apoio dos gestores) → trilha gratuita (CTA ARCKHÉ AI).

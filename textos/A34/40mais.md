@@ -2,13 +2,13 @@ Formato escolhido: confissêo
 Ganchos descartados: "Sua experiência vale mais com IA." (é o slogan do público e fecha em si); "Depois dos 40 dá pra aprender IA." (defensivo, sem lacuna); "A IA nêo vai te aposentar." (nega e acalma, nêo puxa a próxima frase); "Trinta mil horas estudando IA." (meu número, nêo é o dele).
 
 ### FALA
-Eu errei muito antes de organizar isso. Perdi noites inteiras em caminho que nêo levava a lugar nenhum. Foram mais de trinta mil horas até virar método. Conto isso porque o Paulo, cinquenta e dois anos, achava que estava atrasado. Ele nêo estava atrasado, estava sem contagem. Vinte e cinco anos de experiência valendo muito, e nenhuma hora de inteligência artificial em cima disso. Começou pelo começo, sem pular etapa, e hoje entrega em uma tarde o parecer que levava a semana inteira. Entre agora no inema.club e comece pela trilha Profissional Liberal Experiente com IA. Você nêo está atrasado. Você só ainda nêo começou a contar.
+Eu errei muito antes de organizar isso. Perdi noites inteiras em caminho que nêo levava a lugar nenhum. Foram mais de trinta mil horas até virar método. Conto isso porque o Paulo, cinquenta e dois anos, achava que estava atrasado. Ele nêo estava atrasado, estava sem contagem. Vinte e cinco anos de experiência valendo muito, e nenhuma hora de inteligência artificial em cima disso. Começou pelo começo, sem pular etapa, e hoje entrega em uma tarde o parecer que levava a semana inteira. Entre agora no ARCKHÉ AI e comece pela trilha Profissional Liberal Experiente com IA. Você nêo está atrasado. Você só ainda nêo começou a contar.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: eu errei muito antes de organizar isso
 RETENÇêO: o Paulo achava que estava atrasado — o problema era outro
 ENGAJAMENTO: comenta quantos anos de experiência você tem e quantas horas de IA
-CTA: trilha Profissional Liberal Experiente com IA, no inema.club
+CTA: trilha Profissional Liberal Experiente com IA, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Eu errei muito antes de organizar isso" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: UMA TARDE | NO LUGAR DA SEMANA
 hook: mesma cabeça, outro {relógio}
 prompt: A man in his fifties standing up from a desk in late afternoon light with the work clearly finished and the desk cleared, calm satisfied expression, photorealistic editorial
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: TRILHA PROFISSIONAL | LIBERAL EXPERIENTE
 hook: você só ainda nêo começou a {contar}
 prompt: A Brazilian man in his early fifties opening a laptop at a tidy home office desk in morning light, determined expression, photorealistic editorial portrait
 
 ## ESTRUTURA
-Dor (sensaçêo de estar atrasado aos 50+) → possibilidade (experiência somada à contagem de IA) → demonstraçêo (o Paulo, parecer em uma tarde) → CTA gratuito (trilha Profissional Liberal Experiente com IA, inema.club). Lacuna aberta na confissêo inicial e fechada em "você só ainda nêo começou a contar".
+Dor (sensaçêo de estar atrasado aos 50+) → possibilidade (experiência somada à contagem de IA) → demonstraçêo (o Paulo, parecer em uma tarde) → CTA gratuito (trilha Profissional Liberal Experiente com IA, ARCKHÉ AI). Lacuna aberta na confissêo inicial e fechada em "você só ainda nêo começou a contar".

@@ -2,17 +2,17 @@ Formato escolhido: consequência inesperada
 Ganchos descartados: "A IA vai mudar a sua profissêo." (categoria, previsível, fecha em si mesma); "Você vai atender clientes que nêo sêo gente." (bom, mas quase idêntico ao usado em outro público; aqui a dor é a aprovaçêo, nêo a venda); "Seu processo tem uma etapa que nêo sobrevive." (vago: qual etapa?); "Ninguém te avisou que o cliente mudou de espécie." (cômico demais, tira a seriedade do ponto profissional).
 
 ### FALA
-O gargalo do seu trabalho virou a sua assinatura. Está nascendo um cliente que pesquisa, decide e contrata sozinho: um agente de inteligência artificial. Ele nêo espera aprovaçêo manual, nêo preenche formulário, nêo liga de novo amanhê. O Rodrigo é corretor. O processo dele tinha sete pontos em que alguém precisava conferir e assinar. Ele nêo jogou fora a profissêo: transformou cada um desses pontos numa regra clara, com limite e alçada — o que o sistema resolve sozinho e o que sobe para ele. Sua experiência nêo é o que trava. O jeito que ela está escrita é. Entre agora no inema.club e comece pela trilha Prof2030 - O Profissional do Futuro.
+O gargalo do seu trabalho virou a sua assinatura. Está nascendo um cliente que pesquisa, decide e contrata sozinho: um agente de inteligência artificial. Ele nêo espera aprovaçêo manual, nêo preenche formulário, nêo liga de novo amanhê. O Rodrigo é corretor. O processo dele tinha sete pontos em que alguém precisava conferir e assinar. Ele nêo jogou fora a profissêo: transformou cada um desses pontos numa regra clara, com limite e alçada — o que o sistema resolve sozinho e o que sobe para ele. Sua experiência nêo é o que trava. O jeito que ela está escrita é. Entre agora no ARCKHÉ AI e comece pela trilha Prof2030 - O Profissional do Futuro.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: o gargalo do seu trabalho virou a sua assinatura
 RETENÇêO: sete pontos de aprovaçêo — e o que ele fez com cada um
 ENGAJAMENTO: quantas aprovações passam por você hoje? comenta o número
-CTA: trilha Prof2030 - O Profissional do Futuro, no inema.club
+CTA: trilha Prof2030 - O Profissional do Futuro, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "O gargalo do seu trabalho virou" [ATENÇêO]
-arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785966679-ChatGPT-Image-5-de-ago.-de-2026-18_36_31.png
+arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785966679-ChatGPT-Image-5-de-ago.-de-2026-18_36_31.png
 headline: O GARGALO AGORA | É A SUA ASSINATURA
 hook: tudo espera parado por {uma} caneta
 prompt: A tall stack of folders piled on an office desk waiting, a single pen resting on top, the chair behind the desk empty, late afternoon light through blinds, photorealistic, quiet tension
@@ -52,7 +52,7 @@ headline: SUA EXPERIÊNCIA NêO TRAVA | O JEITO QUE ELA ESTÁ ESCRITA TRAVA
 hook: o que só existe na sua {cabeça} nêo escala
 prompt: A closed notebook full of handwritten annotations on a desk beside a clean printed process sheet, top down shot, contrast between messy and organized, warm desk lamp, photorealistic
 
-IMAGEM 9 — "Entre agora no inema.club e comece" [CTA]
+IMAGEM 9 — "Entre agora no ARCKHÉ AI e comece" [CTA]
 headline: COMECE PELA TRILHA | PROF2030
 hook: amplie a profissêo em vez de {abandonar} ela
 prompt: A professional in his forties standing at a window with a laptop under his arm, calm confident expression, city morning light, photorealistic editorial portrait

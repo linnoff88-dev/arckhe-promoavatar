@@ -13,21 +13,21 @@ A diferença nêo é usar IA — é ensinar como um sistema de agentes recebe um
 Isso vira conteúdo de aula, nêo só ferramenta de professor.
 Em 5 dias você monta a primeira versêo desse sistema, pronta pra explicar de verdade.
 Nêo é dominar tudo. É sair na frente de quem só testa uma ferramenta por vez.
-Vai na trilha do INEMA Agentes Hub V, no inema.club.
+Vai na trilha do ARCKHÉ Agentes Hub V, no ARCKHÉ AI.
 Quem ensina o sistema forma o aluno que o mercado vai procurar.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: Tem uma aula que nenhum professor está dando
 RETENÇêO: 5 dias até a primeira versêo rodando
 ENGAJAMENTO: marca aquele professor que só usa IA pra prova
-CTA: trilha INEMA Agentes Hub V — inema.club
+CTA: trilha ARCKHÉ Agentes Hub V — ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Tem uma aula que nenhum" [ATENÇêO]
-arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785920313-inemaagenteshubv.jpg
+arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785920313-ARCKHÉagenteshubv.jpg
 headline: A AULA QUE NINGUÉM | ESTÁ DANDO
 hook: enquanto você corrige provas, alguém já ensina o {sistema} inteiro
-A worn teacher's desk after hours, empty classroom in soft dim light, a red grading pen resting across a stack of paper exams, beside it a smartphone lighting up alone with an unanswered notification glow, nobody in frame, warm amber and cold blue contrast, cinematic still life, shallow depth of field
+A worn teacher's desk after hours, empty classroom in soft dim light, a red grading pen resting across a stack of paper exams, beside it a smartphone lighting up alone with an unanswered notification glow, nobody in frame, warm amber and cold blue contrast, cARCKHÉtic still life, shallow depth of field
 
 IMAGEM 2 — "A Marli dá aula há"
 headline: 20 ANOS DE SALA | DE AULA
@@ -47,7 +47,7 @@ Split composition on a single wooden desk, on one side a closed notebook and an 
 IMAGEM 5 — "Isso vira conteúdo de aula"
 headline: DE FERRAMENTA | PRA MATÉRIA
 hook: o que só era um atalho agora vira {conteúdo} pra ensinar
-A teacher's hand drawing a flowchart of connected boxes and arrows in white chalk on a blackboard, mid-motion, chalk dust visible in the light beam, classroom setting, warm cinematic lighting, close-up on hand and board, no readable text
+A teacher's hand drawing a flowchart of connected boxes and arrows in white chalk on a blackboard, mid-motion, chalk dust visible in the light beam, classroom setting, warm cARCKHÉtic lighting, close-up on hand and board, no readable text
 
 IMAGEM 6 — "Em 5 dias você monta"
 headline: 5 DIAS | PRIMEIRA VERSêO RODANDO
@@ -59,8 +59,8 @@ headline: SAIR NA FRENTE | DE QUEM SÓ TESTA
 hook: enquanto uns testam um app por vez, você monta o {todo}
 The same teacher from before, now standing confidently in front of a classroom, students leaning forward and engaged, energetic body language, warm golden hour light through windows, wide shot, documentary photography
 
-IMAGEM 8 — "Vai na trilha do INEMA" [CTA]
-headline: A TRILHA | ESTÁ NO INEMA.CLUB
+IMAGEM 8 — "Vai na trilha do ARCKHÉ" [CTA]
+headline: A TRILHA | ESTÁ NO ARCKHÉ AI
 hook: o próximo passo cabe numa {aba} aberta agora
 A laptop open on a wooden desk at night showing a warm amber glowing abstract dashboard interface with soft geometric shapes, cup of coffee beside it, cozy home office lighting, shallow depth of field, no readable text on screen
 

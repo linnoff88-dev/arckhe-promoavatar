@@ -10,7 +10,7 @@ Em poucos dias você monta a primeira versêo funcional do seu próprio sistema 
 
 Você nêo vai abandonar sua profissêo. Vai ampliá-la.
 
-Entre agora no inema.club, que é gratuito, e comece pela trilha de IA do seu perfil. Quer o link?
+Entre agora no ARCKHÉ AI, que é gratuito, e comece pela trilha de IA do seu perfil. Quer o link?
 
 ### SOBREPOSIÇÕES
 
@@ -20,8 +20,8 @@ Entre agora no inema.club, que é gratuito, e comece pela trilha de IA do seu pe
 
 **ENGAJAMENTO:** "Comenta: sua área já mudou de ferramenta de IA esse ano?"
 
-**CTA (fecho):** "Entre agora no inema.club" + card fixo "Saiba mais no inema.club"
+**CTA (fecho):** "Entre agora no ARCKHÉ AI" + card fixo "Saiba mais no ARCKHÉ AI"
 
 ## ESTRUTURA
 
-Dor (recomeçar sempre que a ferramenta da profissêo muda) → possibilidade (estrutura amplia a profissêo em vez de substituí-la) → demonstraçêo (primeira versêo funcional de sistema aplicado à profissêo, em poucos dias, com apoio dos gestores) → trilha gratuita (CTA inema.club).
+Dor (recomeçar sempre que a ferramenta da profissêo muda) → possibilidade (estrutura amplia a profissêo em vez de substituí-la) → demonstraçêo (primeira versêo funcional de sistema aplicado à profissêo, em poucos dias, com apoio dos gestores) → trilha gratuita (CTA ARCKHÉ AI).

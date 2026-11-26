@@ -15,14 +15,14 @@ Existe uma camada que faz essa escolha por você: pega seu pedido, decide o mode
 
 Você continua pedindo do seu jeito simples. Só que agora, por trás, alguém — ou algo — está acertando por você.
 
-Entre no inema.club e comece pela trilha de IA do seu perfil.
+Entre no ARCKHÉ AI e comece pela trilha de IA do seu perfil.
 
 ### SOBREPOSIÇÕES
 
 ATENÇêO (0–2s): "Por que a IA acerta às vezes, e erra outras?"
 RETENÇêO (miolo): a pergunta reaberta visualmente com um "?" grande que só é respondido perto do fim
 ENGAJAMENTO: "Comenta aqui a última coisa que a IA errou pra você."
-CTA (fecho): "Entra no inema.club agora. Sua trilha te espera."
+CTA (fecho): "Entra no ARCKHÉ AI agora. Sua trilha te espera."
 
 ## IMAGENS
 
@@ -47,8 +47,8 @@ Macro shot of a hand placing a green checkmark sticker on a printed photo, warm 
 IMAGEM 7 — "Você continua pedindo do seu" [ENGAJAMENTO]
 The same person from image 1, now relaxed on the couch, phone showing a correct, polished image matching exactly what they had described, satisfied smile, warm evening light.
 
-IMAGEM 8 — "Entre no inema.club" [CTA]
-Close-up of the phone screen showing the inema.club app icon being tapped, warm cozy living room in soft focus behind it.
+IMAGEM 8 — "Entre no ARCKHÉ AI" [CTA]
+Close-up of the phone screen showing the ARCKHÉ AI app icon being tapped, warm cozy living room in soft focus behind it.
 
 ## ESTRUTURA
 Tese central: o problema nunca foi o modelo de IA — é usar o mesmo modelo sem ninguém escolher a rota certa, corrigir o erro e conferir o resultado por você.

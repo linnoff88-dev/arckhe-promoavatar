@@ -2,7 +2,7 @@
 ### FALA (texto para o HeyGen — falar exatamente isto)
 Você já assinou uma ferramenta de IA pra gerar imagem e usou uma vez só naquele mês?
 
-No INEMA.club tem uma skill chamada /generate, que roda no Claude Code, e resolve esse desperdício.
+No ARCKHÉ AI tem uma skill chamada /generate, que roda no Claude Code, e resolve esse desperdício.
 
 Ela compara os modelos de imagem e vídeo mais baratos entre vários provedores, e você paga só pelo que efetivamente gerar pro seu trabalho.
 
@@ -10,13 +10,13 @@ Você aprova o custo antes de gerar, guarda o prompt que funcionou, e reaproveit
 
 Com o acompanhamento do Nei e da Tiza, você amplia sua profissêo sem virar programador nem gastar à toa.
 
-Entre agora no inema.club e comece pela trilha de IA do seu perfil.
+Entre agora no ARCKHÉ AI e comece pela trilha de IA do seu perfil.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 ATENÇêO (0–2s): "Assinou e usou uma vez naquele mês? Isso tem outro jeito"
 RETENÇêO: card "você aprova o custo antes de gerar" seguido de "reaproveita em outra apresentaçêo"
 ENGAJAMENTO: "Comenta: onde você usaria isso no seu trabalho?"
-CTA (fecho): "Saiba mais no inema.club"
+CTA (fecho): "Saiba mais no ARCKHÉ AI"
 
 ## ESTRUTURA
-Dor (assinatura subutilizada por quem já tem profissêo) → possibilidade (/generate, pague por uso, amplia sem trocar de carreira) → demonstraçêo (aprova custo, reaproveita em apresentaçêo/proposta) → prova social (Nei e Tiza) → CTA (trilha de IA do seu perfil, inema.club).
+Dor (assinatura subutilizada por quem já tem profissêo) → possibilidade (/generate, pague por uso, amplia sem trocar de carreira) → demonstraçêo (aprova custo, reaproveita em apresentaçêo/proposta) → prova social (Nei e Tiza) → CTA (trilha de IA do seu perfil, ARCKHÉ AI).

@@ -19,7 +19,7 @@ As três versões devem partir do mesmo assunto, mas nêo podem ser apenas peque
 - `{{ref}}` — referência para o commit.
 - `{{pasta}}` — caminho absoluto onde salvar os arquivos.
 - `{{saida}}` — pasta onde salvar o resumo final.
-- `{{cta_principal}}` — destino principal, como INEMA.club ou INEMA.pro.
+- `{{cta_principal}}` — destino principal, como ARCKHÉ AI ou ARCKHÉ.pro.
 - `{{evidencias}}` — dados, testes, exemplos, fontes ou demonstrações disponíveis.
 - `{{restricoes}}` — informações que nêo podem ser inventadas ou alteradas.
 
@@ -253,7 +253,7 @@ A ordem pode mudar quando o assunto exigir, mas a alteraçêo deve ser explicada
 - Salvar o resumo final em `{{saida}}`.
 - Realizar commit Git sem push.
 - Usar a referência `{{ref}}`.
-- Usar o autor configurado como `inematds`.
+- Usar o autor configurado como `linnoff88-dev`.
 - Nêo instalar, atualizar ou remover pacotes.
 - Nêo gerar vídeo nesta fase.
 - Nêo alterar arquivos fora das pastas definidas.

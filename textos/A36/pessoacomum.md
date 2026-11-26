@@ -2,13 +2,13 @@ Formato escolhido: erro comum
 Ganchos descartados: "Você pede resposta pra IA todo dia." (verdade morna, fecha em si); "Aprender IA agora deixa tudo mais fácil depois." (é o assunto, nêo é gancho); "A inteligência artificial mudou tudo." (categoria, proibida pela regra 1); "Você está usando a IA como caixa de perguntas." (boa, mas explica antes de provocar — perdeu pra versêo curta).
 
 ### FALA
-Você pede resposta. Podia estar pedindo o programa. O Jorge, quarenta e um anos, vendedor, usava a IA só pra escrever mensagem de cliente. Um dia ele descreveu em português o que queria: uma tela que anotasse cada pedido e avisasse quando faltasse produto. E o programa nasceu. Isso tem nome: vibe code. Você fala, o sistema é construído. Ele deixou a primeira versêo funcionando em cinco dias, sem nunca ter programado na vida. Quem só aprende a usar recomeça a cada modelo novo. Quem aprende a construir nunca mais parte do zero. Entre agora no inema.club e comece pela trilha Vibe Coding - Da Ideia ao Produto. Resposta acaba na hora. Programa fica.
+Você pede resposta. Podia estar pedindo o programa. O Jorge, quarenta e um anos, vendedor, usava a IA só pra escrever mensagem de cliente. Um dia ele descreveu em português o que queria: uma tela que anotasse cada pedido e avisasse quando faltasse produto. E o programa nasceu. Isso tem nome: vibe code. Você fala, o sistema é construído. Ele deixou a primeira versêo funcionando em cinco dias, sem nunca ter programado na vida. Quem só aprende a usar recomeça a cada modelo novo. Quem aprende a construir nunca mais parte do zero. Entre agora no ARCKHÉ AI e comece pela trilha Vibe Coding - Da Ideia ao Produto. Resposta acaba na hora. Programa fica.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: você pede resposta — podia estar pedindo o programa
 RETENÇêO: o Jorge nunca programou e mesmo assim tem um sistema rodando — o que ele fez diferente está no fim
 ENGAJAMENTO: comenta aqui o programa que você mandaria fazer hoje
-CTA: trilha Vibe Coding - Da Ideia ao Produto, no inema.club
+CTA: trilha Vibe Coding - Da Ideia ao Produto, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Você pede resposta. Podia estar pedindo o programa" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: USAR EXPIRA | CONSTRUIR ACUMULA
 hook: ferramenta troca, o {fundamento} nêo
 prompt: Two identical cardboard boxes on a shelf, one collapsed and empty, the other stacked solid with tools spilling out the top, garage light, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [ENGAJAMENTO + CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [ENGAJAMENTO + CTA]
 headline: DA IDEIA | AO PRODUTO
 hook: comece hoje e o resto fica {fácil}
 prompt: A man's hands opening a laptop at a kitchen table at sunrise, coffee steaming, curtains open behind, photorealistic
 
 ## ESTRUTURA
-Dor (usar IA só como caixa de perguntas) → possibilidade (descrever em português e o programa nascer) → demonstraçêo (Jorge, vendedor, sistema de pedidos em cinco dias) → nome da técnica (vibe code) → CTA gratuito (trilha Vibe Coding - Da Ideia ao Produto, inema.club). Lacuna aberta em "podia estar pedindo o programa" e fechada em "resposta acaba na hora, programa fica".
+Dor (usar IA só como caixa de perguntas) → possibilidade (descrever em português e o programa nascer) → demonstraçêo (Jorge, vendedor, sistema de pedidos em cinco dias) → nome da técnica (vibe code) → CTA gratuito (trilha Vibe Coding - Da Ideia ao Produto, ARCKHÉ AI). Lacuna aberta em "podia estar pedindo o programa" e fechada em "resposta acaba na hora, programa fica".

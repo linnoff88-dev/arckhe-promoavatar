@@ -2,17 +2,17 @@ Formato escolhido: pergunta incômoda
 Ganchos descartados: "A escola nêo prepara seu filho para o futuro." (afirmaçêo fechada, já ouvida mil vezes); "Seu filho precisa aprender IA." (ordem óbvia, sem tensêo); "O mundo está mudando rápido." (categoria, proibido); "Eu estudei trinta mil horas de IA." (é o mérito do outro, nêo a dor do pai).
 
 ### FALA
-Quanto tempo seu filho vai perder à toa? É a conta que ninguém faz em casa. O Sérgio olhou o caderno do filho de dezesseis anos e viu conteúdo que ele mesmo estudou na idade dele. Nada errado com a escola. Só que o que decide o próximo emprego nêo está ali. E o pai nêo precisava virar especialista. Alguém já queimou trinta mil horas e organizou tudo em passo a passo, de graça. Pai e filho fizeram juntos, no fim do dia. Hoje o menino constrói agentes de inteligência artificial que pesquisam e escrevem sozinhos. Ninguém herda experiência. Mas dá pra herdar o caminho. Entre agora no inema.club e comecem pela trilha Prof2030.
+Quanto tempo seu filho vai perder à toa? É a conta que ninguém faz em casa. O Sérgio olhou o caderno do filho de dezesseis anos e viu conteúdo que ele mesmo estudou na idade dele. Nada errado com a escola. Só que o que decide o próximo emprego nêo está ali. E o pai nêo precisava virar especialista. Alguém já queimou trinta mil horas e organizou tudo em passo a passo, de graça. Pai e filho fizeram juntos, no fim do dia. Hoje o menino constrói agentes de inteligência artificial que pesquisam e escrevem sozinhos. Ninguém herda experiência. Mas dá pra herdar o caminho. Entre agora no ARCKHÉ AI e comecem pela trilha Prof2030.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: quanto tempo seu filho vai perder com o que já está resolvido
 RETENÇêO: o pai nêo precisava virar especialista — tem um detalhe aí
 ENGAJAMENTO: marca o pai ou a mêe que precisa ver isso hoje
-CTA: trilha Prof2030, no inema.club
+CTA: trilha Prof2030, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Quanto tempo seu filho vai perder" [ATENÇêO]
-arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785997728-ChatGPT-Image-6-de-ago.-de-2026-00_49_57.png
+arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785997728-ChatGPT-Image-6-de-ago.-de-2026-00_49_57.png
 headline: QUANTO TEMPO ELE | VAI PERDER
 hook: a conta que ninguém faz na {mesa} da cozinha
 prompt: A teenagers open school notebook on a kitchen table beside a much older yellowed notebook of the same kind, hard overhead light, no legible writing, photorealistic
@@ -52,7 +52,7 @@ headline: EXPERIÊNCIA NêO | O CAMINHO SIM
 hook: a melhor herança é a {vantagem} de tempo
 prompt: A worn folded paper map being passed from an adult hand to a teenage hand across a table, close shot, warm light, no legible marks, photorealistic
 
-IMAGEM 9 — "Entre agora no inema.club e comecem" [CTA]
+IMAGEM 9 — "Entre agora no ARCKHÉ AI e comecem" [CTA]
 headline: COMECEM PELA TRILHA | PROF2030
 hook: comecem {juntos}, hoje, na mesma mesa
 prompt: A father and teenage son opening a laptop together at a kitchen table in the morning, both smiling slightly, sunlight through a window, photorealistic editorial

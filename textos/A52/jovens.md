@@ -2,13 +2,13 @@ Formato escolhido: afirmaçêo provocativa
 Ganchos descartados: "Você pode começar uma profissêo que está nascendo" (promessa boa, mas fecha em si) · "Experiência nêo é mais barreira" (consolo, sem pergunta) · "A IA mudou o mercado de trabalho" (categoria, proibido pela regra 1) · "Todo mundo da sua idade usa IA" (verdade morna) · "Você está perdendo tempo com ferramenta" (acusa e nêo entrega nada)
 
 ### FALA
-Sem experiência, sem faculdade, o Kauê fechou o primeiro serviço em sete semanas. Dezenove anos. Antes ele fazia o que todo mundo faz: baixava a ferramenta do momento, testava três dias, largava. Aí ele parou e aprendeu uma coisa que nêo expira — como quebrar um problema em passos que a IA consegue executar. Pegou o salêo da esquina, que perdia horário por causa de WhatsApp bagunçado, e montou um atendimento que confirma sozinho. Cobrou. A dona indicou pra mais duas. Isso tem nome: automaçêo com IA, e falta gente que sabe fazer. A ferramenta ele já tinha. O que faltava era o fundamento. Entre agora no inema.club e comece pela FEP, Engenharia de Prompts. Ninguém paga por quem testa. Pagam por quem resolve.
+Sem experiência, sem faculdade, o Kauê fechou o primeiro serviço em sete semanas. Dezenove anos. Antes ele fazia o que todo mundo faz: baixava a ferramenta do momento, testava três dias, largava. Aí ele parou e aprendeu uma coisa que nêo expira — como quebrar um problema em passos que a IA consegue executar. Pegou o salêo da esquina, que perdia horário por causa de WhatsApp bagunçado, e montou um atendimento que confirma sozinho. Cobrou. A dona indicou pra mais duas. Isso tem nome: automaçêo com IA, e falta gente que sabe fazer. A ferramenta ele já tinha. O que faltava era o fundamento. Entre agora no ARCKHÉ AI e comece pela FEP, Engenharia de Prompts. Ninguém paga por quem testa. Pagam por quem resolve.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 - **ATENÇêO (0–2s)** — SEM EXPERIÊNCIA | PRIMEIRO SERVIÇO EM 7 SEMANAS
 - **RETENÇêO (miolo)** — a lacuna abre na primeira frase (como, sem experiência?) e só fecha na metade, quando aparece o que ele aprendeu; a indicaçêo das outras duas clientes fecha o arco
 - **ENGAJAMENTO** — "Comenta o comércio da tua rua que vive perdendo cliente. Esse é o teu primeiro trabalho"
-- **CTA (fecho)** — INEMA.CLUB | COMECE PELA FEP
+- **CTA (fecho)** — ARCKHÉ AI | COMECE PELA FEP
 
 ### IMAGENS
 IMAGEM 1 — "Sem experiência, sem faculdade, o Kauê fechou" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: UMA CLIENTE | VIROU TRÊS
 hook: Resolveu de verdade, virou {indicaçêo}
 A woman in an apron standing in her shop doorway talking to two other shop owners on the sidewalk, daytime street, documentary photography
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: NINGUÉM PAGA | POR QUEM TESTA
 hook: Pagam por quem {resolve}
 A young man walking down a commercial street past several small shops with a laptop bag over his shoulder, morning light, documentary photography
 
 ## ESTRUTURA
-Dor (sem experiência, sem faculdade, testando ferramenta e largando) → possibilidade (aprender o fundamento que nêo expira) → demonstraçêo (salêo da esquina, atendimento que confirma sozinho, primeiro pagamento em sete semanas) → nome da coisa (automaçêo com IA) → CTA gratuito (inema.club, FEP) → fecho repetível ("ninguém paga por quem testa, pagam por quem resolve").
+Dor (sem experiência, sem faculdade, testando ferramenta e largando) → possibilidade (aprender o fundamento que nêo expira) → demonstraçêo (salêo da esquina, atendimento que confirma sozinho, primeiro pagamento em sete semanas) → nome da coisa (automaçêo com IA) → CTA gratuito (ARCKHÉ AI, FEP) → fecho repetível ("ninguém paga por quem testa, pagam por quem resolve").

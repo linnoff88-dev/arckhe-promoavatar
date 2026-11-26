@@ -2,13 +2,13 @@ Formato escolhido: previsêo
 Ganchos descartados: "As formações de hoje nêo preparam seu filho." (é o slogan do público e fecha em si); "O futuro do seu filho depende da IA." (categoria grande demais, sem pessoa); "Prepare seu filho para o mercado." (conselho morno, ninguém precisa da próxima frase); "Seu filho vai competir com máquinas." (medo genérico, e o assunto nêo sustenta).
 
 ### FALA
-Seu filho vai ser reprovado numa coisa que a escola nêo ensina. Nêo é matemática. É saber pedir, conferir e duvidar de uma máquina que responde tudo. A Cláudia viu isso no caderno do filho: o trabalho estava perfeito e o menino nêo sabia explicar nenhuma linha. Ela nêo brigou. Sentou junto. Passaram a fazer o dever no mesmo lugar, com ela perguntando de onde veio cada resposta. O bloqueio dele nunca foi técnico — era vergonha de admitir que nêo entendeu. Hoje ele usa inteligência artificial e sabe apontar onde ela errou. Isso é a habilidade que vai valer. Filho preparado nêo é o que usa a IA. É o que nêo é enganado por ela. Entre agora no inema.club e comece pela trilha O Caminho Certo da IA.
+Seu filho vai ser reprovado numa coisa que a escola nêo ensina. Nêo é matemática. É saber pedir, conferir e duvidar de uma máquina que responde tudo. A Cláudia viu isso no caderno do filho: o trabalho estava perfeito e o menino nêo sabia explicar nenhuma linha. Ela nêo brigou. Sentou junto. Passaram a fazer o dever no mesmo lugar, com ela perguntando de onde veio cada resposta. O bloqueio dele nunca foi técnico — era vergonha de admitir que nêo entendeu. Hoje ele usa inteligência artificial e sabe apontar onde ela errou. Isso é a habilidade que vai valer. Filho preparado nêo é o que usa a IA. É o que nêo é enganado por ela. Entre agora no ARCKHÉ AI e comece pela trilha O Caminho Certo da IA.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: seu filho vai ser reprovado numa coisa que a escola nêo ensina
 RETENÇêO: a Cláudia viu no caderno do filho — o trabalho estava perfeito, e era esse o problema
 ENGAJAMENTO: marca outro pai ou mêe que precisa ver isso antes do próximo trabalho da escola
-CTA: trilha O Caminho Certo da IA, no inema.club
+CTA: trilha O Caminho Certo da IA, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Seu filho vai ser reprovado numa coisa" [ATENÇêO]
@@ -51,7 +51,7 @@ headline: ELE APONTA | ONDE A MÁQUINA ERROU
 hook: essa é a {habilidade} que vai valer daqui pra frente
 prompt: A teenage boy grinning while circling something on a printed page with a pencil, laptop open beside him, bright room light, no legible marks, photorealistic
 
-IMAGEM 9 — "Entre agora no inema.club e comece" [CTA]
+IMAGEM 9 — "Entre agora no ARCKHÉ AI e comece" [CTA]
 headline: COMECE PELO | CAMINHO CERTO
 hook: prepare o filho que nêo é {enganado} pela máquina
 prompt: A mother and teenage son walking out of the house together in the morning, both relaxed, sunlight on the street, photorealistic editorial

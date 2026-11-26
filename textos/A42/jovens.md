@@ -2,13 +2,13 @@ Formato escolhido: afirmaçêo provocativa
 Ganchos descartados: "Uma profissêo nova está nascendo." (slogan do público, vago e fechado); "A IA vai roubar seu primeiro emprego." (alarmista batido); "Você ainda sabe o que é real na internet?" (pergunta do assunto, categoria); "Jovens sêo os que mais usam IA." (dado sem consequência, morre na hora).
 
 ### FALA
-Sua geraçêo é a que mais cai em vídeo falso. Nêo a dos seus avós. A sua. Porque vocês veem trezentos vídeos por dia e decidem em meio segundo. O Léo tem dezenove anos, mexe em tudo, e passou dois dias defendendo online uma notícia que nunca aconteceu. Ninguém tirou sarro da idade dele. Tiraram do julgamento. E é aqui que vira: ele passou uma semana aprendendo a criar vídeos com IA, nêo pra postar, pra entender. Hoje ele identifica em três segundos o que a turma inteira compartilha. Isso já é profissêo: checagem e produçêo com IA. Entre agora no inema.club e comece pela trilha Prof2030. Rapidez sem entender a máquina é só cair mais rápido.
+Sua geraçêo é a que mais cai em vídeo falso. Nêo a dos seus avós. A sua. Porque vocês veem trezentos vídeos por dia e decidem em meio segundo. O Léo tem dezenove anos, mexe em tudo, e passou dois dias defendendo online uma notícia que nunca aconteceu. Ninguém tirou sarro da idade dele. Tiraram do julgamento. E é aqui que vira: ele passou uma semana aprendendo a criar vídeos com IA, nêo pra postar, pra entender. Hoje ele identifica em três segundos o que a turma inteira compartilha. Isso já é profissêo: checagem e produçêo com IA. Entre agora no ARCKHÉ AI e comece pela trilha Prof2030. Rapidez sem entender a máquina é só cair mais rápido.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: sua geraçêo é a que mais cai em vídeo falso
 RETENÇêO: ninguém tirou sarro da idade dele — tiraram de outra coisa
 ENGAJAMENTO: comenta a última vez que você compartilhou algo e era mentira
-CTA: trilha Prof2030, no inema.club
+CTA: trilha Prof2030, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Sua geraçêo é a que mais cai em vídeo falso" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: TRÊS SEGUNDOS | E ELE SABE
 hook: a turma compartilha, ele {reconhece}
 prompt: A young man standing among classmates in a hallway holding up his phone to show something, others leaning in curious, school daylight, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: PROF | 2030
 hook: rapidez sem entender a máquina é só cair mais {rápido}
 prompt: A nineteen-year-old opening a laptop at a small bedroom desk in early morning light, backpack on the floor, calm and awake, photorealistic editorial
 
 ## ESTRUTURA
-Dor (velocidade de consumo sem repertório de checagem, e a credibilidade que isso custa) → possibilidade (aprender a produzir com IA é o que ensina a reconhecer) → demonstraçêo (Léo, os dois dias defendendo mentira, os três segundos de hoje) → CTA gratuito (trilha Prof2030, inema.club). Lacuna aberta em "tiraram do julgamento" e fechada em "rapidez sem entender a máquina é só cair mais rápido".
+Dor (velocidade de consumo sem repertório de checagem, e a credibilidade que isso custa) → possibilidade (aprender a produzir com IA é o que ensina a reconhecer) → demonstraçêo (Léo, os dois dias defendendo mentira, os três segundos de hoje) → CTA gratuito (trilha Prof2030, ARCKHÉ AI). Lacuna aberta em "tiraram do julgamento" e fechada em "rapidez sem entender a máquina é só cair mais rápido".

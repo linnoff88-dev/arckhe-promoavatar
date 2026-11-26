@@ -30,7 +30,7 @@ muda o reel que o dono aprova e dobra o número de imagens por reel.
 
 - Imagens: o dobro de chamadas ao flux2-klein local (GPU, sem custo em dinheiro; ~2× o tempo de imagem por
   reel).
-- Prova real: aproveitar para trocar 1 em cada 3 imagens por material real (print do curso no inema.club,
+- Prova real: aproveitar para trocar 1 em cada 3 imagens por material real (print do curso no ARCKHÉ AI,
   tela da ferramenta), que é a outra melhoria pendente da mesma análise.
 
 ## Como validar antes de lote

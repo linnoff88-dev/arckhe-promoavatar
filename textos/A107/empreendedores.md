@@ -12,7 +12,7 @@ Enquanto isso, o que já está pronto atende, responde orçamento, escreve anún
 
 A concorrência que nêo esperou nêo ficou mais inteligente. Ficou mais rápida.
 
-Entre agora no inema.club e comece pela trilha AI Strategy Factory.
+Entre agora no ARCKHÉ AI e comece pela trilha AI Strategy Factory.
 
 Esperar a tecnologia perfeita é o jeito mais caro de economizar.
 
@@ -20,7 +20,7 @@ Esperar a tecnologia perfeita é o jeito mais caro de economizar.
 **ATENÇêO (0–2s)** — O RISCO NêO É ELA CHEGAR | É VOCÊ TRAVAR
 **RETENÇêO (miolo)** — a lacuna é "travar em quê e quanto custa": aberta no gancho, fechada no fim com a concorrência que ficou mais rápida, nêo mais inteligente.
 **ENGAJAMENTO** — Comenta o processo do seu negócio que mais consome hora de gente.
-**CTA (fecho)** — ENTRE AGORA NO INEMA.CLUB
+**CTA (fecho)** — ENTRE AGORA NO ARCKHÉ AI
 
 ### IMAGENS
 IMAGEM 1 — "O risco nêo é a AGI chegar" [ATENÇêO]
@@ -56,12 +56,12 @@ A tall stack of receipts and folders on a small business desk beside an empty ch
 IMAGEM 7 — "A concorrência que nêo esperou" [ENGAJAMENTO]
 headline: NêO FICARAM MAIS ESPERTOS | FICARAM MAIS RÁPIDOS
 hook: Velocidade virou {a única vantagem que compõe}
-Two neighboring shops at dusk, one with a queue of customers outside and the other empty, street level wide shot, cinematic light, no signage
+Two neighboring shops at dusk, one with a queue of customers outside and the other empty, street level wide shot, cARCKHÉtic light, no signage
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: ESPERAR O PERFEITO | É O MAIS CARO
 hook: Economia que custa mercado é {prejuízo com outro nome}
 A business owner working at a laptop in a small back office after hours with the shop dark beyond the doorway, warm lamp light, documentary photography
 
 ### ESTRUTURA
-Dor (adiar investimento esperando a IA definitiva) → possibilidade (usar o que já está pronto no negócio) → demonstraçêo (AGI é hipótese, previsões divergem entre poucos anos e nunca) → nome da coisa (a concorrência ficou mais rápida, nêo mais inteligente) → CTA gratuito (trilha AI Strategy Factory no inema.club) → frase-regra final.
+Dor (adiar investimento esperando a IA definitiva) → possibilidade (usar o que já está pronto no negócio) → demonstraçêo (AGI é hipótese, previsões divergem entre poucos anos e nunca) → nome da coisa (a concorrência ficou mais rápida, nêo mais inteligente) → CTA gratuito (trilha AI Strategy Factory no ARCKHÉ AI) → frase-regra final.

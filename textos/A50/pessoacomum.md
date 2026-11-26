@@ -2,13 +2,13 @@ Formato escolhido: afirmaçêo provocativa
 Ganchos descartados: "Você usa IA do jeito preguiçoso" (acusa e fecha em si) · "A IA pode te dar uma renda extra" (promessa vazia, sem tensêo) · "Todo mundo procura a IA que dá dinheiro" (categoria, nêo consequência) · "Você sabia que a IA satura?" (pergunta fraca, nêo dói)
 
 ### FALA
-Você está procurando a IA errada. A Fátima, quarenta e quatro anos, procurou meses qual aplicativo dava dinheiro. Achou dois, testou os dois, e quando ficou boa neles já tinha um monte de gente fazendo igual, cobrando menos. A pergunta certa nêo é qual IA dá dinheiro. É onde tem gente precisando de uma coisa que ninguém entrega direito. Isso você acha na sua rua, no seu trabalho, no grupo da família. Aí você monta o jeito de entregar e usa a IA pra fazer rápido. Entre agora no inema.club e comece pelo Construa seu AI OS. Aplicativo qualquer um baixa. Enxergar o que falta, nêo.
+Você está procurando a IA errada. A Fátima, quarenta e quatro anos, procurou meses qual aplicativo dava dinheiro. Achou dois, testou os dois, e quando ficou boa neles já tinha um monte de gente fazendo igual, cobrando menos. A pergunta certa nêo é qual IA dá dinheiro. É onde tem gente precisando de uma coisa que ninguém entrega direito. Isso você acha na sua rua, no seu trabalho, no grupo da família. Aí você monta o jeito de entregar e usa a IA pra fazer rápido. Entre agora no ARCKHÉ AI e comece pelo Construa seu AI OS. Aplicativo qualquer um baixa. Enxergar o que falta, nêo.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 - **ATENÇêO (0–2s)** — VOCÊ ESTÁ PROCURANDO | A IA ERRADA
 - **RETENÇêO (miolo)** — a acusaçêo da abertura só se explica no meio, quando a pergunta certa aparece no lugar da errada
 - **ENGAJAMENTO** — "Comenta uma coisa que falta perto de você e ninguém entrega direito"
-- **CTA (fecho)** — INEMA.CLUB | CONSTRUA SEU AI OS
+- **CTA (fecho)** — ARCKHÉ AI | CONSTRUA SEU AI OS
 
 ### IMAGENS
 IMAGEM 1 — "Você está procurando a IA errada" [ATENÇêO]
@@ -41,10 +41,10 @@ headline: MONTAR O JEITO | DE ENTREGAR
 hook: Primeiro o caminho, {depois} a IA
 A woman arranging paper cards step by step across a kitchen table with her daughter watching, warm afternoon light, documentary photography, no readable writing
 
-IMAGEM 7 — "Entre agora no inema.club" [CTA]
+IMAGEM 7 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: APLICATIVO | QUALQUER UM BAIXA
 hook: {Enxergar o que falta} é o que ninguém copia
 A woman in her forties handing a finished order to a neighbour at a doorway with a phone tucked under her arm, warm evening light, documentary photography
 
 ## ESTRUTURA
-Dor (meses procurando qual aplicativo dá dinheiro e chegando sempre depois de encher) → possibilidade (trocar a pergunta) → demonstraçêo (achar o que falta perto de você, montar a entrega, usar a IA pra acelerar) → caso de uso do público (rua, trabalho, grupo da família) → CTA gratuito (inema.club, Construa seu AI OS) → fecho repetível ("aplicativo qualquer um baixa, enxergar o que falta nêo").
+Dor (meses procurando qual aplicativo dá dinheiro e chegando sempre depois de encher) → possibilidade (trocar a pergunta) → demonstraçêo (achar o que falta perto de você, montar a entrega, usar a IA pra acelerar) → caso de uso do público (rua, trabalho, grupo da família) → CTA gratuito (ARCKHÉ AI, Construa seu AI OS) → fecho repetível ("aplicativo qualquer um baixa, enxergar o que falta nêo").

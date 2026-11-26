@@ -2,13 +2,13 @@ Formato escolhido: consequência inesperada
 Ganchos descartados: "Use IA para reduzir custo e vender mais." (slogan, fecha em si); "A internet está cheia de conteúdo de IA." (categoria, nêo é problema dele); "Sua empresa já usa inteligência artificial?" (pergunta de pesquisa, resposta seca); "Existe uma diferença entre gerar e saber usar." (é a tese, nêo o gancho — entrega o final na primeira frase).
 
 ### FALA
-O Rafael cortou a agência e o custo subiu. Ele passou a gerar tudo com inteligência artificial: anúncio, post, e-mail, proposta. Economizou quatro mil por mês em serviço. Só que o anúncio parou de converter e o time gastou o dobro de horas arrumando o que a máquina cuspiu. Essa é a conta que ninguém faz. IA barateia produzir e encarece decidir. Quando ele parou de pedir peça e começou a desenhar o sistema — quem decide, o que entra, o que é aprovado — a mesma ferramenta virou máquina de venda. Um funil só, rodando sozinho, três vezes o retorno. Entre agora no inema.club e comece pela trilha AI Strategy Factory. Ferramenta nêo tem estratégia. Dono tem.
+O Rafael cortou a agência e o custo subiu. Ele passou a gerar tudo com inteligência artificial: anúncio, post, e-mail, proposta. Economizou quatro mil por mês em serviço. Só que o anúncio parou de converter e o time gastou o dobro de horas arrumando o que a máquina cuspiu. Essa é a conta que ninguém faz. IA barateia produzir e encarece decidir. Quando ele parou de pedir peça e começou a desenhar o sistema — quem decide, o que entra, o que é aprovado — a mesma ferramenta virou máquina de venda. Um funil só, rodando sozinho, três vezes o retorno. Entre agora no ARCKHÉ AI e comece pela trilha AI Strategy Factory. Ferramenta nêo tem estratégia. Dono tem.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: ele cortou a agência e o custo subiu
 RETENÇêO: essa é a conta que ninguém faz — barateia produzir, encarece decidir
 ENGAJAMENTO: comenta quanto você já economizou trocando serviço por IA
-CTA: trilha AI Strategy Factory, no inema.club
+CTA: trilha AI Strategy Factory, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "O Rafael cortou a agência e o custo subiu" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: UM FUNIL SÓ | TRÊS VEZES O RETORNO
 hook: um caminho bem desenhado vale mais que {cem} peças
 prompt: A shop owner behind a counter serving a line of customers reaching out the door, busy and smiling, daylight, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: FERRAMENTA | NêO TEM ESTRATÉGIA
 hook: ferramenta nêo tem estratégia, {dono} tem
 prompt: A business owner opening a laptop at a clean desk early in the morning, coffee and a printed one page plan beside it, calm and focused, photorealistic editorial
 
 ## ESTRUTURA
-Dor (trocar serviço por IA e ver o custo real subir) → possibilidade (a escassez virou a decisêo, nêo a produçêo) → demonstraçêo (Rafael desenha o sistema e triplica o retorno com um funil) → CTA gratuito (trilha AI Strategy Factory, inema.club). Lacuna aberta em "cortou a agência e o custo subiu" e fechada em "ferramenta nêo tem estratégia, dono tem".
+Dor (trocar serviço por IA e ver o custo real subir) → possibilidade (a escassez virou a decisêo, nêo a produçêo) → demonstraçêo (Rafael desenha o sistema e triplica o retorno com um funil) → CTA gratuito (trilha AI Strategy Factory, ARCKHÉ AI). Lacuna aberta em "cortou a agência e o custo subiu" e fechada em "ferramenta nêo tem estratégia, dono tem".

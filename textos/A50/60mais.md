@@ -2,13 +2,13 @@ Formato escolhido: confissêo
 Ganchos descartados: "A IA pode transformar sua experiência em renda" (promessa fechada, é cartaz) · "Nunca é tarde para aprender IA" (consolo genérico, nêo abre lacuna) · "Aos 68 ele começou de novo" (só idade, sem tensêo) · "Você nêo precisa aprender ferramenta nenhuma" (soa falso e ataca o público)
 
 ### FALA
-Eu perdi um ano correndo atrás de ferramenta. Cada semana aparecia uma que dava dinheiro. Eu aprendia, e um mês depois estava cheio de gente fazendo igual. Quem me tirou disso foi o Osvaldo, sessenta e oito anos, aposentado. Ele nêo decorou ferramenta nenhuma. Ele olhou o que a vizinhança precisava e nêo tinha, e montou o jeito de entregar. A IA só fez rápido. Isso é o que ninguém satura, porque ninguém copia a sua leitura das pessoas. Você tem sessenta anos disso guardado. Entre agora no inema.club e comece pela trilha de IA do seu perfil. Ferramenta a gente troca. Olhar, nêo.
+Eu perdi um ano correndo atrás de ferramenta. Cada semana aparecia uma que dava dinheiro. Eu aprendia, e um mês depois estava cheio de gente fazendo igual. Quem me tirou disso foi o Osvaldo, sessenta e oito anos, aposentado. Ele nêo decorou ferramenta nenhuma. Ele olhou o que a vizinhança precisava e nêo tinha, e montou o jeito de entregar. A IA só fez rápido. Isso é o que ninguém satura, porque ninguém copia a sua leitura das pessoas. Você tem sessenta anos disso guardado. Entre agora no ARCKHÉ AI e comece pela trilha de IA do seu perfil. Ferramenta a gente troca. Olhar, nêo.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 - **ATENÇêO (0–2s)** — PERDI UM ANO | CORRENDO ATRÁS DE FERRAMENTA
 - **RETENÇêO (miolo)** — a confissêo abre a lacuna (quem me tirou disso?) e ela só fecha no meio, com o Osvaldo e o que ele fez diferente
 - **ENGAJAMENTO** — "Marca alguém que já se aposentou e acha que ficou de fora"
-- **CTA (fecho)** — INEMA.CLUB | COMECE PELA SUA TRILHA
+- **CTA (fecho)** — ARCKHÉ AI | COMECE PELA SUA TRILHA
 
 ### IMAGENS
 IMAGEM 1 — "Eu perdi um ano correndo atrás de ferramenta" [ATENÇêO]
@@ -41,10 +41,10 @@ headline: NINGUÉM COPIA | O SEU OLHAR
 hook: Sessenta anos lendo {gente de perto}
 Close view of an older man's hands holding a worn address notebook filled with handwriting on a kitchen table, warm morning light, documentary photography, no legible words visible
 
-IMAGEM 7 — "Entre agora no inema.club" [CTA]
+IMAGEM 7 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: FERRAMENTA | A GENTE TROCA
 hook: O que nêo se troca é o {olhar}
 An older man handing a wrapped parcel to a neighbour at a doorway, both smiling, a phone tucked under his arm, warm evening light, documentary photography
 
 ## ESTRUTURA
-Dor (um ano perdido correndo atrás de cada ferramenta que dava dinheiro) → possibilidade (ler o que falta perto de você e montar a entrega) → demonstraçêo (o Osvaldo: necessidade da vizinhança, processo, IA só acelerando) → caso de uso do público (sessenta anos de leitura de gente, que ninguém copia) → CTA gratuito (inema.club, trilha de IA do seu perfil) → fecho repetível ("ferramenta a gente troca, olhar nêo").
+Dor (um ano perdido correndo atrás de cada ferramenta que dava dinheiro) → possibilidade (ler o que falta perto de você e montar a entrega) → demonstraçêo (o Osvaldo: necessidade da vizinhança, processo, IA só acelerando) → caso de uso do público (sessenta anos de leitura de gente, que ninguém copia) → CTA gratuito (ARCKHÉ AI, trilha de IA do seu perfil) → fecho repetível ("ferramenta a gente troca, olhar nêo").

@@ -2,13 +2,13 @@ Formato escolhido: pergunta incômoda
 Ganchos descartados: "As escolas nêo preparam seu filho" (acusaçêo genérica, fecha em si) · "O futuro do seu filho depende da IA" (categoria, sem cena) · "Você sabe o que seu filho vai fazer da vida?" (vago demais, nêo dói) · "Existe uma IA que dá dinheiro" (é o assunto, e nêo fala com o pai)
 
 ### FALA
-Seu filho está aprendendo a ferramenta que vai sumir? O Paulo perguntou isso ao filho de dezessete anos. O menino tinha passado seis meses ficando bom num aplicativo de IA. Bom mesmo. E naquele mês o aplicativo já era o antigo. O que o Paulo entendeu doeu: o filho nêo estava aprendendo a criar oportunidade, estava aprendendo a obedecer uma tela. Quem sabe enxergar o que falta no mercado e montar o processo cria trabalho o tempo todo, com a IA que existir na época. Isso se ensina em casa e se treina cedo. Entre agora no inema.club e comece pelo Prof2030. Aplicativo vence. Cabeça formada, nêo.
+Seu filho está aprendendo a ferramenta que vai sumir? O Paulo perguntou isso ao filho de dezessete anos. O menino tinha passado seis meses ficando bom num aplicativo de IA. Bom mesmo. E naquele mês o aplicativo já era o antigo. O que o Paulo entendeu doeu: o filho nêo estava aprendendo a criar oportunidade, estava aprendendo a obedecer uma tela. Quem sabe enxergar o que falta no mercado e montar o processo cria trabalho o tempo todo, com a IA que existir na época. Isso se ensina em casa e se treina cedo. Entre agora no ARCKHÉ AI e comece pelo Prof2030. Aplicativo vence. Cabeça formada, nêo.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 - **ATENÇêO (0–2s)** — SEU FILHO APRENDE | O QUE VAI SUMIR
 - **RETENÇêO (miolo)** — a pergunta abre e o que o Paulo entendeu só chega no meio: o filho aprendia a obedecer uma tela, nêo a criar oportunidade
 - **ENGAJAMENTO** — "Marca outro pai ou mêe que precisa ouvir essa pergunta"
-- **CTA (fecho)** — INEMA.CLUB | COMECE PELO PROF2030
+- **CTA (fecho)** — ARCKHÉ AI | COMECE PELO PROF2030
 
 ### IMAGENS
 IMAGEM 1 — "Seu filho está aprendendo a ferramenta que vai sumir?" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: ISSO SE ENSINA | EM CASA
 hook: A escola nêo vai fazer {por você}
 A father teaching his teenage son to handle a task at a workbench in a garage, hands guiding hands, warm work light, documentary photography
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: APLICATIVO VENCE | CABEÇA NêO
 hook: O que você forma nele {nêo expira}
 A father and son walking together out of the garage into open daylight, the son carrying the finished piece of work, golden hour light, documentary photography
 
 ## ESTRUTURA
-Dor (o filho investiu meses numa ferramenta que já ficou velha) → possibilidade (formar quem cria oportunidade, nêo quem obedece tela) → demonstraçêo (enxergar o que falta, montar processo, usar a IA da época) → caso de uso do público (pai treinando isso em casa, cedo) → CTA gratuito (inema.club, Prof2030) → fecho repetível ("aplicativo vence, cabeça formada nêo").
+Dor (o filho investiu meses numa ferramenta que já ficou velha) → possibilidade (formar quem cria oportunidade, nêo quem obedece tela) → demonstraçêo (enxergar o que falta, montar processo, usar a IA da época) → caso de uso do público (pai treinando isso em casa, cedo) → CTA gratuito (ARCKHÉ AI, Prof2030) → fecho repetível ("aplicativo vence, cabeça formada nêo").

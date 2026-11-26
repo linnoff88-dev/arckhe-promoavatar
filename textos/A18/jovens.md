@@ -34,7 +34,7 @@ caminho atrás de caminho, até achar a resposta que ninguém tinha achado. Isso
 muda o que vale hoje, com a idade que você tem: nêo é saber usar IA, é saber
 pensar junto com ela — testando, errando, insistindo, do jeito que o Astra faz.
 Quem aprende isso agora nêo compete com a IA. Trabalha ao lado dela. Entre
-agora no inema.club e comece pela trilha de IA do seu perfil.
+agora no ARCKHÉ AI e comece pela trilha de IA do seu perfil.
 
 ## SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 
@@ -44,7 +44,7 @@ agora no inema.club e comece pela trilha de IA do seu perfil.
   pra saber o que muda pra quem está começando.
 - **ENGAJAMENTO:** pergunta nos comentários — "Você trabalharia AO LADO de uma
   IA, ou tentaria competir com ela? Comenta."
-- **CTA (fecho):** "Entre no inema.club — trilha de IA do seu perfil" (junto do
+- **CTA (fecho):** "Entre no ARCKHÉ AI — trilha de IA do seu perfil" (junto do
   CTA falado)
 
 ## ESTRUTURA
@@ -53,4 +53,4 @@ Dor/gatilho do público (medo de escolher profissêo que a IA muda antes de
 começar) → gancho com número e contradiçêo → nomeaçêo do Astra e o que ele faz
 de diferente (insistir, nêo só responder) → o que isso muda pra quem está
 começando agora → frase repetível de fechamento ("nêo compete com a IA,
-trabalha ao lado dela") → CTA imperativo (trilha de IA do perfil, inema.club).
+trabalha ao lado dela") → CTA imperativo (trilha de IA do perfil, ARCKHÉ AI).

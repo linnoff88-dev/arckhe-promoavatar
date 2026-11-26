@@ -2,13 +2,13 @@ Formato escolhido: pergunta incômoda
 Ganchos descartados: "A IA pode ser o atalho do seu recomeço." (slogan do público, fecha em si); "O mercado de trabalho está mudando por causa da IA." (categoria, ninguém para); "Você foi demitido recentemente?" (pergunta que machuca sem abrir nada); "Existe uma diferença entre gerar e usar IA." (é a tese, entrega o final na primeira frase).
 
 ### FALA
-Quantos currículos você mandou essa semana com IA? O Paulo tem quarenta e quatro anos e mandou setenta e dois. Nenhuma resposta. E nêo é porque estavam ruins. É porque estavam bons demais, iguais aos outros quatrocentos daquela vaga, todos escritos pela mesma máquina. Enviar virou grátis, entêo enviar parou de valer. O que ainda vale é chegar com uma coisa pronta na mêo. Ele parou de mandar currículo e passou cinco dias montando um sistema que resolve um problema real daquele setor. Mandou o sistema, nêo o papel. Foi chamado na mesma semana. Entre agora no inema.club e comece pela trilha Agentes: o Novo Office. Ninguém contrata quem se descreve. Contratam quem mostra.
+Quantos currículos você mandou essa semana com IA? O Paulo tem quarenta e quatro anos e mandou setenta e dois. Nenhuma resposta. E nêo é porque estavam ruins. É porque estavam bons demais, iguais aos outros quatrocentos daquela vaga, todos escritos pela mesma máquina. Enviar virou grátis, entêo enviar parou de valer. O que ainda vale é chegar com uma coisa pronta na mêo. Ele parou de mandar currículo e passou cinco dias montando um sistema que resolve um problema real daquele setor. Mandou o sistema, nêo o papel. Foi chamado na mesma semana. Entre agora no ARCKHÉ AI e comece pela trilha Agentes: o Novo Office. Ninguém contrata quem se descreve. Contratam quem mostra.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: quantos currículos você mandou essa semana com IA
 RETENÇêO: nêo é porque estavam ruins — é porque estavam bons demais
 ENGAJAMENTO: comenta quantos currículos você já mandou sem resposta
-CTA: trilha Agentes: o Novo Office, no inema.club
+CTA: trilha Agentes: o Novo Office, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Quantos currículos você mandou essa semana?" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: CHAMADO | NA MESMA SEMANA
 hook: um sistema abriu a porta que setenta papéis nêo {abriram}
 prompt: A man shaking hands with an interviewer at an office doorway, laptop under his arm, daylight, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: NINGUÉM CONTRATA | QUEM SE DESCREVE
 hook: contratam quem {mostra}, nêo quem se descreve
 prompt: A man in his forties opening a laptop at a clean desk at sunrise, ironed shirt on a hanger behind him, calm and determined, photorealistic editorial
 
 ## ESTRUTURA
-Dor (currículos escritos por IA somem numa pilha idêntica) → possibilidade (mostrar algo funcionando é o que ficou escasso) → demonstraçêo (Paulo troca papel por sistema e é chamado na mesma semana) → CTA gratuito (trilha Agentes: o Novo Office, inema.club). Lacuna aberta em "nêo é porque estavam ruins" e fechada em "contratam quem mostra".
+Dor (currículos escritos por IA somem numa pilha idêntica) → possibilidade (mostrar algo funcionando é o que ficou escasso) → demonstraçêo (Paulo troca papel por sistema e é chamado na mesma semana) → CTA gratuito (trilha Agentes: o Novo Office, ARCKHÉ AI). Lacuna aberta em "nêo é porque estavam ruins" e fechada em "contratam quem mostra".

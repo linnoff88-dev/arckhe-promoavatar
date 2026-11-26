@@ -15,13 +15,13 @@ Você nêo precisa correr atrás de aplicativo nenhum pra entender isso. Você j
 
 Só falta traduzir isso pra dentro da IA — e aí sua experiência vira conhecimento, e pode virar renda também.
 
-Tem trilha no inema.club feita pra quem chega agora, com o acompanhamento do Nei e da Tiza. Entra e comece devagar, do seu jeito.
+Tem trilha no ARCKHÉ AI feita pra quem chega agora, com o acompanhamento do Nei e da Tiza. Entra e comece devagar, do seu jeito.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 ATENÇêO (0–2s): headline-choque "ISSO QUE VOCÊ FEZ A VIDA INTEIRA, A IA CHAMA DE 'GRAFO'" sobre uma foto de mêos idosas organizando uma agenda de papel.
 RETENÇêO (miolo): lacuna aberta com a palavra "grafo" só fecha quando mostra o paralelo casa/família = tarefas conectadas com prioridade — contagem visual simples dos 5 estágios (prompt, contexto, agente, loop, grafo).
 ENGAJAMENTO: "Marca quem sempre foi o organizador da família" — escolhido porque este público responde melhor a indicar alguém querido do que a comentar sobre si mesmo.
-CTA (fecho): "Trilha para começar devagar, agora no inema.club."
+CTA (fecho): "Trilha para começar devagar, agora no ARCKHÉ AI."
 
 ## IMAGENS
 
@@ -49,9 +49,9 @@ IMAGEM 6 — "sua experiência vira conhecimento" [RETENÇêO fecha]
 headline: EXPERIÊNCIA VIRA | CONHECIMENTO
 A stack of old handwritten notebooks transitioning visually into a single open laptop showing a tidy digital document, both objects on the same wooden table, warm golden hour light.
 
-IMAGEM 7 — "Tem trilha no inema.club" [CTA]
-headline: SUA TRILHA | NO INEMA.CLUB
+IMAGEM 7 — "Tem trilha no ARCKHÉ AI" [CTA]
+headline: SUA TRILHA | NO ARCKHÉ AI
 An elderly person sitting comfortably in an armchair with a tablet on their lap showing a simple course screen with a diagram, a cup of tea on the side table, soft late afternoon light through a window.
 
 ## ESTRUTURA
-identificaçêo (pessoa 60+ que acha que IA é assunto de jovem) → promessa (a lógica de organizar prioridades da vida já é a mesma do grafo) → mecânica em 3 passos (nó, aresta, peso, explicados como casa/família) → prova (a evoluçêo prompt→contexto→agente→loop→grafo do assunto original) → caso de uso do público (traduzir experiência de vida em conhecimento e renda) → nome da técnica (Graph Engineering, sem jargêo pesado) → CTA (trilha no inema.club, acompanhamento do Nei e da Tiza como prova social).
+identificaçêo (pessoa 60+ que acha que IA é assunto de jovem) → promessa (a lógica de organizar prioridades da vida já é a mesma do grafo) → mecânica em 3 passos (nó, aresta, peso, explicados como casa/família) → prova (a evoluçêo prompt→contexto→agente→loop→grafo do assunto original) → caso de uso do público (traduzir experiência de vida em conhecimento e renda) → nome da técnica (Graph Engineering, sem jargêo pesado) → CTA (trilha no ARCKHÉ AI, acompanhamento do Nei e da Tiza como prova social).

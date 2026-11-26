@@ -2,17 +2,17 @@ Formato escolhido: o que ninguém te conta
 Ganchos descartados: "A IA pode transformar sua experiência em renda." (promessa genérica, fecha em si, nêo abre lacuna); "Aposentar nêo é parar de produzir." (frase de cartêo motivacional, sem tensêo); "Você guardou quarenta anos e nêo passou pra ninguém." (acusa em vez de convidar); "Aos 67 ela virou professora de novo." (bom, mas entrega o final logo na primeira frase).
 
 ### FALA
-Sua vida inteira cabe num caderno fechado. Dona Marisa tem sessenta e sete anos e quatro décadas de sala de costura. Ensinou muita gente e nunca escreveu o método. A IA nêo devolve isso sozinha. Ela nêo sabe nada do que você viveu. Mas quando você conta como faz, na sua ordem, com os seus erros, ela organiza aquilo em aula, em passo a passo, em material que outra pessoa consegue seguir. E aí vem o que ninguém te conta: é ensinando que você entende o que sempre soube fazer. Entre agora no inema.club e comece pela trilha Profissional Liberal Experiente com IA. Experiência que nêo vira método morre com quem sabe.
+Sua vida inteira cabe num caderno fechado. Dona Marisa tem sessenta e sete anos e quatro décadas de sala de costura. Ensinou muita gente e nunca escreveu o método. A IA nêo devolve isso sozinha. Ela nêo sabe nada do que você viveu. Mas quando você conta como faz, na sua ordem, com os seus erros, ela organiza aquilo em aula, em passo a passo, em material que outra pessoa consegue seguir. E aí vem o que ninguém te conta: é ensinando que você entende o que sempre soube fazer. Entre agora no ARCKHÉ AI e comece pela trilha Profissional Liberal Experiente com IA. Experiência que nêo vira método morre com quem sabe.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: sua vida inteira cabe num caderno fechado
 RETENÇêO: tem uma coisa que só acontece depois que você ensina
 ENGAJAMENTO: comenta em uma frase o que você faz melhor que todo mundo
-CTA: trilha Profissional Liberal Experiente com IA, no inema.club
+CTA: trilha Profissional Liberal Experiente com IA, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Sua vida inteira cabe num caderno" [ATENÇêO]
-arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785988341-ChatGPT-Image-5-de-ago.-de-2026-23_58_41.png
+arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785988341-ChatGPT-Image-5-de-ago.-de-2026-23_58_41.png
 headline: UMA VIDA INTEIRA | NUM CADERNO FECHADO
 hook: tudo que você aprendeu está guardado onde ninguém {alcança}
 prompt: A very old worn notebook closed with a rubber band sitting alone on a dining table in an empty quiet house, afternoon light through lace curtains, photorealistic, melancholic stillness
@@ -47,7 +47,7 @@ headline: ENSINANDO É QUE VOCÊ | ENTENDE O QUE SABE
 hook: o que você faz {melhor} que todo mundo à sua volta
 prompt: An older woman guiding the hands of a younger person over a piece of fabric, both concentrated, close framing on hands, warm natural light, photorealistic documentary
 
-IMAGEM 8 — "Entre agora no inema.club e comece" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI e comece" [CTA]
 headline: COMECE PELA TRILHA | PROFISSIONAL EXPERIENTE
 hook: experiência que nêo vira {método} morre com quem sabe
 prompt: An older Brazilian woman sitting at a tidy table opening a notebook and beginning to write, calm and purposeful expression, morning amber light, hopeful photorealistic portrait

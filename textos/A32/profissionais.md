@@ -2,17 +2,17 @@ Formato escolhido: opiniêo contrária
 Ganchos descartados: "Nêo abandone sua profissêo, amplie com IA." (é o slogan do público e já se basta); "A IA vai mudar sua profissêo." (categoria, previsível); "Aprenda IA antes que seja tarde." (urgência fabricada, proibida); "Eu estudei trinta mil horas." (mérito do outro, sem dor).
 
 ### FALA
-Você nêo precisa trocar de profissêo. Precisa parar de aprender IA no susto. A Renata é advogada e fazia o que quase todo mundo faz: pegava uma dica no Instagram, testava um prompt, esquecia na semana seguinte. Aprender aos pedaços parece rápido e é o jeito mais lento que existe. Alguém já queimou trinta mil horas testando, errando e organizando isso em ordem. Ela seguiu a ordem em vez de catar migalha. Hoje ela lê contrato, resume processo e prepara peça inicial com apoio de IA, no padrêo dela, com o nome dela em cima. A profissêo nêo morre. Morre quem aprende por acaso. Entre agora no inema.club e comece pela trilha Profissional Liberal Experiente com IA.
+Você nêo precisa trocar de profissêo. Precisa parar de aprender IA no susto. A Renata é advogada e fazia o que quase todo mundo faz: pegava uma dica no Instagram, testava um prompt, esquecia na semana seguinte. Aprender aos pedaços parece rápido e é o jeito mais lento que existe. Alguém já queimou trinta mil horas testando, errando e organizando isso em ordem. Ela seguiu a ordem em vez de catar migalha. Hoje ela lê contrato, resume processo e prepara peça inicial com apoio de IA, no padrêo dela, com o nome dela em cima. A profissêo nêo morre. Morre quem aprende por acaso. Entre agora no ARCKHÉ AI e comece pela trilha Profissional Liberal Experiente com IA.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: você nêo precisa trocar de profissêo, precisa parar de aprender no susto
 RETENÇêO: aprender aos pedaços parece rápido — o motivo de nêo ser vem já
 ENGAJAMENTO: qual tarefa da sua profissêo você tentaria primeiro? comenta
-CTA: trilha Profissional Liberal Experiente com IA, no inema.club
+CTA: trilha Profissional Liberal Experiente com IA, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Você nêo precisa trocar de profissêo" [ATENÇêO]
-arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785997728-ChatGPT-Image-6-de-ago.-de-2026-00_49_57.png
+arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785997728-ChatGPT-Image-6-de-ago.-de-2026-00_49_57.png
 headline: NêO TROQUE | DE PROFISSêO
 hook: o erro é aprender no {susto}, nêo a carreira
 prompt: A professional jacket hanging on a chair beside a desk covered in scattered sticky notes with no legible writing, harsh office light, photorealistic
@@ -52,7 +52,7 @@ headline: A PROFISSêO NêO MORRE | O ACASO SIM
 hook: quem aprende por {acaso} fica para trás
 prompt: A professional woman standing confidently in a corridor of an office building with people blurred passing by, daylight, photorealistic
 
-IMAGEM 9 — "Entre agora no inema.club e comece" [CTA]
+IMAGEM 9 — "Entre agora no ARCKHÉ AI e comece" [CTA]
 headline: COMECE PELA TRILHA | PROFISSIONAL LIBERAL
 hook: amplie o que você já {sabe} fazer
 prompt: A woman lawyer walking into her office in the morning and setting a case folder down on a clear desk, focused expression, natural window light, photorealistic editorial

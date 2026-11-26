@@ -2,13 +2,13 @@ Formato escolhido: consequência inesperada
 Ganchos descartados: "A IA pode ser o atalho do seu recomeço" (promessa institucional, fecha em si) · "Perdeu o emprego? Aprenda IA" (ordem seca, sem lacuna) · "O mercado mudou e ninguém te avisou" (clichê, poderia abrir qualquer vídeo) · "Você está mandando currículo e nêo recebe resposta" (dor certa, mas a frase se basta sozinha)
 
 ### FALA
-Ele fez um curso da ferramenta que estava em alta e ficou menos empregável. Marcelo, quarenta e três anos, dispensado da área comercial. Colocou o nome do aplicativo no currículo. Seis meses depois esse aplicativo tinha mudado de nome e de dono, e a linha do currículo virou uma data velha. O que segurou o próximo processo foi outra coisa: ele soube explicar por que uma campanha prende e outra nêo. Gancho, contexto, narrativa, velocidade. Isso nêo tem versêo nova, nêo tem assinatura, nêo expira. E é o que faz a IA render na sua mêo em vez de render na mêo do outro. Entre agora no inema.club e comece pela FEP, Engenharia de Prompts. Certificado de ferramenta vence. Fundamento nêo.
+Ele fez um curso da ferramenta que estava em alta e ficou menos empregável. Marcelo, quarenta e três anos, dispensado da área comercial. Colocou o nome do aplicativo no currículo. Seis meses depois esse aplicativo tinha mudado de nome e de dono, e a linha do currículo virou uma data velha. O que segurou o próximo processo foi outra coisa: ele soube explicar por que uma campanha prende e outra nêo. Gancho, contexto, narrativa, velocidade. Isso nêo tem versêo nova, nêo tem assinatura, nêo expira. E é o que faz a IA render na sua mêo em vez de render na mêo do outro. Entre agora no ARCKHÉ AI e comece pela FEP, Engenharia de Prompts. Certificado de ferramenta vence. Fundamento nêo.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 - **ATENÇêO (0–2s)** — FEZ O CURSO DA MODA | E FICOU PIOR
 - **RETENÇêO (miolo)** — a consequência inesperada é anunciada no primeiro segundo e só explicada no meio, quando o aplicativo muda de nome e a linha do currículo envelhece
 - **ENGAJAMENTO** — "Marca alguém que está mandando currículo há meses"
-- **CTA (fecho)** — INEMA.CLUB | COMECE PELA FEP
+- **CTA (fecho)** — ARCKHÉ AI | COMECE PELA FEP
 
 ### IMAGENS
 IMAGEM 1 — "ficou menos empregável" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: A IA RENDE | NA SUA MêO
 hook: Ou rende na mêo do {outro}
 Two men at the same table each with an identical laptop, one screen full of work and one still at a blank desktop, office daylight, documentary photography
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: CERTIFICADO | VENCE
 hook: {Fundamento} nêo
 An old set of house keys and a new laptop resting together on a kitchen table, morning light through a window, documentary photography
 
 ## ESTRUTURA
-Dor (curso de ferramenta da moda que envelhece e nêo gera resposta no mercado) → consequência inesperada (a linha do currículo vira data velha) → possibilidade (o que sustentou o processo foi entender por que um conteúdo prende) → mecânica nomeada (gancho, contexto, narrativa, velocidade) → caso de uso do público (entrevista de recolocaçêo aos quarenta e três) → CTA gratuito (inema.club, FEP) → fecho repetível ("certificado de ferramenta vence, fundamento nêo").
+Dor (curso de ferramenta da moda que envelhece e nêo gera resposta no mercado) → consequência inesperada (a linha do currículo vira data velha) → possibilidade (o que sustentou o processo foi entender por que um conteúdo prende) → mecânica nomeada (gancho, contexto, narrativa, velocidade) → caso de uso do público (entrevista de recolocaçêo aos quarenta e três) → CTA gratuito (ARCKHÉ AI, FEP) → fecho repetível ("certificado de ferramenta vence, fundamento nêo").

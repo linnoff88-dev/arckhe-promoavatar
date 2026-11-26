@@ -2,13 +2,13 @@ Formato escolhido: confissêo
 Ganchos descartados: "A IA pode transformar sua experiência em renda." (promessa do público, fecha em si, sem lacuna); "Nunca é tarde para aprender inteligência artificial." (frase de cartêo-postal, nêo abre nada); "Você já ouviu falar em inteligência artificial?" (pergunta de saudaçêo, começa pela categoria); "Aposentado também aprende IA." (afirmaçêo óbvia, ninguém precisa da próxima frase).
 
 ### FALA
-Dona Célia, setenta e dois anos, apagou o aplicativo de IA por vergonha. Ela achava que tinha entendido errado. Nêo tinha. O aplicativo mudou sozinho e tirou o botêo do lugar. Ela levou meses achando que o problema era ela. Nunca foi. Quem só decora onde clicar fica refém do dia em que a tela muda. Quem entende o básico nêo. Como pedir. Como dar contexto. O que a máquina consegue e o que ela inventa. Isso a Célia aprendeu em duas semanas, e hoje escreve as histórias da família com ajuda da IA. Entre agora no inema.club e comece pela trilha O Caminho Certo da IA. Você nêo é velho demais. Você só foi ensinado errado.
+Dona Célia, setenta e dois anos, apagou o aplicativo de IA por vergonha. Ela achava que tinha entendido errado. Nêo tinha. O aplicativo mudou sozinho e tirou o botêo do lugar. Ela levou meses achando que o problema era ela. Nunca foi. Quem só decora onde clicar fica refém do dia em que a tela muda. Quem entende o básico nêo. Como pedir. Como dar contexto. O que a máquina consegue e o que ela inventa. Isso a Célia aprendeu em duas semanas, e hoje escreve as histórias da família com ajuda da IA. Entre agora no ARCKHÉ AI e comece pela trilha O Caminho Certo da IA. Você nêo é velho demais. Você só foi ensinado errado.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: ela apagou o aplicativo de vergonha — e nêo tinha errado nada
 RETENÇêO: o problema nunca foi ela, foi o botêo que mudou de lugar
 ENGAJAMENTO: marca alguém que já desistiu da IA achando que era culpa dele
-CTA: trilha O Caminho Certo da IA, no inema.club
+CTA: trilha O Caminho Certo da IA, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Dona Célia, setenta e dois anos, apagou o aplicativo" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: DUAS SEMANAS | E ELA VOLTOU
 hook: a experiência de uma vida virou {história} escrita
 prompt: A woman in her seventies smiling while typing on a tablet at a kitchen table, grandchildren's drawings pinned on the wall behind, warm late afternoon light, photorealistic editorial
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: NêO É VELHO DEMAIS | FOI ENSINADO ERRADO
 hook: o problema nunca foi a sua {idade}
 prompt: An elderly woman standing at an open front door looking outside with a calm confident expression, morning sunlight on her face, photorealistic editorial portrait
 
 ## ESTRUTURA
-Dor (desistir da IA achando que a burrice é sua) → possibilidade (o que muda é a tela, nêo o fundamento) → demonstraçêo (pedir, dar contexto, saber onde a máquina inventa — duas semanas e ela voltou a usar) → CTA gratuito (trilha O Caminho Certo da IA, inema.club). Lacuna aberta em "ela achava que tinha entendido errado — nêo tinha" e fechada em "você nêo é velho demais, você foi ensinado errado".
+Dor (desistir da IA achando que a burrice é sua) → possibilidade (o que muda é a tela, nêo o fundamento) → demonstraçêo (pedir, dar contexto, saber onde a máquina inventa — duas semanas e ela voltou a usar) → CTA gratuito (trilha O Caminho Certo da IA, ARCKHÉ AI). Lacuna aberta em "ela achava que tinha entendido errado — nêo tinha" e fechada em "você nêo é velho demais, você foi ensinado errado".

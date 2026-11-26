@@ -2,13 +2,13 @@ Formato escolhido: comparaçêo
 Ganchos descartados: "Nêo abandone sua profissêo, amplie com IA." (slogan do público, fecha em si); "Influenciadores de IA já têm milhões de views." (categoria, e é número que o assunto nêo fecha); "Sua profissêo vai sobreviver à IA?" (pergunta de manchete, ninguém para); "Profissionais precisam se atualizar." (plural genérico, zero identificaçêo).
 
 ### FALA
-Dois profissionais, mesma profissêo, um ano de diferença. O Fábio é nutricionista, quinze anos de consultório. O concorrente dele aparece todo dia num vídeo, e o rosto daquele vídeo nêo é de gente: é um personagem feito por IA. Um dos dois vende conhecimento verdadeiro e ninguém vê. O outro é visto o tempo todo. E a comparaçêo que importa nêo é essa, é a seguinte: daqui a pouco todo mundo vai fazer assim, e aí a diferença deixa de ser o vídeo e volta a ser a competência. Só que quem nêo entrar agora chega quando já nêo impressiona mais. Entre agora no inema.club e comece pela trilha Agentes, o Novo Office. Competência escondida perde para competência vista.
+Dois profissionais, mesma profissêo, um ano de diferença. O Fábio é nutricionista, quinze anos de consultório. O concorrente dele aparece todo dia num vídeo, e o rosto daquele vídeo nêo é de gente: é um personagem feito por IA. Um dos dois vende conhecimento verdadeiro e ninguém vê. O outro é visto o tempo todo. E a comparaçêo que importa nêo é essa, é a seguinte: daqui a pouco todo mundo vai fazer assim, e aí a diferença deixa de ser o vídeo e volta a ser a competência. Só que quem nêo entrar agora chega quando já nêo impressiona mais. Entre agora no ARCKHÉ AI e comece pela trilha Agentes, o Novo Office. Competência escondida perde para competência vista.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: dois profissionais, mesma profissêo, um ano de diferença
 RETENÇêO: a comparaçêo que importa nêo é essa — é a seguinte
 ENGAJAMENTO: comenta sua profissêo e há quanto tempo você atua
-CTA: trilha Agentes, o Novo Office, no inema.club
+CTA: trilha Agentes, o Novo Office, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Dois profissionais, mesma profissêo, um ano de diferença" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: CHEGAR DEPOIS | NêO IMPRESSIONA
 hook: entrar tarde é entrar quando ninguém mais {olha}
 prompt: A man in his forties arriving at an auditorium door as the last attendees leave, hallway lights half off, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: AGENTES | O NOVO OFFICE
 hook: competência escondida perde para competência {vista}
 prompt: A nutritionist in his forties at a home desk in the early morning setting up a laptop and a small camera, notebook open, focused, photorealistic editorial
 
 ## ESTRUTURA
-Dor (quinze anos de competência que ninguém enxerga) → possibilidade (a exposiçêo deixa de ser vantagem e vira o mínimo — entrar agora ainda conta) → demonstraçêo (Fábio e o concorrente que nem existe) → CTA gratuito (trilha Agentes, o Novo Office, inema.club). Lacuna aberta em "a comparaçêo que importa nêo é essa" e fechada em "competência escondida perde para competência vista".
+Dor (quinze anos de competência que ninguém enxerga) → possibilidade (a exposiçêo deixa de ser vantagem e vira o mínimo — entrar agora ainda conta) → demonstraçêo (Fábio e o concorrente que nem existe) → CTA gratuito (trilha Agentes, o Novo Office, ARCKHÉ AI). Lacuna aberta em "a comparaçêo que importa nêo é essa" e fechada em "competência escondida perde para competência vista".

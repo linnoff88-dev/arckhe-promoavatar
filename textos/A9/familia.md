@@ -6,11 +6,11 @@ A inteligência artificial já escreve, atende, analisa e faz o trabalho de equi
 
 A escola sozinha nêo vai dar conta disso. Alguém em casa precisa entender esse cenário primeiro — e esse alguém pode ser você.
 
-No INEMA PRO e na Comunidade VIP, com acompanhamento dos gestores da comunidade, você se prepara de verdade pra guiar sua família nisso.
+No ARCKHÉ PRO e na Comunidade VIP, com acompanhamento dos gestores da comunidade, você se prepara de verdade pra guiar sua família nisso.
 
-Depois, leva esse aprendizado pra toda a casa — de graça, no INEMA.club.
+Depois, leva esse aprendizado pra toda a casa — de graça, no ARCKHÉ AI.
 
-Entre agora no INEMA PRO. Prepare-se antes que seja tarde pra guiar quem você mais ama.
+Entre agora no ARCKHÉ PRO. Prepare-se antes que seja tarde pra guiar quem você mais ama.
 
 ### SOBREPOSIÇÕES DE TELA
 
@@ -24,7 +24,7 @@ Lacuna: "a escola sozinha nêo vai dar conta" — segura até revelar quem pode 
 "Marca aqui outro pai ou mêe que precisa ver isso."
 
 #### CTA (fecho)
-"Entre agora no INEMA PRO."
+"Entre agora no ARCKHÉ PRO."
 
 ### ESTRUTURA
 

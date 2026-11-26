@@ -8,14 +8,14 @@ O que destravou foi outra coisa. Ela parou de tentar virar técnica e chamou uma
 Ela levou o que sabe: o que trava o paciente, o que faz ele voltar, o que ela repete em toda consulta.
 Ele transformou isso em sistemas dentro do consultório. Acompanhamento, retorno, material do paciente. Rodando sem ela.
 Nêo é vender tecnologia. É usar a sua dentro do seu.
-Entre agora no inema.club e comece pela trilha de IA do seu perfil.
+Entre agora no ARCKHÉ AI e comece pela trilha de IA do seu perfil.
 Autonomia nêo é fazer tudo sozinha. É nêo precisar refazer.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 **ATENÇêO (0–2s)** — ELA PERDEU UM ANO | APRENDENDO O ERRADO
 **RETENÇêO (miolo)** — "o que destravou foi outra coisa": a lista do que ela repete em toda consulta vai crescendo, e é a última linha que vira o sistema mais valioso.
 **ENGAJAMENTO** — Salva isto se você também está tentando aprender tudo sozinha.
-**CTA (fecho)** — ENTRE AGORA NO INEMA.CLUB
+**CTA (fecho)** — ENTRE AGORA NO ARCKHÉ AI
 
 ### IMAGENS
 IMAGEM 1 — "Ela achava que precisava aprender a programar" [ATENÇêO]
@@ -41,17 +41,17 @@ Close-up of a notepad on a clinical desk with rows of pen strokes and a stethosc
 IMAGEM 5 — "Ele transformou isso em sistemas"
 headline: VIROU SISTEMA | DENTRO DO CONSULTÓRIO
 hook: Acompanhamento e retorno acontecendo {sem ela na mesa}
-An empty tidy consultation room in the evening with a laptop quietly running on the desk, warm low light, cinematic still, screen abstract
+An empty tidy consultation room in the evening with a laptop quietly running on the desk, warm low light, cARCKHÉtic still, screen abstract
 
 IMAGEM 6 — "É usar a sua dentro do seu" [ENGAJAMENTO]
 headline: NêO VENDER | USAR
 hook: A tecnologia rende mais {dentro do seu próprio negócio}
 A woman leaving her clinic on time with the lights off behind her and a full appointment book under her arm, golden hour street light, candid photography
 
-IMAGEM 7 — "Entre agora no inema.club" [CTA]
+IMAGEM 7 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: AUTONOMIA NêO É | FAZER TUDO
 hook: Autonomia é {nêo precisar refazer}
-A quiet home kitchen at night with a closed laptop pushed aside and a plated dinner for one being enjoyed, warm intimate light, cinematic still
+A quiet home kitchen at night with a closed laptop pushed aside and a plated dinner for one being enjoyed, warm intimate light, cARCKHÉtic still
 
 ### ESTRUTURA
-Dor (tentar aprender tudo sozinha e continuar no limite) → possibilidade (dupla com quem constrói) → demonstraçêo (o que ela repete vira sistema no consultório) → nome da coisa (usar a tecnologia dentro do próprio negócio) → CTA gratuito (trilha de IA do seu perfil no inema.club) → frase-regra final.
+Dor (tentar aprender tudo sozinha e continuar no limite) → possibilidade (dupla com quem constrói) → demonstraçêo (o que ela repete vira sistema no consultório) → nome da coisa (usar a tecnologia dentro do próprio negócio) → CTA gratuito (trilha de IA do seu perfil no ARCKHÉ AI) → frase-regra final.

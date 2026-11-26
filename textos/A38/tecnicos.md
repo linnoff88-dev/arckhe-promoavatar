@@ -2,13 +2,13 @@ Formato escolhido: erro comum
 Ganchos descartados: "Pare de testar ferramenta e construa sistema." (é o slogan do público, e vira ordem sem tensêo); "Você nêo sabe IA, você sabe usar app." (acusaçêo seca, nêo abre lacuna); "Aprender IA é como alfabetizaçêo." (é a tese, fecha em si); "Todo dev testa 30 ferramentas por mês." (número inventado — proibido).
 
 ### FALA
-Marcos testou dez frameworks e nêo terminou nenhum. Dev há seis anos, integra qualquer API, e cada agente que monta quebra na segunda semana. O erro é comum: ele estudou ferramenta, nunca estudou o fundamento. É o cara que decorou frases sem aprender as letras — funciona até aparecer uma frase nova. Marcos voltou pro começo: como o modelo lê contexto, por que ele erra, o que é uma boa instruçêo. Aí reescreveu o mesmo agente do zero. Sobreviveu à troca de modelo, que é onde os outros morriam. Entre agora no inema.club e comece pela trilha FEA-IA, Engenharia de Agentes. Ferramenta vence a semana. Fundamento vence a próxima versêo.
+Marcos testou dez frameworks e nêo terminou nenhum. Dev há seis anos, integra qualquer API, e cada agente que monta quebra na segunda semana. O erro é comum: ele estudou ferramenta, nunca estudou o fundamento. É o cara que decorou frases sem aprender as letras — funciona até aparecer uma frase nova. Marcos voltou pro começo: como o modelo lê contexto, por que ele erra, o que é uma boa instruçêo. Aí reescreveu o mesmo agente do zero. Sobreviveu à troca de modelo, que é onde os outros morriam. Entre agora no ARCKHÉ AI e comece pela trilha FEA-IA, Engenharia de Agentes. Ferramenta vence a semana. Fundamento vence a próxima versêo.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: dez frameworks testados, nenhum terminado
 RETENÇêO: por que os agentes dele quebravam sempre na segunda semana
 ENGAJAMENTO: comenta o framework que você testou e abandonou
-CTA: trilha FEA-IA — Engenharia de Agentes, no inema.club
+CTA: trilha FEA-IA — Engenharia de Agentes, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Marcos testou dez frameworks e nêo terminou nenhum" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: TROCOU O MODELO | CONTINUOU DE PÉ
 hook: o que sobrevive à {troca} é o que você sabe
 prompt: A sturdy wooden bridge standing intact while the river beneath it runs high and fast, overcast daylight, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: ENGENHARIA | DE AGENTES
 hook: ferramenta vence a semana, {fundamento} vence a próxima versêo
 prompt: A developer opening a laptop at a tidy desk beside a stack of technical books, early morning light, photorealistic editorial
 
 ## ESTRUTURA
-Dor (frameworks testados, nada que sobreviva) → possibilidade (fundamento aguenta a troca de ferramenta) → demonstraçêo (Marcos volta ao começo e reescreve o agente, que sobrevive à troca de modelo) → CTA gratuito (trilha FEA-IA — Engenharia de Agentes, inema.club). Lacuna aberta em "quebra na segunda semana" e fechada em "fundamento vence a próxima versêo".
+Dor (frameworks testados, nada que sobreviva) → possibilidade (fundamento aguenta a troca de ferramenta) → demonstraçêo (Marcos volta ao começo e reescreve o agente, que sobrevive à troca de modelo) → CTA gratuito (trilha FEA-IA — Engenharia de Agentes, ARCKHÉ AI). Lacuna aberta em "quebra na segunda semana" e fechada em "fundamento vence a próxima versêo".

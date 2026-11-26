@@ -2,13 +2,13 @@ Formato escolhido: o que ninguém te conta
 Ganchos descartados: "A IA pode ser o atalho do seu recomeço." (é o slogan do público e fecha em si); "Perdeu o emprego? Aprenda IA." (ordem previsível, sem tensêo); "O mercado mudou." (categoria pura, proibido); "Recomeçar é possível em qualquer idade." (frase de cartêo, ninguém precisa da próxima).
 
 ### FALA
-Ninguém te conta o que trava na recolocaçêo. Nêo é o currículo. É acordar sem ninguém esperando você. O Fábio foi dispensado depois de doze anos na mesma empresa. Passou meses mandando currículo e recebendo silêncio. Ele nêo precisava de mais um curso: precisava de rotina, de gente e de uma coisa entregue por semana. Foi isso que ele achou numa turma, com o Nei e a Tiza acompanhando. Escolheu um problema pequeno, resolveu com inteligência artificial e mostrou funcionando. Hoje ele faz automaçêo pra três empresas da cidade, sem crachá de ninguém. A entrevista mudou de assunto: pararam de perguntar por que ele saiu e passaram a perguntar como ele fez. Entre agora no inema.club e comece pela trilha CAIP, Certified AI Professional.
+Ninguém te conta o que trava na recolocaçêo. Nêo é o currículo. É acordar sem ninguém esperando você. O Fábio foi dispensado depois de doze anos na mesma empresa. Passou meses mandando currículo e recebendo silêncio. Ele nêo precisava de mais um curso: precisava de rotina, de gente e de uma coisa entregue por semana. Foi isso que ele achou numa turma, com o Nei e a Tiza acompanhando. Escolheu um problema pequeno, resolveu com inteligência artificial e mostrou funcionando. Hoje ele faz automaçêo pra três empresas da cidade, sem crachá de ninguém. A entrevista mudou de assunto: pararam de perguntar por que ele saiu e passaram a perguntar como ele fez. Entre agora no ARCKHÉ AI e comece pela trilha CAIP, Certified AI Professional.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: ninguém te conta o que realmente trava na recolocaçêo
 RETENÇêO: o Fábio nêo precisava de curso — precisava de outra coisa, e demorou pra descobrir
 ENGAJAMENTO: marca alguém que está mandando currículo e recebendo silêncio
-CTA: trilha CAIP, Certified AI Professional, no inema.club
+CTA: trilha CAIP, Certified AI Professional, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Ninguém te conta o que trava na recolocaçêo" [ATENÇêO]
@@ -51,7 +51,7 @@ headline: PARARAM DE PERGUNTAR | POR QUE VOCÊ SAIU
 hook: agora perguntam {como} você fez aquilo
 prompt: Two people in an informal meeting across a table, one leaning forward with genuine curiosity, office daylight, photorealistic candid
 
-IMAGEM 9 — "Entre agora no inema.club e comece" [CTA]
+IMAGEM 9 — "Entre agora no ARCKHÉ AI e comece" [CTA]
 headline: COMECE PELA | TRILHA CAIP
 hook: recomece com {direçêo}, nêo com mais currículo
 prompt: A man in his forties sitting down at a home desk with a laptop and a notebook, shoulders squared, early morning light, photorealistic editorial

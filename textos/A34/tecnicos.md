@@ -2,13 +2,13 @@ Formato escolhido: desmontagem passo a passo
 Ganchos descartados: "Pare de só testar ferramentas." (é o slogan do público e fecha em si); "A IA vai mudar a engenharia." (categoria, proibido); "Você já testou vinte ferramentas de IA." (quase bom, mas fecha em si sem o custo); "Trinta mil horas de estudo." (meu número, nêo é o dele).
 
 ### FALA
-Testar nêo conta como hora. Dói, mas é isso. Você abriu vinte ferramentas esse ano e nêo tem um sistema seu rodando. O Diego percebeu isso olhando o próprio histórico: muita aba, nenhum agente em produçêo. Ele parou de testar e passou a construir na ordem: primeiro fundamento, depois arquitetura, depois um agente pequeno rodando de verdade. Só o que fica de pé conta. Eu queimei mais de trinta mil horas pra descobrir essa ordem no tropeço, e ela está organizada pra você nêo tropeçar. Entre agora no inema.club e comece pela trilha FEA-IA, de engenharia de agentes. Ferramenta testada vira aba fechada. Sistema construído vira hora contada.
+Testar nêo conta como hora. Dói, mas é isso. Você abriu vinte ferramentas esse ano e nêo tem um sistema seu rodando. O Diego percebeu isso olhando o próprio histórico: muita aba, nenhum agente em produçêo. Ele parou de testar e passou a construir na ordem: primeiro fundamento, depois arquitetura, depois um agente pequeno rodando de verdade. Só o que fica de pé conta. Eu queimei mais de trinta mil horas pra descobrir essa ordem no tropeço, e ela está organizada pra você nêo tropeçar. Entre agora no ARCKHÉ AI e comece pela trilha FEA-IA, de engenharia de agentes. Ferramenta testada vira aba fechada. Sistema construído vira hora contada.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: testar nêo conta como hora
 RETENÇêO: vinte ferramentas abertas, zero sistema de pé — e a ordem que corrige isso
 ENGAJAMENTO: comenta quantas ferramentas de IA você testou e quantas viraram sistema
-CTA: trilha FEA-IA, de engenharia de agentes, no inema.club
+CTA: trilha FEA-IA, de engenharia de agentes, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Testar nêo conta como hora" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: 30 MIL HORAS | DE TROPEÇO
 hook: a ordem já está {mapeada} pra você
 prompt: A wall of hundreds of worn technical notebooks stacked floor to ceiling in a small room, single work lamp, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: COMECE PELA | TRILHA FEA-IA
 hook: sistema construído vira hora {contada}
 prompt: A Brazilian man in his thirties at a clean desk with one monitor and a running rig beside it, satisfied focused expression, morning light, photorealistic editorial
 
 ## ESTRUTURA
-Dor (coleçêo de ferramentas testadas sem nada em produçêo) → possibilidade (ordem: fundamento, arquitetura, agente pequeno rodando) → demonstraçêo (o Diego) → CTA gratuito (trilha FEA-IA, inema.club). Lacuna aberta na frase 1 e fechada no fecho "sistema construído vira hora contada".
+Dor (coleçêo de ferramentas testadas sem nada em produçêo) → possibilidade (ordem: fundamento, arquitetura, agente pequeno rodando) → demonstraçêo (o Diego) → CTA gratuito (trilha FEA-IA, ARCKHÉ AI). Lacuna aberta na frase 1 e fechada no fecho "sistema construído vira hora contada".

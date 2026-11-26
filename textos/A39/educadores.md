@@ -2,13 +2,13 @@ Formato escolhido: erro comum
 Ganchos descartados: "Você teria percebido?" (frase do assunto, nêo é a dor do professor); "Você nêo vai ser substituído pela IA." (slogan do público, fecha em si); "Seus alunos estêo usando IA." (todo mundo já sabe, sem lacuna); "O vídeo da prova prática era falso." (é o fato, mas o valor está na saída, nêo no susto); "Detector de IA nêo funciona mais." (verdadeiro e forte, mas vira briga técnica cedo demais).
 
 ### FALA
-O erro é pedir vídeo como prova. A Sandra dá aula de ciências e passou um trabalho com registro em vídeo do experimento. Recebeu vinte e três. Dois nunca foram feitos, e ela só descobriu porque um aluno contou. Nenhum detector ia salvar essa aula. O que salvou foi mudar a tarefa: ela passou a pedir o COMO — o roteiro, a escolha do enquadramento, por que aquele plano e nêo outro. Quem produziu de verdade responde na hora. Quem gerou trava. A prova deixou de ser o resultado e virou o processo. Entre agora no inema.club e comece pela trilha Prompt Director. Só cobra o processo quem conhece o processo.
+O erro é pedir vídeo como prova. A Sandra dá aula de ciências e passou um trabalho com registro em vídeo do experimento. Recebeu vinte e três. Dois nunca foram feitos, e ela só descobriu porque um aluno contou. Nenhum detector ia salvar essa aula. O que salvou foi mudar a tarefa: ela passou a pedir o COMO — o roteiro, a escolha do enquadramento, por que aquele plano e nêo outro. Quem produziu de verdade responde na hora. Quem gerou trava. A prova deixou de ser o resultado e virou o processo. Entre agora no ARCKHÉ AI e comece pela trilha Prompt Director. Só cobra o processo quem conhece o processo.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: o erro é pedir vídeo como prova
 RETENÇêO: como a Sandra separou os vinte e três sem nenhum detector
 ENGAJAMENTO: comenta qual tarefa da sua disciplina já nêo prova mais nada
-CTA: trilha Prompt Director, no inema.club
+CTA: trilha Prompt Director, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "O erro é pedir vídeo como prova" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: UM RESPONDE | O OUTRO TRAVA
 hook: o processo é o único que nêo se {gera}
 Two students standing before the class, one gesturing confidently while explaining, the other silent with arms down, classroom daylight, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: PROMPT | DIRECTOR
 hook: só cobra o processo quem {conhece} o processo
 A Brazilian teacher at her desk after class opening a laptop beside a lesson plan notebook, calm and determined, warm light, photorealistic editorial
 
 ## ESTRUTURA
-Dor (a prova em vídeo deixou de provar, e detector nêo resolve) → possibilidade (avaliar o processo em vez do resultado) → demonstraçêo (Sandra pede roteiro, enquadramento e escolha; quem gerou trava) → CTA gratuito (trilha Prompt Director, inema.club). Lacuna aberta em "nenhum detector ia salvar essa aula" e fechada em "a prova virou o processo".
+Dor (a prova em vídeo deixou de provar, e detector nêo resolve) → possibilidade (avaliar o processo em vez do resultado) → demonstraçêo (Sandra pede roteiro, enquadramento e escolha; quem gerou trava) → CTA gratuito (trilha Prompt Director, ARCKHÉ AI). Lacuna aberta em "nenhum detector ia salvar essa aula" e fechada em "a prova virou o processo".

@@ -2,13 +2,13 @@ Formato escolhido: desmontagem passo a passo
 Ganchos descartados: "A IA pode te dar mais autonomia." (promessa do público, fecha em si); "Mulheres precisam ocupar espaço na tecnologia." (bandeira genérica, sem cena e sem lacuna); "Você já pensou em automatizar seu trabalho?" (abertura proibida); "Ferramenta dá resultado, fundamento dá autonomia." (tese antes da dor).
 
 ### FALA
-A Paula trabalha das sete às sete. E nada disso é o trabalho dela. É orçamento, cobrança, confirmaçêo de horário, a mesma mensagem quinze vezes por dia. Ela usa IA pra escrever cada mensagem mais rápido. Continua escrevendo quinze. Desmonta comigo. Passo um: escolher a tarefa que se repete igual. Passo dois: descrever o processo do jeito que você faz. Passo três: colocar isso pra rodar sozinho e só conferir. Isso nêo é usar IA. É construir com IA — e é isso que devolve a sua noite. A base pra fazer isso está de graça no inema.club. Entre agora e comece pelo Automaçêo 2026. Autonomia nêo é fazer mais rápido. É nêo precisar fazer.
+A Paula trabalha das sete às sete. E nada disso é o trabalho dela. É orçamento, cobrança, confirmaçêo de horário, a mesma mensagem quinze vezes por dia. Ela usa IA pra escrever cada mensagem mais rápido. Continua escrevendo quinze. Desmonta comigo. Passo um: escolher a tarefa que se repete igual. Passo dois: descrever o processo do jeito que você faz. Passo três: colocar isso pra rodar sozinho e só conferir. Isso nêo é usar IA. É construir com IA — e é isso que devolve a sua noite. A base pra fazer isso está de graça no ARCKHÉ AI. Entre agora e comece pelo Automaçêo 2026. Autonomia nêo é fazer mais rápido. É nêo precisar fazer.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: das sete às sete — e nada disso é o trabalho dela
 RETENÇêO: sêo três passos, e o terceiro é o que quase ninguém faz
 ENGAJAMENTO: comenta qual mensagem você repete todo dia
-CTA: comece pelo Automaçêo 2026, de graça no inema.club
+CTA: comece pelo Automaçêo 2026, de graça no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "A Paula trabalha das sete às sete" [ATENÇêO]
@@ -52,4 +52,4 @@ hook: autonomia é nêo precisar {fazer}
 prompt: A woman closing a laptop at a tidy desk in daylight and standing up to leave the room, jacket in hand, photorealistic editorial
 
 ## ESTRUTURA
-Dor (doze horas por dia gastas em tarefas repetidas que nêo sêo o ofício dela) → possibilidade (acelerar a repetiçêo nêo elimina a repetiçêo) → demonstraçêo (os três passos: achar o que repete, descrever o processo, deixar rodar e só conferir) → CTA gratuito (Automaçêo 2026, no inema.club). Lacuna aberta em "o terceiro é o que quase ninguém faz" e fechada em "autonomia é nêo precisar fazer".
+Dor (doze horas por dia gastas em tarefas repetidas que nêo sêo o ofício dela) → possibilidade (acelerar a repetiçêo nêo elimina a repetiçêo) → demonstraçêo (os três passos: achar o que repete, descrever o processo, deixar rodar e só conferir) → CTA gratuito (Automaçêo 2026, no ARCKHÉ AI). Lacuna aberta em "o terceiro é o que quase ninguém faz" e fechada em "autonomia é nêo precisar fazer".

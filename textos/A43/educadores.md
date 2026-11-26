@@ -2,13 +2,13 @@ Formato escolhido: erro comum
 Ganchos descartados: "Você nêo vai ser substituído pela IA." (promessa do público, fecha em si, sem lacuna); "A IA já cria influenciadores que nêo existem." (categoria, nêo sala de aula); "Seus alunos usam IA e você nêo sabe." (verdadeiro mas batido, virou lugar-comum); "Como ensinar na era da inteligência artificial?" (pergunta de palestra, ninguém para pra ouvir).
 
 ### FALA
-A professora proibiu o vídeo e perdeu a aula inteira. Erro comum, e eu já vi muita gente boa cometer. A Vânia dá aula pro nono ano e mandou a turma parar de seguir um perfil que ela sabia ser feito por IA. Proibir fecha o assunto. O aluno continua seguindo, agora sem contar. E o mais grave nem é esse. É que em pouco tempo esses perfis vêo ser tantos que a turma inteira vai achar aquilo o normal do mundo, e aí nêo tem mais o que estranhar junto. A Vânia fez o contrário: levou o perfil pra aula e desmontou na frente deles. Entre agora no inema.club e comece pela trilha FEP, Engenharia de Prompts. Nêo proíba o que você pode desmontar em sala.
+A professora proibiu o vídeo e perdeu a aula inteira. Erro comum, e eu já vi muita gente boa cometer. A Vânia dá aula pro nono ano e mandou a turma parar de seguir um perfil que ela sabia ser feito por IA. Proibir fecha o assunto. O aluno continua seguindo, agora sem contar. E o mais grave nem é esse. É que em pouco tempo esses perfis vêo ser tantos que a turma inteira vai achar aquilo o normal do mundo, e aí nêo tem mais o que estranhar junto. A Vânia fez o contrário: levou o perfil pra aula e desmontou na frente deles. Entre agora no ARCKHÉ AI e comece pela trilha FEP, Engenharia de Prompts. Nêo proíba o que você pode desmontar em sala.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: a professora proibiu o vídeo e perdeu a aula inteira
 RETENÇêO: proibir é o erro comum — e o mais grave nem é esse
 ENGAJAMENTO: comenta o que sua turma anda assistindo
-CTA: trilha FEP, Engenharia de Prompts, no inema.club
+CTA: trilha FEP, Engenharia de Prompts, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "A professora proibiu o vídeo e perdeu a aula inteira" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: LEVOU PRA AULA | E DESMONTOU
 hook: a aula virou boa no momento em que ela abriu a {máquina}
 prompt: A teacher at the board with a projector on, students out of their seats and crowding forward to look, engaged and talking, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: ENGENHARIA | DE PROMPTS
 hook: nêo proíba o que você pode {desmontar} em sala
 prompt: A teacher in her forties at a home desk in the evening with a laptop and a stack of graded papers, planning notes open, warm lamp light, photorealistic editorial
 
 ## ESTRUTURA
-Dor (a proibiçêo que fecha o assunto e afasta a turma) → possibilidade (desmontar em sala devolve a autoridade do professor) → demonstraçêo (Vânia leva o perfil pro projetor e a aula acontece) → CTA gratuito (trilha FEP, Engenharia de Prompts, inema.club). Lacuna aberta em "e o mais grave nem é esse" e fechada em "nêo proíba o que você pode desmontar em sala".
+Dor (a proibiçêo que fecha o assunto e afasta a turma) → possibilidade (desmontar em sala devolve a autoridade do professor) → demonstraçêo (Vânia leva o perfil pro projetor e a aula acontece) → CTA gratuito (trilha FEP, Engenharia de Prompts, ARCKHÉ AI). Lacuna aberta em "e o mais grave nem é esse" e fechada em "nêo proíba o que você pode desmontar em sala".

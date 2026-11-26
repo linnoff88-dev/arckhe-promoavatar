@@ -2,13 +2,13 @@ Formato escolhido: confissêo
 Ganchos descartados: "A IA pode ser o atalho do seu recomeço." (promessa do público, fecha em si); "Perdeu o emprego? Aprenda IA." (soa como anúncio e nêo abre lacuna); "O mercado está difícil para quem procura emprego." (categoria, sem saída); "Fundamentos dêo autonomia." (tese antes da cena).
 
 ### FALA
-Passei quatro meses mandando currículo e nenhuma resposta. Foi o que o Douglas me contou. Quarenta e sete anos, gerente de logística, dispensado. Ele fez o que todo mundo faz: virou usuário de IA pra escrever carta de apresentaçêo melhor. Continuou na fila. O que mudou o jogo foi parar de se candidatar e começar a construir. Ele montou um sistema de rota e controle de entrega pra uma transportadora pequena. Nêo mandou currículo. Mandou o sistema funcionando. Quem constrói nêo pede vaga, entrega prova. E a base pra isso está de graça no inema.club. Entre agora e comece pelo Profissional 2027, implementadores de IA para PMEs. Currículo conta o passado. O que você constrói mostra o agora.
+Passei quatro meses mandando currículo e nenhuma resposta. Foi o que o Douglas me contou. Quarenta e sete anos, gerente de logística, dispensado. Ele fez o que todo mundo faz: virou usuário de IA pra escrever carta de apresentaçêo melhor. Continuou na fila. O que mudou o jogo foi parar de se candidatar e começar a construir. Ele montou um sistema de rota e controle de entrega pra uma transportadora pequena. Nêo mandou currículo. Mandou o sistema funcionando. Quem constrói nêo pede vaga, entrega prova. E a base pra isso está de graça no ARCKHÉ AI. Entre agora e comece pelo Profissional 2027, implementadores de IA para PMEs. Currículo conta o passado. O que você constrói mostra o agora.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: quatro meses mandando currículo e nenhuma resposta
 RETENÇêO: o que mudou o jogo nêo foi um currículo melhor
 ENGAJAMENTO: comenta há quanto tempo você está nessa fila
-CTA: comece pelo Profissional 2027, de graça no inema.club
+CTA: comece pelo Profissional 2027, de graça no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Passei quatro meses mandando currículo e nenhuma resposta" [ATENÇêO]
@@ -52,4 +52,4 @@ hook: a base é gratuita e o recomeço é {teu}
 prompt: A man in his forties arriving early at a small logistics yard with keys in hand, trucks behind, sunrise, photorealistic editorial
 
 ## ESTRUTURA
-Dor (quatro meses de currículo enviado sem resposta aos quarenta e sete) → possibilidade (parar de se candidatar e começar a construir) → demonstraçêo (o sistema de rota e controle de entrega entregue funcionando a uma transportadora pequena) → CTA gratuito (Profissional 2027, implementadores de IA para PMEs, no inema.club). Lacuna aberta em "o que mudou o jogo" e fechada em "currículo conta o passado, o que você constrói mostra o agora".
+Dor (quatro meses de currículo enviado sem resposta aos quarenta e sete) → possibilidade (parar de se candidatar e começar a construir) → demonstraçêo (o sistema de rota e controle de entrega entregue funcionando a uma transportadora pequena) → CTA gratuito (Profissional 2027, implementadores de IA para PMEs, no ARCKHÉ AI). Lacuna aberta em "o que mudou o jogo" e fechada em "currículo conta o passado, o que você constrói mostra o agora".

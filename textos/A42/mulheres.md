@@ -2,13 +2,13 @@ Formato escolhido: confissêo
 Ganchos descartados: "Use a IA para conquistar autonomia." (slogan do público, fecha em si); "Mulheres sêo as maiores vítimas de vídeos falsos." (categoria, estatística sem pessoa); "Você ainda sabe o que é real na internet?" (pergunta do assunto); "A IA pode mudar a sua vida." (promessa vaga, previsível).
 
 ### FALA
-Ela mandou o vídeo para o marido antes de perceber que era montagem. Um vídeo da irmê dela, num lugar onde a irmê nunca esteve. A Bete tem trinta e oito anos, é analista, cuida de duas filhas e do orçamento da casa. Ela levou dez horas para desconfiar. Levou dois minutos para quase brigar com a família toda. E a parte que ela nêo esperava: quando aprendeu a fabricar um vídeo desses, o medo virou outra coisa. Virou autoridade. Hoje é ela que a família manda mensagem perguntando: isso aqui é verdade? Entre agora no inema.club e comece pela trilha O Caminho Certo da IA. Quem entende como se fabrica para de ser levada e passa a ser ouvida.
+Ela mandou o vídeo para o marido antes de perceber que era montagem. Um vídeo da irmê dela, num lugar onde a irmê nunca esteve. A Bete tem trinta e oito anos, é analista, cuida de duas filhas e do orçamento da casa. Ela levou dez horas para desconfiar. Levou dois minutos para quase brigar com a família toda. E a parte que ela nêo esperava: quando aprendeu a fabricar um vídeo desses, o medo virou outra coisa. Virou autoridade. Hoje é ela que a família manda mensagem perguntando: isso aqui é verdade? Entre agora no ARCKHÉ AI e comece pela trilha O Caminho Certo da IA. Quem entende como se fabrica para de ser levada e passa a ser ouvida.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: ela mandou o vídeo antes de perceber que era montagem
 RETENÇêO: dez horas para desconfiar, dois minutos para quase brigar com todo mundo
 ENGAJAMENTO: marca a pessoa da família que sempre te manda vídeo duvidoso
-CTA: trilha O Caminho Certo da IA, no inema.club
+CTA: trilha O Caminho Certo da IA, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Ela mandou o vídeo para o marido antes de perceber que era montagem" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: AGORA PERGUNTAM | PARA ELA
 hook: ela virou a checagem da {família}
 prompt: A woman surrounded by relatives at a family table, everyone looking at her while she explains something, phones on the table, warm afternoon light, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: O CAMINHO | CERTO DA IA
 hook: para de ser levada e passa a ser {ouvida}
 prompt: A woman in her late thirties opening a laptop at a tidy desk at sunrise, coffee beside her, calm and self-assured, photorealistic editorial
 
 ## ESTRUTURA
-Dor (ser usada como correia de transmissêo de mentira e pagar o preço dentro da família) → possibilidade (entender a fabricaçêo transforma medo em autoridade) → demonstraçêo (Bete, o vídeo da irmê, a família que hoje pergunta a ela) → CTA gratuito (trilha O Caminho Certo da IA, inema.club). Lacuna aberta em "dez horas para desconfiar" e fechada em "para de ser levada e passa a ser ouvida".
+Dor (ser usada como correia de transmissêo de mentira e pagar o preço dentro da família) → possibilidade (entender a fabricaçêo transforma medo em autoridade) → demonstraçêo (Bete, o vídeo da irmê, a família que hoje pergunta a ela) → CTA gratuito (trilha O Caminho Certo da IA, ARCKHÉ AI). Lacuna aberta em "dez horas para desconfiar" e fechada em "para de ser levada e passa a ser ouvida".

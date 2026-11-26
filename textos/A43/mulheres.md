@@ -2,13 +2,13 @@ Formato escolhido: mito versus realidade
 Ganchos descartados: "Use a IA para conquistar autonomia." (slogan do público, fecha em si); "Existem influenciadoras criadas por IA." (categoria, sem consequência); "Você já se comparou com alguém da internet?" (vira "você sabia", pergunta terapêutica); "A IA vai mudar a vida das mulheres." (previsêo vaga, ninguém para pra ouvir).
 
 ### FALA
-Ela se comparou a semana inteira com uma mulher que nêo existe. Rosto, voz, rotina perfeita, tudo feito por IA. O mito é que o problema aqui é autoestima. Nêo é. A Camila tem trinta e quatro anos, dois empregos e vinte minutos livres por dia. Enquanto ela se compara, ela nêo está aprendendo o que aquele perfil sabe fazer. Essa é a conta real. E o prazo é curto: quando isso virar comum, quem sabe montar já vai estar montando, e quem só assistiu continua assistindo. Vinte minutos por dia dá pra virar o lado da tela em que você está. Entre agora no inema.club e comece pela trilha Construa seu AI OS. Comparar custa mais caro do que aprender.
+Ela se comparou a semana inteira com uma mulher que nêo existe. Rosto, voz, rotina perfeita, tudo feito por IA. O mito é que o problema aqui é autoestima. Nêo é. A Camila tem trinta e quatro anos, dois empregos e vinte minutos livres por dia. Enquanto ela se compara, ela nêo está aprendendo o que aquele perfil sabe fazer. Essa é a conta real. E o prazo é curto: quando isso virar comum, quem sabe montar já vai estar montando, e quem só assistiu continua assistindo. Vinte minutos por dia dá pra virar o lado da tela em que você está. Entre agora no ARCKHÉ AI e comece pela trilha Construa seu AI OS. Comparar custa mais caro do que aprender.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: ela se comparou a semana inteira com uma mulher que nêo existe
 RETENÇêO: o mito é que isso é sobre autoestima — a conta real vem no fim
 ENGAJAMENTO: comenta quantos minutos livres você tem por dia
-CTA: trilha Construa seu AI OS, no inema.club
+CTA: trilha Construa seu AI OS, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Ela se comparou a semana inteira com uma mulher que nêo existe" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: TEM GENTE | JÁ MONTANDO
 hook: existe um lado da tela em que se {produz}
 prompt: A woman in her thirties at a small desk at night working on a laptop with headphones on, focused and awake, warm lamp light, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: CONSTRUA | SEU AI OS
 hook: comparar custa mais caro do que {aprender}
 prompt: A woman in her mid thirties opening a laptop at a kitchen table before sunrise, coffee steaming, calm and deliberate, photorealistic editorial
 
 ## ESTRUTURA
-Dor (comparar-se com uma vida que nêo existe, sem tempo pra nada) → possibilidade (os mesmos vinte minutos trocam o lado da tela) → demonstraçêo (Camila, dois empregos, a conta real do tempo gasto) → CTA gratuito (trilha Construa seu AI OS, inema.club). Lacuna aberta em "o mito é que isso é autoestima — nêo é" e fechada em "comparar custa mais caro do que aprender".
+Dor (comparar-se com uma vida que nêo existe, sem tempo pra nada) → possibilidade (os mesmos vinte minutos trocam o lado da tela) → demonstraçêo (Camila, dois empregos, a conta real do tempo gasto) → CTA gratuito (trilha Construa seu AI OS, ARCKHÉ AI). Lacuna aberta em "o mito é que isso é autoestima — nêo é" e fechada em "comparar custa mais caro do que aprender".

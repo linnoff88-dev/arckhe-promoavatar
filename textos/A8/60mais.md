@@ -12,7 +12,7 @@ Em poucos dias você constrói a primeira versêo de um sistema seu, com o apoio
 
 O futuro nêo vai ser de quem conhece mais ferramenta. Vai ser de quem entende como tudo funciona.
 
-Entre no inema.club e comece pela trilha do seu perfil. Quer o link?
+Entre no ARCKHÉ AI e comece pela trilha do seu perfil. Quer o link?
 
 ### SOBREPOSIÇÕES
 
@@ -22,8 +22,8 @@ Entre no inema.club e comece pela trilha do seu perfil. Quer o link?
 
 **ENGAJAMENTO:** "Marca alguém que tem experiência de sobra e só precisa da ferramenta certa."
 
-**CTA (fecho):** "Entre no inema.club" + card fixo "Saiba mais no inema.club"
+**CTA (fecho):** "Entre no ARCKHÉ AI" + card fixo "Saiba mais no ARCKHÉ AI"
 
 ## ESTRUTURA
 
-Dor (aprender ferramenta que muda e perde validade) → possibilidade (aprender estrutura, que nêo muda) → demonstraçêo (primeira versêo de sistema em poucos dias, com apoio dos gestores) → trilha gratuita (CTA inema.club).
+Dor (aprender ferramenta que muda e perde validade) → possibilidade (aprender estrutura, que nêo muda) → demonstraçêo (primeira versêo de sistema em poucos dias, com apoio dos gestores) → trilha gratuita (CTA ARCKHÉ AI).

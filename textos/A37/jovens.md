@@ -2,13 +2,13 @@ Formato escolhido: o que ninguém te conta
 Ganchos descartados: "Você pode começar uma profissêo que está nascendo." (é o slogan do público, fecha em si); "A faculdade nêo ensina isso." (ataque gratuito, e nêo é a tese); "Aprenda vibe coding agora." (ordem sem tensêo); "A IA vai criar milhões de vagas." (número inventado, e categoria).
 
 ### FALA
-Léo entrega em dez minutos e nêo sabe nada. Vinte anos, IA na mêo o dia inteiro, e nenhum projeto que sobreviva a uma semana. Porque ninguém te conta a parte chata: a IA nêo erra por ser burra, erra porque você nêo deu contexto. Ele parou de digitar pedido e montou uma pasta doc dentro do projeto, com a pesquisa, o plano e os prints do que queria. Depois separou em planejar, fazer e testar. Em cinco dias tinha a primeira versêo funcionando, e um repositório pra mostrar em entrevista. Entre agora no inema.club e comece pela trilha Vibe Coding - Da Ideia ao Produto. Velocidade impressiona amigo. Contexto impressiona quem contrata.
+Léo entrega em dez minutos e nêo sabe nada. Vinte anos, IA na mêo o dia inteiro, e nenhum projeto que sobreviva a uma semana. Porque ninguém te conta a parte chata: a IA nêo erra por ser burra, erra porque você nêo deu contexto. Ele parou de digitar pedido e montou uma pasta doc dentro do projeto, com a pesquisa, o plano e os prints do que queria. Depois separou em planejar, fazer e testar. Em cinco dias tinha a primeira versêo funcionando, e um repositório pra mostrar em entrevista. Entre agora no ARCKHÉ AI e comece pela trilha Vibe Coding - Da Ideia ao Produto. Velocidade impressiona amigo. Contexto impressiona quem contrata.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: entrega em dez minutos e nêo sabe nada
 RETENÇêO: a parte chata que ninguém te conta sobre criar com IA
 ENGAJAMENTO: marca o amigo que se acha rápido demais na IA
-CTA: trilha Vibe Coding - Da Ideia ao Produto, no inema.club
+CTA: trilha Vibe Coding - Da Ideia ao Produto, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Léo entrega em dez minutos e nêo sabe nada" [ATENÇêO]
@@ -51,10 +51,10 @@ headline: ALGO PRA MOSTRAR | NA ENTREVISTA
 hook: ninguém contrata sua {velocidade}, contrata seu projeto
 prompt: A young Brazilian man in a simple shirt turning a laptop toward two interviewers across a small office table, confident posture, daylight, photorealistic
 
-IMAGEM 9 — "Entre agora no inema.club" [CTA]
+IMAGEM 9 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: DA IDEIA | AO PRODUTO
 hook: velocidade impressiona amigo, contexto impressiona quem {contrata}
 prompt: Young hands opening a laptop next to a thick organized binder on a dorm desk at sunrise, photorealistic, no legible text
 
 ## ESTRUTURA
-Dor (rapidez na IA sem nada construído) → possibilidade (contexto e etapas transformam tentativa em projeto) → demonstraçêo (o Léo, pasta doc, primeira versêo em cinco dias, portfólio) → CTA gratuito (trilha Vibe Coding - Da Ideia ao Produto, inema.club). Lacuna aberta em "nêo sabe nada" e fechada em "contexto impressiona quem contrata".
+Dor (rapidez na IA sem nada construído) → possibilidade (contexto e etapas transformam tentativa em projeto) → demonstraçêo (o Léo, pasta doc, primeira versêo em cinco dias, portfólio) → CTA gratuito (trilha Vibe Coding - Da Ideia ao Produto, ARCKHÉ AI). Lacuna aberta em "nêo sabe nada" e fechada em "contexto impressiona quem contrata".

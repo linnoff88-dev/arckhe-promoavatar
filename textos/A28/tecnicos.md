@@ -6,7 +6,7 @@ Ganchos descartados:
 - "Todo técnico erra o mesmo passo no início." — genérico e plural, nêo é uma pessoa concreta nem cria lacuna específica.
 
 ### FALA
-Rafael tinha 12 automações no n8n. Nenhuma rodava sozinha — ele clicava, revisava, reexecutava toda vez que travava. Sabia prompt. Nêo sabia arquitetura. A diferença é essa: um sistema que recebe pedido, decide e entrega sem ninguém no meio. Fila, worker e agente, rodando numa VPS com Docker, Redis e Postgres. Mensagem cai no Telegram, entra na fila certa, o worker aciona o agente com as skills dele, valida o resultado e devolve sozinho. Em 5 dias você monta a primeira versêo funcional disso — nêo domina tudo, monta o primeiro sistema que roda sem você. Vai na trilha do INEMA Agentes Hub V, no inema.club. Sistema que roda sozinho vale mais que prompt testado sozinho.
+Rafael tinha 12 automações no n8n. Nenhuma rodava sozinha — ele clicava, revisava, reexecutava toda vez que travava. Sabia prompt. Nêo sabia arquitetura. A diferença é essa: um sistema que recebe pedido, decide e entrega sem ninguém no meio. Fila, worker e agente, rodando numa VPS com Docker, Redis e Postgres. Mensagem cai no Telegram, entra na fila certa, o worker aciona o agente com as skills dele, valida o resultado e devolve sozinho. Em 5 dias você monta a primeira versêo funcional disso — nêo domina tudo, monta o primeiro sistema que roda sem você. Vai na trilha do ARCKHÉ Agentes Hub V, no ARCKHÉ AI. Sistema que roda sozinho vale mais que prompt testado sozinho.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: 12 automações. Zero rodando sozinha.
@@ -16,10 +16,10 @@ CTA: monta o primeiro sistema que roda sem você
 
 ## IMAGENS
 IMAGEM 1 — "Rafael tinha 12 automações no" [ATENÇêO]
-arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785920313-inemaagenteshubv.jpg
+arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785920313-ARCKHÉagenteshubv.jpg
 headline: 12 automações rodando | nenhuma sozinha
 hook: doze fluxos {travados} esperando alguém clicar de novo
-Wide shot of a cluttered home office desk at night, a laptop screen showing a tangled flowchart of disconnected automation nodes with red warning icons, a young technician's hand frozen mid-air over the mouse, empty energy drink cans, blue monitor glow, shallow depth of field, cinematic realism, moody tension
+Wide shot of a cluttered home office desk at night, a laptop screen showing a tangled flowchart of disconnected automation nodes with red warning icons, a young technician's hand frozen mid-air over the mouse, empty energy drink cans, blue monitor glow, shallow depth of field, cARCKHÉtic realism, moody tension
 
 IMAGEM 2 — "Nenhuma rodava sozinha — ele clicava"
 headline: cada etapa dependia | dele clicar
@@ -34,7 +34,7 @@ Split composition on a single desk: left side a small sticky note pad covered in
 IMAGEM 4 — "Um sistema que recebe pedido, decide"
 headline: pedido entra | sistema decide sozinho
 hook: nenhum humano no meio do {caminho}
-Macro shot of a phone lying on a desk with a message notification glowing, next to it a small server rack blinking in the dark background, light trail visually connecting phone to server, photorealistic, cinematic depth, no visible text on screens
+Macro shot of a phone lying on a desk with a message notification glowing, next to it a small server rack blinking in the dark background, light trail visually connecting phone to server, photorealistic, cARCKHÉtic depth, no visible text on screens
 
 IMAGEM 5 — "Fila, worker e agente, rodando numa"
 headline: fila, worker, agente | rodando juntos
@@ -51,7 +51,7 @@ headline: 5 dias | primeira versêo rodando
 hook: nêo é dominar tudo, é ter {algo} rodando
 Close-up of a technician's hands closing a laptop with a satisfied posture, small green status light visible on a server box in the background, calendar on the wall showing five marked days, photorealistic, warm late-evening light, sense of quiet accomplishment
 
-IMAGEM 8 — "Vai na trilha do INEMA Agentes" [CTA]
+IMAGEM 8 — "Vai na trilha do ARCKHÉ Agentes" [CTA]
 headline: primeira versêo | rodando sem você
 hook: seu {sistema}, funcionando enquanto você dorme
 Wide shot of a home office at night, laptop screen dimmed to sleep mode on the desk, a small server box in the corner still blinking steadily, technician's silhouette walking away toward a doorway with warm light, photorealistic, calm confident mood

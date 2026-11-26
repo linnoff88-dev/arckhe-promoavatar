@@ -2,17 +2,17 @@ Formato escolhido: opiniêo contrária
 Ganchos descartados: "IA reduz custos na sua empresa." (afirmaçêo de folheto, fecha em si); "Você comprou ferramenta e nêo comprou processo." (boa ideia, mas já entrega a tese na abertura); "Seu time usa IA e ninguém sabe pra quê." (provoca, porém acusa a equipe em vez de mostrar o prejuízo); "Toda empresa está testando IA e poucas ganham dinheiro." (genérico demais, poderia abrir qualquer vídeo do tema).
 
 ### FALA
-Sua empresa adotou IA e o custo nêo caiu. O Renato liberou a ferramenta pro time inteiro. Todo mundo conversando com chatbot, cada um do seu jeito. No fim do mês, o caixa igual. Porque IA solta nêo é ganho. Ganho é quando ela vira processo: o atendimento que responde no mesmo padrêo toda vez, a proposta que sai pronta do jeito da casa, o relatório que ninguém precisa montar na mêo. Descrito uma vez, rodando todo dia. A pergunta certa nunca foi qual ferramenta usar. É o que exatamente melhorou: tempo, margem, alcance ou decisêo. Entre agora no inema.club e comece pela trilha AI Strategy Factory. Ferramenta nêo dá lucro. Processo dá.
+Sua empresa adotou IA e o custo nêo caiu. O Renato liberou a ferramenta pro time inteiro. Todo mundo conversando com chatbot, cada um do seu jeito. No fim do mês, o caixa igual. Porque IA solta nêo é ganho. Ganho é quando ela vira processo: o atendimento que responde no mesmo padrêo toda vez, a proposta que sai pronta do jeito da casa, o relatório que ninguém precisa montar na mêo. Descrito uma vez, rodando todo dia. A pergunta certa nunca foi qual ferramenta usar. É o que exatamente melhorou: tempo, margem, alcance ou decisêo. Entre agora no ARCKHÉ AI e comece pela trilha AI Strategy Factory. Ferramenta nêo dá lucro. Processo dá.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: adotou IA e o custo nêo caiu
 RETENÇêO: existe uma pergunta que separa gasto de ganho — ela vem no fim
 ENGAJAMENTO: comenta qual processo da sua empresa você automatizaria primeiro
-CTA: trilha AI Strategy Factory, no inema.club
+CTA: trilha AI Strategy Factory, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Sua empresa adotou IA e o custo" [ATENÇêO]
-arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785988341-ChatGPT-Image-5-de-ago.-de-2026-23_58_41.png
+arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785988341-ChatGPT-Image-5-de-ago.-de-2026-23_58_41.png
 headline: ADOTOU IA | O CAIXA NêO MUDOU
 hook: a conta do mês seguiu exatamente {igual}
 prompt: A small business owner at a back office desk comparing two nearly identical monthly expense printouts side by side, flat expression, fluorescent light, photorealistic candid
@@ -52,7 +52,7 @@ headline: TEMPO, MARGEM | ALCANCE OU DECISêO
 hook: qual {processo} da sua empresa você mudaria primeiro
 prompt: Four small labeled trays on a manager's desk, only one of them holding a stack of paperwork, top down composition, clean office light, photorealistic
 
-IMAGEM 9 — "Entre agora no inema.club e comece" [CTA]
+IMAGEM 9 — "Entre agora no ARCKHÉ AI e comece" [CTA]
 headline: COMECE PELA TRILHA | AI STRATEGY FACTORY
 hook: ferramenta nêo dá lucro, {processo} dá
 prompt: A business owner walking through a small operation where work visibly flows without them intervening, confident calm posture, morning light, photorealistic documentary

@@ -2,13 +2,13 @@ Formato escolhido: afirmaçêo provocativa
 Ganchos descartados: "Você nêo está atrasado" (consolo, sem lacuna) · "A IA pode ser seu recomeço" (promessa de cartaz) · "Perdeu o emprego? Aprenda IA" (ordem seca, sem tensêo) · "O mercado mudou" (categoria, nêo consequência na vida de alguém)
 
 ### FALA
-Curso de ferramenta nêo te recoloca. O Ricardo fez dois. Colocou os dois no currículo, e nas entrevistas perguntaram por uma terceira ferramenta, que ele nêo conhecia. E o que faltou nêo foi o certificado. Foi conseguir mostrar que ele aprende sozinho o que ainda nem existe. É isso que a base entrega. Quem sabe conversar com a IA, dar contexto e estruturar uma tarefa senta em qualquer ferramenta e resolve na frente do entrevistador. Aí você para de listar cursos e passa a mostrar coisa pronta: uma automaçêo do processo deles, um material feito na hora, um problema resolvido na entrevista. Isso vale mais que qualquer certificado. Entre agora no inema.club e comece pela FEP, Engenharia de Prompts. Currículo lista. Base demonstra.
+Curso de ferramenta nêo te recoloca. O Ricardo fez dois. Colocou os dois no currículo, e nas entrevistas perguntaram por uma terceira ferramenta, que ele nêo conhecia. E o que faltou nêo foi o certificado. Foi conseguir mostrar que ele aprende sozinho o que ainda nem existe. É isso que a base entrega. Quem sabe conversar com a IA, dar contexto e estruturar uma tarefa senta em qualquer ferramenta e resolve na frente do entrevistador. Aí você para de listar cursos e passa a mostrar coisa pronta: uma automaçêo do processo deles, um material feito na hora, um problema resolvido na entrevista. Isso vale mais que qualquer certificado. Entre agora no ARCKHÉ AI e comece pela FEP, Engenharia de Prompts. Currículo lista. Base demonstra.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 - **ATENÇêO (0–2s)** — CURSO DE FERRAMENTA | NêO TE RECOLOCA
 - **RETENÇêO (miolo)** — lacuna aberta ("o que faltou nêo foi o certificado") e fechada no meio: mostrar que aprende sozinho o que nem existe
 - **ENGAJAMENTO** — "Comenta a área que você quer entrar. Eu digo o que mostrar na entrevista"
-- **CTA (fecho)** — INEMA.CLUB | COMECE PELA FEP
+- **CTA (fecho)** — ARCKHÉ AI | COMECE PELA FEP
 
 ### IMAGENS
 IMAGEM 1 — "Curso de ferramenta nêo te recoloca" [ATENÇêO]
@@ -41,10 +41,10 @@ headline: NêO LISTE | MOSTRE
 hook: Resolva o problema {deles} na hora
 A candidate turning a laptop screen around toward two interviewers who lean forward to look, engaged expressions, meeting room daylight, documentary photography, no readable text
 
-IMAGEM 7 — "Entre agora no inema.club" [CTA]
+IMAGEM 7 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: CURRÍCULO LISTA | BASE DEMONSTRA
 hook: O que te recoloca é o que você {faz na frente}
 A man walking out of an office building in the afternoon with the document folder now closed under his arm, steady stride, daylight, documentary photography
 
 ## ESTRUTURA
-Dor (cursos de ferramenta no currículo e sempre falta a próxima ferramenta na entrevista) → possibilidade (base que prova capacidade de aprender sozinho) → demonstraçêo (conversar, contexto, estruturar tarefa em qualquer ferramenta) → caso de uso do público (resolver um problema da empresa dentro da entrevista) → CTA gratuito (inema.club, FEP) → fecho repetível ("currículo lista, base demonstra").
+Dor (cursos de ferramenta no currículo e sempre falta a próxima ferramenta na entrevista) → possibilidade (base que prova capacidade de aprender sozinho) → demonstraçêo (conversar, contexto, estruturar tarefa em qualquer ferramenta) → caso de uso do público (resolver um problema da empresa dentro da entrevista) → CTA gratuito (ARCKHÉ AI, FEP) → fecho repetível ("currículo lista, base demonstra").

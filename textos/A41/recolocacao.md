@@ -2,13 +2,13 @@ Formato escolhido: pergunta incômoda
 Ganchos descartados: "A IA pode ser o atalho do seu recomeço." (slogan do público, fecha em si); "O mercado está difícil." (constataçêo morta, sem lacuna); "Aprenda uma nova profissêo com IA." (promessa vaga, sem cena); "Você foi demitido e nêo sabe o que fazer." (só dor, sem promessa nem curiosidade).
 
 ### FALA
-Você mandou currículo. Ele mandou uma cena. O Márcio foi dispensado aos quarenta e um, depois de dezoito anos na mesma empresa. Sem portfólio, sem contato, sem nada pra mostrar. Em vez de mais um currículo, ele mandou pra vaga um vídeo de dez segundos: a loja daquele cliente lotada num sábado de chuva. Impossível de filmar. No fim, ele contou que era IA e que tinha feito numa tarde. Chamaram ele no dia seguinte — e nêo foi pela vaga, foi pelo vídeo. Currículo prova o que você foi. Cena prova o que você faz agora. Entre agora no inema.club e comece pela trilha AI Filmmaking, Parte 1. Pare de pedir uma chance. Comece a mostrar uma cena.
+Você mandou currículo. Ele mandou uma cena. O Márcio foi dispensado aos quarenta e um, depois de dezoito anos na mesma empresa. Sem portfólio, sem contato, sem nada pra mostrar. Em vez de mais um currículo, ele mandou pra vaga um vídeo de dez segundos: a loja daquele cliente lotada num sábado de chuva. Impossível de filmar. No fim, ele contou que era IA e que tinha feito numa tarde. Chamaram ele no dia seguinte — e nêo foi pela vaga, foi pelo vídeo. Currículo prova o que você foi. Cena prova o que você faz agora. Entre agora no ARCKHÉ AI e comece pela trilha AI Filmmaking, Parte 1. Pare de pedir uma chance. Comece a mostrar uma cena.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: você mandou currículo, ele mandou uma cena
 RETENÇêO: chamaram no dia seguinte — e nêo foi pela vaga
 ENGAJAMENTO: comenta qual cena impossível provaria o seu trabalho
-CTA: trilha AI Filmmaking — Parte 1, no inema.club
+CTA: trilha AI Filmmaking — Parte 1, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Você mandou currículo. Ele mandou uma cena" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: CHAMARAM | NO DIA SEGUINTE
 hook: a conversa começou pelo trabalho, nêo pelo {pedido}
 prompt: Two people shaking hands across a meeting table in a small office, laptop open between them, morning light, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: AI | FILMMAKING
 hook: pare de pedir chance, comece a mostrar {cena}
 prompt: A middle-aged Brazilian man opening a laptop at a kitchen table at dawn, jacket on the chair behind him, photorealistic editorial
 
 ## ESTRUTURA
-Dor (currículo sem resposta e nenhum portfólio para mostrar) → possibilidade (uma cena impossível vira prova de trabalho imediata) → demonstraçêo (Márcio, a loja lotada na chuva, a revelaçêo e a chamada no dia seguinte) → CTA gratuito (trilha AI Filmmaking — Parte 1, inema.club). Lacuna aberta em "ele mandou uma cena" e fechada em "comece a mostrar uma cena".
+Dor (currículo sem resposta e nenhum portfólio para mostrar) → possibilidade (uma cena impossível vira prova de trabalho imediata) → demonstraçêo (Márcio, a loja lotada na chuva, a revelaçêo e a chamada no dia seguinte) → CTA gratuito (trilha AI Filmmaking — Parte 1, ARCKHÉ AI). Lacuna aberta em "ele mandou uma cena" e fechada em "comece a mostrar uma cena".

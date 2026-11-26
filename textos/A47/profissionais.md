@@ -2,13 +2,13 @@ Formato escolhido: previsêo
 Ganchos descartados: "Nêo abandone sua profissêo, amplie com IA." (promessa do público, fecha em si); "A IA vai mudar todas as profissões." (categoria, previsêo vazia); "Você sabia que pode usar IA no seu trabalho?" (abertura proibida); "Fundamento dá autonomia." (tese antes da dor).
 
 ### FALA
-Saber usar IA nêo vai valer nada. Vai ser como saber mexer em planilha: esperado, invisível, nunca citado numa promoçêo. O Marcelo é advogado e hoje se acha à frente porque resume processo em minutos. Todo mundo vai resumir em minutos. O que vai continuar raro é quem constrói: um assistente que conhece a área dele, o modo dele de argumentar, os casos que ele já ganhou. Isso nêo vem em plano mensal. Vem de entender a base — e a base nêo muda quando a ferramenta muda. Está de graça no inema.club. Entre agora e comece por Agentes, o Novo Office, formaçêo por perfil. Usar vira obrigaçêo. Construir vira diferença.
+Saber usar IA nêo vai valer nada. Vai ser como saber mexer em planilha: esperado, invisível, nunca citado numa promoçêo. O Marcelo é advogado e hoje se acha à frente porque resume processo em minutos. Todo mundo vai resumir em minutos. O que vai continuar raro é quem constrói: um assistente que conhece a área dele, o modo dele de argumentar, os casos que ele já ganhou. Isso nêo vem em plano mensal. Vem de entender a base — e a base nêo muda quando a ferramenta muda. Está de graça no ARCKHÉ AI. Entre agora e comece por Agentes, o Novo Office, formaçêo por perfil. Usar vira obrigaçêo. Construir vira diferença.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: saber usar IA nêo vai valer nada
 RETENÇêO: vai virar planilha — esperado, invisível, nunca citado
 ENGAJAMENTO: comenta a sua profissêo e eu digo o que dá pra construir nela
-CTA: comece por Agentes, o Novo Office, no inema.club
+CTA: comece por Agentes, o Novo Office, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Saber usar IA nêo vai valer nada" [ATENÇêO]
@@ -52,4 +52,4 @@ hook: a base é gratuita e nêo expira com a {ferramenta}
 prompt: A professional walking into a bright meeting room where everyone turns toward him, confident, morning light through glass, photorealistic editorial
 
 ## ESTRUTURA
-Dor (a vantagem de "saber usar IA" está prestes a virar requisito invisível) → possibilidade (o que segue raro é construir) → demonstraçêo (o assistente com a área, o modo de argumentar e os casos do próprio profissional) → CTA gratuito (Agentes, o Novo Office, formaçêo por perfil, no inema.club). Lacuna aberta em "nêo vai valer nada" e fechada em "usar vira obrigaçêo, construir vira diferença".
+Dor (a vantagem de "saber usar IA" está prestes a virar requisito invisível) → possibilidade (o que segue raro é construir) → demonstraçêo (o assistente com a área, o modo de argumentar e os casos do próprio profissional) → CTA gratuito (Agentes, o Novo Office, formaçêo por perfil, no ARCKHÉ AI). Lacuna aberta em "nêo vai valer nada" e fechada em "usar vira obrigaçêo, construir vira diferença".

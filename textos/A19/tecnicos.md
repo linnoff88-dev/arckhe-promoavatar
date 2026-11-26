@@ -12,17 +12,17 @@ O Google acaba de mostrar uma IA que controla o corpo inteiro de um robô: ele a
 
 Pare de colecionar app. Aprenda a construir sistema completo — do planejamento até a execuçêo autônoma.
 
-É isso que formamos no INEMA.PRO. E sua equipe pode começar de graça no inema.club.
+É isso que formamos no ARCKHÉ.PRO. E sua equipe pode começar de graça no ARCKHÉ AI.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): "O ERRO MAIS COMUM DE QUEM TRABALHA COM TECNOLOGIA"
 RETENÇêO (miolo): lacuna "isso nêo roda com um prompt bonito" aberta cedo, fechada em "roda com lógica, arquitetura de agentes, infraestrutura".
 ENGAJAMENTO: "Comenta qual stack você usa hoje."
-CTA (fecho): "CONSTRUA SISTEMA COMPLETO — GRÁTIS NO INEMA.CLUB"
+CTA (fecho): "CONSTRUA SISTEMA COMPLETO — GRÁTIS NO ARCKHÉ AI"
 
 ## IMAGENS
 IMAGEM 1 — "O erro mais comum" [ATENÇêO/capa]
-A developer's desk with dozens of browser tabs open showing different AI tool logos, cluttered and chaotic, while a single dark terminal window sits ignored in the corner of the screen, cool monitor glow in a dim room, cinematic realism
+A developer's desk with dozens of browser tabs open showing different AI tool logos, cluttered and chaotic, while a single dark terminal window sits ignored in the corner of the screen, cool monitor glow in a dim room, cARCKHÉtic realism
 
 IMAGEM 2 — "O Google acaba de"
 A matte white humanoid robot standing in a research lab, multiple sensor arrays visible on its head, engineers reviewing data on a nearby screen, clean technical lighting
@@ -40,4 +40,4 @@ IMAGEM 6 — "Pare de colecionar app" [ENGAJAMENTO]
 A desktop screen mockup with dozens of scattered app icons fading out, replaced by one clean glowing system diagram taking their place, minimalist tech illustration
 
 IMAGEM 7 — "É isso que formamos" [CTA]
-A developer standing confidently in front of a large monitor displaying a completed working system dashboard, dim room lit by screen glow, satisfied posture, cinematic realism
+A developer standing confidently in front of a large monitor displaying a completed working system dashboard, dim room lit by screen glow, satisfied posture, cARCKHÉtic realism

@@ -17,14 +17,14 @@ Existe uma camada que faz essa escolha por você: decide o modelo certo, ajusta 
 
 Sua experiência de 20 anos escolhendo fornecedor, comparando resultado, nêo some — ela vira o filtro que a IA usa a seu favor.
 
-Entre agora no inema.club e comece pela trilha de IA do seu perfil.
+Entre agora no ARCKHÉ AI e comece pela trilha de IA do seu perfil.
 
 ### SOBREPOSIÇÕES
 
 ATENÇêO (0–2s): "A tarde inteira refazendo o mesmo anúncio"
 RETENÇêO (miolo): contagem visual dos passos que a camada de otimizaçêo faz sozinha (escolhe → ajusta → confere → entrega), abrindo a curiosidade de "o que muda no resultado final"
 ENGAJAMENTO: "Quantas vezes você já refez a mesma imagem essa semana? Conta nos comentários."
-CTA (fecho): "Entra no inema.club agora. Sua trilha está esperando."
+CTA (fecho): "Entra no ARCKHÉ AI agora. Sua trilha está esperando."
 
 ## IMAGENS
 
@@ -49,7 +49,7 @@ A pair of reading glasses resting on top of a printed photograph on a light tabl
 IMAGEM 7 — "Sua experiência de 20 anos" [ENGAJAMENTO]
 A worn leather notebook full of handwritten supplier names and price comparisons open on a desk next to a modern tablet showing a clean finished design, bridging old expertise and new tool, warm domestic lighting.
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 Wide shot of the same man from image 1, now standing straight, holding up a finished polished flyer with visible pride, shop bright and orderly behind him, golden hour light through the window.
 
 ## ESTRUTURA

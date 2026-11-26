@@ -2,13 +2,13 @@ Formato escolhido: confissêo
 Ganchos descartados: "Nunca é tarde para aprender IA" (frase de cartêo, fecha em si) · "A IA pode dar propósito na aposentadoria" (promessa vaga, sem lacuna) · "Você tem mais a ensinar do que imagina" (elogio, nêo pergunta) · "Aos sessenta você nêo precisa correr" (consolo morno) · "A tecnologia mudou, você nêo" (soa como crítica e nêo abre nada)
 
 ### FALA
-Seu Jorge passou onze meses só olhando telas novas. Sessenta e oito anos, quarenta de banco. Instalava um aplicativo, achava bonito, largava. Até o dia em que a neta perguntou uma coisa simples: e o que você quer fazer com isso? Ele nêo sabia responder. Aí sentou e escreveu o que sabia de verdade — como explicar juros pra quem tem medo de conta. Em duas semanas virou uma série de textos que hoje o pessoal da igreja imprime e passa adiante. A ferramenta era a mesma dos onze meses perdidos. O que faltava era ele saber o que queria dizer. Entre agora no inema.club e comece pela FEP, Engenharia de Prompts. Quem tem o que dizer nêo precisa de ferramenta nova.
+Seu Jorge passou onze meses só olhando telas novas. Sessenta e oito anos, quarenta de banco. Instalava um aplicativo, achava bonito, largava. Até o dia em que a neta perguntou uma coisa simples: e o que você quer fazer com isso? Ele nêo sabia responder. Aí sentou e escreveu o que sabia de verdade — como explicar juros pra quem tem medo de conta. Em duas semanas virou uma série de textos que hoje o pessoal da igreja imprime e passa adiante. A ferramenta era a mesma dos onze meses perdidos. O que faltava era ele saber o que queria dizer. Entre agora no ARCKHÉ AI e comece pela FEP, Engenharia de Prompts. Quem tem o que dizer nêo precisa de ferramenta nova.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 - **ATENÇêO (0–2s)** — ONZE MESES | SÓ OLHANDO
 - **RETENÇêO (miolo)** — a pergunta da neta é plantada no começo do miolo e a resposta dele só aparece perto do fim; quem começou quer saber o que ele finalmente fez
 - **ENGAJAMENTO** — "Marca alguém que tem muito o que ensinar e acha que ficou pra trás"
-- **CTA (fecho)** — INEMA.CLUB | COMECE PELA FEP
+- **CTA (fecho)** — ARCKHÉ AI | COMECE PELA FEP
 
 ### IMAGENS
 IMAGEM 1 — "Seu Jorge passou onze meses" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: MESMA FERRAMENTA | OUTRO HOMEM
 hook: Mudou o {rumo}, nêo o aplicativo
 The same tablet from before, now propped upright next to a used coffee cup and an open notebook, clearly part of a daily routine, warm light, documentary photography
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: QUEM TEM O QUE DIZER | JÁ COMEÇOU
 hook: A experiência é sua. Falta a {alavanca}
 An old fountain pen and a modern tablet lying together on a lace tablecloth, both within reach of an empty chair, warm afternoon light, documentary photography
 
 ## ESTRUTURA
-Dor (onze meses instalando aplicativo e largando) → possibilidade (uma pergunta simples mudou o uso) → demonstraçêo (o que ele sabia virou série de textos em duas semanas, com a mesma ferramenta) → caso de uso do público (quarenta anos de experiência viram conteúdo que circula) → CTA gratuito (inema.club, FEP) → fecho repetível ("quem tem o que dizer nêo precisa de ferramenta nova").
+Dor (onze meses instalando aplicativo e largando) → possibilidade (uma pergunta simples mudou o uso) → demonstraçêo (o que ele sabia virou série de textos em duas semanas, com a mesma ferramenta) → caso de uso do público (quarenta anos de experiência viram conteúdo que circula) → CTA gratuito (ARCKHÉ AI, FEP) → fecho repetível ("quem tem o que dizer nêo precisa de ferramenta nova").

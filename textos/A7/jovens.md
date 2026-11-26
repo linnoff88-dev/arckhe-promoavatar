@@ -10,7 +10,7 @@ Você vai além dos chatbots. Aprende a conectar Telegram, filas, workers e agen
 
 É gratuito, com o apoio da comunidade e acompanhamento do Nei e da Tiza.
 
-Entre agora no inema.club e comece pela trilha de agentes de IA.
+Entre agora no ARCKHÉ AI e comece pela trilha de agentes de IA.
 
 ### SOBREPOSIÇÕES
 
@@ -24,8 +24,8 @@ Contagem visual dos 5 passos: Telegram → filas → workers → agentes → ski
 Pergunta na tela: "Você já pensou em construir sistemas em vez de só usar chatbot?" — convite pra responder nos comentários.
 
 **CTA (fecho)**
-"Entra no inema.club. Trilha de agentes de IA."
+"Entra no ARCKHÉ AI. Trilha de agentes de IA."
 
 ## ESTRUTURA
 
-Dor (profissêo incerta, falta de experiência, medo do primeiro emprego) → possibilidade nomeada (construtor de agentes de IA) → benefício antes de mecânica (o que o sistema produz sozinho) → mecânica em 3 passos (Telegram → filas → agentes) → prova social (Nei e Tiza, comunidade) → promessa do tamanho certo (primeira versêo funcional em 5 dias) → CTA imperativo (trilha de agentes de IA no inema.club).
+Dor (profissêo incerta, falta de experiência, medo do primeiro emprego) → possibilidade nomeada (construtor de agentes de IA) → benefício antes de mecânica (o que o sistema produz sozinho) → mecânica em 3 passos (Telegram → filas → agentes) → prova social (Nei e Tiza, comunidade) → promessa do tamanho certo (primeira versêo funcional em 5 dias) → CTA imperativo (trilha de agentes de IA no ARCKHÉ AI).

@@ -2,13 +2,13 @@ Formato escolhido: o que ninguém te conta
 Ganchos descartados: "Monte sua fábrica de conteúdo com IA." (slogan do público, ordem sem tensêo); "Pare de pagar ferramenta cara." (é o gatilho, nêo o gancho — e o assunto nêo é preço); "Aprender IA é como alfabetizaçêo." (é a tese, fecha em si); "Seus vídeos estêo todos iguais." (crítica gratuita, afasta).
 
 ### FALA
-A Bia posta todo dia e tudo dela parece o vídeo de outra pessoa. Ninguém te conta por quê: ela nêo escreve pedido, ela cola o pedido que viralizou pra alguém. É decorar frase sem saber as letras — sai igualzinho ao original, e o original já cansou. Bia fez o caminho chato. Entendeu como o modelo lê uma instruçêo, aprendeu a descrever a própria voz, o próprio jeito de cortar. Mesmo tema da semana passada, roteiro que ninguém mais tinha. E aí o comentário mudou de "que legal" pra "isso é a sua cara". Entre agora no inema.club e comece pela trilha FEP, Engenharia de Prompts. Prompt copiado entrega conteúdo copiado.
+A Bia posta todo dia e tudo dela parece o vídeo de outra pessoa. Ninguém te conta por quê: ela nêo escreve pedido, ela cola o pedido que viralizou pra alguém. É decorar frase sem saber as letras — sai igualzinho ao original, e o original já cansou. Bia fez o caminho chato. Entendeu como o modelo lê uma instruçêo, aprendeu a descrever a própria voz, o próprio jeito de cortar. Mesmo tema da semana passada, roteiro que ninguém mais tinha. E aí o comentário mudou de "que legal" pra "isso é a sua cara". Entre agora no ARCKHÉ AI e comece pela trilha FEP, Engenharia de Prompts. Prompt copiado entrega conteúdo copiado.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: posta todo dia e parece o vídeo de outra pessoa
 RETENÇêO: o motivo de todo conteúdo dela sair igual ao dos outros
 ENGAJAMENTO: comenta "minha cara" se seu conteúdo já é seu de verdade
-CTA: trilha FEP — Engenharia de Prompts, no inema.club
+CTA: trilha FEP — Engenharia de Prompts, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "tudo dela parece o vídeo de outra pessoa" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: ISSO É | A SUA CARA
 hook: o elogio que só chega quando é {seu}
 prompt: A young woman smiling genuinely while looking at her phone in a cafe, coffee cup beside her, afternoon light, photorealistic, screen not visible
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: ENGENHARIA | DE PROMPTS
 hook: prompt copiado entrega conteúdo {copiado}
 prompt: A young woman opening a laptop at her editing desk at sunrise, camera and tripod behind her, focused calm expression, photorealistic editorial
 
 ## ESTRUTURA
-Dor (conteúdo diário que sai igual ao de todo mundo) → possibilidade (aprender a escrever a instruçêo, nêo colar a dos outros) → demonstraçêo (Bia descreve a própria voz e o mesmo tema vira outro vídeo) → CTA gratuito (trilha FEP — Engenharia de Prompts, inema.club). Lacuna aberta em "parece o vídeo de outra pessoa" e fechada em "prompt copiado entrega conteúdo copiado".
+Dor (conteúdo diário que sai igual ao de todo mundo) → possibilidade (aprender a escrever a instruçêo, nêo colar a dos outros) → demonstraçêo (Bia descreve a própria voz e o mesmo tema vira outro vídeo) → CTA gratuito (trilha FEP — Engenharia de Prompts, ARCKHÉ AI). Lacuna aberta em "parece o vídeo de outra pessoa" e fechada em "prompt copiado entrega conteúdo copiado".

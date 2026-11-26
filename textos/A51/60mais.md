@@ -2,13 +2,13 @@ Formato escolhido: confissêo
 Ganchos descartados: "A IA pode transformar sua experiência em renda" (promessa institucional, fecha em si) · "Nunca é tarde para aprender IA" (consolo gasto, ninguém espera a próxima frase) · "Você tem histórias que ninguém tem" (elogio, nêo abre pergunta) · "Aposentado também viraliza" (soa piada, e a piada mata a tensêo)
 
 ### FALA
-Eu passei meses copiando os vídeos dos outros. Seu Jorge, sessenta e oito anos, aposentado da ferrovia. Ele baixava o aplicativo que estava na moda, imitava o corte, imitava a música. Ninguém assistia. Aí ele parou de imitar e contou uma coisa só: o dia em que o trem atrasou e ele descobriu o motivo sozinho. Contou com começo, meio e susto. Foi o primeiro que a família inteira mandou pra frente. Nêo foi o aplicativo. Foi a história. A IA amplifica o que já prende, e o que prende é narrativa, curiosidade, contexto. Você tem sessenta e oito anos de narrativa guardada. Entre agora no inema.club e comece pela trilha O Caminho Certo da IA. Ferramenta a gente troca. História a gente nêo improvisa.
+Eu passei meses copiando os vídeos dos outros. Seu Jorge, sessenta e oito anos, aposentado da ferrovia. Ele baixava o aplicativo que estava na moda, imitava o corte, imitava a música. Ninguém assistia. Aí ele parou de imitar e contou uma coisa só: o dia em que o trem atrasou e ele descobriu o motivo sozinho. Contou com começo, meio e susto. Foi o primeiro que a família inteira mandou pra frente. Nêo foi o aplicativo. Foi a história. A IA amplifica o que já prende, e o que prende é narrativa, curiosidade, contexto. Você tem sessenta e oito anos de narrativa guardada. Entre agora no ARCKHÉ AI e comece pela trilha O Caminho Certo da IA. Ferramenta a gente troca. História a gente nêo improvisa.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 - **ATENÇêO (0–2s)** — PASSEI MESES | COPIANDO OS OUTROS
 - **RETENÇêO (miolo)** — a confissêo abre a lacuna (por que nada funcionava) e o vídeo só entrega a virada quando ele para de imitar e conta a história do trem
 - **ENGAJAMENTO** — "Marca alguém da sua idade que acha que já perdeu esse trem"
-- **CTA (fecho)** — INEMA.CLUB | O CAMINHO CERTO DA IA
+- **CTA (fecho)** — ARCKHÉ AI | O CAMINHO CERTO DA IA
 
 ### IMAGENS
 IMAGEM 1 — "Eu passei meses copiando os vídeos" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: SESSENTA E OITO ANOS | DE NARRATIVA
 hook: Você guardou o que a IA {nunca viveu}
 An old shoebox of loose photographs and folded letters opened on a bedspread, one photo held up by weathered hands, afternoon window light, documentary photography
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: FERRAMENTA | A GENTE TROCA
 hook: {História} a gente nêo improvisa
 An old railway pocket watch and a modern phone resting together in the same open palm, close view, warm daylight, documentary photography
 
 ## ESTRUTURA
-Dor (imitar o formato da moda e ninguém assistir) → possibilidade (a história própria funciona sem depender do aplicativo) → demonstraçêo (o vídeo do trem que a família compartilhou; narrativa, curiosidade e contexto como motivo) → caso de uso do público (uma vida inteira de histórias como acervo) → CTA gratuito (inema.club, O Caminho Certo da IA) → fecho repetível ("ferramenta a gente troca, história a gente nêo improvisa").
+Dor (imitar o formato da moda e ninguém assistir) → possibilidade (a história própria funciona sem depender do aplicativo) → demonstraçêo (o vídeo do trem que a família compartilhou; narrativa, curiosidade e contexto como motivo) → caso de uso do público (uma vida inteira de histórias como acervo) → CTA gratuito (ARCKHÉ AI, O Caminho Certo da IA) → fecho repetível ("ferramenta a gente troca, história a gente nêo improvisa").

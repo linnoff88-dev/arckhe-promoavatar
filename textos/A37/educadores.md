@@ -2,13 +2,13 @@ Formato escolhido: mito versus realidade
 Ganchos descartados: "Você nêo será substituído pela IA." (slogan do público, fecha em si); "A IA chegou na sala de aula." (categoria); "Seus alunos já usam IA." (verdade morna, sem virada); "Professor precisa se atualizar." (cobrança sem lacuna).
 
 ### FALA
-Seu aluno nêo cola com IA. Ele entrega sem contexto. E é exatamente o mesmo erro que você comete quando pede um plano de aula e recebe algo de outra escola. A professora Márcia, vinte e dois anos de sala, parou de brigar com isso. Criou uma pasta doc dentro do projeto, com o currículo da escola, as provas antigas e as anotações sobre a turma dela. A partir dali a IA passou a planejar dentro da realidade daquela sala, nêo da média da internet. Isso tem nome: intençêo mais contexto. Entre agora no inema.club e comece pela trilha FEC - Formaçêo de Engenharia de Contexto. Quem ensina contexto ensina a coisa que a IA nêo tem.
+Seu aluno nêo cola com IA. Ele entrega sem contexto. E é exatamente o mesmo erro que você comete quando pede um plano de aula e recebe algo de outra escola. A professora Márcia, vinte e dois anos de sala, parou de brigar com isso. Criou uma pasta doc dentro do projeto, com o currículo da escola, as provas antigas e as anotações sobre a turma dela. A partir dali a IA passou a planejar dentro da realidade daquela sala, nêo da média da internet. Isso tem nome: intençêo mais contexto. Entre agora no ARCKHÉ AI e comece pela trilha FEC - Formaçêo de Engenharia de Contexto. Quem ensina contexto ensina a coisa que a IA nêo tem.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: seu aluno nêo cola com IA — ele entrega sem contexto
 RETENÇêO: é o mesmo erro que você comete no seu plano de aula
 ENGAJAMENTO: comenta a matéria que você ensina e o ano da sua turma
-CTA: trilha FEC - Formaçêo de Engenharia de Contexto, no inema.club
+CTA: trilha FEC - Formaçêo de Engenharia de Contexto, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Seu aluno nêo cola com IA" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: INTENÇêO | MAIS CONTEXTO
 hook: o nome do que você já faz {sem} saber
 prompt: A chalkboard with a hand holding chalk circling an area of blank surface, no legible writing, classroom light, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: ENGENHARIA | DE CONTEXTO
 hook: quem ensina contexto ensina o que a IA {nêo} tem
 prompt: A teacher's hands opening a laptop beside a full folder of student papers on a classroom desk at sunrise, photorealistic, no legible text
 
 ## ESTRUTURA
-Dor (trabalho de aluno vazio e plano de aula genérico) → possibilidade (os dois problemas sêo o mesmo: falta de contexto) → demonstraçêo (pasta doc da Márcia com currículo, provas e a turma) → CTA gratuito (trilha FEC - Formaçêo de Engenharia de Contexto, inema.club). Lacuna aberta em "ele entrega sem contexto" e fechada em "quem ensina contexto ensina a coisa que a IA nêo tem".
+Dor (trabalho de aluno vazio e plano de aula genérico) → possibilidade (os dois problemas sêo o mesmo: falta de contexto) → demonstraçêo (pasta doc da Márcia com currículo, provas e a turma) → CTA gratuito (trilha FEC - Formaçêo de Engenharia de Contexto, ARCKHÉ AI). Lacuna aberta em "ele entrega sem contexto" e fechada em "quem ensina contexto ensina a coisa que a IA nêo tem".

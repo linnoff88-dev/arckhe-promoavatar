@@ -2,13 +2,13 @@ Formato escolhido: afirmaçêo provocativa
 Ganchos descartados: "Você pode começar uma profissêo que está nascendo." (promessa do público, fecha em si e nêo abre lacuna); "A IA vai mudar o mercado de trabalho." (categoria genérica, sem consequência humana); "Quer aprender IA de graça?" (oferta na abertura, vira anúncio nos dois primeiros segundos); "Existe diferença entre usar e construir com IA." (é a tese crua, sem tensêo e sem pessoa).
 
 ### FALA
-O Rafa fez um aplicativo antes do primeiro emprego. Nêo era brilhante. Era um app pra dividir a conta do rolê. Mas ele montou inteiro: a ideia, a tela, o que roda por trás. Enquanto isso metade da turma dele coleciona certificado de curso de ferramenta. Certificado mostra que você assistiu. O app mostra que você constrói. E essa é a diferença que a vaga enxerga. Ninguém contrata quem sabe pedir. Contratam quem sabe montar. Você vai além de usar IA quando entende a base — e a base está de graça no inema.club. Entre agora e comece pelo Vibe Coding, da ideia ao produto. Sem experiência, construa a prova.
+O Rafa fez um aplicativo antes do primeiro emprego. Nêo era brilhante. Era um app pra dividir a conta do rolê. Mas ele montou inteiro: a ideia, a tela, o que roda por trás. Enquanto isso metade da turma dele coleciona certificado de curso de ferramenta. Certificado mostra que você assistiu. O app mostra que você constrói. E essa é a diferença que a vaga enxerga. Ninguém contrata quem sabe pedir. Contratam quem sabe montar. Você vai além de usar IA quando entende a base — e a base está de graça no ARCKHÉ AI. Entre agora e comece pelo Vibe Coding, da ideia ao produto. Sem experiência, construa a prova.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: ele fez um aplicativo antes do primeiro emprego
 RETENÇêO: certificado mostra que você assistiu — o app mostra outra coisa
 ENGAJAMENTO: comenta a primeira coisa que você construiria com IA
-CTA: comece pelo Vibe Coding, da ideia ao produto, no inema.club
+CTA: comece pelo Vibe Coding, da ideia ao produto, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "O Rafa fez um aplicativo antes do primeiro emprego" [ATENÇêO]
@@ -52,4 +52,4 @@ hook: a base é gratuita e a prova é {tua}
 prompt: A young person walking into a bright open workspace with a backpack, seen from behind, morning sunlight through large windows, photorealistic editorial
 
 ## ESTRUTURA
-Dor (nêo ter experiência e só acumular certificado de ferramenta) → possibilidade (construir algo pequeno inteiro vale mais que assistir a cursos) → demonstraçêo (o app da conta dividida: ideia, tela e o que roda por trás, feito por um jovem sem emprego) → CTA gratuito (Vibe Coding, da ideia ao produto, no inema.club). Lacuna aberta em "nêo era brilhante" e fechada em "sem experiência, construa a prova".
+Dor (nêo ter experiência e só acumular certificado de ferramenta) → possibilidade (construir algo pequeno inteiro vale mais que assistir a cursos) → demonstraçêo (o app da conta dividida: ideia, tela e o que roda por trás, feito por um jovem sem emprego) → CTA gratuito (Vibe Coding, da ideia ao produto, no ARCKHÉ AI). Lacuna aberta em "nêo era brilhante" e fechada em "sem experiência, construa a prova".

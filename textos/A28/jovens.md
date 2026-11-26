@@ -6,20 +6,20 @@ Ganchos descartados:
 - "Ele mandou uma mensagem e sumiu da tela." — gancho forte, mas nêo instala a dor de jovens (medo de escolher profissêo) rápido o bastante.
 
 ### FALA
-Essa profissêo nem tem nome direito ainda — e é por isso que dá pra entrar agora. Rafael tem dezenove anos, nunca teve emprego, e tinha medo de escolher uma área que a IA ia engolir. Aí ele descobriu: dá pra virar quem constrói sistemas de agentes de IA, nêo só quem usa. Um sistema que recebe pedido no Telegram, decide sozinho, executa e entrega pronto — sem ninguém no meio. Em cinco dias, o Treinamento INEMA Agentes Hub V ensina a montar a primeira versêo disso, do zero. Vai pra trilha do INEMA Agentes Hub V, no inema.club — enquanto uns só testam ferramenta, você já constrói o sistema inteiro.
+Essa profissêo nem tem nome direito ainda — e é por isso que dá pra entrar agora. Rafael tem dezenove anos, nunca teve emprego, e tinha medo de escolher uma área que a IA ia engolir. Aí ele descobriu: dá pra virar quem constrói sistemas de agentes de IA, nêo só quem usa. Um sistema que recebe pedido no Telegram, decide sozinho, executa e entrega pronto — sem ninguém no meio. Em cinco dias, o Treinamento ARCKHÉ Agentes Hub V ensina a montar a primeira versêo disso, do zero. Vai pra trilha do ARCKHÉ Agentes Hub V, no ARCKHÉ AI — enquanto uns só testam ferramenta, você já constrói o sistema inteiro.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: essa profissêo nem tem nome ainda
 RETENÇêO: sem ninguém no meio — vê como
 ENGAJAMENTO: você escolheria construir ou só usar? comenta
-CTA: trilha INEMA Agentes Hub V no inema.club
+CTA: trilha ARCKHÉ Agentes Hub V no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Essa profissêo nem tem nome" [ATENÇêO]
-arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785920313-inemaagenteshubv.jpg
+arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785920313-ARCKHÉagenteshubv.jpg
 headline: A PROFISSêO | QUE AINDA NêO TEM NOME
 hook: {construtor} de sistemas — a vaga que ainda nem existe no anúncio de emprego
-prompt: A close, slightly unsettling shot of a blank white nametag pinned to a young man's hoodie, no text on it at all, standing in a dim server room lit by faint blue rack lights, shallow depth of field, cinematic, photorealistic
+prompt: A close, slightly unsettling shot of a blank white nametag pinned to a young man's hoodie, no text on it at all, standing in a dim server room lit by faint blue rack lights, shallow depth of field, cARCKHÉtic, photorealistic
 
 IMAGEM 2 — "Rafael tem dezenove anos, nunca teve"
 headline: RAFAEL, 19 ANOS | NUNCA TEVE EMPREGO
@@ -42,7 +42,7 @@ prompt: A smartphone screen glowing on a wooden desk showing a simple chat messa
 IMAGEM 6 — "executa e entrega pronto — sem ninguém" [RETENÇêO]
 headline: NINGUÉM NO MEIO | O RESULTADO CHEGA PRONTO
 hook: a parte que ninguém vê é onde mora o {trabalho}
-prompt: A laptop screen showing a finished file icon appearing automatically, timelapse light trails around the desk suggesting time passing fast with no person present, empty chair, photorealistic, cinematic
+prompt: A laptop screen showing a finished file icon appearing automatically, timelapse light trails around the desk suggesting time passing fast with no person present, empty chair, photorealistic, cARCKHÉtic
 
 IMAGEM 7 — "Em cinco dias, o Treinamento"
 headline: 5 DIAS | PRIMEIRA VERSêO NA MêO
@@ -57,8 +57,8 @@ headline: TESTAR FERRAMENTA | OU CONSTRUIR O SISTEMA
 hook: escolhe seu lado antes que a {vaga} escolha por você
 prompt: Split lighting portrait of a young man, one side of his face lit warm and confident, the other side dim and uncertain, symbolic contrast, photorealistic, dramatic
 
-IMAGEM 10 — "Vai pra trilha do INEMA Agentes Hub V" [CTA]
-headline: TRILHA INEMA | AGENTES HUB V
+IMAGEM 10 — "Vai pra trilha do ARCKHÉ Agentes Hub V" [CTA]
+headline: TRILHA ARCKHÉ | AGENTES HUB V
 hook: comece pela {primeira versêo} do seu próprio sistema
 prompt: A young man's hand reaching toward a laptop screen showing a simple glowing pathway or roadmap graphic, hopeful and determined expression, warm amber lighting, photorealistic, inspirational tone
 

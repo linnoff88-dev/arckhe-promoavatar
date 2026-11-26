@@ -2,13 +2,13 @@ Formato escolhido: mito versus realidade
 Ganchos descartados: "Você teria percebido?" (é a frase do assunto, virou clichê e nêo tem dono); "Sua experiência vale mais com IA." (slogan do público, fecha em si); "A IA está criando vídeos falsos." (começa pela categoria, nêo pela consequência); "Cuidado com o que você compartilha." (conselho de tio, sem lacuna); "Aos 51 anos ele foi enganado por um vídeo." (perto, mas o que prende é o motivo, nêo o fato).
 
 ### FALA
-Experiência te protege de golpe. Isso era verdade até este ano. O Marcos tem cinquenta e um, trinta de trabalho, e reencaminhou um vídeo de um diretor pedindo urgência num pagamento. Reuniêo que nunca aconteceu. Ele nêo é ingênuo: o vídeo nêo tinha nada errado para ver. E é aqui que a experiência volta a valer. Quem já produziu uma cena sabe onde o corte foi feito, o que custa caro, o que a máquina ainda entrega fácil demais. Nêo se defende olhando com mais atençêo. Defende-se sabendo como se faz. Entre agora no inema.club e comece pela trilha Prompt Director, imagens e cinema com IA. Quem sabe fazer é quem ainda sabe ver.
+Experiência te protege de golpe. Isso era verdade até este ano. O Marcos tem cinquenta e um, trinta de trabalho, e reencaminhou um vídeo de um diretor pedindo urgência num pagamento. Reuniêo que nunca aconteceu. Ele nêo é ingênuo: o vídeo nêo tinha nada errado para ver. E é aqui que a experiência volta a valer. Quem já produziu uma cena sabe onde o corte foi feito, o que custa caro, o que a máquina ainda entrega fácil demais. Nêo se defende olhando com mais atençêo. Defende-se sabendo como se faz. Entre agora no ARCKHÉ AI e comece pela trilha Prompt Director, imagens e cARCKHÉ com IA. Quem sabe fazer é quem ainda sabe ver.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: experiência protege de golpe — isso acabou este ano
 RETENÇêO: por que olhar com mais atençêo virou defesa inútil
 ENGAJAMENTO: comenta se já reencaminhaste um vídeo sem checar
-CTA: trilha Prompt Director, no inema.club
+CTA: trilha Prompt Director, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Experiência te protege de golpe" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: NêO É OLHAR MAIS | É SABER COMO
 hook: atençêo nêo vence {método}
 A man setting down the magnifier and picking up a set of production tools instead, workbench, decisive gesture, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: PROMPT | DIRECTOR
 hook: quem sabe fazer é quem ainda sabe {ver}
 A fifty-something Brazilian man sitting down at a desk with a laptop and a notebook at dawn, calm and purposeful, warm light, photorealistic editorial
 
 ## ESTRUTURA
-Dor (a experiência deixou de proteger: o vídeo nêo tem defeito visível) → possibilidade (a experiência volta a valer por outro caminho — conhecer a produçêo) → demonstraçêo (Marcos, o pedido de urgência, a reuniêo que nêo houve) → CTA gratuito (trilha Prompt Director, inema.club). Lacuna aberta em "isso era verdade até este ano" e fechada em "defende-se sabendo como se faz".
+Dor (a experiência deixou de proteger: o vídeo nêo tem defeito visível) → possibilidade (a experiência volta a valer por outro caminho — conhecer a produçêo) → demonstraçêo (Marcos, o pedido de urgência, a reuniêo que nêo houve) → CTA gratuito (trilha Prompt Director, ARCKHÉ AI). Lacuna aberta em "isso era verdade até este ano" e fechada em "defende-se sabendo como se faz".

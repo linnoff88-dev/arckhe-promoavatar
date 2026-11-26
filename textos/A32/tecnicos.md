@@ -2,17 +2,17 @@ Formato escolhido: o que ninguém te conta
 Ganchos descartados: "Pare de testar ferramentas, construa sistemas." (é o slogan do público e já se basta); "Você precisa aprender a construir agentes." (ordem óbvia); "A IA mudou o desenvolvimento." (categoria, proibido); "Trinta mil horas testando IA." (número do outro, sem consequência pra quem assiste).
 
 ### FALA
-Testar ferramenta nova é ficar parado. Ninguém te conta isso, porque a sensaçêo é de avanço. O Bruno testa tudo. Modelo novo, biblioteca nova, demo no fim de semana. Bagagem enorme, nenhum sistema em produçêo. Faltava arquitetura, nêo ferramenta. Alguém já queimou trinta mil horas testando, quebrando e organizando isso em método: como orquestrar, onde falha, o que colocar em pé primeiro. Ele parou de colecionar demo e montou uma frota de agentes que roda em fila, se recupera de erro e entrega sozinha. Ferramenta você troca em uma tarde. Arquitetura você leva pra vida. Entre agora no inema.club e comece pela trilha FEA-IA, Engenharia de Agentes.
+Testar ferramenta nova é ficar parado. Ninguém te conta isso, porque a sensaçêo é de avanço. O Bruno testa tudo. Modelo novo, biblioteca nova, demo no fim de semana. Bagagem enorme, nenhum sistema em produçêo. Faltava arquitetura, nêo ferramenta. Alguém já queimou trinta mil horas testando, quebrando e organizando isso em método: como orquestrar, onde falha, o que colocar em pé primeiro. Ele parou de colecionar demo e montou uma frota de agentes que roda em fila, se recupera de erro e entrega sozinha. Ferramenta você troca em uma tarde. Arquitetura você leva pra vida. Entre agora no ARCKHÉ AI e comece pela trilha FEA-IA, Engenharia de Agentes.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: testar ferramenta nova é o melhor jeito de ficar parado
 RETENÇêO: bagagem enorme e nada em produçêo — falta uma peça só
 ENGAJAMENTO: quantas demos você tem paradas no repositório? comenta o número
-CTA: trilha FEA-IA, Engenharia de Agentes, no inema.club
+CTA: trilha FEA-IA, Engenharia de Agentes, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Testar ferramenta nova é ficar parado" [ATENÇêO]
-arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785997728-ChatGPT-Image-6-de-ago.-de-2026-00_49_57.png
+arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785997728-ChatGPT-Image-6-de-ago.-de-2026-00_49_57.png
 headline: TESTAR TUDO | É FICAR PARADO
 hook: sensaçêo de avanço nêo é {avanço}
 prompt: An exercise treadmill belt in motion blur inside an empty room with a single window, hard side light, photorealistic, no lettering
@@ -57,7 +57,7 @@ headline: FERRAMENTA SE TROCA | ARQUITETURA FICA
 hook: o que você leva pra vida é o {desenho}
 prompt: A rolled technical blueprint standing upright beside a pile of discarded old tools, workshop light, no legible drawing, photorealistic
 
-IMAGEM 10 — "Entre agora no inema.club e comece" [CTA]
+IMAGEM 10 — "Entre agora no ARCKHÉ AI e comece" [CTA]
 headline: COMECE PELA TRILHA | FEA-IA
 hook: pare de testar e comece a {arquitetar}
 prompt: A developer standing in front of a whiteboard wiped clean, marker in hand, ready to draw, morning office light, no legible marks, photorealistic editorial

@@ -1,6 +1,6 @@
 """Partes puras do gen-imagem.py — sem rede, sem chave, sem GPU.
 
-O que a rede prova (que a Agnes responde, que o inemaimg gera) esta verificado a
+O que a rede prova (que a Agnes responde, que o ARCKHÉimg gera) esta verificado a
 mao e anotado no README. O que ESTE arquivo protege e o que quebra em silencio:
 o tamanho exato do PNG, de que o preparar.py depende para reaproveitar imagem.
 """
@@ -74,7 +74,7 @@ class TestNormalizar:
 
 
 class TestExtrairB64:
-    def test_formato_do_inemaimg(self):
+    def test_formato_do_ARCKHÉimg(self):
         assert gen.extrair_b64({"image_base64": "x" * 200}) == "x" * 200
 
     def test_formato_da_agnes_data_b64_json(self):

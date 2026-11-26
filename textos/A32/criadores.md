@@ -2,17 +2,17 @@ Formato escolhido: afirmaçêo provocativa
 Ganchos descartados: "Pare de pagar ferramenta cara." (é o slogan do público e já se basta); "Monte sua fábrica de conteúdo com IA." (promessa sem tensêo, cara de anúncio); "Criar conteúdo ficou mais fácil com IA." (começa pela categoria); "Trinta mil horas testando IA." (número do outro, nêo dor de quem assiste).
 
 ### FALA
-Você paga assinatura para nêo aprender. É isso que a conta esconde. O Rafa tinha quatro ferramentas de IA no cartêo, uma pra roteiro, uma pra imagem, uma pra voz, uma pra corte. E toda vez que uma mudava o preço ou sumia, o canal dele parava. Ferramenta ele tinha. Fundamento, nenhum. Alguém já queimou trinta mil horas testando, quebrando e organizando isso em método. Ele aprendeu o fundamento uma vez e montou a própria linha: roteiro, imagem, narraçêo e corte rodando no computador dele. A ferramenta muda todo mês. Quem entende o que está por baixo nêo recomeça nunca. Entre agora no inema.club e comece pela trilha Prompt Director.
+Você paga assinatura para nêo aprender. É isso que a conta esconde. O Rafa tinha quatro ferramentas de IA no cartêo, uma pra roteiro, uma pra imagem, uma pra voz, uma pra corte. E toda vez que uma mudava o preço ou sumia, o canal dele parava. Ferramenta ele tinha. Fundamento, nenhum. Alguém já queimou trinta mil horas testando, quebrando e organizando isso em método. Ele aprendeu o fundamento uma vez e montou a própria linha: roteiro, imagem, narraçêo e corte rodando no computador dele. A ferramenta muda todo mês. Quem entende o que está por baixo nêo recomeça nunca. Entre agora no ARCKHÉ AI e comece pela trilha Prompt Director.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: você paga assinatura para nêo aprender
 RETENÇêO: quatro assinaturas e o canal parava mesmo assim — falta uma peça
 ENGAJAMENTO: quantas assinaturas de IA tem no seu cartêo hoje? comenta o número
-CTA: trilha Prompt Director, no inema.club
+CTA: trilha Prompt Director, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Você paga assinatura para nêo aprender" [ATENÇêO]
-arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785997728-ChatGPT-Image-6-de-ago.-de-2026-00_49_57.png
+arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785997728-ChatGPT-Image-6-de-ago.-de-2026-00_49_57.png
 headline: VOCÊ PAGA | PARA NêO APRENDER
 hook: a assinatura compra o resultado e cobra a {dependência}
 prompt: A credit card lying on a desk with four separate paper receipts curling out in different directions, hard overhead light, no legible print, photorealistic
@@ -52,7 +52,7 @@ headline: A FERRAMENTA MUDA | QUEM ENTENDE FICA
 hook: quem sabe o {porquê} nunca recomeça do zero
 prompt: A row of obsolete cameras and recorders on a shelf beside one pair of steady working hands, museum style lighting, photorealistic
 
-IMAGEM 9 — "Entre agora no inema.club e comece" [CTA]
+IMAGEM 9 — "Entre agora no ARCKHÉ AI e comece" [CTA]
 headline: COMECE PELA TRILHA | PROMPT DIRECTOR
 hook: pare de alugar, comece a {construir}
 prompt: A young creator switching on a single desk light in a small home studio at dawn, camera and microphone already set, calm focus, photorealistic editorial

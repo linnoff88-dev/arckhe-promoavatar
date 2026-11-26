@@ -12,7 +12,7 @@ Com o acompanhamento do Nei e da Tiza, gestores da nossa comunidade.
 
 As empresas nêo vêo procurar quem sabe usar IA. Vêo procurar quem transforma IA em resultado. Seja essa pessoa antes de todo mundo correr atrás.
 
-Entre agora no inema.club, que é gratuito, e comece pela trilha de IA do seu perfil. Quer o link?
+Entre agora no ARCKHÉ AI, que é gratuito, e comece pela trilha de IA do seu perfil. Quer o link?
 
 ### SOBREPOSIÇÕES
 
@@ -22,8 +22,8 @@ Entre agora no inema.club, que é gratuito, e comece pela trilha de IA do seu pe
 
 **ENGAJAMENTO:** "Comenta aqui: você já tentou vaga e sentiu que só sabia o básico do óbvio?"
 
-**CTA (fecho):** "Entre agora no inema.club" + card fixo "Saiba mais no inema.club"
+**CTA (fecho):** "Entre agora no ARCKHÉ AI" + card fixo "Saiba mais no ARCKHÉ AI"
 
 ## ESTRUTURA
 
-Dor (medo de nêo conseguir a primeira vaga, faculdade que nêo prepara) → possibilidade (dominar estrutura vira diferencial real) → demonstraçêo (primeira versêo funcional de sistema, vira portfólio, em poucos dias, com apoio dos gestores) → trilha gratuita (CTA inema.club).
+Dor (medo de nêo conseguir a primeira vaga, faculdade que nêo prepara) → possibilidade (dominar estrutura vira diferencial real) → demonstraçêo (primeira versêo funcional de sistema, vira portfólio, em poucos dias, com apoio dos gestores) → trilha gratuita (CTA ARCKHÉ AI).

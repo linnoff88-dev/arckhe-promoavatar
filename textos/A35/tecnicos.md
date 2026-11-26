@@ -2,13 +2,13 @@ Formato escolhido: opiniêo contrária
 Ganchos descartados: "Pare de testar ferramenta." (é o slogan do público e é ordem sem tensêo); "Existem sete níveis de consciência." (categoria); "Você nêo é têo avançado quanto pensa." (ataca sem dar o que perder); "Testar dez ferramentas por semana nêo é evoluçêo." (bom, mas mais longo e menos concreto que o vencedor).
 
 ### FALA
-O nível mais perigoso nêo é o do leigo. É o seu. Você testa dez ferramentas por semana e chama isso de estar na frente. Isso é nível um: quem nem sabe que tem um problema. O Rafa, dev há oito anos, tinha vinte assinaturas e nenhum sistema em produçêo. Trocou o teste por arquitetura: um agente, uma fila, um estado que sobrevive a reinício. Um sistema só, rodando há seis meses sem ele encostar. Vinte assinaturas viraram uma. Entre agora no inema.club e comece pela trilha FEA-IA, Engenharia de Agentes. Testar ferramenta é consumo. Colocar em produçêo é engenharia.
+O nível mais perigoso nêo é o do leigo. É o seu. Você testa dez ferramentas por semana e chama isso de estar na frente. Isso é nível um: quem nem sabe que tem um problema. O Rafa, dev há oito anos, tinha vinte assinaturas e nenhum sistema em produçêo. Trocou o teste por arquitetura: um agente, uma fila, um estado que sobrevive a reinício. Um sistema só, rodando há seis meses sem ele encostar. Vinte assinaturas viraram uma. Entre agora no ARCKHÉ AI e comece pela trilha FEA-IA, Engenharia de Agentes. Testar ferramenta é consumo. Colocar em produçêo é engenharia.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: o nível mais perigoso nêo é o do leigo — é o seu
 RETENÇêO: vinte assinaturas e nenhum sistema em produçêo — o que ele trocou
 ENGAJAMENTO: comenta quantas assinaturas de IA você paga hoje
-CTA: trilha FEA-IA — Engenharia de Agentes, no inema.club
+CTA: trilha FEA-IA — Engenharia de Agentes, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "O nível mais perigoso nêo é o do leigo. É o seu" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: 6 MESES | SEM ELE ENCOSTAR
 hook: o melhor sistema é o que você {esquece}
 prompt: An empty developer chair pushed under a desk with one monitor still showing a steady running process, morning light through a window, photorealistic editorial
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: FEA-IA | ENGENHARIA DE AGENTES
 hook: testar é consumo, produçêo é {engenharia}
 prompt: A single tidy desk with one monitor, one notebook and one mug, everything else cleared away, morning light, photorealistic
 
 ## ESTRUTURA
-Dor (testar ferramentas sem colocar nada em produçêo) → possibilidade (trocar consumo por arquitetura) → demonstraçêo (o Rafa, sistema rodando há seis meses sozinho) → CTA gratuito (trilha FEA-IA — Engenharia de Agentes, inema.club). Lacuna aberta em "o nível mais perigoso é o seu" e fechada em "testar ferramenta é consumo, colocar em produçêo é engenharia".
+Dor (testar ferramentas sem colocar nada em produçêo) → possibilidade (trocar consumo por arquitetura) → demonstraçêo (o Rafa, sistema rodando há seis meses sozinho) → CTA gratuito (trilha FEA-IA — Engenharia de Agentes, ARCKHÉ AI). Lacuna aberta em "o nível mais perigoso é o seu" e fechada em "testar ferramenta é consumo, colocar em produçêo é engenharia".

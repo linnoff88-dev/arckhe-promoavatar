@@ -2,7 +2,7 @@
 ### FALA (texto para o HeyGen — falar exatamente isto)
 E se eu te dissesse que dá pra criar suas próprias imagens e vídeos com IA, sem pagar mensalidade nenhuma?
 
-No INEMA.club existe uma skill chamada /generate, que roda no Claude Code.
+No ARCKHÉ AI existe uma skill chamada /generate, que roda no Claude Code.
 
 Ela escolhe pra você o modelo mais barato disponível pra gerar imagem ou vídeo, e você só paga pelo que efetivamente usar.
 
@@ -10,13 +10,13 @@ Nada de assinatura travando na gaveta. Você aprova o custo antes, e o resultado
 
 Com o acompanhamento do Nei e da Tiza, você aprende passo a passo, sem pressa e sem precisar entender de programaçêo.
 
-Entre agora no inema.club e comece pela trilha de IA do seu perfil.
+Entre agora no ARCKHÉ AI e comece pela trilha de IA do seu perfil.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 ATENÇêO (0–2s): "Sem mensalidade nenhuma pra criar com IA"
 RETENÇêO: card "você aprova o custo antes de gerar" seguido de "passo a passo, sem pressa"
 ENGAJAMENTO: "Marca alguém que também vive testando app novo"
-CTA (fecho): "Saiba mais no inema.club"
+CTA (fecho): "Saiba mais no ARCKHÉ AI"
 
 ## ESTRUTURA
-Dor (medo de mensalidade e de complicaçêo técnica) → possibilidade (/generate, pague por uso, sem assinatura) → demonstraçêo (modelo mais barato automático, custo aprovado antes) → prova social (Nei e Tiza, passo a passo) → CTA (trilha de IA do seu perfil, inema.club).
+Dor (medo de mensalidade e de complicaçêo técnica) → possibilidade (/generate, pague por uso, sem assinatura) → demonstraçêo (modelo mais barato automático, custo aprovado antes) → prova social (Nei e Tiza, passo a passo) → CTA (trilha de IA do seu perfil, ARCKHÉ AI).

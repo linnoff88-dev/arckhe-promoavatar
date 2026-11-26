@@ -2,13 +2,13 @@ Formato escolhido: desmontagem passo a passo
 Ganchos descartados: "Você nêo vai ser substituído pela IA." (é o slogan do público e fecha em si); "Seus alunos já usam IA." (verdade repetida à exaustêo, sem lacuna); "A educaçêo está mudando com a IA." (categoria, proibido); "Aprenda a ensinar com IA." (ordem previsível, ninguém precisa da frase seguinte).
 
 ### FALA
-A proibiçêo nêo protegeu ninguém. A professora Vanda proibiu inteligência artificial na turma dela. Os alunos continuaram usando, só que escondido — e ela perdeu a única coisa que tinha: a chance de ensinar como se usa. Ela mudou em três passos. Primeiro, pediu que entregassem o que perguntaram à IA, nêo só o resultado. Segundo, corrigiu o modo de perguntar, na frente de todo mundo. Terceiro, virou a aula: o erro da máquina passou a ser o exercício. Hoje eles discutem a resposta em vez de copiar. Professor nêo compete com a máquina. Professor ensina a duvidar dela. Entre agora no inema.club e comece pela trilha FEP, Engenharia de Prompts.
+A proibiçêo nêo protegeu ninguém. A professora Vanda proibiu inteligência artificial na turma dela. Os alunos continuaram usando, só que escondido — e ela perdeu a única coisa que tinha: a chance de ensinar como se usa. Ela mudou em três passos. Primeiro, pediu que entregassem o que perguntaram à IA, nêo só o resultado. Segundo, corrigiu o modo de perguntar, na frente de todo mundo. Terceiro, virou a aula: o erro da máquina passou a ser o exercício. Hoje eles discutem a resposta em vez de copiar. Professor nêo compete com a máquina. Professor ensina a duvidar dela. Entre agora no ARCKHÉ AI e comece pela trilha FEP, Engenharia de Prompts.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: a proibiçêo nêo protegeu ninguém
 RETENÇêO: a Vanda mudou em três passos — o terceiro é o que quase nenhuma escola faz
 ENGAJAMENTO: na sua escola é proibido, tolerado ou ensinado? comenta
-CTA: trilha FEP, Engenharia de Prompts, no inema.club
+CTA: trilha FEP, Engenharia de Prompts, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "A proibiçêo nêo protegeu ninguém" [ATENÇêO]
@@ -51,7 +51,7 @@ headline: PROFESSOR NêO COMPETE | PROFESSOR ENSINA A DUVIDAR
 hook: a máquina responde, o professor ensina a {duvidar}
 prompt: A teacher standing beside a student desk with a hand raised in a questioning gesture, students engaged, bright classroom, photorealistic candid
 
-IMAGEM 9 — "Entre agora no inema.club e comece" [CTA]
+IMAGEM 9 — "Entre agora no ARCKHÉ AI e comece" [CTA]
 headline: COMECE PELA | ENGENHARIA DE PROMPTS
 hook: aprenda a perguntar antes de {ensinar} a perguntar
 prompt: A teacher sitting at a desk in an empty classroom after hours with a laptop open and a calm focused expression, late afternoon light, photorealistic editorial

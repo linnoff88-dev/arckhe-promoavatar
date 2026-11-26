@@ -2,17 +2,17 @@ Formato escolhido: erro comum
 Ganchos descartados: "Pare de testar ferramentas." (é o gatilho do público dito cru, fecha em si); "O modelo nêo é o seu diferencial." (verdade, mas já entrega a tese antes da tensêo); "Sua demo nunca virou produçêo." (boa, porém quase igual ao fecho e gastaria a virada); "Agentes nêo sêo difíceis de construir." (afirmaçêo discutível e sem lacuna nenhuma).
 
 ### FALA
-Você testou dez frameworks e nêo entregou nenhum. Esse é o vício de quem é técnico: trocar de ferramenta é mais confortável que colocar coisa em produçêo. O Bruno quebrou isso escolhendo um problema feio e chato: o relatório manual que a equipe montava toda sexta. Descreveu o processo, definiu os dados, deixou um agente rodando com verificaçêo no fim. Porque resposta convincente nêo é resposta correta. E ficou de pé. O que sustenta um sistema nêo é o modelo do momento. É contexto, dados e processo bem definidos. Entre agora no inema.club e comece pela trilha FEA-IA, de Engenharia de Agentes. Demo qualquer um faz. Sistema separa.
+Você testou dez frameworks e nêo entregou nenhum. Esse é o vício de quem é técnico: trocar de ferramenta é mais confortável que colocar coisa em produçêo. O Bruno quebrou isso escolhendo um problema feio e chato: o relatório manual que a equipe montava toda sexta. Descreveu o processo, definiu os dados, deixou um agente rodando com verificaçêo no fim. Porque resposta convincente nêo é resposta correta. E ficou de pé. O que sustenta um sistema nêo é o modelo do momento. É contexto, dados e processo bem definidos. Entre agora no ARCKHÉ AI e comece pela trilha FEA-IA, de Engenharia de Agentes. Demo qualquer um faz. Sistema separa.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: dez frameworks testados, zero entregue
 RETENÇêO: tem uma etapa no fim do fluxo que quase ninguém coloca
 ENGAJAMENTO: comenta qual processo chato da sua equipe você automatizaria
-CTA: trilha FEA-IA, Engenharia de Agentes, no inema.club
+CTA: trilha FEA-IA, Engenharia de Agentes, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Você testou dez frameworks e nêo entregou" [ATENÇêO]
-arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785988341-ChatGPT-Image-5-de-ago.-de-2026-23_58_41.png
+arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785988341-ChatGPT-Image-5-de-ago.-de-2026-23_58_41.png
 headline: DEZ TESTADOS | ZERO ENTREGUE
 hook: a bancada cheia e nada em {produçêo}
 prompt: A developer's desk covered with a dozen half assembled electronics kits, none finished, one clean empty shipping box to the side, top down, cold desk lamp light, photorealistic
@@ -52,7 +52,7 @@ headline: CONTEXTO, DADOS | E PROCESSO
 hook: qual {processo} chato da sua equipe você automatizaria
 prompt: A solid concrete foundation being inspected while a flashy prefabricated facade panel leans unused against a wall, construction site, daylight, photorealistic
 
-IMAGEM 9 — "Entre agora no inema.club e comece" [CTA]
+IMAGEM 9 — "Entre agora no ARCKHÉ AI e comece" [CTA]
 headline: COMECE PELA TRILHA | FEA-IA
 hook: demo qualquer um faz, {sistema} separa
 prompt: A developer watching a running production dashboard board of physical status lights all steady green in a small server room, calm posture, cool ambient light, photorealistic

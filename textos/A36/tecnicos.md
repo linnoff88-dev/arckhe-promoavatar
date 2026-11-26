@@ -2,13 +2,13 @@ Formato escolhido: erro comum
 Ganchos descartados: "Pare de testar ferramentas." (slogan do público, fecha em si); "Vibe code é o futuro da programaçêo." (previsêo vazia, sem cena); "A IA escreve código melhor que você." (provocaçêo que gera briga, nêo curiosidade); "Você tem trinta repositórios abandonados." (número inventado — regra 9).
 
 ### FALA
-Você testou dez ferramentas esse mês. Quantas viraram sistema? Esse é o erro: colecionar demo e chamar de aprendizado. O Diego é analista de suporte, sabia scriptzinho, vivia testando modelo novo. Aí parou e construiu de verdade: descreveu o fluxo em português, deixou a IA escrever, revisou o que ela errou, e subiu. Um sistema que lê os chamados do dia, classifica e responde os repetidos sozinho. Primeira versêo em cinco dias. O que ele aprendeu ali nêo expira quando o modelo troca — o fundamento fica. Quem só aprende a ferramenta recomeça no próximo lançamento. Quem aprende a construir só acumula. Entre agora no inema.club e comece pela trilha Vibe Coding - Da Ideia ao Produto. Demo você mostra. Sistema roda sem você.
+Você testou dez ferramentas esse mês. Quantas viraram sistema? Esse é o erro: colecionar demo e chamar de aprendizado. O Diego é analista de suporte, sabia scriptzinho, vivia testando modelo novo. Aí parou e construiu de verdade: descreveu o fluxo em português, deixou a IA escrever, revisou o que ela errou, e subiu. Um sistema que lê os chamados do dia, classifica e responde os repetidos sozinho. Primeira versêo em cinco dias. O que ele aprendeu ali nêo expira quando o modelo troca — o fundamento fica. Quem só aprende a ferramenta recomeça no próximo lançamento. Quem aprende a construir só acumula. Entre agora no ARCKHÉ AI e comece pela trilha Vibe Coding - Da Ideia ao Produto. Demo você mostra. Sistema roda sem você.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: dez ferramentas testadas esse mês — quantas viraram sistema?
 RETENÇêO: o Diego fez quatro coisas na ordem certa; a terceira é a que quase ninguém faz
 ENGAJAMENTO: comenta quantas ferramentas de IA você testou e nêo usou mais
-CTA: trilha Vibe Coding - Da Ideia ao Produto, no inema.club
+CTA: trilha Vibe Coding - Da Ideia ao Produto, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Você testou dez ferramentas esse mês" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: O MODELO TROCA | O FUNDAMENTO FICA
 hook: você aprende uma vez e usa {sempre}
 prompt: Old hand tools hanging on a pegboard beside a modern power tool, all clearly in daily use, workshop daylight, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: DA IDEIA | AO PRODUTO
 hook: demo você mostra, sistema roda {sem} você
 prompt: A developer's hands opening a laptop at a home desk at sunrise, server rack blinking behind, photorealistic
 
 ## ESTRUTURA
-Dor (testar ferramenta e nunca virar sistema) → possibilidade (construir de verdade em quatro etapas) → demonstraçêo (Diego, triagem de chamados automática em cinco dias) → fundamento que nêo expira → CTA gratuito (trilha Vibe Coding - Da Ideia ao Produto, inema.club). Lacuna aberta em "quantas viraram sistema?" e na terceira etapa, fechada em "demo você mostra, sistema roda sem você".
+Dor (testar ferramenta e nunca virar sistema) → possibilidade (construir de verdade em quatro etapas) → demonstraçêo (Diego, triagem de chamados automática em cinco dias) → fundamento que nêo expira → CTA gratuito (trilha Vibe Coding - Da Ideia ao Produto, ARCKHÉ AI). Lacuna aberta em "quantas viraram sistema?" e na terceira etapa, fechada em "demo você mostra, sistema roda sem você".

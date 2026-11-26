@@ -2,13 +2,13 @@ Formato escolhido: afirmaçêo provocativa
 Ganchos descartados: "Pare de pagar ferramenta cara." (slogan do público, fecha em si); "Você é refém das assinaturas." (acusaçêo sem cena); "A IA vai mudar a criaçêo de conteúdo." (categoria); "Sua ferramenta favorita vai aumentar o preço." (previsêo inventada — regra 9).
 
 ### FALA
-Você está alugando o que já podia ser seu. Assinatura de corte, de legenda, de miniatura, de roteiro — quatro serviços fazendo pedaço do seu processo, e nenhum deles te pertence. A Bia, criadora, cansou. Descreveu em português o fluxo que ela já fazia na mêo, e o sistema nasceu: corta o vídeo, tira as falas, gera a chamada e joga na pasta certa. Isso se chama vibe code. Primeira versêo funcionando em cinco dias, sem saber programar. Agora quando uma ferramenta some, o processo dela continua. Quem só aprende a usar troca de assinatura pra sempre. Quem aprende a construir para de alugar. Entre agora no inema.club e comece pela trilha Vibe Coding - Da Ideia ao Produto. Ferramenta é aluguel. Sistema é patrimônio.
+Você está alugando o que já podia ser seu. Assinatura de corte, de legenda, de miniatura, de roteiro — quatro serviços fazendo pedaço do seu processo, e nenhum deles te pertence. A Bia, criadora, cansou. Descreveu em português o fluxo que ela já fazia na mêo, e o sistema nasceu: corta o vídeo, tira as falas, gera a chamada e joga na pasta certa. Isso se chama vibe code. Primeira versêo funcionando em cinco dias, sem saber programar. Agora quando uma ferramenta some, o processo dela continua. Quem só aprende a usar troca de assinatura pra sempre. Quem aprende a construir para de alugar. Entre agora no ARCKHÉ AI e comece pela trilha Vibe Coding - Da Ideia ao Produto. Ferramenta é aluguel. Sistema é patrimônio.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: você está alugando o que já podia ser seu
 RETENÇêO: quando a ferramenta da Bia sumiu, nada parou — o motivo é o fim do vídeo
 ENGAJAMENTO: comenta quantas assinaturas de IA você paga hoje
-CTA: trilha Vibe Coding - Da Ideia ao Produto, no inema.club
+CTA: trilha Vibe Coding - Da Ideia ao Produto, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Você está alugando o que já podia ser seu" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: A FERRAMENTA SUMIU | O PROCESSO FICOU
 hook: você deixa de depender de quem pode {fechar}
 prompt: A shuttered storefront with a bare hook where a sign used to hang, while inside a window across the street a home studio still glows, night, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: DA IDEIA | AO PRODUTO
 hook: ferramenta é aluguel, {sistema} é patrimônio
 prompt: A creator's hands opening a laptop in a home studio at dawn, camera and tripod behind, photorealistic
 
 ## ESTRUTURA
-Dor (pagar quatro assinaturas pelo próprio processo) → possibilidade (montar a própria esteira descrevendo o fluxo) → demonstraçêo (Bia, esteira de corte/legenda/chamada em cinco dias) → nome da técnica (vibe code) → CTA gratuito (trilha Vibe Coding - Da Ideia ao Produto, inema.club). Lacuna aberta em "alugando o que já podia ser seu" e fechada em "ferramenta é aluguel, sistema é patrimônio".
+Dor (pagar quatro assinaturas pelo próprio processo) → possibilidade (montar a própria esteira descrevendo o fluxo) → demonstraçêo (Bia, esteira de corte/legenda/chamada em cinco dias) → nome da técnica (vibe code) → CTA gratuito (trilha Vibe Coding - Da Ideia ao Produto, ARCKHÉ AI). Lacuna aberta em "alugando o que já podia ser seu" e fechada em "ferramenta é aluguel, sistema é patrimônio".

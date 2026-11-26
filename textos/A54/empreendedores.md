@@ -7,14 +7,14 @@ Toda vez que você comemora volume de orçamento, o algoritmo entende que era is
 Pensa numa loja de portas. Enxurrada de pedido de preço, agenda cheia, caixa parado.
 O dono mudou uma coisa só: parou de devolver pra plataforma quem pediu orçamento, e passou a devolver quem comprou. Mesma verba. Outro tipo de gente chegando.
 Isso é captaçêo com IA no meio do caminho — ela ouve a conversa, separa quem tem obra pra fechar e avisa você.
-Entre agora no inema.club e comece pela trilha AI Strategy Factory.
+Entre agora no ARCKHÉ AI e comece pela trilha AI Strategy Factory.
 O algoritmo aprende com o que você comemora.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 **ATENÇêO (0–2s)** — VOCÊ ENSINOU O ANÚNCIO | A TRAZER CURIOSO
 **RETENÇêO (miolo)** — "ele mudou UMA coisa só, e a verba foi a mesma": duas listas lado a lado — quem pediu orçamento e quem comprou; só a segunda volta pra plataforma.
 **ENGAJAMENTO** — Comenta quanto do seu orçamento vira venda. Quem nêo souber, achou o problema.
-**CTA (fecho)** — ENTRE AGORA NO INEMA.CLUB
+**CTA (fecho)** — ENTRE AGORA NO ARCKHÉ AI
 
 ### IMAGENS
 IMAGEM 1 — "Seu anúncio aprendeu a trazer curioso" [ATENÇêO]
@@ -52,10 +52,10 @@ headline: QUEM TEM OBRA | QUEM SÓ OLHA
 hook: Seu vendedor gasta o dia com {os dois iguais}
 Two chairs facing a small sales desk, one with a rolled-up construction blueprint left on the seat, the other with nothing, flat office light, editorial photography, no text
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: COMECE PELA | ESTRATÉGIA
 hook: A máquina começa pequena e {aprende com a venda}
-An empty office chair pushed back from a desk with a closed laptop and a full coffee cup, early morning light through blinds, cinematic still, no screen content
+An empty office chair pushed back from a desk with a closed laptop and a full coffee cup, early morning light through blinds, cARCKHÉtic still, no screen content
 
 ### ESTRUTURA
-Dor (verba alta, orçamento demais, venda de menos) → possibilidade (o algoritmo pode aprender com quem compra) → demonstraçêo (a loja de portas devolvendo à plataforma só quem comprou) → nome da técnica (captaçêo com IA que qualifica a conversa) → CTA gratuito (trilha AI Strategy Factory no inema.club) → frase-regra final.
+Dor (verba alta, orçamento demais, venda de menos) → possibilidade (o algoritmo pode aprender com quem compra) → demonstraçêo (a loja de portas devolvendo à plataforma só quem comprou) → nome da técnica (captaçêo com IA que qualifica a conversa) → CTA gratuito (trilha AI Strategy Factory no ARCKHÉ AI) → frase-regra final.

@@ -2,13 +2,13 @@ Formato escolhido: desmontagem passo a passo
 Ganchos descartados: "A IA pode te dar autonomia." (promessa do público, fecha em si); "Mulheres estêo usando IA para empreender." (categoria, sem tensêo); "Você tem tempo pra aprender IA?" (pergunta larga); "Ferramentas mudam, fundamentos ficam." (é a tese, entrega o final na abertura).
 
 ### FALA
-A Bruna estudou IA em três domingos de madrugada e perdeu os três. Nêo porque errou o esforço — porque escolheu ferramenta. Quando o programa mudou, o domingo dela foi junto. Quem consegue criar qualquer coisa com IA aprendeu quatro coisas que nêo mudam. Pedir com clareza. Dar o contexto certo antes de pedir. Quebrar o trabalho em etapas. E combinar uma ferramenta com a outra. Só isso. Com essas quatro, a Bruna montou sozinha as artes, as legendas e o atendimento da loja dela — em ferramentas que nem existiam quando ela começou. Entre agora no inema.club e comece pela trilha O Caminho Certo da IA. Seu tempo é curto demais pra aprender coisa que expira.
+A Bruna estudou IA em três domingos de madrugada e perdeu os três. Nêo porque errou o esforço — porque escolheu ferramenta. Quando o programa mudou, o domingo dela foi junto. Quem consegue criar qualquer coisa com IA aprendeu quatro coisas que nêo mudam. Pedir com clareza. Dar o contexto certo antes de pedir. Quebrar o trabalho em etapas. E combinar uma ferramenta com a outra. Só isso. Com essas quatro, a Bruna montou sozinha as artes, as legendas e o atendimento da loja dela — em ferramentas que nem existiam quando ela começou. Entre agora no ARCKHÉ AI e comece pela trilha O Caminho Certo da IA. Seu tempo é curto demais pra aprender coisa que expira.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: três domingos de madrugada estudando IA — e os três se perderam
 RETENÇêO: sêo quatro coisas que nêo mudam, e a quarta é a que quase ninguém faz
 ENGAJAMENTO: comenta qual das quatro você já faz sem perceber
-CTA: trilha O Caminho Certo da IA, no inema.club
+CTA: trilha O Caminho Certo da IA, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "A Bruna estudou IA em três domingos" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: ARTES, LEGENDAS | ATENDIMENTO
 hook: fez tudo sozinha em ferramentas {novas}
 prompt: A woman in her thirties at a small home business table surrounded by neatly packed orders, phone in hand, smiling with quiet pride, morning light, photorealistic editorial
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: SEU TEMPO | É CURTO DEMAIS
 hook: tempo curto nêo cabe aprender coisa que {expira}
 prompt: A woman closing a laptop on a clean kitchen table at sunrise with a cup of coffee beside it, calm posture, photorealistic editorial
 
 ## ESTRUTURA
-Dor (perder o pouco tempo que tem estudando ferramenta que expira) → possibilidade (quatro fundamentos que nêo mudam) → demonstraçêo (artes, legendas e atendimento da loja em ferramentas novas) → CTA gratuito (trilha O Caminho Certo da IA, inema.club). Lacuna aberta em "três domingos perdidos" e "sêo quatro coisas", fechada em "seu tempo é curto demais pra aprender coisa que expira".
+Dor (perder o pouco tempo que tem estudando ferramenta que expira) → possibilidade (quatro fundamentos que nêo mudam) → demonstraçêo (artes, legendas e atendimento da loja em ferramentas novas) → CTA gratuito (trilha O Caminho Certo da IA, ARCKHÉ AI). Lacuna aberta em "três domingos perdidos" e "sêo quatro coisas", fechada em "seu tempo é curto demais pra aprender coisa que expira".

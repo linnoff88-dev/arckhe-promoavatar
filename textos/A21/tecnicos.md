@@ -10,16 +10,16 @@ Diego montava sistema atrás de sistema e testava ferramenta nova toda semana.
 Nenhum dos projetos dele ganhava usuário de fora. Achava que era falta de divulgaçêo. Nêo era — os projetos nem apareciam no Google pra quem procurava o problema que eles resolviam.
 Existe uma ferramenta gratuita que mostra isso: quais palavras as pessoas buscaram, quantas vezes o projeto apareceu, quantas clicaram.
 Chama Google Search Console.
-Foi assim que a gente descobriu, na comunidade, que muita gente buscava "inema clube" em vez de "inema club" — o certo nem aparecia.
+Foi assim que a gente descobriu, na comunidade, que muita gente buscava "ARCKHÉ clube" em vez de "ARCKHÉ club" — o certo nem aparecia.
 Testar ferramenta é fácil. Construir algo que as pessoas encontram é outro nível.
-Na trilha de IA do seu perfil, no inema.club, eu mostro o passo a passo pra cadastrar seu projeto e ler esses dados.
+Na trilha de IA do seu perfil, no ARCKHÉ AI, eu mostro o passo a passo pra cadastrar seu projeto e ler esses dados.
 Quem cresce no Google nêo teve sorte. Mediu.
 
 ### SOBREPOSIÇÕES
 - **ATENÇêO (0–2s):** "Testava tudo. Ninguém achava o projeto." — sobre a imagem do terminal com zero acessos.
 - **RETENÇêO (miolo):** lacuna aberta em "os projetos nem apareciam no Google" e fechada quando a ferramenta é nomeada e a prova aparece (erro real de busca, gente procurando errado).
 - **ENGAJAMENTO:** pergunta na tela: "Seu projeto já está cadastrado no Google?" — convite a responder nos comentários.
-- **CTA (fecho):** "Cadastra hoje. Trilha grátis no inema.club." junto do CTA falado.
+- **CTA (fecho):** "Cadastra hoje. Trilha grátis no ARCKHÉ AI." junto do CTA falado.
 
 ## IMAGENS
 
@@ -41,7 +41,7 @@ Overhead close-up of fingers on a mechanical keyboard, dual monitor glow reflect
 IMAGEM 6 — "Chama Google Search Console" [RETENÇêO]
 A laptop screen glowing, the developer leaning forward with sudden focus, hand frozen mid-air near the trackpad, dramatic side light, realistic photo style.
 
-IMAGEM 7 — "buscava inema clube em vez de inema club" [prova]
+IMAGEM 7 — "buscava ARCKHÉ clube em vez de ARCKHÉ club" [prova]
 Two identical printed project readme pages side by side on the desk, one word circled in red pen on one of them, macro close-up, realistic photo style.
 
 IMAGEM 8 — "Construir algo que as pessoas encontram é outro nível" [ENGAJAMENTO]
@@ -53,7 +53,7 @@ Same desk now during daytime, natural light through a window, the analytics dash
 ## ESTRUTURA
 Fórmula: identificaçêo (Diego, projetos técnicos sem usuários externos) → promessa (ferramenta
 gratuita mostra por quê) → mecânica em 3 passos (palavras buscadas, aparições, cliques) → prova
-(erro real "inema clube" vs "inema club") → caso de uso do público técnicos (ir além de testar
+(erro real "ARCKHÉ clube" vs "ARCKHÉ club") → caso de uso do público técnicos (ir além de testar
 ferramenta, construir e medir sistemas) → nome da técnica (Google Search Console) → CTA (trilha de
-IA do seu perfil, inema.club). Formato: erro comum. Elemento demonstrável: a tela do Search Console
+IA do seu perfil, ARCKHÉ AI). Formato: erro comum. Elemento demonstrável: a tela do Search Console
 com o termo de busca errado.

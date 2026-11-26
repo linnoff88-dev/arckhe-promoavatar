@@ -13,14 +13,14 @@ A diferença nêo foi talento. Foi que uma usou a ferramenta crua, e a outra uso
 
 Você nêo vai ser substituída pela IA. Mas pode ser a professora cujo material os alunos realmente prestam atençêo.
 
-Entre no inema.club e comece pela trilha de IA do seu perfil.
+Entre no ARCKHÉ AI e comece pela trilha de IA do seu perfil.
 
 ### SOBREPOSIÇÕES
 
 ATENÇêO (0–2s): "Duas professoras. Mesmo pedido. Resultados opostos."
 RETENÇêO (miolo): imagem dividida ao meio mostrando o clichê genérico de um lado e o material sob medida do outro, curiosidade de "o que fez a diferença"
 ENGAJAMENTO: "Salva este vídeo pra rever antes de montar sua próxima aula."
-CTA (fecho): "Entra no inema.club. Sua trilha está esperando."
+CTA (fecho): "Entra no ARCKHÉ AI. Sua trilha está esperando."
 
 ## IMAGENS
 
@@ -45,7 +45,7 @@ A teacher's hand marking a checklist with a green check on a printed proof sheet
 IMAGEM 7 — "Você nêo vai ser substituída" [ENGAJAMENTO]
 Wide shot of a classroom mid-lesson, students leaning forward visibly engaged looking at a large screen with a clear custom illustration, teacher standing confidently beside it, warm daylight through windows.
 
-IMAGEM 8 — "Entre no inema.club" [CTA]
+IMAGEM 8 — "Entre no ARCKHÉ AI" [CTA]
 Close-up of the teacher from image 3, now smiling while saving a folder full of finished lesson visuals on her laptop, tidy desk, golden afternoon light.
 
 ## ESTRUTURA

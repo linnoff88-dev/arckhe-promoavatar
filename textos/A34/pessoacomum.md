@@ -2,13 +2,13 @@ Formato escolhido: erro comum
 Ganchos descartados: "A IA está mudando tudo." (categoria, proibido e fecha em si); "Você sabia que dá pra aprender IA de graça?" ("você sabia", proibido); "Eu tenho trinta mil horas de IA." (é o meu número, nêo abre lacuna no espectador); "Aprenda IA hoje mesmo." (ordem sem tensêo, ninguém precisa da próxima frase).
 
 ### FALA
-Você já tem horas de inteligência artificial. Só nunca contou nenhuma. Perguntar, copiar, colar, fechar a aba, e amanhê começar do zero. A Cláudia faz isso há um ano e jura que nêo entende nada de IA. Entende. Ela só nunca guardou o que descobriu. Eu passei mais de trinta mil horas nisso, mas esse número é meu. Quando ela passou a seguir uma ordem, uma hora dela virou fundamento — e fundamento nêo vence quando a ferramenta muda. Aí chega o número que importa: quantas horas de IA você já construiu? Entre agora no inema.club e comece pela trilha O Caminho Certo da IA. Hora perdida nêo vira conhecimento. Hora organizada vira.
+Você já tem horas de inteligência artificial. Só nunca contou nenhuma. Perguntar, copiar, colar, fechar a aba, e amanhê começar do zero. A Cláudia faz isso há um ano e jura que nêo entende nada de IA. Entende. Ela só nunca guardou o que descobriu. Eu passei mais de trinta mil horas nisso, mas esse número é meu. Quando ela passou a seguir uma ordem, uma hora dela virou fundamento — e fundamento nêo vence quando a ferramenta muda. Aí chega o número que importa: quantas horas de IA você já construiu? Entre agora no ARCKHÉ AI e comece pela trilha O Caminho Certo da IA. Hora perdida nêo vira conhecimento. Hora organizada vira.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: você já tem horas de IA — só nunca contou nenhuma
 RETENÇêO: trinta mil horas sêo o número dele; falta o seu
 ENGAJAMENTO: chuta aí nos comentários: quantas horas de IA você já construiu?
-CTA: trilha O Caminho Certo da IA, no inema.club
+CTA: trilha O Caminho Certo da IA, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Você já tem horas de inteligência artificial" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: QUANTAS HORAS | VOCÊ JÁ CONSTRUIU
 hook: responde sem {arredondar} pra cima
 prompt: A Brazilian woman in her forties looking straight into camera with a slight challenging smile, plain painted wall behind her, soft daylight, photorealistic editorial portrait
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: COMECE PELO | CAMINHO CERTO
 hook: sua primeira hora {contada} é hoje
 prompt: A woman at a kitchen table with an open laptop and a fresh notebook beside it, calm focused posture, early morning light, photorealistic
 
 ## ESTRUTURA
-Dor (horas gastas que nêo viraram nada) → possibilidade (hora organizada vira fundamento) → demonstraçêo (a Cláudia, um ano depois) → CTA gratuito (trilha O Caminho Certo da IA, inema.club). Lacuna aberta na frase 1 ("nunca contou nenhuma") e fechada na pergunta do número antes do CTA.
+Dor (horas gastas que nêo viraram nada) → possibilidade (hora organizada vira fundamento) → demonstraçêo (a Cláudia, um ano depois) → CTA gratuito (trilha O Caminho Certo da IA, ARCKHÉ AI). Lacuna aberta na frase 1 ("nunca contou nenhuma") e fechada na pergunta do número antes do CTA.

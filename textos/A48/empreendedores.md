@@ -2,13 +2,13 @@ Formato escolhido: desmontagem passo a passo
 Ganchos descartados: "IA reduz custo na sua empresa" (promessa de folheto, fecha em si) · "Seu concorrente já usa IA" (medo genérico, sem lacuna) · "Automatize seu atendimento" (tática, nêo tese) · "Você nêo precisa contratar mais gente" (soa como ameaça e nêo é o ponto)
 
 ### FALA
-O concorrente entregou no mesmo dia. Sem equipe nova. Você contratou ferramenta, pagou implantaçêo, e três meses depois trocou tudo porque saiu coisa melhor. Esse ciclo nêo acaba comprando ferramenta. Quem faz de tudo com IA domina quatro fundamentos: conversar com a IA, dar contexto, estruturar a tarefa e transformar ideia em resultado. E o terceiro é o que quase ninguém faz. Estruturar a tarefa é o que separa um anúncio genérico de uma campanha que vende: definir objetivo, entrada e o que conta como pronto. É gestêo, nêo tecnologia — e isso você já sabe fazer. Entre agora no inema.club e comece pela trilha de IA do seu perfil. Ferramenta é despesa. Fundamento é patrimônio.
+O concorrente entregou no mesmo dia. Sem equipe nova. Você contratou ferramenta, pagou implantaçêo, e três meses depois trocou tudo porque saiu coisa melhor. Esse ciclo nêo acaba comprando ferramenta. Quem faz de tudo com IA domina quatro fundamentos: conversar com a IA, dar contexto, estruturar a tarefa e transformar ideia em resultado. E o terceiro é o que quase ninguém faz. Estruturar a tarefa é o que separa um anúncio genérico de uma campanha que vende: definir objetivo, entrada e o que conta como pronto. É gestêo, nêo tecnologia — e isso você já sabe fazer. Entre agora no ARCKHÉ AI e comece pela trilha de IA do seu perfil. Ferramenta é despesa. Fundamento é patrimônio.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 - **ATENÇêO (0–2s)** — ENTREGOU NO MESMO DIA | SEM EQUIPE NOVA
 - **RETENÇêO (miolo)** — contagem dos quatro fundamentos; o 3 marcado como "o que quase ninguém faz" e aberto só depois
 - **ENGAJAMENTO** — "Comenta: quantas ferramentas você já assinou e abandonou?"
-- **CTA (fecho)** — INEMA.CLUB | TRILHA DE IA GRATUITA
+- **CTA (fecho)** — ARCKHÉ AI | TRILHA DE IA GRATUITA
 
 ## IMAGENS
 IMAGEM 1 — "O concorrente entregou no mesmo dia" [ATENÇêO]
@@ -41,10 +41,10 @@ headline: É GESTêO | NêO É TECNOLOGIA
 hook: Você já sabe {delegar}, só mudou quem executa
 A small business owner at a counter briefing two employees while pointing at a hand drawn flow on a paper sheet, morning light through the shop window, documentary photography
 
-IMAGEM 7 — "Entre agora no inema.club" [CTA]
+IMAGEM 7 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: FERRAMENTA É DESPESA | FUNDAMENTO É PATRIMÔNIO
 hook: O que fica na empresa depois que o {contrato} acaba
 A single laptop open on an otherwise cleared shop counter at closing time, chairs up, warm end of day light, documentary photography, shallow depth of field
 
 ## ESTRUTURA
-Dor (comprar e trocar ferramenta em ciclo, sem sair do lugar) → possibilidade (fundamento em vez de fornecedor) → demonstraçêo (quatro fundamentos, o terceiro dramatizado) → caso de uso do público (anúncio genérico x campanha que vende) → CTA gratuito (inema.club) → fecho repetível.
+Dor (comprar e trocar ferramenta em ciclo, sem sair do lugar) → possibilidade (fundamento em vez de fornecedor) → demonstraçêo (quatro fundamentos, o terceiro dramatizado) → caso de uso do público (anúncio genérico x campanha que vende) → CTA gratuito (ARCKHÉ AI) → fecho repetível.

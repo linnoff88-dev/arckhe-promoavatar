@@ -6,20 +6,20 @@ Ganchos descartados:
 - "IA nêo é só para jovens." — defensivo, nega em vez de afirmar.
 
 ### FALA
-Acham que essa história de IA é coisa pra quem tem vinte e poucos anos. É mito. A realidade é que quem mais tem o que ensinar é justamente quem viveu mais — e a IA é a ferramenta que organiza isso em conhecimento, aula, curso, negócio. Nas imersões do INEMA, com o acompanhamento do Nei e da Tiza, do seu lado a cada passo, você pega tudo que já viveu e transforma num sistema que funciona sozinho, sem precisar programar nada. Entre agora em eventos.inema.pro e comece a colher o que você já plantou a vida inteira.
+Acham que essa história de IA é coisa pra quem tem vinte e poucos anos. É mito. A realidade é que quem mais tem o que ensinar é justamente quem viveu mais — e a IA é a ferramenta que organiza isso em conhecimento, aula, curso, negócio. Nas imersões do ARCKHÉ, com o acompanhamento do Nei e da Tiza, do seu lado a cada passo, você pega tudo que já viveu e transforma num sistema que funciona sozinho, sem precisar programar nada. Entre agora em eventos.ARCKHÉ.pro e comece a colher o que você já plantou a vida inteira.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): "Acham que IA é só pra jovem"
 RETENÇêO: abre com o mito da idade e fecha revelando que quem tem mais anos vividos tem mais matéria-prima para a IA transformar em algo que dá retorno.
 ENGAJAMENTO: "salva isto pra assistir de novo com calma"
-CTA (fecho): "Entra em eventos.inema.pro agora"
+CTA (fecho): "Entra em eventos.ARCKHÉ.pro agora"
 
 ## IMAGENS
 IMAGEM 1 — "Acham que essa história de IA" [ATENÇêO]
-arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785918637-vczero.png
+arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785918637-vczero.png
 headline: ACHAM QUE IA | É SÓ PRA JOVEM
 hook: A régua de {idade} está no lugar errado
-An empty chair placed conspicuously outside a bright room full of glowing laptop screens, warm light spilling from the doorway onto the empty chair, symbolic of exclusion, cinematic
+An empty chair placed conspicuously outside a bright room full of glowing laptop screens, warm light spilling from the doorway onto the empty chair, symbolic of exclusion, cARCKHÉtic
 
 IMAGEM 2 — "É mito"
 headline: O MITO QUE | TE TIRA DE JOGO
@@ -46,7 +46,7 @@ headline: FUNCIONANDO SOZINHO | SEM PROGRAMAR NADA
 hook: O sistema roda enquanto você aproveita o {tempo livre}
 A laptop resting on a garden table showing a simple automated dashboard glowing quietly, an untouched cup of tea steaming beside it, a garden chair empty as if the owner stepped away to enjoy the day, peaceful late afternoon
 
-IMAGEM 7 — "entre agora em eventos.inema.pro" [CTA]
+IMAGEM 7 — "entre agora em eventos.ARCKHÉ.pro" [CTA]
 headline: COMECE A COLHER | O QUE VOCÊ PLANTOU
 hook: A vida inteira virou {matéria-prima}, hoje é o dia de usar
 A single open laptop on a porch table at golden hour, warm sunset light, a bright call-to-action glowing on the screen, inviting and calm

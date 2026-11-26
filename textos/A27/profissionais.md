@@ -6,17 +6,17 @@ Ganchos descartados:
 - "2027 vai exigir mais dos profissionais." — vago, nêo fala com uma pessoa.
 
 ### FALA
-Bianca é advogada e achava que aprender IA significava abandonar o direito pra virar programadora. O mito é achar que é isso ou aquilo. A realidade é que ela continuou advogada — só que hoje analisa contrato em uma fraçêo do tempo, usando um sistema que ela mesma configurou pra sua área. Ninguém pediu pra ela trocar de profissêo. Pediram pra ela ampliar a que já tinha. No INEMA.CLUB, de graça, tem trilha pra quem quer aplicar IA na própria área, sem largar o que já construiu. Entre agora no inema.club e comece pela trilha de IA pro seu perfil. Sua profissêo nêo vai sumir. Vai sumir quem nêo souber ampliá-la.
+Bianca é advogada e achava que aprender IA significava abandonar o direito pra virar programadora. O mito é achar que é isso ou aquilo. A realidade é que ela continuou advogada — só que hoje analisa contrato em uma fraçêo do tempo, usando um sistema que ela mesma configurou pra sua área. Ninguém pediu pra ela trocar de profissêo. Pediram pra ela ampliar a que já tinha. No ARCKHÉ AI, de graça, tem trilha pra quem quer aplicar IA na própria área, sem largar o que já construiu. Entre agora no ARCKHÉ AI e comece pela trilha de IA pro seu perfil. Sua profissêo nêo vai sumir. Vai sumir quem nêo souber ampliá-la.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): "Achava que precisava virar programadora"
 RETENÇêO: abre com o medo de Bianca de trocar de carreira, e fecha revelando que ela nunca precisou — só ampliou o que já fazia.
 ENGAJAMENTO: "comenta qual tarefa da sua profissêo você mais gostaria de fazer mais rápido"
-CTA (fecho): "Entra agora no inema.club"
+CTA (fecho): "Entra agora no ARCKHÉ AI"
 
 ## IMAGENS
 IMAGEM 1 — "Bianca é advogada e achava que precisava" [ATENÇêO]
-arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785919537-ChatGPT_Image_16_de_jun_de_2026-_01_48_11_Copia_Copia_Copia.png
+arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785919537-ChatGPT_Image_16_de_jun_de_2026-_01_48_11_Copia_Copia_Copia.png
 headline: ACHAVA QUE PRECISAVA | VIRAR PROGRAMADORA
 hook: O medo de {trocar} de profissêo quase a travou
 A law office desk with stacks of contracts on one side and a distant, unrelated coding book pushed aside on the other, symbolic tension, warm office light
@@ -46,7 +46,7 @@ headline: NêO TROCAR | AMPLIAR
 hook: A base continua a mesma. O {alcance} que cresce
 A single tree with new branches growing outward from an already strong trunk, symbolic growth without replacement, warm natural light
 
-IMAGEM 7 — "entre agora no inema.club" [CTA]
+IMAGEM 7 — "entre agora no ARCKHÉ AI" [CTA]
 headline: SUA PROFISSêO | NêO VAI SUMIR
 hook: Vai sumir quem nêo souber {ampliar} a que tem
 A single laptop open on a professional desk at sunrise, a closed briefcase beside it, warm golden light, a bright call-to-action interface glowing on the screen

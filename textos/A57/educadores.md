@@ -7,14 +7,14 @@ A realidade é outra. Uma coordenadora de português cansou de corrigir cento e 
 Ela nêo esperou verba nem plataforma. Chamou o filho de uma colega, que mexe com tecnologia, e ditou o critério dela. O que ela olha primeiro. O que derruba a nota. O que ela sempre escreve na margem.
 Em pouco tempo, cada redaçêo já chegava nela com esses pontos separados. Ela decide a nota. A máquina só organiza o que ela ensinou.
 Ninguém vendeu nada pra escola. Ela usou dentro da própria sala.
-Entre agora no inema.club e comece pela trilha de IA do seu perfil.
+Entre agora no ARCKHÉ AI e comece pela trilha de IA do seu perfil.
 Quem tem critério nêo é substituído. É multiplicado.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 **ATENÇêO (0–2s)** — O MITO: A ESCOLA | PRECISA COMPRAR
 **RETENÇêO (miolo)** — "o que ela sempre escreve na margem": os três critérios dela vêo aparecendo um a um, e o terceiro é o que ninguém consegue automatizar sem o professor.
 **ENGAJAMENTO** — Comenta o comentário que você mais repete na margem. Esse é o seu critério.
-**CTA (fecho)** — ENTRE AGORA NO INEMA.CLUB
+**CTA (fecho)** — ENTRE AGORA NO ARCKHÉ AI
 
 ### IMAGENS
 IMAGEM 1 — "O mito é que a escola precisa comprar" [ATENÇêO]
@@ -47,10 +47,10 @@ headline: NINGUÉM VENDEU | NADA
 hook: Ela usou {dentro da própria sala}
 A teacher walking between school desks with time to stop beside one student, natural classroom daylight, candid documentary photography, no posters with text
 
-IMAGEM 7 — "Entre agora no inema.club" [CTA]
+IMAGEM 7 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: NêO SUBSTITUÍDA | MULTIPLICADA
 hook: Quem tem critério vira {a régua do sistema}
-An empty classroom at dusk with chairs neatly arranged and the teacher's desk clear for the first time, warm window light, cinematic still, board wiped clean
+An empty classroom at dusk with chairs neatly arranged and the teacher's desk clear for the first time, warm window light, cARCKHÉtic still, board wiped clean
 
 ### ESTRUTURA
-Dor (correçêo infinita fora do horário) → possibilidade (o critério do professor vira instruçêo) → demonstraçêo (redações chegando pré-separadas pelos critérios dela) → nome da coisa (dupla educador + pessoa de tecnologia) → CTA gratuito (trilha de IA do seu perfil no inema.club) → frase-regra final.
+Dor (correçêo infinita fora do horário) → possibilidade (o critério do professor vira instruçêo) → demonstraçêo (redações chegando pré-separadas pelos critérios dela) → nome da coisa (dupla educador + pessoa de tecnologia) → CTA gratuito (trilha de IA do seu perfil no ARCKHÉ AI) → frase-regra final.

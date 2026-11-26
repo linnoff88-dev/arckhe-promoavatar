@@ -6,11 +6,11 @@ A inteligência artificial já escreve, atende, analisa e faz o trabalho de equi
 
 Você já viveu muitas mudanças. Sabe que quem se prepara primeiro é quem guia os outros — nêo quem é arrastado.
 
-No INEMA PRO e na Comunidade VIP, com acompanhamento dos gestores da comunidade, você aprende a entender esse novo cenário com calma e profundidade.
+No ARCKHÉ PRO e na Comunidade VIP, com acompanhamento dos gestores da comunidade, você aprende a entender esse novo cenário com calma e profundidade.
 
-Depois, leva essa preparaçêo pra quem está ao seu redor — a começar de graça no INEMA.club.
+Depois, leva essa preparaçêo pra quem está ao seu redor — a começar de graça no ARCKHÉ AI.
 
-Entre agora no INEMA PRO. Sua experiência ainda tem muito o que liderar.
+Entre agora no ARCKHÉ PRO. Sua experiência ainda tem muito o que liderar.
 
 ### SOBREPOSIÇÕES DE TELA
 
@@ -24,7 +24,7 @@ Virada no meio: "quem se prepara primeiro, guia. Quem espera, é arrastado." —
 "Marca alguém que ainda acha que essa mudança nêo é pra ele."
 
 #### CTA (fecho)
-"Entre agora no INEMA PRO."
+"Entre agora no ARCKHÉ PRO."
 
 ### ESTRUTURA
 

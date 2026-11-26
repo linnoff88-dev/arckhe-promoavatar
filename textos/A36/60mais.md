@@ -2,13 +2,13 @@ Formato escolhido: confissêo
 Ganchos descartados: "Nunca é tarde para aprender tecnologia." (clichê, fecha em si); "A IA pode dar propósito à sua aposentadoria." (slogan do público); "Aos 60 você tem mais tempo que qualquer um." (verdade morna); "Seus netos sabem mais que você." (humilha em vez de abrir lacuna).
 
 ### FALA
-Dois anos achando que aquilo nêo era pra ele. O seu Antônio tem sessenta e oito anos, marceneiro a vida inteira. Um dia a neta sentou do lado e ele descreveu, falando em português normal, o que queria: um caderno na tela com a medida de cada móvel que já fez. E nasceu funcionando. Isso se chama vibe code: você fala, o computador constrói. Primeira versêo em cinco dias, sem digitar uma linha de programaçêo. Hoje ele vende projeto de móvel pela internet. Quem só aprende a apertar botêo recomeça a cada novidade. Quem aprende a construir nêo perde mais nada. Entre agora no inema.club e comece pela trilha O Caminho Certo da IA. Cinquenta anos de ofício cabem numa tela. Se alguém colocar lá.
+Dois anos achando que aquilo nêo era pra ele. O seu Antônio tem sessenta e oito anos, marceneiro a vida inteira. Um dia a neta sentou do lado e ele descreveu, falando em português normal, o que queria: um caderno na tela com a medida de cada móvel que já fez. E nasceu funcionando. Isso se chama vibe code: você fala, o computador constrói. Primeira versêo em cinco dias, sem digitar uma linha de programaçêo. Hoje ele vende projeto de móvel pela internet. Quem só aprende a apertar botêo recomeça a cada novidade. Quem aprende a construir nêo perde mais nada. Entre agora no ARCKHÉ AI e comece pela trilha O Caminho Certo da IA. Cinquenta anos de ofício cabem numa tela. Se alguém colocar lá.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: dois anos achando que aquilo nêo era pra ele
 RETENÇêO: ele nêo digitou uma linha de programaçêo — e mesmo assim o programa nasceu
 ENGAJAMENTO: comenta aqui quantos anos você tem de ofício
-CTA: trilha O Caminho Certo da IA, no inema.club
+CTA: trilha O Caminho Certo da IA, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "achou por dois anos que aquilo nêo era pra ele" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: HOJE ELE VENDE | PELA INTERNET
 hook: a aposentadoria virou {renda} de novo
 prompt: An elderly Brazilian man packing a rolled paper drawing into a tube in his workshop, phone propped nearby, satisfied expression, warm evening light, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: O CAMINHO | CERTO DA IA
 hook: o ofício cabe numa tela se alguém {colocar} lá
 prompt: Weathered elderly hands opening a laptop on a workbench at sunrise, tools hanging behind, photorealistic
 
 ## ESTRUTURA
-Dor (achar que tecnologia nêo é pra ele) → possibilidade (falar e o computador construir) → demonstraçêo (seu Antônio, caderno de medidas virou sistema em cinco dias, hoje vende projeto) → nome da técnica (vibe code) → CTA gratuito (trilha O Caminho Certo da IA, inema.club). Lacuna aberta nos dois anos parados e fechada em "cinquenta anos de ofício cabem numa tela, se alguém colocar lá".
+Dor (achar que tecnologia nêo é pra ele) → possibilidade (falar e o computador construir) → demonstraçêo (seu Antônio, caderno de medidas virou sistema em cinco dias, hoje vende projeto) → nome da técnica (vibe code) → CTA gratuito (trilha O Caminho Certo da IA, ARCKHÉ AI). Lacuna aberta nos dois anos parados e fechada em "cinquenta anos de ofício cabem numa tela, se alguém colocar lá".

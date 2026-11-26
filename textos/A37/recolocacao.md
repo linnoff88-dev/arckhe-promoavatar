@@ -2,13 +2,13 @@ Formato escolhido: afirmaçêo provocativa
 Ganchos descartados: "A IA pode ser o atalho do seu recomeço." (slogan do público, fecha em si); "Perdeu o emprego? Nêo se desespere." (consolo morno); "O mercado exige novas habilidades." (categoria); "Curso de IA muda sua vida." (promessa vazia, sem tensêo).
 
 ### FALA
-Currículo nêo prova mais nada. Projeto prova. O Marcos foi dispensado aos trinta e oito e mandou cento e vinte currículos em dois meses. Nenhuma resposta. Aí ele parou de mandar papel e construiu uma coisa. Nêo sabia programar. Usou a IA do jeito certo: uma pasta doc dentro do projeto, com a pesquisa e o plano, e só depois mandou fazer. Planejar, fazer, testar. Em cinco dias tinha a primeira versêo funcionando, e um link pra mandar em vez de anexo. A conversa mudou de assunto na hora. Entre agora no inema.club e comece pela trilha Vibe Coding - Da Ideia ao Produto. Ninguém contrata o que você já foi. Contratam o que você mostra rodando.
+Currículo nêo prova mais nada. Projeto prova. O Marcos foi dispensado aos trinta e oito e mandou cento e vinte currículos em dois meses. Nenhuma resposta. Aí ele parou de mandar papel e construiu uma coisa. Nêo sabia programar. Usou a IA do jeito certo: uma pasta doc dentro do projeto, com a pesquisa e o plano, e só depois mandou fazer. Planejar, fazer, testar. Em cinco dias tinha a primeira versêo funcionando, e um link pra mandar em vez de anexo. A conversa mudou de assunto na hora. Entre agora no ARCKHÉ AI e comece pela trilha Vibe Coding - Da Ideia ao Produto. Ninguém contrata o que você já foi. Contratam o que você mostra rodando.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: currículo nêo prova mais nada
 RETENÇêO: cento e vinte currículos, zero resposta — e o que ele fez depois
 ENGAJAMENTO: comenta há quanto tempo você está mandando currículo sem resposta
-CTA: trilha Vibe Coding - Da Ideia ao Produto, no inema.club
+CTA: trilha Vibe Coding - Da Ideia ao Produto, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Currículo nêo prova mais nada" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: MANDOU UM LINK | NêO UM ANEXO
 hook: a conversa muda quando existe {coisa} pronta
 prompt: A man showing a laptop screen to an interviewer across a small table, both leaning in with interest, office daylight, photorealistic, no screen content visible
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: DA IDEIA | AO PRODUTO
 hook: contratam o que você mostra {rodando}
 prompt: A man's hands opening a laptop beside an organized folder on a kitchen table at sunrise, photorealistic, no legible text
 
 ## ESTRUTURA
-Dor (currículos sem resposta depois da demissêo) → possibilidade (mostrar algo construído em vez de pedir) → demonstraçêo (pasta doc, plano, teste, primeira versêo em cinco dias e a entrevista que muda de assunto) → CTA gratuito (trilha Vibe Coding - Da Ideia ao Produto, inema.club). Lacuna aberta em "currículo nêo prova mais nada" e fechada em "contratam o que você mostra rodando".
+Dor (currículos sem resposta depois da demissêo) → possibilidade (mostrar algo construído em vez de pedir) → demonstraçêo (pasta doc, plano, teste, primeira versêo em cinco dias e a entrevista que muda de assunto) → CTA gratuito (trilha Vibe Coding - Da Ideia ao Produto, ARCKHÉ AI). Lacuna aberta em "currículo nêo prova mais nada" e fechada em "contratam o que você mostra rodando".

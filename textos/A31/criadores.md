@@ -2,17 +2,17 @@ Formato escolhido: erro comum
 Ganchos descartados: "Monte sua própria fábrica de conteúdo com IA." (é o slogan do público, fecha em si); "Pare de pagar ferramenta cara." (boa ordem, mas já muito usada e sem lacuna nova); "Trinta mil horas de IA cabem num atalho." (abstrato demais no primeiro segundo); "A ferramenta que você assinou já está obsoleta." (verdadeira, mas soa a ataque a quem assiste).
 
 ### FALA
-Você está aprendendo a ferramenta errada, de novo. O Bruno assinou quatro no ano passado. Três morreram. Ele recomeçou do zero cada vez, porque aprendeu botêo, nêo fundamento. Quem passou trinta mil horas dentro disso aprendeu outra coisa: como escrever o pedido, como encadear as etapas, como julgar o resultado. Isso nêo expira quando o app fecha. Bruno reaprendeu na ordem certa e hoje roteiro, corte e miniatura saem em uma tarde — com a cara dele, nêo com o preset de todo mundo. Ferramenta é aluguel. Fundamento é patrimônio. Entre agora no inema.club e comece pela trilha videoprodutor.
+Você está aprendendo a ferramenta errada, de novo. O Bruno assinou quatro no ano passado. Três morreram. Ele recomeçou do zero cada vez, porque aprendeu botêo, nêo fundamento. Quem passou trinta mil horas dentro disso aprendeu outra coisa: como escrever o pedido, como encadear as etapas, como julgar o resultado. Isso nêo expira quando o app fecha. Bruno reaprendeu na ordem certa e hoje roteiro, corte e miniatura saem em uma tarde — com a cara dele, nêo com o preset de todo mundo. Ferramenta é aluguel. Fundamento é patrimônio. Entre agora no ARCKHÉ AI e comece pela trilha videoprodutor.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: você está aprendendo a ferramenta errada de novo
 RETENÇêO: das quatro que ele assinou, três morreram — a quarta é o problema
 ENGAJAMENTO: quantas assinaturas de IA você tem hoje? comenta o número
-CTA: trilha videoprodutor, no inema.club
+CTA: trilha videoprodutor, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Você está aprendendo a ferramenta errada" [ATENÇêO]
-arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785989305-ChatGPT-Image-6-de-ago.-de-2026-00_49_57.png
+arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785989305-ChatGPT-Image-6-de-ago.-de-2026-00_49_57.png
 headline: A FERRAMENTA ERRADA | OUTRA VEZ
 hook: você nêo está atrasado, está {recomeçando} sempre
 prompt: A creator's desk covered in unplugged gadget boxes and cancelled subscription cards piled high, one small worn notebook untouched at the edge, cool ring light, photorealistic

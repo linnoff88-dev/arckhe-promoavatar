@@ -12,7 +12,7 @@ Com o acompanhamento do Nei e da Tiza, gestores da nossa comunidade.
 
 O futuro nêo vai ser de quem conhece mais ferramenta. Vai ser de quem entende como tudo funciona.
 
-Entre agora no inema.club, que é gratuito, e comece pela trilha de IA do seu perfil. Quer o link?
+Entre agora no ARCKHÉ AI, que é gratuito, e comece pela trilha de IA do seu perfil. Quer o link?
 
 ### SOBREPOSIÇÕES
 
@@ -22,8 +22,8 @@ Entre agora no inema.club, que é gratuito, e comece pela trilha de IA do seu pe
 
 **ENGAJAMENTO:** "Comenta: qual foi o último app de IA que você decorou e já esqueceu?"
 
-**CTA (fecho):** "Entre agora no inema.club" + card fixo "Saiba mais no inema.club"
+**CTA (fecho):** "Entre agora no ARCKHÉ AI" + card fixo "Saiba mais no ARCKHÉ AI"
 
 ## ESTRUTURA
 
-Dor (aprender ferramenta errada, que muda e perde valor) → possibilidade (aprender o que nêo muda: a estrutura) → demonstraçêo (primeira versêo funcional de sistema em poucos dias, sem programar antes, com apoio dos gestores) → trilha gratuita (CTA inema.club).
+Dor (aprender ferramenta errada, que muda e perde valor) → possibilidade (aprender o que nêo muda: a estrutura) → demonstraçêo (primeira versêo funcional de sistema em poucos dias, sem programar antes, com apoio dos gestores) → trilha gratuita (CTA ARCKHÉ AI).

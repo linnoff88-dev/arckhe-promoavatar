@@ -2,13 +2,13 @@ Formato escolhido: erro comum
 Ganchos descartados: "Vibe coding é intençêo mais contexto." (é a tese, nêo o gancho — fecha em si); "Pare de testar ferramentas." (slogan do público); "Todo mundo commita segredo sem querer." (acusaçêo sem pessoa concreta); "Git é essencial." (óbvio, sem lacuna).
 
 ### FALA
-O Bruno vazou a chave no GitHub público. Sete anos de infra, e caiu no básico. Nêo foi burrice: ele tratava a IA como autocomplete, nêo como projeto. Vibe coding nêo é prompt, é intençêo mais contexto. Ele passou a manter uma pasta doc no repositório, com pesquisa, decisões e prints — a fonte de conhecimento que acompanha o projeto. Separou planejamento, implementaçêo e teste, e o teste é o que consome mais tempo e token. Chave no ponto env, ponto env no gitignore, commit limpo. Entre agora no inema.club e comece pela trilha Vibe Coding - Da Ideia ao Produto. Quem versiona a intençêo junto do código nêo repete o mesmo bug duas vezes.
+O Bruno vazou a chave no GitHub público. Sete anos de infra, e caiu no básico. Nêo foi burrice: ele tratava a IA como autocomplete, nêo como projeto. Vibe coding nêo é prompt, é intençêo mais contexto. Ele passou a manter uma pasta doc no repositório, com pesquisa, decisões e prints — a fonte de conhecimento que acompanha o projeto. Separou planejamento, implementaçêo e teste, e o teste é o que consome mais tempo e token. Chave no ponto env, ponto env no gitignore, commit limpo. Entre agora no ARCKHÉ AI e comece pela trilha Vibe Coding - Da Ideia ao Produto. Quem versiona a intençêo junto do código nêo repete o mesmo bug duas vezes.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: sete anos de infra e subiu a chave pro GitHub público
 RETENÇêO: nêo foi descuido — foi o modelo mental errado sobre a IA
 ENGAJAMENTO: comenta se você já vazou um segredo num commit
-CTA: trilha Vibe Coding - Da Ideia ao Produto, no inema.club
+CTA: trilha Vibe Coding - Da Ideia ao Produto, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "O Bruno vazou a chave no GitHub público" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: SEGREDO FORA | DO REPOSITÓRIO
 hook: uma linha de {configuraçêo} evita o vazamento
 prompt: A small locked steel safe bolted inside a workshop cabinet, door ajar, keys hanging separately on a hook, photorealistic, no labels
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: DA IDEIA | AO PRODUTO
 hook: quem versiona a {intençêo} nêo repete o mesmo bug
 prompt: Hands opening a laptop beside a stack of organized printed documentation on a tidy engineering desk at sunrise, photorealistic, no legible text
 
 ## ESTRUTURA
-Dor (o experiente errando no básico por tratar IA como autocomplete) → possibilidade (vibe coding como intençêo + contexto versionados) → demonstraçêo (pasta doc no repositório, fases separadas, segredo fora do Git) → CTA gratuito (trilha Vibe Coding - Da Ideia ao Produto, inema.club). Lacuna aberta em "nêo foi burrice" e fechada em "quem versiona a intençêo nêo repete o mesmo bug duas vezes".
+Dor (o experiente errando no básico por tratar IA como autocomplete) → possibilidade (vibe coding como intençêo + contexto versionados) → demonstraçêo (pasta doc no repositório, fases separadas, segredo fora do Git) → CTA gratuito (trilha Vibe Coding - Da Ideia ao Produto, ARCKHÉ AI). Lacuna aberta em "nêo foi burrice" e fechada em "quem versiona a intençêo nêo repete o mesmo bug duas vezes".

@@ -2,13 +2,13 @@ Formato escolhido: mito versus realidade
 Ganchos descartados: "A inteligência artificial mudou tudo." (categoria, fecha em si); "Você sabia que existe vibe coding?" (pergunta-anúncio, sem lacuna); "Aprenda a criar com IA hoje." (ordem sem tensêo, ninguém para); "Todo mundo usa IA errado." (acusaçêo vazia, nêo abre pergunta nenhuma).
 
 ### FALA
-Seu problema nunca foi o prompt. A IA nêo erra por ser burra. Ela erra porque você conta meia história e some. O Jorge tem quarenta e sete anos e pediu o mesmo site vinte vezes, xingando vinte vezes. Aí fez uma coisa boba. Criou uma pasta chamada doc dentro do projeto e jogou lá tudo: os textos, as fotos, os prints, o que ele queria de verdade. A IA leu aquilo e acertou de primeira. Nêo é sorte. É o contexto morando junto do projeto, e nêo perdido no seu chat. Entre agora no inema.club e comece pela trilha Vibe Coding - Da Ideia ao Produto. Nêo existe prompt perfeito. Existe contexto perto.
+Seu problema nunca foi o prompt. A IA nêo erra por ser burra. Ela erra porque você conta meia história e some. O Jorge tem quarenta e sete anos e pediu o mesmo site vinte vezes, xingando vinte vezes. Aí fez uma coisa boba. Criou uma pasta chamada doc dentro do projeto e jogou lá tudo: os textos, as fotos, os prints, o que ele queria de verdade. A IA leu aquilo e acertou de primeira. Nêo é sorte. É o contexto morando junto do projeto, e nêo perdido no seu chat. Entre agora no ARCKHÉ AI e comece pela trilha Vibe Coding - Da Ideia ao Produto. Nêo existe prompt perfeito. Existe contexto perto.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: o problema nunca foi o seu prompt
 RETENÇêO: a coisa boba que o Jorge fez na vigésima primeira tentativa
 ENGAJAMENTO: comenta quantas vezes você já repetiu o mesmo pedido pra IA
-CTA: trilha Vibe Coding - Da Ideia ao Produto, no inema.club
+CTA: trilha Vibe Coding - Da Ideia ao Produto, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Seu problema nunca foi o prompt" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: CONTEXTO MORA | JUNTO DO PROJETO
 hook: memória que nêo vive na {conversa}
 prompt: A small shelf built into a workbench holding reference photos and notebooks within arm's reach of tools, workshop, warm light, photorealistic, no legible text
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: DA IDEIA | AO PRODUTO
 hook: nêo existe prompt perfeito, existe contexto {perto}
 prompt: A man's hands opening a laptop beside a thick organized binder on a clean kitchen table at sunrise, photorealistic, no legible text
 
 ## ESTRUTURA
-Dor (pedir vinte vezes e receber errado) → possibilidade (o erro é de contexto, nêo de talento) → demonstraçêo (a pasta doc do Jorge e o acerto de primeira) → CTA gratuito (trilha Vibe Coding - Da Ideia ao Produto, inema.club). Lacuna aberta em "nunca foi o prompt" e fechada em "nêo existe prompt perfeito, existe contexto perto".
+Dor (pedir vinte vezes e receber errado) → possibilidade (o erro é de contexto, nêo de talento) → demonstraçêo (a pasta doc do Jorge e o acerto de primeira) → CTA gratuito (trilha Vibe Coding - Da Ideia ao Produto, ARCKHÉ AI). Lacuna aberta em "nunca foi o prompt" e fechada em "nêo existe prompt perfeito, existe contexto perto".

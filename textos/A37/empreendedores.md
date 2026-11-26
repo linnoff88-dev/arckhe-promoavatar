@@ -2,13 +2,13 @@ Formato escolhido: custo escondido
 Ganchos descartados: "A IA reduz custos na sua empresa." (categoria, fecha em si); "Você já pensou em criar seu próprio sistema?" (pergunta-anúncio); "Software é caro." (verdade morna); "Toda empresa vai usar IA." (previsêo vazia, sem consequência pessoal).
 
 ### FALA
-O Rafael aluga um sistema que podia ser dele. Mensalidade todo mês. Dono de uma distribuidora, três funcionários, orçamento apertado. Tentou mandar a IA construir o dele e desistiu na terceira tentativa. O erro nêo era a ferramenta. Ele dava um pedido e escondia o negócio inteiro. Aí criou uma pasta doc dentro do projeto, com as planilhas, os prints do que usa hoje e como o pedido chega ao balcêo. Aí sim planejou, mandou fazer e testou. Em cinco dias tinha a primeira versêo rodando no balcêo. Entre agora no inema.club e comece pela trilha Vibe Coding - Da Ideia ao Produto. A IA nêo conhece seu negócio. Quem entrega o negócio é você.
+O Rafael aluga um sistema que podia ser dele. Mensalidade todo mês. Dono de uma distribuidora, três funcionários, orçamento apertado. Tentou mandar a IA construir o dele e desistiu na terceira tentativa. O erro nêo era a ferramenta. Ele dava um pedido e escondia o negócio inteiro. Aí criou uma pasta doc dentro do projeto, com as planilhas, os prints do que usa hoje e como o pedido chega ao balcêo. Aí sim planejou, mandou fazer e testou. Em cinco dias tinha a primeira versêo rodando no balcêo. Entre agora no ARCKHÉ AI e comece pela trilha Vibe Coding - Da Ideia ao Produto. A IA nêo conhece seu negócio. Quem entrega o negócio é você.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: pagava mensalidade por um sistema que podia ser dele
 RETENÇêO: desistiu na terceira tentativa — e o erro nêo era a ferramenta
 ENGAJAMENTO: comenta quantas mensalidades de software você paga hoje
-CTA: trilha Vibe Coding - Da Ideia ao Produto, no inema.club
+CTA: trilha Vibe Coding - Da Ideia ao Produto, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "O Rafael aluga um sistema que podia ser dele" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: 5 DIAS | RODANDO NO BALCêO
 hook: sistema feito sob {medida} pro seu caixa
 prompt: A shop employee serving a customer at a counter with a tablet propped beside the register, natural daylight, photorealistic, no screen content visible
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: DA IDEIA | AO PRODUTO
 hook: a IA nêo conhece seu negócio, quem entrega é {você}
 prompt: A business owner's hands opening a laptop beside an organized binder on a small office desk at sunrise, photorealistic, no legible text
 
 ## ESTRUTURA
-Dor (mensalidade de software num orçamento apertado) → possibilidade (construir o próprio, se a IA receber o negócio) → demonstraçêo (pasta doc com planilhas e prints, primeira versêo no balcêo em cinco dias) → CTA gratuito (trilha Vibe Coding - Da Ideia ao Produto, inema.club). Lacuna aberta em "desistiu na terceira tentativa" e fechada em "quem entrega o negócio é você".
+Dor (mensalidade de software num orçamento apertado) → possibilidade (construir o próprio, se a IA receber o negócio) → demonstraçêo (pasta doc com planilhas e prints, primeira versêo no balcêo em cinco dias) → CTA gratuito (trilha Vibe Coding - Da Ideia ao Produto, ARCKHÉ AI). Lacuna aberta em "desistiu na terceira tentativa" e fechada em "quem entrega o negócio é você".

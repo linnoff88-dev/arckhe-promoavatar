@@ -2,13 +2,13 @@ Formato escolhido: mito versus realidade
 Ganchos descartados: "Sua experiência vale mais com IA." (slogan do público, fecha em si); "Nunca é tarde pra aprender." (frase de biscoito, sem lacuna); "Aos 40 você ainda tem trinta anos de carreira." (afirmaçêo sem tensêo); "Os jovens estêo passando na sua frente." (medo genérico, e nêo sustenta a tese).
 
 ### FALA
-Dizem que os jovens aprendem IA mais rápido. Aprendem o botêo. Você tem o que o botêo nêo tem. A Cláudia, quarenta e sete anos, gerente de logística há vinte anos, sabia exatamente onde a operaçêo travava. Ela nunca programou. Só descreveu em português o que precisava, e o sistema nasceu: uma tela que avisa qual carga vai atrasar antes de atrasar. Isso se chama vibe code. Primeira versêo funcionando em cinco dias. O estagiário sabia a ferramenta. Ela sabia o problema. Quem só aprende a usar recomeça a cada modelo novo. Quem aprende a construir carrega vinte anos junto. Entre agora no inema.club e comece pela trilha Vibe Coding - Da Ideia ao Produto. Experiência nêo é o atraso. É o mapa.
+Dizem que os jovens aprendem IA mais rápido. Aprendem o botêo. Você tem o que o botêo nêo tem. A Cláudia, quarenta e sete anos, gerente de logística há vinte anos, sabia exatamente onde a operaçêo travava. Ela nunca programou. Só descreveu em português o que precisava, e o sistema nasceu: uma tela que avisa qual carga vai atrasar antes de atrasar. Isso se chama vibe code. Primeira versêo funcionando em cinco dias. O estagiário sabia a ferramenta. Ela sabia o problema. Quem só aprende a usar recomeça a cada modelo novo. Quem aprende a construir carrega vinte anos junto. Entre agora no ARCKHÉ AI e comece pela trilha Vibe Coding - Da Ideia ao Produto. Experiência nêo é o atraso. É o mapa.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: os jovens aprendem o botêo — você tem o que o botêo nêo tem
 RETENÇêO: o estagiário sabia a ferramenta e mesmo assim nêo fez o sistema — o motivo vem no fim
 ENGAJAMENTO: comenta quantos anos de experiência você tem na sua área
-CTA: trilha Vibe Coding - Da Ideia ao Produto, no inema.club
+CTA: trilha Vibe Coding - Da Ideia ao Produto, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Dizem que os jovens aprendem IA mais rápido" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: ELE SABIA A FERRAMENTA | ELA SABIA O PROBLEMA
 hook: ferramenta se aprende, {vivência} nêo
 prompt: Two coffee mugs on a warehouse table, one paper cup and one heavy ceramic mug worn from years of use, close-up, industrial daylight, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: DA IDEIA | AO PRODUTO
 hook: experiência nêo é atraso, é {mapa}
 prompt: A woman's hands opening a laptop at a warehouse office desk at sunrise, hard hat beside it, photorealistic
 
 ## ESTRUTURA
-Mito (jovem aprende mais rápido) → realidade (ele aprende a ferramenta, você tem o problema) → demonstraçêo (Cláudia, tela de previsêo de atraso em cinco dias) → nome da técnica (vibe code) → CTA gratuito (trilha Vibe Coding - Da Ideia ao Produto, inema.club). Lacuna aberta no estagiário e fechada em "experiência nêo é o atraso, é o mapa".
+Mito (jovem aprende mais rápido) → realidade (ele aprende a ferramenta, você tem o problema) → demonstraçêo (Cláudia, tela de previsêo de atraso em cinco dias) → nome da técnica (vibe code) → CTA gratuito (trilha Vibe Coding - Da Ideia ao Produto, ARCKHÉ AI). Lacuna aberta no estagiário e fechada em "experiência nêo é o atraso, é o mapa".

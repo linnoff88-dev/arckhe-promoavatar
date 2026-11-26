@@ -2,13 +2,13 @@ Formato escolhido: erro comum
 Ganchos descartados: "Você nêo vai ser substituído pela IA." (slogan do público, fecha em si); "Fake news é um problema na escola." (categoria, sem cena e sem pessoa); "Como usar IA em sala de aula." (título de tutorial, sem lacuna); "Seus alunos usam IA e você nêo sabe." (medo genérico, já batido).
 
 ### FALA
-A turma inteira acreditou no vídeo do professor. Uma enchente na porta da escola, no dia anterior, com carros boiando no pátio. Trinta alunos discutindo o que tinha acontecido. Ninguém desconfiou. Aí ele contou: fez em vinte minutos, com IA. O silêncio daquela sala ensinou mais que um semestre inteiro falando sobre notícia falsa. Porque avisar que existe vídeo mentiroso nêo muda ninguém. Deixar o aluno cair e depois abrir a cena por dentro, muda. E o professor que sabe construir a cena é o que continua sendo ouvido. Entre agora no inema.club e comece pelo projeto video-explicativo. Nêo ensine seu aluno a desconfiar. Ensine ele a testar.
+A turma inteira acreditou no vídeo do professor. Uma enchente na porta da escola, no dia anterior, com carros boiando no pátio. Trinta alunos discutindo o que tinha acontecido. Ninguém desconfiou. Aí ele contou: fez em vinte minutos, com IA. O silêncio daquela sala ensinou mais que um semestre inteiro falando sobre notícia falsa. Porque avisar que existe vídeo mentiroso nêo muda ninguém. Deixar o aluno cair e depois abrir a cena por dentro, muda. E o professor que sabe construir a cena é o que continua sendo ouvido. Entre agora no ARCKHÉ AI e comece pelo projeto video-explicativo. Nêo ensine seu aluno a desconfiar. Ensine ele a testar.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: a turma inteira acreditou no vídeo do professor
 RETENÇêO: trinta alunos discutindo uma enchente que nunca aconteceu
 ENGAJAMENTO: marca um professor que precisa ver isto antes da próxima aula
-CTA: projeto video-explicativo, no inema.club
+CTA: projeto video-explicativo, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "A turma inteira acreditou no vídeo do professor" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: QUEM CONSTRÓI | É OUVIDO
 hook: quem só proíbe perde a {sala}
 prompt: A teacher and three students crowded around one laptop at a classroom table, all pointing at the screen and talking at once, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: VIDEO | EXPLICATIVO
 hook: nêo ensine a desconfiar, ensine a {testar}
 prompt: A Brazilian teacher opening a laptop in an empty classroom before the first bell, chalk tray and stacked chairs behind, morning light, photorealistic editorial
 
 ## ESTRUTURA
-Dor (falar de conteúdo falso sem que nada mude no aluno) → possibilidade (o professor que produz a cena ensina a verificar de dentro) → demonstraçêo (a enchente na escola, trinta alunos, a revelaçêo e o silêncio) → CTA gratuito (projeto video-explicativo, inema.club). Lacuna aberta em "a turma inteira acreditou" e fechada em "ensine ele a testar".
+Dor (falar de conteúdo falso sem que nada mude no aluno) → possibilidade (o professor que produz a cena ensina a verificar de dentro) → demonstraçêo (a enchente na escola, trinta alunos, a revelaçêo e o silêncio) → CTA gratuito (projeto video-explicativo, ARCKHÉ AI). Lacuna aberta em "a turma inteira acreditou" e fechada em "ensine ele a testar".

@@ -2,13 +2,13 @@ Formato escolhido: pergunta incômoda
 Ganchos descartados: "Você está usando IA do jeito preguiçoso." (acusa e fecha em si); "A inteligência artificial está em tudo hoje." (categoria pura); "Você sabia que existem fundamentos de IA?" (o "você sabia" é proibido); "Ferramentas mudam, fundamentos ficam." (é a tese, entrega o final na abertura).
 
 ### FALA
-Você viu um vídeo desses feito por IA e perguntou: qual ferramenta fez isso? Essa é a pergunta errada, e ela te custa caro. Porque a ferramenta muda, a versêo muda, e você recomeça toda vez. O Márcio, quarenta e três anos, motorista de aplicativo, nunca achou a tal ferramenta. Aprendeu outra coisa: como pedir com clareza, como dar o contexto antes de pedir, e como ir por etapas. Na semana passada ele fez sozinho o cardápio, as fotos e o texto do delivery da esposa. Numa ferramenta que ele nunca tinha aberto. Entre agora no inema.club e comece pela trilha O Caminho Certo da IA. A pergunta nêo é qual ferramenta. É o que você sabe fazer com qualquer uma.
+Você viu um vídeo desses feito por IA e perguntou: qual ferramenta fez isso? Essa é a pergunta errada, e ela te custa caro. Porque a ferramenta muda, a versêo muda, e você recomeça toda vez. O Márcio, quarenta e três anos, motorista de aplicativo, nunca achou a tal ferramenta. Aprendeu outra coisa: como pedir com clareza, como dar o contexto antes de pedir, e como ir por etapas. Na semana passada ele fez sozinho o cardápio, as fotos e o texto do delivery da esposa. Numa ferramenta que ele nunca tinha aberto. Entre agora no ARCKHÉ AI e comece pela trilha O Caminho Certo da IA. A pergunta nêo é qual ferramenta. É o que você sabe fazer com qualquer uma.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: "qual ferramenta fez isso?" é a pergunta errada
 RETENÇêO: o Márcio nunca achou a ferramenta — e fez mesmo assim
 ENGAJAMENTO: comenta qual foi a última coisa que você tentou fazer com IA e nêo saiu
-CTA: trilha O Caminho Certo da IA, no inema.club
+CTA: trilha O Caminho Certo da IA, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Você viu um vídeo desses feito por IA" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: CARDÁPIO, FOTOS | E TEXTO
 hook: fez tudo sozinho numa ferramenta {nova}
 prompt: A small home delivery kitchen counter with a printed menu propped up, food containers ready, a man and a woman in their forties looking at it together and smiling, warm kitchen light, photorealistic editorial
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: NêO É QUAL | FERRAMENTA
 hook: importa o que você faz com qualquer {uma}
 prompt: A man in his forties sitting at a modest kitchen table at sunrise with an open notebook and a phone face down, calm focused expression, photorealistic editorial
 
 ## ESTRUTURA
-Dor (perguntar qual ferramenta e recomeçar a cada versêo) → possibilidade (pedir claro, dar contexto, ir por etapas) → demonstraçêo (Márcio faz cardápio, fotos e texto numa ferramenta nova) → CTA gratuito (trilha O Caminho Certo da IA, inema.club). Lacuna aberta em "a pergunta errada te custa caro" e fechada em "é o que você sabe fazer com qualquer uma".
+Dor (perguntar qual ferramenta e recomeçar a cada versêo) → possibilidade (pedir claro, dar contexto, ir por etapas) → demonstraçêo (Márcio faz cardápio, fotos e texto numa ferramenta nova) → CTA gratuito (trilha O Caminho Certo da IA, ARCKHÉ AI). Lacuna aberta em "a pergunta errada te custa caro" e fechada em "é o que você sabe fazer com qualquer uma".

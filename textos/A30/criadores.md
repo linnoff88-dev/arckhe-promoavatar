@@ -2,17 +2,17 @@ Formato escolhido: desmontagem passo a passo
 Ganchos descartados: "Monte sua própria fábrica de conteúdo." (é a promessa, nêo o gancho; fecha em si); "A IA nêo vai criar por você." (verdade genérica, serve pra qualquer vídeo do tema); "Trocar de ferramenta nêo resolve seu problema." (correto, mas soa a bronca e nêo abre curiosidade); "Seu gargalo nêo é a ideia." (quase venceu, porém curta demais para carregar o custo concreto das assinaturas).
 
 ### FALA
-Você paga seis assinaturas pra fazer um vídeo. E ainda monta tudo na mêo. O Diego posta três vezes por semana e o gargalo dele nunca foi a criatividade. É a repetiçêo. O mesmo processo, do zero, toda semana, sozinho. O que resolve nêo é trocar de ferramenta de novo. É transformar o seu processo em fluxo: roteiro, imagem, voz, corte, publicaçêo. Cada etapa descrita uma vez e rodando quantas vezes você quiser. E nêo precisa ser programador. Precisa saber descrever bem o que você quer que saia no fim. Entre agora no inema.club e comece pelo projeto videoprodutor. Quem tem fábrica nêo depende de inspiraçêo.
+Você paga seis assinaturas pra fazer um vídeo. E ainda monta tudo na mêo. O Diego posta três vezes por semana e o gargalo dele nunca foi a criatividade. É a repetiçêo. O mesmo processo, do zero, toda semana, sozinho. O que resolve nêo é trocar de ferramenta de novo. É transformar o seu processo em fluxo: roteiro, imagem, voz, corte, publicaçêo. Cada etapa descrita uma vez e rodando quantas vezes você quiser. E nêo precisa ser programador. Precisa saber descrever bem o que você quer que saia no fim. Entre agora no ARCKHÉ AI e comece pelo projeto videoprodutor. Quem tem fábrica nêo depende de inspiraçêo.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: seis assinaturas pra fazer um vídeo
 RETENÇêO: o gargalo nêo é a criatividade — e o nome dele aparece no meio do vídeo
 ENGAJAMENTO: salva isto pra montar o seu fluxo no fim de semana
-CTA: projeto videoprodutor, no inema.club
+CTA: projeto videoprodutor, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Você paga seis assinaturas pra fazer" [ATENÇêO]
-arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785988341-ChatGPT-Image-5-de-ago.-de-2026-23_58_41.png
+arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785988341-ChatGPT-Image-5-de-ago.-de-2026-23_58_41.png
 headline: SEIS ASSINATURAS | UM VÍDEO SÓ
 hook: você já paga por um {sistema} que ainda monta na mêo
 prompt: A young creator's desk covered with six different credit card statements fanned out beside a single small phone showing one finished vertical video, top down, harsh desk lamp light, photorealistic
@@ -35,7 +35,7 @@ prompt: A wide funnel completely full of colorful paper ideas jammed at a very n
 IMAGEM 5 — "O mesmo processo, do zero, toda semana"
 headline: TODA SEMANA | DO ZERO OUTRA VEZ
 hook: o esforço volta inteiro a cada {segunda-feira}
-prompt: A person pushing a heavy cart up a ramp with identical carts lined behind them, repetitive composition, warehouse interior, cinematic wide shot, photorealistic
+prompt: A person pushing a heavy cart up a ramp with identical carts lined behind them, repetitive composition, warehouse interior, cARCKHÉtic wide shot, photorealistic
 
 IMAGEM 6 — "É transformar o seu processo em fluxo"
 headline: O SEU PROCESSO | VIRA LINHA DE MONTAGEM
@@ -52,7 +52,7 @@ headline: DESCREVA O FIM | O RESTO SE MONTA
 hook: {salva} isto pra montar o seu fluxo no fim de semana
 prompt: A finished product sitting alone at the end of a workbench while the tools behind it lie untouched and clean, shallow depth of field, warm light, photorealistic still life
 
-IMAGEM 9 — "Entre agora no inema.club e comece" [CTA]
+IMAGEM 9 — "Entre agora no ARCKHÉ AI e comece" [CTA]
 headline: COMECE PELO PROJETO | VIDEOPRODUTOR
 hook: quem tem fábrica nêo depende de {inspiraçêo}
 prompt: A young creator leaning back relaxed in a chair with arms behind head while finished work sits stacked and ready beside them, bright morning studio light, photorealistic candid

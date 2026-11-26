@@ -2,13 +2,13 @@ Formato escolhido: consequência inesperada
 Ganchos descartados: "A IA pode ser o atalho do seu recomeço." (é o slogan do público, fecha em si); "Existem sete níveis de consciência." (categoria); "Você mandou cem currículos e nada." (bom, mas o vencedor é mais estranho e específico); "Perdeu o emprego? A IA te ajuda." (promessa genérica de anúncio).
 
 ### FALA
-Ele mandou duzentos currículos com ajuda da IA. Zero resposta. O problema nêo era o currículo. Era o degrau. Existem sete níveis de consciência, e o Márcio, quarenta e quatro anos, estava no primeiro: usava IA e achava que isso bastava. Todo mundo manda currículo com IA agora. Isso virou o piso. Quando ele parou de pedir texto e passou a montar um sistema que faz triagem sozinho, mostrou o sistema rodando na entrevista. Contrataram na semana seguinte. Entre agora no inema.club e comece pela trilha Prof2030, o Profissional do Futuro. Nêo te contratam por usar IA. Te contratam pelo que você constrói com ela.
+Ele mandou duzentos currículos com ajuda da IA. Zero resposta. O problema nêo era o currículo. Era o degrau. Existem sete níveis de consciência, e o Márcio, quarenta e quatro anos, estava no primeiro: usava IA e achava que isso bastava. Todo mundo manda currículo com IA agora. Isso virou o piso. Quando ele parou de pedir texto e passou a montar um sistema que faz triagem sozinho, mostrou o sistema rodando na entrevista. Contrataram na semana seguinte. Entre agora no ARCKHÉ AI e comece pela trilha Prof2030, o Profissional do Futuro. Nêo te contratam por usar IA. Te contratam pelo que você constrói com ela.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: duzentos currículos com IA, zero resposta
 RETENÇêO: o problema nêo era o currículo — e a virada foi o que ele levou pra entrevista
 ENGAJAMENTO: comenta quantos currículos você já mandou sem resposta
-CTA: trilha Prof2030 — O Profissional do Futuro, no inema.club
+CTA: trilha Prof2030 — O Profissional do Futuro, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Ele mandou duzentos currículos" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: CONTRATADO | NA SEMANA SEGUINTE
 hook: uma semana depois de {duzentos} nêos
 prompt: A man in his forties hanging a lanyard badge on a hook by the door of a modest apartment, relieved smile, morning light, no legible text on the badge, photorealistic editorial
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: PROF2030 | O PROFISSIONAL DO FUTURO
 hook: te contratam pelo que você {constrói}
 prompt: Hands opening a laptop at a clean kitchen table at sunrise, a mug of fresh coffee beside it, photorealistic
 
 ## ESTRUTURA
-Dor (currículos com IA e nenhuma resposta) → possibilidade (sair do nível um e construir) → demonstraçêo (o Márcio, sistema mostrado na entrevista e contrataçêo) → CTA gratuito (trilha Prof2030 — O Profissional do Futuro, inema.club). Lacuna aberta em "o problema nêo era o currículo" e fechada em "te contratam pelo que você constrói com ela".
+Dor (currículos com IA e nenhuma resposta) → possibilidade (sair do nível um e construir) → demonstraçêo (o Márcio, sistema mostrado na entrevista e contrataçêo) → CTA gratuito (trilha Prof2030 — O Profissional do Futuro, ARCKHÉ AI). Lacuna aberta em "o problema nêo era o currículo" e fechada em "te contratam pelo que você constrói com ela".

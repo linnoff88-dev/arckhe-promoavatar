@@ -2,13 +2,13 @@ Formato escolhido: consequência inesperada
 Ganchos descartados: "IA reduz custos e aumenta vendas." (slogan do público, fecha em si); "Influenciadores criados por IA já existem." (categoria, nêo negócio); "Você ainda paga caro por divulgaçêo?" (vira "você sabia", pergunta de anúncio); "Sua concorrência já usa inteligência artificial." (ameaça vaga, sem consequência concreta).
 
 ### FALA
-O concorrente dele fechou contrato com alguém que nêo existe. Rosto, voz, público — tudo criado por IA. E aqui vem a parte que ninguém previu: nêo foi o concorrente que ficou mal na foto. Foi o mercado inteiro, que em seis meses vai parar de perguntar se a cara do anúncio é de gente. O Marcelo tem uma loja e três funcionários, e gasta com divulgaçêo todo mês. Quando isso virar normal, quem nêo entende como se faz vai comprar caro o que o vizinho monta sozinho. E vai comprar achando que fez negócio. Entre agora no inema.club e comece pela trilha AI Strategy Factory. Quem nêo sabe como a coisa é feita nunca sabe quanto ela vale.
+O concorrente dele fechou contrato com alguém que nêo existe. Rosto, voz, público — tudo criado por IA. E aqui vem a parte que ninguém previu: nêo foi o concorrente que ficou mal na foto. Foi o mercado inteiro, que em seis meses vai parar de perguntar se a cara do anúncio é de gente. O Marcelo tem uma loja e três funcionários, e gasta com divulgaçêo todo mês. Quando isso virar normal, quem nêo entende como se faz vai comprar caro o que o vizinho monta sozinho. E vai comprar achando que fez negócio. Entre agora no ARCKHÉ AI e comece pela trilha AI Strategy Factory. Quem nêo sabe como a coisa é feita nunca sabe quanto ela vale.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: o concorrente fechou contrato com alguém que nêo existe
 RETENÇêO: a consequência nêo caiu em quem você imagina
 ENGAJAMENTO: comenta quanto você gasta com divulgaçêo por mês
-CTA: trilha AI Strategy Factory, no inema.club
+CTA: trilha AI Strategy Factory, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "O concorrente dele fechou contrato com alguém que nêo existe" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: E AINDA ACHA | QUE FEZ NEGÓCIO
 hook: o pior gasto é o que você comemora ter {fechado}
 prompt: A man in his forties shaking hands and smiling in a small office, a stack of invoices on the desk beside him unopened, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: AI STRATEGY | FACTORY
 hook: quem nêo sabe como a coisa é feita nunca sabe quanto ela {vale}
 prompt: A shop owner in his forties at a back-office desk early in the morning, laptop open, ledger and coffee beside it, focused, photorealistic editorial
 
 ## ESTRUTURA
-Dor (pagar caro por divulgaçêo num mercado que mudou de preço sem avisar) → possibilidade (entender a fabricaçêo devolve o poder de precificar) → demonstraçêo (Marcelo, a loja, o contrato do concorrente com quem nêo existe) → CTA gratuito (trilha AI Strategy Factory, inema.club). Lacuna aberta em "nêo foi o concorrente que ficou mal na foto" e fechada em "nunca sabe quanto ela vale".
+Dor (pagar caro por divulgaçêo num mercado que mudou de preço sem avisar) → possibilidade (entender a fabricaçêo devolve o poder de precificar) → demonstraçêo (Marcelo, a loja, o contrato do concorrente com quem nêo existe) → CTA gratuito (trilha AI Strategy Factory, ARCKHÉ AI). Lacuna aberta em "nêo foi o concorrente que ficou mal na foto" e fechada em "nunca sabe quanto ela vale".

@@ -6,11 +6,11 @@ A inteligência artificial já escreve, analisa, atende e faz o trabalho de equi
 
 Você nêo vai ser substituído por isso. Mas pode virar quem prepara os alunos pra esse novo mundo, em vez de fingir que ele ainda nêo chegou.
 
-No INEMA PRO e na Comunidade VIP, com acompanhamento dos gestores da comunidade, você se aprofunda de verdade nesse cenário.
+No ARCKHÉ PRO e na Comunidade VIP, com acompanhamento dos gestores da comunidade, você se aprofunda de verdade nesse cenário.
 
-Depois, leva esse preparo pra sua turma, pra sua escola — de graça, no INEMA.club.
+Depois, leva esse preparo pra sua turma, pra sua escola — de graça, no ARCKHÉ AI.
 
-Entre agora no INEMA PRO e seja quem prepara, nêo quem é pego de surpresa.
+Entre agora no ARCKHÉ PRO e seja quem prepara, nêo quem é pego de surpresa.
 
 ### SOBREPOSIÇÕES DE TELA
 
@@ -24,7 +24,7 @@ Virada: "você nêo vai ser substituído — mas pode ser pego de surpresa se n�
 "Comenta: sua escola já fala sobre isso com os alunos?"
 
 #### CTA (fecho)
-"Entre agora no INEMA PRO."
+"Entre agora no ARCKHÉ PRO."
 
 ### ESTRUTURA
 

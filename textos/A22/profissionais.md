@@ -15,14 +15,14 @@ Isso é orquestraçêo, nêo interface. É pegar os mesmos modelos que todo mund
 
 Quem entende esse processo entrega mais rápido, com menos retrabalho, e nêo depende de sorte.
 
-Entre no inema.club e comece pela trilha de IA do seu perfil.
+Entre no ARCKHÉ AI e comece pela trilha de IA do seu perfil.
 
 ### SOBREPOSIÇÕES
 
 ATENÇêO (0–2s): "Copiar interface bonita é decisêo errada"
 RETENÇêO (miolo): a virada "nêo é a tela, é o processo" sustentando a curiosidade de qual é esse processo
 ENGAJAMENTO: "Concorda ou discorda? Comenta."
-CTA (fecho): "Entra no inema.club. Sua trilha está esperando."
+CTA (fecho): "Entra no ARCKHÉ AI. Sua trilha está esperando."
 
 ## IMAGENS
 
@@ -47,7 +47,7 @@ Macro shot of a hand marking a red correction on a printed proof next to a clean
 IMAGEM 7 — "Quem entende esse processo entrega" [ENGAJAMENTO]
 The calm professional from image 3, now presenting a finished polished result on a large monitor to a colleague, confident posture, bright professional office light.
 
-IMAGEM 8 — "Entre no inema.club" [CTA]
+IMAGEM 8 — "Entre no ARCKHÉ AI" [CTA]
 Wide shot of the professional from image 1, closing the laptop and leaving the office at golden hour, relaxed and satisfied posture.
 
 ## ESTRUTURA

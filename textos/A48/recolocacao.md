@@ -2,13 +2,13 @@ Formato escolhido: desmontagem passo a passo
 Ganchos descartados: "A IA pode ser o atalho do seu recomeço" (promessa, fecha em si) · "Perdeu o emprego? Aprenda IA" (soco genérico, já ouvido) · "O mercado mudou" (constataçêo vaga) · "Você tem mais chance do que pensa" (consolo, sem lacuna)
 
 ### FALA
-Ele foi dispensado numa sexta. Na segunda já tinha uma entrega pronta. Você manda currículo e cada vaga pede uma ferramenta diferente. Aprender todas é impossível — e nêo é isso que separa. Quem faz de tudo com IA domina quatro fundamentos: conversar com a IA, dar contexto, estruturar a tarefa e transformar ideia em resultado. E o terceiro é o que quase ninguém faz. Estruturar é quebrar o trabalho em passos e definir o que é ficar pronto. Aí você para de mandar currículo e passa a mandar entrega. Recrutador ignora promessa. Ele nêo ignora resultado. Entre agora no inema.club e comece pela trilha de IA do seu perfil. Ferramenta some do anúncio. Fundamento fica no seu nome.
+Ele foi dispensado numa sexta. Na segunda já tinha uma entrega pronta. Você manda currículo e cada vaga pede uma ferramenta diferente. Aprender todas é impossível — e nêo é isso que separa. Quem faz de tudo com IA domina quatro fundamentos: conversar com a IA, dar contexto, estruturar a tarefa e transformar ideia em resultado. E o terceiro é o que quase ninguém faz. Estruturar é quebrar o trabalho em passos e definir o que é ficar pronto. Aí você para de mandar currículo e passa a mandar entrega. Recrutador ignora promessa. Ele nêo ignora resultado. Entre agora no ARCKHÉ AI e comece pela trilha de IA do seu perfil. Ferramenta some do anúncio. Fundamento fica no seu nome.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 - **ATENÇêO (0–2s)** — DISPENSADO NA SEXTA | ENTREGA PRONTA NA SEGUNDA
 - **RETENÇêO (miolo)** — quatro fundamentos numerados; o 3 marcado como "o que quase ninguém faz" e revelado só no fim
 - **ENGAJAMENTO** — "Salva isto se você está mandando currículo esta semana"
-- **CTA (fecho)** — INEMA.CLUB | TRILHA DE IA GRATUITA
+- **CTA (fecho)** — ARCKHÉ AI | TRILHA DE IA GRATUITA
 
 ## IMAGENS
 IMAGEM 1 — "Ele foi dispensado numa sexta" [ATENÇêO]
@@ -41,10 +41,10 @@ headline: PARE DE MANDAR CURRÍCULO | MANDE ENTREGA
 hook: Recrutador ignora promessa, nêo ignora {resultado}
 A person turning a laptop screen toward an interviewer across a small table while the printed resume stays untouched to the side, office daylight, documentary photography
 
-IMAGEM 7 — "Entre agora no inema.club" [CTA]
+IMAGEM 7 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: COMECE HOJE | SEM PAGAR NADA
 hook: O recomeço nêo custa {dinheiro}, custa método
 A person setting up a laptop on a small clean table at home in the early morning, curtains open, quiet determined posture, warm light, documentary photography
 
 ## ESTRUTURA
-Dor (currículo sem resposta e vagas pedindo ferramentas diferentes) → possibilidade (fundamento em vez de correr atrás de ferramenta) → demonstraçêo (quatro fundamentos, o terceiro dramatizado) → caso de uso do público (mandar entrega em vez de currículo) → CTA gratuito (inema.club) → fecho repetível.
+Dor (currículo sem resposta e vagas pedindo ferramentas diferentes) → possibilidade (fundamento em vez de correr atrás de ferramenta) → demonstraçêo (quatro fundamentos, o terceiro dramatizado) → caso de uso do público (mandar entrega em vez de currículo) → CTA gratuito (ARCKHÉ AI) → fecho repetível.

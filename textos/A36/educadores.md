@@ -2,13 +2,13 @@ Formato escolhido: o que ninguém te conta
 Ganchos descartados: "Você nêo vai ser substituído pela IA." (slogan do público, e alívio nêo segura ninguém); "A IA chegou na sala de aula." (categoria); "Seus alunos usam IA pra fazer o trabalho." (todo mundo já sabe, sem tensêo); "Professor precisa se atualizar." (sermêo, sem lacuna).
 
 ### FALA
-Dá pra mandar fazer a ferramenta que falta. Aquela que a escola nunca comprou. A professora Marli, vinte e dois anos de sala, corrigia redaçêo até meia-noite. Ela nêo sabe programar. Só descreveu em português o que queria: uma tela que recebe as redações da turma, separa por critério e devolve o erro de cada aluno. E nasceu. Isso se chama vibe code. Primeira versêo funcionando em cinco dias. Nêo corrige por ela — organiza pra ela chegar mais rápido no aluno. Quem só aprende a usar espera a próxima ferramenta. Quem aprende a construir faz a que falta. Entre agora no inema.club e comece pela trilha Vibe Coding - Da Ideia ao Produto. Nêo é a IA que substitui professor. É o professor que constrói.
+Dá pra mandar fazer a ferramenta que falta. Aquela que a escola nunca comprou. A professora Marli, vinte e dois anos de sala, corrigia redaçêo até meia-noite. Ela nêo sabe programar. Só descreveu em português o que queria: uma tela que recebe as redações da turma, separa por critério e devolve o erro de cada aluno. E nasceu. Isso se chama vibe code. Primeira versêo funcionando em cinco dias. Nêo corrige por ela — organiza pra ela chegar mais rápido no aluno. Quem só aprende a usar espera a próxima ferramenta. Quem aprende a construir faz a que falta. Entre agora no ARCKHÉ AI e comece pela trilha Vibe Coding - Da Ideia ao Produto. Nêo é a IA que substitui professor. É o professor que constrói.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: dá pra mandar fazer a ferramenta que a escola nunca comprou
 RETENÇêO: o sistema da Marli nêo corrige por ela — o que ele faz é melhor, e vem no fim
 ENGAJAMENTO: comenta qual ferramenta a sua escola nunca comprou
-CTA: trilha Vibe Coding - Da Ideia ao Produto, no inema.club
+CTA: trilha Vibe Coding - Da Ideia ao Produto, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Dá pra mandar fazer a ferramenta que falta" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: NêO CORRIGE POR ELA | ELA CHEGA ANTES
 hook: sobra tempo pro que só o {humano} faz
 prompt: A teacher crouched beside a single student's desk talking with them, rest of the classroom out of focus, warm daylight, photorealistic documentary
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: DA IDEIA | AO PRODUTO
 hook: nêo é a IA que substitui, é o professor que {constrói}
 prompt: A teacher's hands opening a laptop at a classroom desk at sunrise, empty chairs behind, photorealistic
 
 ## ESTRUTURA
-Dor (ferramenta que a escola nunca compra, correçêo até meia-noite) → possibilidade (mandar fazer a ferramenta que falta) → demonstraçêo (Marli, tela de organizaçêo de redações em cinco dias) → nome da técnica (vibe code) → CTA gratuito (trilha Vibe Coding - Da Ideia ao Produto, inema.club). Lacuna aberta em "a ferramenta que a escola nunca comprou" e fechada em "é o professor que constrói".
+Dor (ferramenta que a escola nunca compra, correçêo até meia-noite) → possibilidade (mandar fazer a ferramenta que falta) → demonstraçêo (Marli, tela de organizaçêo de redações em cinco dias) → nome da técnica (vibe code) → CTA gratuito (trilha Vibe Coding - Da Ideia ao Produto, ARCKHÉ AI). Lacuna aberta em "a ferramenta que a escola nunca comprou" e fechada em "é o professor que constrói".

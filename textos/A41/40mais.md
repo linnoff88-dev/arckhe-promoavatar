@@ -2,13 +2,13 @@ Formato escolhido: consequência inesperada
 Ganchos descartados: "Sua experiência vale mais com IA." (slogan do público, fecha em si, zero lacuna); "A IA está mudando o jeito de fazer vídeo." (começa pela categoria, nêo por uma pessoa); "Ninguém acreditou que aquele vídeo era falso." (vago, nêo diz de quem nem de quê); "Aos 48 anos ele aprendeu a usar IA." (previsível, nêo abre pergunta nenhuma).
 
 ### FALA
-Ele postou o próprio bairro em mil novecentos e oitenta e cinco. A rua, o bar da esquina, o ônibus antigo. Os vizinhos comentaram lembrando de tudo. Só que aquilo nunca foi filmado. O Cláudio tem quarenta e oito anos e montou a cena com IA, num domingo à tarde. E o que fez o vídeo estourar nêo foi a ferramenta. Foi ele saber como o bairro era. A cor do poste. O modelo do carro. O jeito das pessoas pararem na calçada. Isso quem tem vinte anos nêo tem. O truque é um só: deixe a pessoa acreditar primeiro, revele que foi IA depois. Entre agora no inema.club e comece pela trilha Prompt Director. Sua memória é o roteiro que ninguém consegue copiar.
+Ele postou o próprio bairro em mil novecentos e oitenta e cinco. A rua, o bar da esquina, o ônibus antigo. Os vizinhos comentaram lembrando de tudo. Só que aquilo nunca foi filmado. O Cláudio tem quarenta e oito anos e montou a cena com IA, num domingo à tarde. E o que fez o vídeo estourar nêo foi a ferramenta. Foi ele saber como o bairro era. A cor do poste. O modelo do carro. O jeito das pessoas pararem na calçada. Isso quem tem vinte anos nêo tem. O truque é um só: deixe a pessoa acreditar primeiro, revele que foi IA depois. Entre agora no ARCKHÉ AI e comece pela trilha Prompt Director. Sua memória é o roteiro que ninguém consegue copiar.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: ele postou o próprio bairro em 1985
 RETENÇêO: aquilo nunca foi filmado — e o que fez estourar nêo foi a ferramenta
 ENGAJAMENTO: comenta que ano do seu bairro você traria de volta
-CTA: trilha Prompt Director, no inema.club
+CTA: trilha Prompt Director, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Ele postou o próprio bairro em mil novecentos e oitenta e cinco" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: DEIXE ACREDITAR | REVELE DEPOIS
 hook: a dúvida é o que faz o vídeo ser {compartilhado}
 prompt: A group of neighbors leaning together over a single phone on a sidewalk, faces caught between delight and disbelief, evening, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: PROMPT | DIRECTOR
 hook: sua memória é o roteiro que ninguém consegue {copiar}
 prompt: A middle-aged Brazilian man opening a laptop at a tidy home desk at sunrise, old photo album closed beside it, photorealistic editorial
 
 ## ESTRUTURA
-Dor (sentir que a corrida da IA é dos jovens) → possibilidade (o repertório de quem viveu é o insumo que falta ao gerador) → demonstraçêo (Cláudio, o bairro em 1985, os vizinhos comentando) → CTA gratuito (trilha Prompt Director, inema.club). Lacuna aberta em "postou o próprio bairro em 1985" e fechada em "sua memória é o roteiro que ninguém consegue copiar".
+Dor (sentir que a corrida da IA é dos jovens) → possibilidade (o repertório de quem viveu é o insumo que falta ao gerador) → demonstraçêo (Cláudio, o bairro em 1985, os vizinhos comentando) → CTA gratuito (trilha Prompt Director, ARCKHÉ AI). Lacuna aberta em "postou o próprio bairro em 1985" e fechada em "sua memória é o roteiro que ninguém consegue copiar".

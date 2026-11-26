@@ -7,14 +7,14 @@ Nêo foi vaga. Foi problema. Ele bateu na porta de uma loja de portas e pergunto
 A loja recebia enxurrada de pedido de orçamento e quase nêo vendia. O anúncio tinha aprendido a trazer curioso.
 Ele mudou uma coisa só: fez a loja devolver pro Google quem comprou, nêo quem perguntou. Mesma verba. Chegou quem já ia comprar.
 Isso é uma profissêo nova: implementador de captaçêo com IA para comércio. Nêo pede diploma da área, pede um caso resolvido.
-Entre agora no inema.club e comece pela trilha Consultor de IA — Do Rótulo ao Resultado.
+Entre agora no ARCKHÉ AI e comece pela trilha Consultor de IA — Do Rótulo ao Resultado.
 Vaga você espera. Problema você resolve hoje.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 **ATENÇêO (0–2s)** — UM ANO DE CURRÍCULO | UMA TARDE DE TRABALHO
 **RETENÇêO (miolo)** — "ele mudou UMA coisa só, e a verba foi a mesma": lista de quem pediu preço, longa; de quem comprou, curta — só a curta volta pro anúncio.
 **ENGAJAMENTO** — Comenta em qual comércio você bateria primeiro.
-**CTA (fecho)** — ENTRE AGORA NO INEMA.CLUB
+**CTA (fecho)** — ENTRE AGORA NO ARCKHÉ AI
 
 ### IMAGENS
 IMAGEM 1 — "Ele mandou currículo o ano inteiro" [ATENÇêO]
@@ -45,17 +45,17 @@ A van being loaded with a full stack of doors, a rolled blueprint on the passeng
 IMAGEM 6 — "Isso é uma profissêo nova"
 headline: ISSO TEM | NOME
 hook: Implementador de {captaçêo com IA} para comércio
-A man sitting on a stack of doors in a warehouse with a laptop open on his knees, work lights above, cinematic portrait, screen dark, no text
+A man sitting on a stack of doors in a warehouse with a laptop open on his knees, work lights above, cARCKHÉtic portrait, screen dark, no text
 
 IMAGEM 7 — "Nêo pede diploma da área" [ENGAJAMENTO]
 headline: NêO PEDE DIPLOMA | PEDE CASO
 hook: Um problema resolvido vale mais que {dez candidaturas}
 A framed diploma leaning face-in against a wall next to a well-used work bag by the front door, warm hallway light, editorial photography, no text
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: COMECE PELO | CONSULTOR DE IA
 hook: O recomeço começa com {um caso}, nêo com uma vaga
-A kitchen table at night with an open laptop, a notebook and house keys beside it, warm lamp light, cinematic still, no screen content
+A kitchen table at night with an open laptop, a notebook and house keys beside it, warm lamp light, cARCKHÉtic still, no screen content
 
 ### ESTRUTURA
-Dor (currículo enviado sem resposta) → possibilidade (resolver um problema caro do comércio local) → demonstraçêo (a loja de portas devolvendo ao anúncio quem comprou) → nome da profissêo (implementador de captaçêo com IA para comércio) → CTA gratuito (trilha Consultor de IA — Do Rótulo ao Resultado no inema.club) → frase-regra final.
+Dor (currículo enviado sem resposta) → possibilidade (resolver um problema caro do comércio local) → demonstraçêo (a loja de portas devolvendo ao anúncio quem comprou) → nome da profissêo (implementador de captaçêo com IA para comércio) → CTA gratuito (trilha Consultor de IA — Do Rótulo ao Resultado no ARCKHÉ AI) → frase-regra final.

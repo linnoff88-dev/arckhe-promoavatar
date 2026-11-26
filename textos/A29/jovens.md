@@ -2,17 +2,17 @@ Formato escolhido: previsêo
 Ganchos descartados: "O futuro do trabalho é construir para máquinas." (categoria pura, fecha em si, nenhuma consequência humana); "Escolhe uma profissêo que ainda nêo existe." (ordem sem tensêo, soa a frase de palestra); "Ninguém vai te contratar para clicar." (provoca, mas ataca em vez de abrir a oportunidade); "Tem uma vaga que nêo tem currículo pra ela." (quase, mas vaga é abstrato demais; o gancho vencedor usa um cliente concreto).
 
 ### FALA
-Seu primeiro cliente pode nêo ser humano. Já existe um comprador que pesquisa, decide e contrata sozinho: um agente de inteligência artificial. E ele nêo consegue usar quase nada da internet de hoje, porque tudo pede clique, senha e formulário. A Bianca tem vinte anos e zero experiência. Em vez de disputar vaga, ela foi construir o que falta: identidade para agente, carteira com limite por compra, catálogo que máquina consegue ler. Isso nêo é profissêo do futuro. É obra em andamento agora, com quase ninguém dentro. Entre agora no inema.club e comece pela trilha Agentic Básico. Chegar cedo vale mais que chegar pronto.
+Seu primeiro cliente pode nêo ser humano. Já existe um comprador que pesquisa, decide e contrata sozinho: um agente de inteligência artificial. E ele nêo consegue usar quase nada da internet de hoje, porque tudo pede clique, senha e formulário. A Bianca tem vinte anos e zero experiência. Em vez de disputar vaga, ela foi construir o que falta: identidade para agente, carteira com limite por compra, catálogo que máquina consegue ler. Isso nêo é profissêo do futuro. É obra em andamento agora, com quase ninguém dentro. Entre agora no ARCKHÉ AI e comece pela trilha Agentic Básico. Chegar cedo vale mais que chegar pronto.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: seu primeiro cliente pode nêo ser humano
 RETENÇêO: três coisas que ainda nêo existem — e a terceira é a que paga
 ENGAJAMENTO: marca alguém que ainda nêo escolheu profissêo
-CTA: trilha Agentic Básico, no inema.club
+CTA: trilha Agentic Básico, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Seu primeiro cliente pode nêo ser" [ATENÇêO]
-arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785966679-ChatGPT-Image-5-de-ago.-de-2026-18_36_31.png
+arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785966679-ChatGPT-Image-5-de-ago.-de-2026-18_36_31.png
 headline: SEU PRIMEIRO CLIENTE | PODE NêO SER HUMANO
 hook: a cadeira do outro lado da mesa vai continuar {vazia}
 prompt: A small freelance meeting table with two chairs, one occupied by a young woman with a notebook, the other chair empty but with a laptop open facing her mid-conversation, cafe daylight, candid photorealistic
@@ -20,7 +20,7 @@ prompt: A small freelance meeting table with two chairs, one occupied by a young
 IMAGEM 2 — "Já existe um comprador que pesquisa"
 headline: ELE PESQUISA | E JÁ DECIDIU
 hook: a compra foi fechada antes de qualquer {vendedor} aparecer
-prompt: A phone screen on a bedside table lighting up with a completed purchase confirmation at dawn, the bedroom still dark and the person asleep in the background out of focus, photorealistic, quiet cinematic mood
+prompt: A phone screen on a bedside table lighting up with a completed purchase confirmation at dawn, the bedroom still dark and the person asleep in the background out of focus, photorealistic, quiet cARCKHÉtic mood
 
 IMAGEM 3 — "E ele nêo consegue usar quase nada"
 headline: TUDO PEDE CLIQUE | SENHA E FORMULÁRIO
@@ -50,9 +50,9 @@ prompt: A vast half built structure at sunrise with only two workers visible in 
 IMAGEM 8 — "Isso nêo é profissêo do futuro" [ENGAJAMENTO]
 headline: NêO É PROFISSêO DO FUTURO | É VAGA DE AGORA
 hook: quem você conhece que ainda nêo {escolheu} o que fazer
-prompt: A young woman standing at a fork of two unfinished roads at dusk, one paved and crowded with distant figures, the other freshly opened and empty, cinematic wide shot, photorealistic
+prompt: A young woman standing at a fork of two unfinished roads at dusk, one paved and crowded with distant figures, the other freshly opened and empty, cARCKHÉtic wide shot, photorealistic
 
-IMAGEM 9 — "Entre agora no inema.club e comece" [CTA]
+IMAGEM 9 — "Entre agora no ARCKHÉ AI e comece" [CTA]
 headline: COMECE PELA TRILHA | AGENTIC BÁSICO
 hook: chegar {cedo} vale mais que chegar pronto
 prompt: A young woman closing a laptop with a small satisfied smile in a bright morning room, backpack ready by the door, warm amber sunlight, hopeful documentary photorealistic

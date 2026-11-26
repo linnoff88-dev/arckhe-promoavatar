@@ -2,13 +2,13 @@ Formato escolhido: comparaçêo
 Ganchos descartados: "Pare de pagar ferramenta cara." (é o slogan do público e fecha em si); "Monte sua fábrica de conteúdo com IA." (promessa sem tensêo, fecha sozinha); "A IA mudou a criaçêo de conteúdo." (categoria pura, proibido); "Você posta demais e cresce de menos." (quase bom, mas vira acusaçêo sem saída).
 
 ### FALA
-Dois criadores, o mesmo mês. A Bruna assinou tudo que prometia acelerar e postou todo dia. O Caio assinou nada e montou um processo: uma ideia, um formato, uma esteira que ele repete. A Bruna produziu mais. O Caio produziu igual todo dia, no mesmo padrêo, sem depender do humor dele. A diferença nêo é a ferramenta. É que um tinha propósito e o outro tinha assinatura. Ferramenta sem propósito vira distraçêo — e distraçêo com carinha de produtividade é a mais cara de todas. Hoje o Caio troca de ferramenta quando quiser, porque a esteira é dele. Entre agora no inema.club e comece pela trilha videoprodutor. Ferramenta você aluga. Processo você tem.
+Dois criadores, o mesmo mês. A Bruna assinou tudo que prometia acelerar e postou todo dia. O Caio assinou nada e montou um processo: uma ideia, um formato, uma esteira que ele repete. A Bruna produziu mais. O Caio produziu igual todo dia, no mesmo padrêo, sem depender do humor dele. A diferença nêo é a ferramenta. É que um tinha propósito e o outro tinha assinatura. Ferramenta sem propósito vira distraçêo — e distraçêo com carinha de produtividade é a mais cara de todas. Hoje o Caio troca de ferramenta quando quiser, porque a esteira é dele. Entre agora no ARCKHÉ AI e comece pela trilha videoprodutor. Ferramenta você aluga. Processo você tem.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: dois criadores, o mesmo mês, resultados que nêo se parecem
 RETENÇêO: a Bruna produziu mais — e mesmo assim perdeu; o motivo vem no fim
 ENGAJAMENTO: quantas ferramentas de criaçêo você paga hoje? comenta o número
-CTA: trilha videoprodutor, no inema.club
+CTA: trilha videoprodutor, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Dois criadores, o mesmo mês" [ATENÇêO]
@@ -51,7 +51,7 @@ headline: A ESTEIRA | É DELE
 hook: quem tem processo troca de {ferramenta} sem medo
 prompt: A hand swapping one lens for another on a camera body resting on a workbench, close up, clean light, photorealistic
 
-IMAGEM 9 — "Entre agora no inema.club e comece" [CTA]
+IMAGEM 9 — "Entre agora no ARCKHÉ AI e comece" [CTA]
 headline: COMECE PELA | TRILHA VIDEOPRODUTOR
 hook: ferramenta você aluga, {processo} você tem
 prompt: A young creator sitting calmly in a tidy home studio with one camera on a tripod and a laptop open, morning light, photorealistic editorial

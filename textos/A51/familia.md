@@ -2,13 +2,13 @@ Formato escolhido: previsêo
 Ganchos descartados: "A escola nêo prepara seu filho para o mundo que vem" (verdadeiro, mas é a conclusêo inteira na primeira frase) · "Seu filho passa horas no celular" (cobrança, fecha o pai em culpa) · "Ensine IA para seu filho" (ordem sem tensêo, ninguém espera a próxima frase) · "O futuro do seu filho depende de uma habilidade" (vago, lacuna sem objeto)
 
 ### FALA
-Daqui a pouco a ferramenta que seu filho aprendeu hoje nêo existe mais. A Renata viu isso acontecer duas vezes no caderno do menino de quinze anos. Ele aprendeu um aplicativo de ediçêo inteiro. Sumiu. Aprendeu outro. Mudou de dono e mudou de tudo. E ele começou de novo, do zero, pela terceira vez. O que nêo some é o motivo pelo qual um conteúdo prende: gancho, curiosidade, contexto, imagem, narrativa, velocidade. Isso ele leva pra qualquer ferramenta que inventarem. Um filho que entende isso nêo corre atrás de trend, ele monta a trend. Entre agora no inema.club e comece com ele pela trilha de IA do perfil dele. Ferramenta é aluguel. Fundamento é herança.
+Daqui a pouco a ferramenta que seu filho aprendeu hoje nêo existe mais. A Renata viu isso acontecer duas vezes no caderno do menino de quinze anos. Ele aprendeu um aplicativo de ediçêo inteiro. Sumiu. Aprendeu outro. Mudou de dono e mudou de tudo. E ele começou de novo, do zero, pela terceira vez. O que nêo some é o motivo pelo qual um conteúdo prende: gancho, curiosidade, contexto, imagem, narrativa, velocidade. Isso ele leva pra qualquer ferramenta que inventarem. Um filho que entende isso nêo corre atrás de trend, ele monta a trend. Entre agora no ARCKHÉ AI e comece com ele pela trilha de IA do perfil dele. Ferramenta é aluguel. Fundamento é herança.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 - **ATENÇêO (0–2s)** — O QUE ELE APRENDEU HOJE | NêO EXISTE AMANHê
 - **RETENÇêO (miolo)** — a previsêo abre a lacuna (o que sobra, entêo?) e só fecha quando entram os fundamentos que atravessam qualquer ferramenta
 - **ENGAJAMENTO** — "Marca o pai ou a mêe que está pagando curso de ferramenta pro filho"
-- **CTA (fecho)** — INEMA.CLUB | A TRILHA DELE
+- **CTA (fecho)** — ARCKHÉ AI | A TRILHA DELE
 
 ### IMAGENS
 IMAGEM 1 — "a ferramenta que seu filho aprendeu hoje" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: ELE NêO CORRE | ATRÁS DA TREND
 hook: Quem entende o motivo {começa} a onda
 A teenager standing still on a busy school corridor while a crowd of students streams past him in motion blur, daylight through windows, documentary photography
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: FERRAMENTA | É ALUGUEL
 hook: {Fundamento} é herança
 A parent and a teenager sitting at the same kitchen table with one laptop open between them, both looking at it, warm evening light, documentary photography
 
 ## ESTRUTURA
-Dor (o filho recomeça do zero a cada ferramenta que morre) → previsêo (a próxima também vai morrer) → possibilidade (o que atravessa toda ferramenta é o motivo pelo qual conteúdo prende) → mecânica nomeada (gancho, curiosidade, contexto, imagem, narrativa, velocidade) → caso de uso do público (o filho que passa de seguidor de trend a criador dela) → CTA gratuito (inema.club, trilha do perfil dele) → fecho repetível ("ferramenta é aluguel, fundamento é herança").
+Dor (o filho recomeça do zero a cada ferramenta que morre) → previsêo (a próxima também vai morrer) → possibilidade (o que atravessa toda ferramenta é o motivo pelo qual conteúdo prende) → mecânica nomeada (gancho, curiosidade, contexto, imagem, narrativa, velocidade) → caso de uso do público (o filho que passa de seguidor de trend a criador dela) → CTA gratuito (ARCKHÉ AI, trilha do perfil dele) → fecho repetível ("ferramenta é aluguel, fundamento é herança").

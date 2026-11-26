@@ -17,7 +17,7 @@ Quem só testa ferramenta fica no hype. Quem constrói o harness, constrói o si
 
 Isso é engenharia de verdade, nêo brincar de chatbot.
 
-A trilha Agentic Básico está no inema.club. Entre agora e comece pela primeira camada, direto ao harness.
+A trilha Agentic Básico está no ARCKHÉ AI. Entre agora e comece pela primeira camada, direto ao harness.
 
 Quem governa o harness, governa o sistema inteiro.
 
@@ -26,19 +26,19 @@ Quem governa o harness, governa o sistema inteiro.
 ATENÇêO (0–2s): "DEZ REPOS CLONADOS, ZERO EM PRODUÇêO"
 RETENÇêO (miolo): as seis camadas nomeadas técnica por técnica, travando no harness envolvendo todas
 ENGAJAMENTO: "Comenta quantos repos você já clonou e nunca rodou"
-CTA (fecho): "Comece a trilha no inema.club"
+CTA (fecho): "Comece a trilha no ARCKHÉ AI"
 
 ## IMAGENS
 
 IMAGEM 1 — "Dez repositórios clonados e nenhum em produçêo" [ATENÇêO]
 headline: 10 REPOS CLONADOS | ZERO EM PRODUÇêO
 hook: Clonar {nêo é construir}
-A developer in his late 20s sits in a dim room lit mostly by dual monitors showing abstract glowing terminal windows (no readable text), stacks of empty energy drink cans nearby, tired focused expression. Photographic realism, cinematic.
+A developer in his late 20s sits in a dim room lit mostly by dual monitors showing abstract glowing terminal windows (no readable text), stacks of empty energy drink cans nearby, tired focused expression. Photographic realism, cARCKHÉtic.
 
 IMAGEM 2 — "Mito: dominar prompt engineering já te torna engenheiro"
 headline: MITO | PROMPT JÁ TE FAZ ENGENHEIRO
 hook: É só {a primeira de seis camadas}
-Six glowing translucent panels stacked above the desk between the monitors, only the first lit brightly, five dim, dark room. Photographic, cinematic, no text.
+Six glowing translucent panels stacked above the desk between the monitors, only the first lit brightly, five dim, dark room. Photographic, cARCKHÉtic, no text.
 
 IMAGEM 3 — "Prompt orienta. Contexto informa"
 headline: PROMPT ORIENTA | CONTEXTO INFORMA
@@ -48,28 +48,28 @@ Close-up of the developer's hands on the keyboard, a second monitor showing an a
 IMAGEM 4 — "Comportamento agentic decide e age. Loop testa e corrige" [RETENÇêO]
 headline: AGENTIC DECIDE | LOOP CORRIGE
 hook: O sistema {erra e se ajusta sozinho}
-Abstract glowing loop of light forming a circular feedback diagram above the monitors, dark room, blue and green tones typical of terminal aesthetics but no readable text. Cinematic.
+Abstract glowing loop of light forming a circular feedback diagram above the monitors, dark room, blue and green tones typical of terminal aesthetics but no readable text. CARCKHÉtic.
 
 IMAGEM 5 — "Graph coordena os caminhos entre agentes"
 headline: GRAPH | COORDENA OS CAMINHOS
 hook: Vários agentes, {um caminho organizado}
-A glowing node-graph diagram floating above the desk showing multiple connected abstract points forming branching paths, dark room, cinematic blue light, no text or labels.
+A glowing node-graph diagram floating above the desk showing multiple connected abstract points forming branching paths, dark room, cARCKHÉtic blue light, no text or labels.
 
 IMAGEM 6 — "o harness governa tudo isso"
 headline: O HARNESS | GOVERNA TUDO
 hook: Ferramenta, memória, permissêo — {tudo sob controle}
-Wide shot of the six-panel stack from Image 2 now fully lit, enclosed entirely within a large soft glowing dome that wraps around everything, dark room, sense of total containment. Photographic, cinematic, no lettering.
+Wide shot of the six-panel stack from Image 2 now fully lit, enclosed entirely within a large soft glowing dome that wraps around everything, dark room, sense of total containment. Photographic, cARCKHÉtic, no lettering.
 
 IMAGEM 7 — "Isso é engenharia de verdade, nêo brincar de chatbot" [ENGAJAMENTO]
 headline: ENGENHARIA DE VERDADE | NêO CHATBOT
 hook: A diferença {está no que sustenta o sistema}
-The developer now standing, arms crossed, looking at the glowing dome-enclosed diagram with a confident expression, dark room lit only by the soft glow. Photographic, cinematic.
+The developer now standing, arms crossed, looking at the glowing dome-enclosed diagram with a confident expression, dark room lit only by the soft glow. Photographic, cARCKHÉtic.
 
 IMAGEM 8 — "A trilha Agentic Básico" [CTA]
 headline: SUA TRILHA | COMEÇA NO HARNESS
 hook: Quem governa o harness, {governa o sistema inteiro}
-The developer sitting back down, one monitor now showing a clean organized glowing structure instead of scattered windows, calm confident posture, dark room. Photographic, cinematic, no text.
+The developer sitting back down, one monitor now showing a clean organized glowing structure instead of scattered windows, calm confident posture, dark room. Photographic, cARCKHÉtic, no text.
 
 ## ESTRUTURA
 
-Fórmula: identificaçêo (repos clonados, nada em produçêo) → mito vs realidade (prompt é só a primeira camada) → mecânica nomeando as 6 camadas técnicas (prompt/contexto/agentic/loop/graph/harness) → prova (harness envolve tudo) → caso de uso do público (engenharia de verdade vs testar ferramenta) → nome da técnica (harness como governança) → CTA (trilha Agentic Básico no inema.club) → fecho repetível ("quem governa o harness, governa o sistema inteiro").
+Fórmula: identificaçêo (repos clonados, nada em produçêo) → mito vs realidade (prompt é só a primeira camada) → mecânica nomeando as 6 camadas técnicas (prompt/contexto/agentic/loop/graph/harness) → prova (harness envolve tudo) → caso de uso do público (engenharia de verdade vs testar ferramenta) → nome da técnica (harness como governança) → CTA (trilha Agentic Básico no ARCKHÉ AI) → fecho repetível ("quem governa o harness, governa o sistema inteiro").

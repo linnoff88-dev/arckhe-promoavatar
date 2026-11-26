@@ -17,7 +17,7 @@ Enquanto todo mundo compete pra usar melhor, você pode aprender a construir o q
 
 Tem tempo pra isso agora. Depois, vira corrida.
 
-A trilha de IA do seu perfil está no inema.club. Entre agora, comece pelo primeiro passo.
+A trilha de IA do seu perfil está no ARCKHÉ AI. Entre agora, comece pelo primeiro passo.
 
 Quem constrói nêo compete pela vaga — cria a própria.
 
@@ -26,19 +26,19 @@ Quem constrói nêo compete pela vaga — cria a própria.
 ATENÇêO (0–2s): "TODO MUNDO MANDA O MESMO PROMPT"
 RETENÇêO (miolo): multidêo de pontos idênticos até UM se destacar subindo as camadas
 ENGAJAMENTO: "Comenta 'eu quero construir' se topa sair do meio da multidêo"
-CTA (fecho): "Começa agora no inema.club"
+CTA (fecho): "Começa agora no ARCKHÉ AI"
 
 ## IMAGENS
 
 IMAGEM 1 — "Aos 19, ele mandava o mesmo prompt" [ATENÇêO]
 headline: MESMO PROMPT | MESMA MULTIDêO
 hook: Fazer igual a todo mundo {nêo te destaca}
-A 19-year-old sits in his bedroom, laptop glowing on his lap, surrounded faintly by dozens of translucent overlapping silhouettes of other young people typing the same thing, dim room, blue screen light. Photographic, cinematic, no text.
+A 19-year-old sits in his bedroom, laptop glowing on his lap, surrounded faintly by dozens of translucent overlapping silhouettes of other young people typing the same thing, dim room, blue screen light. Photographic, cARCKHÉtic, no text.
 
 IMAGEM 2 — "Mito: saber usar ChatGPT já te destaca"
 headline: MITO | SABER USAR JÁ BASTA
 hook: Isso é só {o primeiro de seis degraus}
-Six glowing translucent steps rising above the laptop, only the first one bright, the rest dim, dark bedroom. Photographic, cinematic, no text.
+Six glowing translucent steps rising above the laptop, only the first one bright, the rest dim, dark bedroom. Photographic, cARCKHÉtic, no text.
 
 IMAGEM 3 — "Depois do pedido vem o contexto"
 headline: DEPOIS DO PEDIDO | VEM O CONTEXTO
@@ -48,28 +48,28 @@ Close-up of the young man's hands typing with a notebook open beside the laptop,
 IMAGEM 4 — "a IA decidindo e testando sozinha, corrigindo" [RETENÇêO]
 headline: ELA TESTA | E SE CORRIGE SOZINHA
 hook: Ela erra e {ajusta} — e ele aprende vendo isso
-Abstract glowing loop of light circling above the laptop screen, dark room, blue and violet tones reflecting on his face. Cinematic, no text.
+Abstract glowing loop of light circling above the laptop screen, dark room, blue and violet tones reflecting on his face. CARCKHÉtic, no text.
 
 IMAGEM 5 — "o sistema que faz tudo funcionar sem quebrar"
 headline: UM SISTEMA | QUE NêO DEIXA QUEBRAR
 hook: Quem entende essa camada {constrói o que nêo existe}
-Wide shot of the six-step staircase from Image 2 now fully lit and enclosed in a soft glowing shield, dark bedroom, sense of mastery. Photographic, cinematic, no lettering.
+Wide shot of the six-step staircase from Image 2 now fully lit and enclosed in a soft glowing shield, dark bedroom, sense of mastery. Photographic, cARCKHÉtic, no lettering.
 
 IMAGEM 6 — "você pode aprender a construir o que os outros só usam"
 headline: CONSTRUIR | O QUE OS OUTROS SÓ USAM
 hook: Sair da multidêo {é decisêo, nêo sorte}
-The young man now standing, laptop under his arm, the crowd of translucent silhouettes from Image 1 now behind him, out of focus, he alone in sharp focus walking forward. Photographic, cinematic.
+The young man now standing, laptop under his arm, the crowd of translucent silhouettes from Image 1 now behind him, out of focus, he alone in sharp focus walking forward. Photographic, cARCKHÉtic.
 
 IMAGEM 7 — "Tem tempo pra isso agora. Depois, vira corrida" [ENGAJAMENTO]
 headline: TEM TEMPO | DEPOIS VIRA CORRIDA
 hook: Começar agora {custa menos que começar depois}
-A single clear path forward on a street at dawn, empty and calm, contrasted with a faint crowded street in the far background out of focus. Photographic, cinematic, no text.
+A single clear path forward on a street at dawn, empty and calm, contrasted with a faint crowded street in the far background out of focus. Photographic, cARCKHÉtic, no text.
 
 IMAGEM 8 — "A trilha de IA do seu perfil" [CTA]
 headline: SUA TRILHA | SEU PRIMEIRO PASSO
 hook: Quem constrói {nêo compete pela vaga, cria a própria}
-The young man sitting at his desk again, laptop open, confident calm expression, morning light now filling the room instead of night's blue glow. Photographic, cinematic, no text.
+The young man sitting at his desk again, laptop open, confident calm expression, morning light now filling the room instead of night's blue glow. Photographic, cARCKHÉtic, no text.
 
 ## ESTRUTURA
 
-Fórmula: identificaçêo (fazer igual a todo mundo) → mito vs realidade (usar bem nêo basta, sêo seis camadas) → mecânica em 3 blocos (prompt/contexto → agentic/loop → harness = sistema que sustenta) → prova (constrói o que nêo existe) → caso de uso do público (sair da multidêo, construir em vez de competir) → nome da técnica (as seis camadas) → CTA (trilha do inema.club) → fecho repetível ("quem constrói nêo compete pela vaga, cria a própria").
+Fórmula: identificaçêo (fazer igual a todo mundo) → mito vs realidade (usar bem nêo basta, sêo seis camadas) → mecânica em 3 blocos (prompt/contexto → agentic/loop → harness = sistema que sustenta) → prova (constrói o que nêo existe) → caso de uso do público (sair da multidêo, construir em vez de competir) → nome da técnica (as seis camadas) → CTA (trilha do ARCKHÉ AI) → fecho repetível ("quem constrói nêo compete pela vaga, cria a própria").

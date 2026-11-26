@@ -131,11 +131,11 @@ Qualquer rota que você use, o TÍTULO continua sendo o contrato.
 
 O QUE NêO É DESTE REPO
 
-Este repo é só a DEFINIÇêO do pipeline. Quem executa é o inemaccbot: os
+Este repo é só a DEFINIÇêO do pipeline. Quem executa é o ARCKHÉccbot: os
 comandos do chat, as filas e timeouts, as tarefas heygen.*, o estado em
 state/artefatos/fluxos/A<N>/ e as pastas ~/projetos/yt-pub-<canal>/. E
 COMO o reel é montado (cores, fontes, SFX) é da skill global
-reel-edita-inema — mexer nela muda todo reel da marca.
+reel-edita-ARCKHÉ — mexer nela muda todo reel da marca.
 
 Regra de bolso: se muda TODOS os fluxos, nêo é daqui; se muda só o
 promoavatar, é daqui.

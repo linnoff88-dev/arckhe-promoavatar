@@ -2,13 +2,13 @@ Formato escolhido: opiniêo contrária
 Ganchos descartados: "Você teria percebido?" (frase do assunto, nêo é do criador); "Pare de pagar ferramenta cara." (slogan do público, fecha em si); "Clonaram meu rosto num anúncio." (forte, mas é notícia, nêo tese); "A IA vai acabar com a confiança no vídeo." (previsêo vaga, sem consequência pessoal); "Seu público nêo confia mais em você." (acusa sem prova, e é o fim do raciocínio).
 
 ### FALA
-Denunciar o vídeo falso nêo resolve o seu problema. A Bia posta há três anos e achou o próprio rosto vendendo um produto que ela nunca viu. Denunciou. Voltou no dia seguinte, com outra voz. O que segurou a audiência dela nêo foi a denúncia: foi ela mostrar, no canal, como aquilo tinha sido montado — a foto usada, o corte, o tempo de render. Quem explica o truque vira a referência. Quem só reclama vira mais uma vítima na timeline. Nesse jogo, produzir é a única defesa que escala. Entre agora no inema.club e comece pela trilha AI Filmmaking. Quem sabe fabricar a cena é quem consegue desmontá-la.
+Denunciar o vídeo falso nêo resolve o seu problema. A Bia posta há três anos e achou o próprio rosto vendendo um produto que ela nunca viu. Denunciou. Voltou no dia seguinte, com outra voz. O que segurou a audiência dela nêo foi a denúncia: foi ela mostrar, no canal, como aquilo tinha sido montado — a foto usada, o corte, o tempo de render. Quem explica o truque vira a referência. Quem só reclama vira mais uma vítima na timeline. Nesse jogo, produzir é a única defesa que escala. Entre agora no ARCKHÉ AI e comece pela trilha AI Filmmaking. Quem sabe fabricar a cena é quem consegue desmontá-la.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: denunciar o vídeo falso nêo resolve o seu problema
 RETENÇêO: o que a Bia fez no dia seguinte segurou a audiência dela
 ENGAJAMENTO: salva isto para o dia em que clonarem você
-CTA: trilha AI Filmmaking, no inema.club
+CTA: trilha AI Filmmaking, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Denunciar o vídeo falso nêo resolve" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: EXPLICA O TRUQUE | VIRA REFERÊNCIA
 hook: a plateia fica com quem {mostra}
 A magician on a small stage revealing the mechanism inside a prop while the audience leans forward fascinated, warm stage light, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: AI | FILMMAKING
 hook: quem fabrica a cena é quem sabe {desmontá-la}
 A young Brazilian creator opening a laptop in her studio at sunrise, camera and lights ready behind her, focused, photorealistic editorial
 
 ## ESTRUTURA
-Dor (o rosto clonado e a denúncia que nêo segura nada) → possibilidade (produzir e explicar vira autoridade e defesa) → demonstraçêo (Bia mostra a montagem no canal: foto, corte, render) → CTA gratuito (trilha AI Filmmaking, inema.club). Lacuna aberta em "denunciar nêo resolve" e fechada em "produzir é a única defesa que escala".
+Dor (o rosto clonado e a denúncia que nêo segura nada) → possibilidade (produzir e explicar vira autoridade e defesa) → demonstraçêo (Bia mostra a montagem no canal: foto, corte, render) → CTA gratuito (trilha AI Filmmaking, ARCKHÉ AI). Lacuna aberta em "denunciar nêo resolve" e fechada em "produzir é a única defesa que escala".

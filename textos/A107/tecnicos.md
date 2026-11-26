@@ -12,7 +12,7 @@ Por isso as previsões brigam. Uns dizem poucos anos, outros dizem que as arquit
 
 E aqui está o ponto: cada um desses quatro requisitos é um sistema que você já pode construir hoje, em escala menor, com o que existe.
 
-Entre agora no inema.club e comece pela trilha FEA-IA — Engenharia de Agentes.
+Entre agora no ARCKHÉ AI e comece pela trilha FEA-IA — Engenharia de Agentes.
 
 Quem espera o modelo resolver nêo constrói. Quem constrói já está no problema.
 
@@ -20,7 +20,7 @@ Quem espera o modelo resolver nêo constrói. Quem constrói já está no proble
 **ATENÇêO (0–2s)** — ABRE A AGI | NO QUE ELA PEDE
 **RETENÇêO (miolo)** — contagem de quatro requisitos aberta no gancho; a virada é o quarto, quando fica claro que cada um é um sistema construível hoje.
 **ENGAJAMENTO** — Comenta qual dos quatro você já resolveu no seu projeto.
-**CTA (fecho)** — ENTRE AGORA NO INEMA.CLUB
+**CTA (fecho)** — ENTRE AGORA NO ARCKHÉ AI
 
 ### IMAGENS
 IMAGEM 1 — "Abre a AGI no que ela pede" [ATENÇêO]
@@ -31,7 +31,7 @@ An engine block opened on a workshop bench with components separated into labele
 IMAGEM 2 — "aprender continuamente"
 headline: UM | APRENDER SEM PARAR
 hook: Sem memória persistente, tudo recomeça {do zero a cada vez}
-An empty server room aisle with a single rack running, cold blue practical light, wide cinematic still, no labels
+An empty server room aisle with a single rack running, cold blue practical light, wide cARCKHÉtic still, no labels
 
 IMAGEM 3 — "transferir conhecimento entre contextos"
 headline: DOIS | TRANSFERIR CONTEXTO
@@ -58,10 +58,10 @@ headline: CADA UM DELES | É CONSTRUÍVEL HOJE
 hook: Em escala menor, os quatro cabem {no que já existe}
 A developer's desk with a small running rack of hardware beside a laptop in a home workshop, night, warm practical light, documentary photography, no screen content
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: QUEM ESPERA NêO CONSTRÓI | QUEM CONSTRÓI JÁ ESTÁ
 hook: A vantagem é de quem está {com as mêos no problema}
-A technician working late in a workshop surrounded by partially assembled systems, focused, warm task light, cinematic still
+A technician working late in a workshop surrounded by partially assembled systems, focused, warm task light, cARCKHÉtic still
 
 ### ESTRUTURA
-Dor (esperar o modelo resolver e ficar só testando ferramenta) → possibilidade (construir hoje, em escala menor, os quatro requisitos) → demonstraçêo (os quatro requisitos e a briga das previsões) → nome da coisa (é arquitetura, nêo tamanho de modelo) → CTA gratuito (trilha FEA-IA — Engenharia de Agentes no inema.club) → frase-regra final.
+Dor (esperar o modelo resolver e ficar só testando ferramenta) → possibilidade (construir hoje, em escala menor, os quatro requisitos) → demonstraçêo (os quatro requisitos e a briga das previsões) → nome da coisa (é arquitetura, nêo tamanho de modelo) → CTA gratuito (trilha FEA-IA — Engenharia de Agentes no ARCKHÉ AI) → frase-regra final.

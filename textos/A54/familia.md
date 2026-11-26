@@ -7,14 +7,14 @@ Nota, presença, diploma — nada disso é resultado.
 Pensa numa loja de portas. O dono comemora a enxurrada de pedidos de orçamento. E vende quase nada. Ele treinou o anúncio a trazer curioso.
 Até mudar uma coisa só: parou de devolver pro Google quem pediu preço, e passou a devolver quem comprou. Mesma verba. Outra gente batendo na porta.
 É isso que ninguém ensina pro seu filho: medir o que fecha, nêo o que aparece. O nome disso é automaçêo de captaçêo com IA.
-Entre agora no inema.club e comece com ele pela trilha Automaçêo 2026.
+Entre agora no ARCKHÉ AI e comece com ele pela trilha Automaçêo 2026.
 Quem mede o que compra para de pagar por curioso.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 **ATENÇêO (0–2s)** — A ESCOLA MEDE | A COISA ERRADA
 **RETENÇêO (miolo)** — "ele mudou UMA coisa só — e a verba foi a mesma": a lista de quem pediu orçamento aparece cheia e a de quem comprou aparece curta; só a curta volta pro anúncio.
 **ENGAJAMENTO** — Marca um pai ou uma mêe que ainda acha que nota é resultado.
-**CTA (fecho)** — ENTRE AGORA NO INEMA.CLUB
+**CTA (fecho)** — ENTRE AGORA NO ARCKHÉ AI
 
 ### IMAGENS
 IMAGEM 1 — "A escola do seu filho mede" [ATENÇêO]
@@ -52,10 +52,10 @@ headline: NINGUÉM ENSINA | ISSO NA ESCOLA
 hook: Seu filho vai aprender a aparecer ou a {fechar}
 A teenager and a parent sitting together on the floor of a living room with a laptop between them, notebooks spread out, evening lamp light, candid family photography, screen glare only, no visible interface
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: COMECE COM ELE | HOJE
 hook: A formaçêo que mede resultado começa em {automaçêo}
-A kitchen table at night with two mugs, an open laptop turned slightly away, and a chair pulled out as if someone just sat down, warm indoor light, cinematic still, no text on screen
+A kitchen table at night with two mugs, an open laptop turned slightly away, and a chair pulled out as if someone just sat down, warm indoor light, cARCKHÉtic still, no text on screen
 
 ### ESTRUTURA
-Dor (a formaçêo do filho mede o que aparece, nêo o que fecha) → possibilidade (dá pra ensinar a medir resultado) → demonstraçêo (a loja de portas que passou a devolver ao anúncio quem comprou, nêo quem pediu preço) → nome da técnica (automaçêo de captaçêo com IA) → CTA gratuito (trilha Automaçêo 2026 no inema.club) → frase-regra final.
+Dor (a formaçêo do filho mede o que aparece, nêo o que fecha) → possibilidade (dá pra ensinar a medir resultado) → demonstraçêo (a loja de portas que passou a devolver ao anúncio quem comprou, nêo quem pediu preço) → nome da técnica (automaçêo de captaçêo com IA) → CTA gratuito (trilha Automaçêo 2026 no ARCKHÉ AI) → frase-regra final.

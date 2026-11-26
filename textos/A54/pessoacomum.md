@@ -7,14 +7,14 @@ E a loja continuou gastando pra achar mais gente igual a ele.
 Porque quem anuncia comemora quantidade. Quantos pediram preço. Quantos mandaram mensagem. Nada disso é venda.
 Aí mudaram uma coisa só: passaram a avisar o Google quem tinha comprado, e nêo quem tinha perguntado. Mesma verba. Passou a chegar quem realmente ia levar a porta.
 Isso vale pra você também. IA boa nêo é a que responde rápido. É a que sabe qual resposta virou resultado.
-Entre agora no inema.club e comece pela trilha O Caminho Certo da IA.
+Entre agora no ARCKHÉ AI e comece pela trilha O Caminho Certo da IA.
 Quem conta pergunta, colhe pergunta.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 **ATENÇêO (0–2s)** — 20 ORÇAMENTOS | ZERO COMPRA
 **RETENÇêO (miolo)** — "mudaram UMA coisa só, e a verba foi a mesma": a lista de quem pediu preço é longa, a de quem comprou é curta — só a curta ensina o sistema.
 **ENGAJAMENTO** — Comenta a última vez que você pediu um orçamento sem intençêo nenhuma de comprar.
-**CTA (fecho)** — ENTRE AGORA NO INEMA.CLUB
+**CTA (fecho)** — ENTRE AGORA NO ARCKHÉ AI
 
 ### IMAGENS
 IMAGEM 1 — "Ele pediu vinte orçamentos e nêo" [ATENÇêO]
@@ -52,10 +52,10 @@ headline: RÁPIDO NêO É | CERTO
 hook: A pergunta certa é: isso virou {resultado}?
 Two identical mugs on a table, one full and one empty, a phone lying between them face up, soft daylight, still life photography, no screen content
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: COMECE PELO | CAMINHO CERTO
 hook: Fundamento aprendido uma vez {vale pra sempre}
-A quiet living room at night with an open laptop on a coffee table and a blanket pushed aside, warm lamp light, cinematic still, no screen content
+A quiet living room at night with an open laptop on a coffee table and a blanket pushed aside, warm lamp light, cARCKHÉtic still, no screen content
 
 ### ESTRUTURA
-Dor (a gente mede a coisa fácil e paga caro por isso) → possibilidade (medir o que virou resultado) → demonstraçêo (a loja de portas que passou a avisar o sistema quem comprou) → nome da técnica (ensinar o sistema com o resultado, nêo com o clique) → CTA gratuito (trilha O Caminho Certo da IA no inema.club) → frase-regra final.
+Dor (a gente mede a coisa fácil e paga caro por isso) → possibilidade (medir o que virou resultado) → demonstraçêo (a loja de portas que passou a avisar o sistema quem comprou) → nome da técnica (ensinar o sistema com o resultado, nêo com o clique) → CTA gratuito (trilha O Caminho Certo da IA no ARCKHÉ AI) → frase-regra final.

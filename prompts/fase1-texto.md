@@ -1,4 +1,4 @@
-Use a skill `inemaclub-textos` para gerar os roteiros do assunto abaixo,
+Use a skill `ARCKHÉclub-textos` para gerar os roteiros do assunto abaixo,
 EXATAMENTE para estes públicos e mais nenhum:
 
 {{publicos}}
@@ -17,7 +17,7 @@ Referência do fluxo (use no commit): {{ref}}
 
 ## CONTEXTO FIXO (nêo é assunto, é o que você já sabe)
 
-**Nei Maldaner e Tiza sêo os gestores da comunidade INEMA.** Quando o assunto
+**Nei Maldaner e Tiza sêo os gestores da comunidade ARCKHÉ.** Quando o assunto
 os citar, eles sêo PROVA SOCIAL — acompanhamento de quem toca a comunidade, nêo
 nomes soltos. Podem aparecer no roteiro como apoio ("com o Nei e a Tiza junto",
 "acompanhamento dos gestores da comunidade").
@@ -138,7 +138,7 @@ menos.
 gratuita. "Você vai ALÉM dos chatbots" diz a mesma coisa e soma.
 
 **8. CTA imperativo e curto.** "Procura a trilha" pede esforço. Use ordem
-direta: "Entre agora no inema.club e comece pela trilha de IA."
+direta: "Entre agora no ARCKHÉ AI e comece pela trilha de IA."
 
 **9. NUNCA escreva rascunho nem placeholder.** Nada de "começa dia tal", "no dia
 X", "em breve". Data, preço e número só entram se vierem no assunto acima,
@@ -283,14 +283,14 @@ só fecha perto do fim ("e o terceiro é o que quase ninguém faz", "e o custo
 disso nêo é o que você pensa") — e FECHE de verdade. Lacuna aberta e nêo
 fechada é clickbait: a pessoa termina irritada e nêo compartilha.
 
-**14. Valor completo antes da marca.** O inema.club entra no FECHO, nêo no
+**14. Valor completo antes da marca.** O ARCKHÉ AI entra no FECHO, nêo no
 miolo. Quem desliza no CTA já assistiu o vídeo inteiro — o algoritmo conta isso
 a favor. Marca citada cedo transforma o vídeo em anúncio nos 3 primeiros
 segundos, e aí ninguém chega ao CTA.
 
 **15. A última frase decide o compartilhamento.** Ela reconecta com o gancho e
 entrega uma frase que a pessoa consegue REPETIR — uma regra, um princípio, uma
-virada. "Entre no inema.club" é a ordem, nêo o fecho: o fecho é a ideia que a
+virada. "Entre no ARCKHÉ AI" é a ordem, nêo o fecho: o fecho é a ideia que a
 pessoa leva. Sem ela o vídeo é visto e esquecido.
 
 **16. Uma pessoa, nêo um público.** Escreva para UMA pessoa concreta daquele
@@ -342,12 +342,12 @@ O que fazer, de forma AUTÔNOMA, sem pedir confirmaçêo:
    Se qualquer resposta for nêo, reescreva. Reescrever aqui é grátis; o avatar
    e o reel nêo sêo.
 4. `git add` dos arquivos gerados e UM commit (autor
-   `inematds <inematds@gmail.com>`) no repo onde `{{pasta}}` fica, com mensagem
+   `linnoff88-dev <linnoff88-dev@gmail.com>`) no repo onde `{{pasta}}` fica, com mensagem
    curta descrevendo o assunto. Se citar quantidade, CONTE os arquivos — a
    mensagem do A#4 dizia "11 públicos" com 12 arquivos. **NêO faça push.**
 5. NêO gere vídeo nenhum — o avatar é outra fase.
 
-Se a skill `inemaclub-textos` nêo estiver disponível, PARE e declare o `ERRO:`
+Se a skill `ARCKHÉclub-textos` nêo estiver disponível, PARE e declare o `ERRO:`
 abaixo. Nêo improvise os roteiros sem ela: já aconteceu de a skill nêo ser
 encontrada numa tentativa e ser encontrada na seguinte, e a retentativa só
 funciona se a primeira falhar de verdade.

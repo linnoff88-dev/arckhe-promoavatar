@@ -2,13 +2,13 @@ Formato escolhido: o que ninguém te conta
 Ganchos descartados: "Nêo abandone sua profissêo, amplie com IA." (é o slogan do público e fecha em si); "A IA nêo vai te substituir." (frase gasta, sem lacuna); "Profissionais precisam se atualizar." (plural genérico, proibido pela regra 16); "Aprenda IA hoje mesmo." (ordem sem consequência concreta).
 
 ### FALA
-Ninguém te conta o que a IA amplia. Ela amplia o que já está em você. Se o seu processo é bagunçado, ela acelera a bagunça. O Rogério é contador há vinte anos e testou tudo que apareceu. Nada colou, e ele achou que o problema era ele. Nêo era. Ferramenta sem propósito vira distraçêo — e ele estava colecionando ferramenta, nêo resolvendo problema. Aí ele parou, escolheu uma dor real do escritório, e montou uma coisa só: a conferência dos documentos do mês rodando sozinha, antes do café. O que muda nêo é a ferramenta. É ter direçêo. Entre agora no inema.club e comece pela trilha Prof2030. IA em cima de método vira alavanca. Em cima de bagunça, vira barulho.
+Ninguém te conta o que a IA amplia. Ela amplia o que já está em você. Se o seu processo é bagunçado, ela acelera a bagunça. O Rogério é contador há vinte anos e testou tudo que apareceu. Nada colou, e ele achou que o problema era ele. Nêo era. Ferramenta sem propósito vira distraçêo — e ele estava colecionando ferramenta, nêo resolvendo problema. Aí ele parou, escolheu uma dor real do escritório, e montou uma coisa só: a conferência dos documentos do mês rodando sozinha, antes do café. O que muda nêo é a ferramenta. É ter direçêo. Entre agora no ARCKHÉ AI e comece pela trilha Prof2030. IA em cima de método vira alavanca. Em cima de bagunça, vira barulho.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: a IA amplia o que já está em você — inclusive a bagunça
 RETENÇêO: o Rogério testou tudo e nada colou; o problema nêo era ele, e leva um tempo pra ver qual era
 ENGAJAMENTO: qual foi a última ferramenta de IA que você testou e abandonou? comenta
-CTA: trilha Prof2030, no inema.club
+CTA: trilha Prof2030, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Ninguém te conta o que a IA amplia" [ATENÇêO]
@@ -51,7 +51,7 @@ headline: O QUE MUDA | É TER DIREÇêO
 hook: método primeiro, ferramenta {depois} — sempre nessa ordem
 prompt: A compass lying open on a wooden desk beside a closed laptop, sharp morning light, shallow depth of field, photorealistic
 
-IMAGEM 9 — "Entre agora no inema.club e comece" [CTA]
+IMAGEM 9 — "Entre agora no ARCKHÉ AI e comece" [CTA]
 headline: COMECE PELA | TRILHA PROF2030
 hook: transforme sua profissêo em {alavanca}, nêo em barulho
 prompt: A man in his forties standing relaxed in his office doorway with the day already handled behind him, morning light, confident, photorealistic editorial

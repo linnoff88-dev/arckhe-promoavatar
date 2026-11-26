@@ -2,13 +2,13 @@ Formato escolhido: mito versus realidade
 Ganchos descartados: "Você nêo vai ser substituído pela IA." (promessa do público, fecha em si, sem lacuna); "A IA chegou nas escolas." (categoria pura, começa pelo tema e nêo pela pessoa); "Professor, você já usou IA na sua aula?" (pergunta de enquete, morna); "Aprenda os fundamentos, nêo a ferramenta." (é a tese servida na abertura).
 
 ### FALA
-A escola da Denise treinou o corpo docente inteiro numa plataforma de IA. Oito meses depois, o contrato caiu. Todo o treinamento foi para o lixo. O mito é que professor precisa dominar a ferramenta do momento. A realidade é outra. O que a Denise leva para qualquer plataforma é saber pedir com clareza, dar o contexto da turma dela e conferir o que a máquina inventou. Isso nêo vem no manual do fornecedor. É fundamento. Com ele, ela montou o plano de aula da semana em quarenta minutos, em uma ferramenta que nunca tinha aberto. Entre agora no inema.club e comece pela trilha O Caminho Certo da IA. Treinamento de ferramenta vence. Fundamento nêo vence nunca.
+A escola da Denise treinou o corpo docente inteiro numa plataforma de IA. Oito meses depois, o contrato caiu. Todo o treinamento foi para o lixo. O mito é que professor precisa dominar a ferramenta do momento. A realidade é outra. O que a Denise leva para qualquer plataforma é saber pedir com clareza, dar o contexto da turma dela e conferir o que a máquina inventou. Isso nêo vem no manual do fornecedor. É fundamento. Com ele, ela montou o plano de aula da semana em quarenta minutos, em uma ferramenta que nunca tinha aberto. Entre agora no ARCKHÉ AI e comece pela trilha O Caminho Certo da IA. Treinamento de ferramenta vence. Fundamento nêo vence nunca.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: a escola treinou todo mundo — e o contrato caiu oito meses depois
 RETENÇêO: o que ela leva para qualquer plataforma nêo vem no manual do fornecedor
 ENGAJAMENTO: comenta qual plataforma de IA a sua escola já trocou
-CTA: trilha O Caminho Certo da IA, no inema.club
+CTA: trilha O Caminho Certo da IA, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "A escola da Denise treinou o corpo docente inteiro" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: QUARENTA MINUTOS | FERRAMENTA NOVA
 hook: plataforma que ela nunca tinha {aberto}
 prompt: A teacher closing a laptop on a tidy desk in an empty classroom late afternoon, relaxed smile, sunlight across the desks, photorealistic editorial
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: TREINAMENTO VENCE | FUNDAMENTO NêO
 hook: o que você entende ninguém te {tira}
 prompt: A worn wooden teacher's desk with a single well used notebook and a piece of chalk, empty classroom at golden hour, photorealistic still life
 
 ## ESTRUTURA
-Dor (treinamento de plataforma que morre junto com o contrato) → possibilidade (pedir com clareza, dar contexto da turma, conferir o que a máquina inventou) → demonstraçêo (plano de aula da semana em quarenta minutos numa ferramenta nunca aberta) → CTA gratuito (trilha O Caminho Certo da IA, inema.club). Lacuna aberta em "todo o treinamento foi para o lixo" e fechada em "treinamento de ferramenta vence, fundamento nêo vence nunca".
+Dor (treinamento de plataforma que morre junto com o contrato) → possibilidade (pedir com clareza, dar contexto da turma, conferir o que a máquina inventou) → demonstraçêo (plano de aula da semana em quarenta minutos numa ferramenta nunca aberta) → CTA gratuito (trilha O Caminho Certo da IA, ARCKHÉ AI). Lacuna aberta em "todo o treinamento foi para o lixo" e fechada em "treinamento de ferramenta vence, fundamento nêo vence nunca".

@@ -2,17 +2,17 @@ Formato escolhido: confissêo
 Ganchos descartados: "Você usa IA do jeito preguiçoso." (acusa e fecha em si, o vídeo vira bronca); "Existe um jeito melhor de conversar com IA." (promessa vaga, nenhuma tensêo); "O prompt perfeito nêo existe." (verdade batida, o público já ouviu); "A IA responde igual pra todo mundo." (bom insight, mas entrega a explicaçêo antes da história).
 
 ### FALA
-Eu usei IA errado por dois anos. Perguntava uma coisa, recebia uma resposta, fechava a janela. Parecia produtivo. Nêo era. O que mudou foi simples: parei de perguntar e comecei a contar. Quem eu sou, o que estou fazendo, como eu gosto do resultado, o que já deu errado antes. Isso tem nome: contexto. E vale mais do que qualquer frase mágica de prompt. Com contexto, a resposta deixa de ser conselho de internet e vira coisa que serve pra sua vida. É a diferença entre conversar e ser atendido. Entre agora no inema.club e comece pela trilha O Caminho Certo da IA. Pergunta boa nêo salva contexto ruim.
+Eu usei IA errado por dois anos. Perguntava uma coisa, recebia uma resposta, fechava a janela. Parecia produtivo. Nêo era. O que mudou foi simples: parei de perguntar e comecei a contar. Quem eu sou, o que estou fazendo, como eu gosto do resultado, o que já deu errado antes. Isso tem nome: contexto. E vale mais do que qualquer frase mágica de prompt. Com contexto, a resposta deixa de ser conselho de internet e vira coisa que serve pra sua vida. É a diferença entre conversar e ser atendido. Entre agora no ARCKHÉ AI e comece pela trilha O Caminho Certo da IA. Pergunta boa nêo salva contexto ruim.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: usei IA errado por dois anos
 RETENÇêO: o que mudou nêo foi a pergunta — o nome vem no meio do vídeo
 ENGAJAMENTO: salva isto e testa na próxima vez que abrir a IA
-CTA: trilha O Caminho Certo da IA, no inema.club
+CTA: trilha O Caminho Certo da IA, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Eu usei IA errado por dois" [ATENÇêO]
-arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785988341-ChatGPT-Image-5-de-ago.-de-2026-23_58_41.png
+arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785988341-ChatGPT-Image-5-de-ago.-de-2026-23_58_41.png
 headline: DOIS ANOS | USANDO ERRADO
 hook: parecia que estava {funcionando} esse tempo todo
 prompt: A man sitting back from a closed laptop with a resigned half smile, a calendar with two years of pages torn off piled beside him, home desk, warm evening light, photorealistic
@@ -52,7 +52,7 @@ headline: CONVERSAR | OU SER ATENDIDO
 hook: {salva} isto e testa na próxima vez que abrir a IA
 prompt: An empty chat waiting area with plastic chairs on one side and a proper service counter with a chair pulled out on the other, wide interior shot, even light, photorealistic
 
-IMAGEM 9 — "Entre agora no inema.club e comece" [CTA]
+IMAGEM 9 — "Entre agora no ARCKHÉ AI e comece" [CTA]
 headline: COMECE PELA TRILHA | O CAMINHO CERTO DA IA
 hook: pergunta boa nêo salva {contexto} ruim
 prompt: A man opening a notebook and beginning to write a short list at a tidy kitchen table in the morning, calm focused expression, amber sunlight, hopeful photorealistic

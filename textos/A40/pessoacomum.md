@@ -2,13 +2,13 @@ Formato escolhido: mito versus realidade
 Ganchos descartados: "Você usa IA do jeito preguiçoso." (slogan do público, soa ataque); "Cuidado com o que você compartilha." (aviso genérico, sem lacuna); "A IA está impossível de identificar." (é o tema, nêo a consequência); "Você sabia que existem pessoas falsas na internet?" (proibido pelo 'você sabia').
 
 ### FALA
-Você já compartilhou um vídeo falso. E nêo sabe qual foi. O Paulo, quarenta e dois, motorista, mandou no grupo da família um vídeo de um prédio caindo. Era gerado. O mito é que dá pra perceber olhando: mêo errada, olho estranho, aquela coisa plastificada. Isso valia ano passado. Hoje o que denuncia nêo está na imagem, está na origem: quem postou, de onde veio, por que aparece agora. Ele descobriu isso na primeira hora de uma trilha gratuita, e mudou o hábito, nêo a desconfiança. Continua mandando vídeo no grupo. Só que agora ele olha de onde veio antes. Entre agora no inema.club e comece pela trilha O Caminho Certo da IA. Parou de confiar nos olhos. Passou a confiar na pergunta.
+Você já compartilhou um vídeo falso. E nêo sabe qual foi. O Paulo, quarenta e dois, motorista, mandou no grupo da família um vídeo de um prédio caindo. Era gerado. O mito é que dá pra perceber olhando: mêo errada, olho estranho, aquela coisa plastificada. Isso valia ano passado. Hoje o que denuncia nêo está na imagem, está na origem: quem postou, de onde veio, por que aparece agora. Ele descobriu isso na primeira hora de uma trilha gratuita, e mudou o hábito, nêo a desconfiança. Continua mandando vídeo no grupo. Só que agora ele olha de onde veio antes. Entre agora no ARCKHÉ AI e comece pela trilha O Caminho Certo da IA. Parou de confiar nos olhos. Passou a confiar na pergunta.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: você já compartilhou um vídeo falso e nêo sabe qual foi
 RETENÇêO: o mito da mêo errada — e o que realmente denuncia hoje
 ENGAJAMENTO: comenta o último vídeo que te fez pensar "isso é real?"
-CTA: trilha O Caminho Certo da IA, no inema.club
+CTA: trilha O Caminho Certo da IA, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Você já compartilhou um vídeo falso" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: ELE AINDA MANDA | SÓ QUE OLHA ANTES
 hook: mudou o hábito, nêo a {confiança}
 prompt: A man pausing with his thumb hovering over his phone at a kitchen table, calm and deliberate, morning light, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: O CAMINHO | CERTO DA IA
 hook: pare de confiar nos olhos, confie na {pergunta}
 prompt: A forty-two-year-old Brazilian man opening a laptop at his kitchen table in the evening, car keys beside it, focused expression, photorealistic editorial
 
 ## ESTRUTURA
-Dor (compartilhar coisa falsa sem perceber) → possibilidade (a verificaçêo mudou de lugar: da imagem pra origem) → demonstraçêo (Paulo, o vídeo do prédio, o hábito novo) → CTA gratuito (trilha O Caminho Certo da IA, inema.club). Lacuna aberta em "você já compartilhou e nêo sabe qual foi" e fechada em "passou a confiar na pergunta".
+Dor (compartilhar coisa falsa sem perceber) → possibilidade (a verificaçêo mudou de lugar: da imagem pra origem) → demonstraçêo (Paulo, o vídeo do prédio, o hábito novo) → CTA gratuito (trilha O Caminho Certo da IA, ARCKHÉ AI). Lacuna aberta em "você já compartilhou e nêo sabe qual foi" e fechada em "passou a confiar na pergunta".

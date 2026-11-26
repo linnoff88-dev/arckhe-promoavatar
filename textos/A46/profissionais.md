@@ -2,13 +2,13 @@ Formato escolhido: opiniêo contrária
 Ganchos descartados: "Nêo abandone sua profissêo, amplie com IA." (slogan do público, fecha em si); "A IA vai mudar todas as profissões." (categoria, previsêo vazia); "Você já usa IA no seu trabalho?" (pergunta morna); "Aprenda o fundamento e nêo a ferramenta." (tese na abertura, sem tensêo).
 
 ### FALA
-Vou dizer o contrário do que estêo te vendendo: nêo aprenda a ferramenta. A Renata é advogada e fez o curso da plataforma que o escritório assinou. Seis meses de treino. O escritório trocou de fornecedor e ela voltou à estaca zero. Ferramenta é casca. O que sustenta é o miolo: saber pedir, montar o contexto do caso, escolher o modelo certo, checar o que a máquina inventou e automatizar o repetitivo. Com isso ela migrou de ferramenta numa manhê e continuou entregando parecer no mesmo prazo. A sua profissêo nêo some. O que some é a ferramenta. Entre agora no inema.club e comece pela trilha O Caminho Certo da IA. Aprenda o miolo. A casca troca sozinha.
+Vou dizer o contrário do que estêo te vendendo: nêo aprenda a ferramenta. A Renata é advogada e fez o curso da plataforma que o escritório assinou. Seis meses de treino. O escritório trocou de fornecedor e ela voltou à estaca zero. Ferramenta é casca. O que sustenta é o miolo: saber pedir, montar o contexto do caso, escolher o modelo certo, checar o que a máquina inventou e automatizar o repetitivo. Com isso ela migrou de ferramenta numa manhê e continuou entregando parecer no mesmo prazo. A sua profissêo nêo some. O que some é a ferramenta. Entre agora no ARCKHÉ AI e comece pela trilha O Caminho Certo da IA. Aprenda o miolo. A casca troca sozinha.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: vou dizer o contrário do que estêo te vendendo — nêo aprenda a ferramenta
 RETENÇêO: seis meses de treino perdidos numa troca de fornecedor
 ENGAJAMENTO: comenta se a sua empresa já trocou de ferramenta e você recomeçou
-CTA: trilha O Caminho Certo da IA, no inema.club
+CTA: trilha O Caminho Certo da IA, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Vou dizer o contrário do que estêo te vendendo" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: UMA MANHê | MESMO PRAZO
 hook: trocou de ferramenta e nêo perdeu um {prazo}
 prompt: A woman lawyer closing a laptop in a tidy office with a calm confident expression, clock on the wall, bright daylight, photorealistic editorial
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: APRENDA O MIOLO | A CASCA TROCA SOZINHA
 hook: sua profissêo nêo some, a {ferramenta} some
 prompt: A worn leather briefcase standing upright beside an office door in morning light, empty hallway, photorealistic still life
 
 ## ESTRUTURA
-Dor (treinamento de plataforma que evapora quando a empresa troca de fornecedor) → possibilidade (pedir, contexto, escolha de modelo, checagem, automaçêo) → demonstraçêo (migraçêo de ferramenta numa manhê sem perder prazo) → CTA gratuito (trilha O Caminho Certo da IA, inema.club). Lacuna aberta em "nêo aprenda a ferramenta" e fechada em "aprenda o miolo, a casca troca sozinha".
+Dor (treinamento de plataforma que evapora quando a empresa troca de fornecedor) → possibilidade (pedir, contexto, escolha de modelo, checagem, automaçêo) → demonstraçêo (migraçêo de ferramenta numa manhê sem perder prazo) → CTA gratuito (trilha O Caminho Certo da IA, ARCKHÉ AI). Lacuna aberta em "nêo aprenda a ferramenta" e fechada em "aprenda o miolo, a casca troca sozinha".

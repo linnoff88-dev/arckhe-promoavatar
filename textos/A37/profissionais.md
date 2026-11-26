@@ -2,13 +2,13 @@ Formato escolhido: opiniêo contrária
 Ganchos descartados: "Nêo abandone sua profissêo." (slogan do público, fecha em si); "A IA nêo vai te substituir." (consolo morno e batido); "Aprenda a usar IA no trabalho." (ordem sem tensêo); "O mercado está mudando rápido." (categoria).
 
 ### FALA
-Você nêo precisa de um prompt melhor. Precisa parar de esconder o seu trabalho da IA. A Renata é advogada, doze anos, e reclamava que a IA escrevia genérico. Escrevia mesmo. Ela mandava três linhas e esperava o padrêo dela. Aí montou uma pasta doc dentro do projeto, com modelos antigos, pesquisas e prints do jeito que ela redige. A partir dali a IA passou a trabalhar dentro do critério dela, e ela revisava em vez de reescrever. Isso é vibe coding: intençêo mais contexto, nêo prompt. Entre agora no inema.club e comece pela trilha FEC - Formaçêo de Engenharia de Contexto. A IA nêo substitui sua profissêo. Ela copia a que você entregar.
+Você nêo precisa de um prompt melhor. Precisa parar de esconder o seu trabalho da IA. A Renata é advogada, doze anos, e reclamava que a IA escrevia genérico. Escrevia mesmo. Ela mandava três linhas e esperava o padrêo dela. Aí montou uma pasta doc dentro do projeto, com modelos antigos, pesquisas e prints do jeito que ela redige. A partir dali a IA passou a trabalhar dentro do critério dela, e ela revisava em vez de reescrever. Isso é vibe coding: intençêo mais contexto, nêo prompt. Entre agora no ARCKHÉ AI e comece pela trilha FEC - Formaçêo de Engenharia de Contexto. A IA nêo substitui sua profissêo. Ela copia a que você entregar.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: você nêo precisa de um prompt melhor
 RETENÇêO: por que a IA escreve genérico para quem tem doze anos de carreira
 ENGAJAMENTO: comenta a sua profissêo e eu digo o que a IA precisa saber dela
-CTA: trilha FEC - Formaçêo de Engenharia de Contexto, no inema.club
+CTA: trilha FEC - Formaçêo de Engenharia de Contexto, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Você nêo precisa de um prompt melhor" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: INTENÇêO | MAIS CONTEXTO
 hook: método vale mais que {ferramenta}
 prompt: An architect's table with rolled plans and a scale model of a building, ordered and deliberate, daylight, photorealistic, no legible drawings
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: ENGENHARIA | DE CONTEXTO
 hook: a IA copia a profissêo que você {entregar}
 prompt: A professional's hands opening a laptop beside a tabbed binder on a tidy office desk at sunrise, photorealistic, no legible text
 
 ## ESTRUTURA
-Dor (a IA entrega genérico para quem tem carreira) → possibilidade (o problema é contexto retido, nêo a profissêo) → demonstraçêo (pasta doc com modelos e critério, revisar em vez de reescrever) → CTA gratuito (trilha FEC - Formaçêo de Engenharia de Contexto, inema.club). Lacuna aberta em "nêo precisa de prompt melhor" e fechada em "ela copia a que você entregar".
+Dor (a IA entrega genérico para quem tem carreira) → possibilidade (o problema é contexto retido, nêo a profissêo) → demonstraçêo (pasta doc com modelos e critério, revisar em vez de reescrever) → CTA gratuito (trilha FEC - Formaçêo de Engenharia de Contexto, ARCKHÉ AI). Lacuna aberta em "nêo precisa de prompt melhor" e fechada em "ela copia a que você entregar".

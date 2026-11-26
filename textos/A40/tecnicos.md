@@ -2,13 +2,13 @@ Formato escolhido: erro comum
 Ganchos descartados: "Pare de testar ferramentas e construa sistemas." (slogan do público, fecha em si); "A IA está impossível de identificar." (é o tema, nêo a dor técnica); "Você nêo sabe montar um pipeline de vídeo." (ataque, e vago); "Vídeo com IA é o próximo passo." (previsêo morna, sem lacuna).
 
 ### FALA
-O gargalo nunca foi o modelo. O Diego testou seis geradores de vídeo em um mês e nêo entregou nada. Cada um dava uma cena boa e trinta ruins, e ele recomeçava do zero. O que faltava nêo era modelo melhor. Era pipeline: uma cena descrita em arquivo, semente fixa, render em fila, revisêo automática do que saiu fora do padrêo e reprocessamento só do que falhou. Ele montou isso em um fim de semana e passou de uma cena por dia pra quarenta consistentes. Consistência é o produto. É por isso que existe personagem sintético com meses de conteúdo, e nêo é sorte, é sistema. Entre agora no inema.club e comece pela trilha Remotion, Vídeo Programático com React. Nêo caça modelo. Constrói esteira.
+O gargalo nunca foi o modelo. O Diego testou seis geradores de vídeo em um mês e nêo entregou nada. Cada um dava uma cena boa e trinta ruins, e ele recomeçava do zero. O que faltava nêo era modelo melhor. Era pipeline: uma cena descrita em arquivo, semente fixa, render em fila, revisêo automática do que saiu fora do padrêo e reprocessamento só do que falhou. Ele montou isso em um fim de semana e passou de uma cena por dia pra quarenta consistentes. Consistência é o produto. É por isso que existe personagem sintético com meses de conteúdo, e nêo é sorte, é sistema. Entre agora no ARCKHÉ AI e comece pela trilha Remotion, Vídeo Programático com React. Nêo caça modelo. Constrói esteira.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: o gargalo nunca foi o modelo
 RETENÇêO: as cinco peças do pipeline que ele montou num fim de semana
 ENGAJAMENTO: comenta quantos geradores você já testou sem entregar nada
-CTA: trilha Remotion — Vídeo Programático com React, no inema.club
+CTA: trilha Remotion — Vídeo Programático com React, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "O gargalo nunca foi o modelo" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: NêO É SORTE | É SISTEMA
 hook: meses de conteúdo saindo de uma {esteira}
 prompt: A long calendar wall grid fully filled with small identical printed thumbnails, a person stepping back to look at it, office daylight, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: VÍDEO | PROGRAMÁTICO
 hook: nêo caça modelo, constrói {esteira}
 prompt: A young Brazilian developer opening a laptop at a clean home office desk at dawn, mechanical keyboard and notebook beside it, focused, photorealistic editorial
 
 ## ESTRUTURA
-Dor (testar geradores sem entregar nada) → possibilidade (o ganho está no pipeline, nêo no modelo) → demonstraçêo (Diego, cinco peças de esteira, de uma cena por dia para quarenta consistentes) → CTA gratuito (trilha Remotion — Vídeo Programático com React, inema.club). Lacuna aberta em "o gargalo nêo é o modelo" e fechada em "constrói esteira".
+Dor (testar geradores sem entregar nada) → possibilidade (o ganho está no pipeline, nêo no modelo) → demonstraçêo (Diego, cinco peças de esteira, de uma cena por dia para quarenta consistentes) → CTA gratuito (trilha Remotion — Vídeo Programático com React, ARCKHÉ AI). Lacuna aberta em "o gargalo nêo é o modelo" e fechada em "constrói esteira".

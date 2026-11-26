@@ -2,13 +2,13 @@ Formato escolhido: erro comum
 Ganchos descartados: "Você usa IA do jeito preguiçoso" (acusaçêo seca, fecha em si) · "Existe um jeito melhor de usar IA" (vago, poderia abrir qualquer vídeo) · "A IA nêo faz milagre" (conclusêo pronta na primeira frase) · "Baixar o aplicativo da moda é perda de tempo" (já entrega a tese inteira)
 
 ### FALA
-O erro é procurar a ferramenta que está viralizando. A Ana faz isso toda semana. Vê um vídeo estourado, pergunta qual aplicativo a pessoa usou, baixa, tenta, nêo sai igual. E ela nunca fez a pergunta certa: por que aquele vídeo prendeu você? Sempre é a mesma coisa. Ele abriu com uma frase que nêo fechava sozinha. Deixou uma curiosidade no ar. Mostrou uma imagem que explica em um segundo. E foi rápido. A ferramenta só amplifica isso. Quando você entende esses fundamentos, qualquer aplicativo serve, inclusive o próximo que inventarem. Entre agora no inema.club e comece pela trilha O Caminho Certo da IA. Ferramenta se troca. Motivo, nêo.
+O erro é procurar a ferramenta que está viralizando. A Ana faz isso toda semana. Vê um vídeo estourado, pergunta qual aplicativo a pessoa usou, baixa, tenta, nêo sai igual. E ela nunca fez a pergunta certa: por que aquele vídeo prendeu você? Sempre é a mesma coisa. Ele abriu com uma frase que nêo fechava sozinha. Deixou uma curiosidade no ar. Mostrou uma imagem que explica em um segundo. E foi rápido. A ferramenta só amplifica isso. Quando você entende esses fundamentos, qualquer aplicativo serve, inclusive o próximo que inventarem. Entre agora no ARCKHÉ AI e comece pela trilha O Caminho Certo da IA. Ferramenta se troca. Motivo, nêo.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 - **ATENÇêO (0–2s)** — O ERRO: PROCURAR | A FERRAMENTA DA VEZ
 - **RETENÇêO (miolo)** — "a pergunta certa" é anunciada cedo e só é respondida depois, em quatro passos curtos
 - **ENGAJAMENTO** — "Comenta o último vídeo que te fez parar. Eu digo qual fundamento te pegou"
-- **CTA (fecho)** — INEMA.CLUB | O CAMINHO CERTO DA IA
+- **CTA (fecho)** — ARCKHÉ AI | O CAMINHO CERTO DA IA
 
 ### IMAGENS
 IMAGEM 1 — "O erro é procurar a ferramenta" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: QUALQUER APP | SERVE
 hook: Inclusive o {próximo} que inventarem
 A hand reaching for one of several different remote controls scattered on a sofa cushion, relaxed and unbothered, living room daylight, documentary photography
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: FERRAMENTA | SE TROCA
 hook: {Motivo}, nêo
 A worn wooden ruler and a modern phone lying side by side on a kitchen table, both in everyday use, warm daylight, documentary photography
 
 ## ESTRUTURA
-Dor (perseguir o aplicativo da moda e o resultado nunca sair igual) → erro nomeado (a pergunta é sobre a ferramenta, nêo sobre o motivo) → desmontagem em quatro passos (frase que nêo fecha, curiosidade no ar, imagem que explica, velocidade) → possibilidade (qualquer ferramenta serve depois disso) → CTA gratuito (inema.club, O Caminho Certo da IA) → fecho repetível ("ferramenta se troca, motivo nêo").
+Dor (perseguir o aplicativo da moda e o resultado nunca sair igual) → erro nomeado (a pergunta é sobre a ferramenta, nêo sobre o motivo) → desmontagem em quatro passos (frase que nêo fecha, curiosidade no ar, imagem que explica, velocidade) → possibilidade (qualquer ferramenta serve depois disso) → CTA gratuito (ARCKHÉ AI, O Caminho Certo da IA) → fecho repetível ("ferramenta se troca, motivo nêo").

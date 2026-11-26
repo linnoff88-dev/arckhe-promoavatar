@@ -91,8 +91,8 @@ Use uma ordem simples.
 
 Exemplos de estrutura:
 
-- Entre no INEMA.club.
-- Conheça o INEMA.pro.
+- Entre no ARCKHÉ AI.
+- Conheça o ARCKHÉ.pro.
 - Acesse o link e comece.
 - Veja os detalhes no link.
 

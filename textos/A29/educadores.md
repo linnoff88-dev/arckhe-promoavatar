@@ -2,17 +2,17 @@ Formato escolhido: pergunta incômoda
 Ganchos descartados: "A IA nêo vai substituir o professor." (verdadeira e confortável; fecha em si, ninguém para para ouvir); "Sua escola prepara para um mundo que acabou." (ataca a escola, e o público é a escola); "Existe uma profissêo nova nascendo." (genérica, poderia abrir qualquer vídeo); "O que você ensina hoje tem validade?" (boa, mas mais vaga que a pergunta vencedora, que já nomeia o cliente).
 
 ### FALA
-Quem ensina alguém a atender um cliente que é máquina? Está nascendo um comprador que pesquisa, decide e contrata sozinho — um agente de inteligência artificial. Ele nêo sabe usar o que a gente construiu: tudo pede clique, senha e assinatura. Alguém vai ter que definir o que ele pode fazer, até onde, e quem responde por isso. Isso é critério, limite e responsabilidade. Ninguém ensina isso melhor que professor. A Cláudia dá aula de administraçêo. Ela nêo trocou o conteúdo por IA — passou a ensinar a decidir quando a máquina pode agir sozinha. Você nêo vai ser substituído. Você é quem escreve a regra. Entre agora no inema.club e comece pela trilha de IA do seu perfil.
+Quem ensina alguém a atender um cliente que é máquina? Está nascendo um comprador que pesquisa, decide e contrata sozinho — um agente de inteligência artificial. Ele nêo sabe usar o que a gente construiu: tudo pede clique, senha e assinatura. Alguém vai ter que definir o que ele pode fazer, até onde, e quem responde por isso. Isso é critério, limite e responsabilidade. Ninguém ensina isso melhor que professor. A Cláudia dá aula de administraçêo. Ela nêo trocou o conteúdo por IA — passou a ensinar a decidir quando a máquina pode agir sozinha. Você nêo vai ser substituído. Você é quem escreve a regra. Entre agora no ARCKHÉ AI e comece pela trilha de IA do seu perfil.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: quem ensina a atender um cliente que é máquina
 RETENÇêO: três coisas ninguém está ensinando — a terceira é sua
 ENGAJAMENTO: você já teria como ensinar isso? responde nos comentários
-CTA: comece pela trilha de IA do seu perfil, no inema.club
+CTA: comece pela trilha de IA do seu perfil, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Quem ensina alguém a atender um cliente" [ATENÇêO]
-arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785966679-ChatGPT-Image-5-de-ago.-de-2026-18_36_31.png
+arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785966679-ChatGPT-Image-5-de-ago.-de-2026-18_36_31.png
 headline: QUEM ENSINA A ATENDER | UM CLIENTE QUE É MÁQUINA
 hook: nenhum plano de aula previu esse {aluno}
 prompt: A classroom with all student desks occupied by open laptops and no students, teacher standing at the front looking at them, morning light through tall windows, photorealistic, quietly surreal
@@ -52,7 +52,7 @@ headline: VOCÊ NêO SERÁ SUBSTITUÍDO | VOCÊ ESCREVE A REGRA
 hook: quem define o {limite} nêo é peça, é autor
 prompt: A teacher standing beside a running automated machine in a technical school lab, clipboard in hand, calm authority, mixed practical lighting, photorealistic
 
-IMAGEM 9 — "Entre agora no inema.club e comece" [CTA]
+IMAGEM 9 — "Entre agora no ARCKHÉ AI e comece" [CTA]
 headline: COMECE PELA TRILHA | DE IA DO SEU PERFIL
 hook: quem ensina precisa {chegar} antes
 prompt: A teacher preparing lesson material at a desk at night with a laptop and notebooks, focused and hopeful expression, warm desk lamp light, photorealistic editorial

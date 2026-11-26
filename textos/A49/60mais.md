@@ -2,13 +2,13 @@ Formato escolhido: confissêo
 Ganchos descartados: "Nunca é tarde para aprender IA" (frase de cartêo, fecha em si) · "Aposentado também usa IA" (óbvio, sem tensêo) · "Sua experiência de vida vale ouro" (elogio, nêo gancho) · "A IA pode te dar uma nova renda" (promessa financeira que o assunto nêo sustenta)
 
 ### FALA
-Dona Neusa desistiu da IA três vezes. E a culpa nêo foi dela. Da primeira, ensinaram um aplicativo. Ele mudou. Da segunda, outro aplicativo. Também mudou. Aos sessenta e oito, ela concluiu que aquilo nêo era para ela. Só que ninguém tinha ensinado a base — e a base é a única coisa ali que nêo muda. Como conversar com a IA. Como explicar direito o que você quer. Como pedir de novo quando vem errado. Isso ela aprendeu numa tarde. Hoje ela usa a mesma base para escrever, pesquisar, organizar receita e contar a história da família. Ferramenta nova? Ela abre e usa. Entre agora no inema.club e comece pela FEP, Engenharia de Prompts. Ninguém é velho demais. Só mal ensinado.
+Dona Neusa desistiu da IA três vezes. E a culpa nêo foi dela. Da primeira, ensinaram um aplicativo. Ele mudou. Da segunda, outro aplicativo. Também mudou. Aos sessenta e oito, ela concluiu que aquilo nêo era para ela. Só que ninguém tinha ensinado a base — e a base é a única coisa ali que nêo muda. Como conversar com a IA. Como explicar direito o que você quer. Como pedir de novo quando vem errado. Isso ela aprendeu numa tarde. Hoje ela usa a mesma base para escrever, pesquisar, organizar receita e contar a história da família. Ferramenta nova? Ela abre e usa. Entre agora no ARCKHÉ AI e comece pela FEP, Engenharia de Prompts. Ninguém é velho demais. Só mal ensinado.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 - **ATENÇêO (0–2s)** — ELA DESISTIU DA IA | TRÊS VEZES
 - **RETENÇêO (miolo)** — contagem das três desistências, com a causa revelada só na terceira: nunca ensinaram a base
 - **ENGAJAMENTO** — "Marca alguém que já disse: isso nêo é para a minha idade"
-- **CTA (fecho)** — INEMA.CLUB | COMECE PELA FEP
+- **CTA (fecho)** — ARCKHÉ AI | COMECE PELA FEP
 
 ### IMAGENS
 IMAGEM 1 — "Dona Neusa desistiu da IA três vezes" [ATENÇêO]
@@ -41,10 +41,10 @@ headline: RECEITA, HISTÓRIA | E O QUE VIER
 hook: A mesma base para {tudo} que ela quer
 An older woman and a young grandchild sitting together looking at old family photographs spread on a table, a laptop open nearby, warm home light, documentary photography
 
-IMAGEM 7 — "Entre agora no inema.club" [CTA]
+IMAGEM 7 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: NINGUÉM É | VELHO DEMAIS
 hook: Só {mal ensinado}
 An older woman's hands confidently holding a tablet she has clearly been using, reading glasses pushed up on her head, relaxed smile, bright window light, documentary photography
 
 ## ESTRUTURA
-Dor (desistiu três vezes, concluiu que IA nêo é para a idade dela) → possibilidade (ninguém ensinou a base, e a base nêo muda) → demonstraçêo (conversar, explicar o que quer, pedir de novo — aprendido numa tarde) → caso de uso do público (escrever, pesquisar, receita, história da família) → CTA gratuito (inema.club, FEP) → fecho repetível ("ninguém é velho demais, só mal ensinado").
+Dor (desistiu três vezes, concluiu que IA nêo é para a idade dela) → possibilidade (ninguém ensinou a base, e a base nêo muda) → demonstraçêo (conversar, explicar o que quer, pedir de novo — aprendido numa tarde) → caso de uso do público (escrever, pesquisar, receita, história da família) → CTA gratuito (ARCKHÉ AI, FEP) → fecho repetível ("ninguém é velho demais, só mal ensinado").

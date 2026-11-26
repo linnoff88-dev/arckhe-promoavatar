@@ -2,13 +2,13 @@ Formato escolhido: pergunta incômoda
 Ganchos descartados: "As formações de hoje nêo preparam seu filho." (é a tese do público, fecha em si); "O futuro chegou." (categoria vazia); "Seu filho usa IA para colar." (acusaçêo, e nêo é a tese); "Prepare seu filho para o mercado." (ordem genérica, sem lacuna).
 
 ### FALA
-Seu filho sabe usar IA. Mas sabe construir com ela? A Cláudia abriu o notebook do filho de dezesseis anos e viu trinta conversas de IA e nenhum projeto. Rápido em pedir, incapaz de organizar. Ela sentou junto e mudou uma coisa: uma pasta doc dentro do projeto, com a pesquisa, o plano e os prints do que ele queria. Aí planejar, fazer, testar. Em cinco dias o menino tinha a primeira versêo de um site próprio, e um jeito de trabalhar que serve pra escola inteira. Entre agora no inema.club e comece pela trilha O Caminho Certo da IA. Usar IA todo mundo aprende sozinho. Organizar é o que se ensina em casa.
+Seu filho sabe usar IA. Mas sabe construir com ela? A Cláudia abriu o notebook do filho de dezesseis anos e viu trinta conversas de IA e nenhum projeto. Rápido em pedir, incapaz de organizar. Ela sentou junto e mudou uma coisa: uma pasta doc dentro do projeto, com a pesquisa, o plano e os prints do que ele queria. Aí planejar, fazer, testar. Em cinco dias o menino tinha a primeira versêo de um site próprio, e um jeito de trabalhar que serve pra escola inteira. Entre agora no ARCKHÉ AI e comece pela trilha O Caminho Certo da IA. Usar IA todo mundo aprende sozinho. Organizar é o que se ensina em casa.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: ele sabe usar IA — mas sabe construir com ela?
 RETENÇêO: trinta conversas abertas e nenhum projeto de pé
 ENGAJAMENTO: marca outro pai ou mêe que precisa ver isto
-CTA: trilha O Caminho Certo da IA, no inema.club
+CTA: trilha O Caminho Certo da IA, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Seu filho sabe usar IA. Mas sabe construir com ela?" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: 5 DIAS | PRIMEIRA VERSêO
 hook: o filho virou quem {constrói}
 prompt: A teenage boy turning a laptop toward his mother at the kitchen table with a proud grin, morning light, photorealistic, no screen content visible
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: O CAMINHO | CERTO DA IA
 hook: usar se aprende sozinho, {organizar} se ensina em casa
 prompt: A parent's and a teenager's hands opening a laptop together beside an organized folder on a kitchen table at sunrise, photorealistic, no legible text
 
 ## ESTRUTURA
-Dor (o filho é rápido na IA e nêo constrói nada) → possibilidade (organizar contexto é o que se ensina em casa) → demonstraçêo (a Cláudia, a pasta doc, planejar-fazer-testar, o site do filho em cinco dias) → CTA gratuito (trilha O Caminho Certo da IA, inema.club). Lacuna aberta em "mas sabe construir com ela?" e fechada em "organizar é o que se ensina em casa".
+Dor (o filho é rápido na IA e nêo constrói nada) → possibilidade (organizar contexto é o que se ensina em casa) → demonstraçêo (a Cláudia, a pasta doc, planejar-fazer-testar, o site do filho em cinco dias) → CTA gratuito (trilha O Caminho Certo da IA, ARCKHÉ AI). Lacuna aberta em "mas sabe construir com ela?" e fechada em "organizar é o que se ensina em casa".

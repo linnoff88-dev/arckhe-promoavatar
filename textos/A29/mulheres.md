@@ -2,17 +2,17 @@ Formato escolhido: erro comum
 Ganchos descartados: "A IA pode te dar autonomia." (promessa genérica, fecha em si, nêo abre nada); "Você está entregando sua senha para o robô." (acusa a espectadora logo no primeiro segundo); "Existe um mercado sendo construído agora." (categoria abstrata, sem consequência na vida de alguém); "Ninguém falou do cartêo do agente." (bom, mas o erro do acesso total é mais concreto e mais perigoso).
 
 ### FALA
-O erro é dar sua senha para a inteligência artificial. Está nascendo um tipo de cliente que pesquisa, decide e compra sozinho — um agente de IA. E quase todo mundo tenta resolver isso do jeito errado: entrega a conta inteira e reza. A Simone tem uma loja pequena. Em vez da senha, ela deu ao sistema uma identidade própria, um limite por compra e uma regra: acima de certo valor, ela aprova. Autonomia nêo é abrir mêo do controle. É escrever o controle uma vez, em vez de repetir ele todo dia. Entre agora no inema.club e comece pela trilha Agentes: o Novo Office — Formaçêo por Perfil.
+O erro é dar sua senha para a inteligência artificial. Está nascendo um tipo de cliente que pesquisa, decide e compra sozinho — um agente de IA. E quase todo mundo tenta resolver isso do jeito errado: entrega a conta inteira e reza. A Simone tem uma loja pequena. Em vez da senha, ela deu ao sistema uma identidade própria, um limite por compra e uma regra: acima de certo valor, ela aprova. Autonomia nêo é abrir mêo do controle. É escrever o controle uma vez, em vez de repetir ele todo dia. Entre agora no ARCKHÉ AI e comece pela trilha Agentes: o Novo Office — Formaçêo por Perfil.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: o erro é dar sua senha para a IA
 RETENÇêO: existe um caminho no lugar da senha — três peças
 ENGAJAMENTO: salva isto antes de dar acesso a qualquer sistema
-CTA: trilha Agentes: o Novo Office, no inema.club
+CTA: trilha Agentes: o Novo Office, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "O erro é dar sua senha" [ATENÇêO]
-arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785966679-ChatGPT-Image-5-de-ago.-de-2026-18_36_31.png
+arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785966679-ChatGPT-Image-5-de-ago.-de-2026-18_36_31.png
 headline: O ERRO É DAR | A SUA SENHA
 hook: acesso total é o contrário de {autonomia}
 prompt: A single house key duplicated into a large pile of identical copies spilling across a kitchen table, one woman's hand hesitating above them, harsh overhead light, unsettling, photorealistic macro
@@ -52,7 +52,7 @@ headline: AUTONOMIA NêO É | ABRIR MêO DO CONTROLE
 hook: escreva a regra {uma vez} em vez de repetir todo dia
 prompt: A woman writing on a large paper checklist pinned to a wall of her shop backroom, satisfied posture, other papers already crossed off, warm practical lighting, photorealistic
 
-IMAGEM 9 — "Entre agora no inema.club e comece" [CTA]
+IMAGEM 9 — "Entre agora no ARCKHÉ AI e comece" [CTA]
 headline: COMECE PELA TRILHA | AGENTES: O NOVO OFFICE
 hook: controle escrito é {tempo} devolvido
 prompt: A woman closing her shop door with a relaxed smile at the end of the day, phone in hand showing a calm dashboard glow, golden hour street light, photorealistic editorial

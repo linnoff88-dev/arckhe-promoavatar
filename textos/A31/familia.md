@@ -2,17 +2,17 @@ Formato escolhido: o que ninguém te conta
 Ganchos descartados: "Prepare seu filho para o futuro." (slogan, fecha em si mesma); "A escola nêo ensina IA." (verdadeira e já batida, sem lacuna); "Seu filho vai competir com máquinas." (medo genérico, sem imagem concreta); "Trinta mil horas de IA para dar ao seu filho." (soa a mim, nêo a ele).
 
 ### FALA
-Ninguém vai ensinar isso ao seu filho. Nem a escola, nem a faculdade que ele vai escolher ano que vem. A Renata descobriu isso olhando a grade do curso: nada sobre construir com inteligência artificial, nada sobre julgar o que a máquina responde. Ela nêo virou professora. Ela pegou trinta mil horas de estudo já testado, já organizado, e sentou com o filho duas noites por semana. Em dois meses ele montou o primeiro assistente que estuda com ele. Nêo é sobre o menino virar programador. É sobre ele nêo chegar no mercado sabendo só obedecer. Entre agora no inema.club e comece pela trilha Prof2030 - O Profissional do Futuro.
+Ninguém vai ensinar isso ao seu filho. Nem a escola, nem a faculdade que ele vai escolher ano que vem. A Renata descobriu isso olhando a grade do curso: nada sobre construir com inteligência artificial, nada sobre julgar o que a máquina responde. Ela nêo virou professora. Ela pegou trinta mil horas de estudo já testado, já organizado, e sentou com o filho duas noites por semana. Em dois meses ele montou o primeiro assistente que estuda com ele. Nêo é sobre o menino virar programador. É sobre ele nêo chegar no mercado sabendo só obedecer. Entre agora no ARCKHÉ AI e comece pela trilha Prof2030 - O Profissional do Futuro.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: ninguém vai ensinar isso ao seu filho
 RETENÇêO: ela viu na grade do curso o que faltava
 ENGAJAMENTO: marca o pai ou a mêe que precisa ver isso
-CTA: trilha Prof2030 - O Profissional do Futuro, no inema.club
+CTA: trilha Prof2030 - O Profissional do Futuro, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Ninguém vai ensinar isso ao seu filho" [ATENÇêO]
-arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785989305-ChatGPT-Image-6-de-ago.-de-2026-00_49_57.png
+arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785989305-ChatGPT-Image-6-de-ago.-de-2026-00_49_57.png
 headline: NINGUÉM VAI ENSINAR | ISSO A ELE
 hook: a lacuna nêo aparece no {boletim}
 prompt: An empty school desk in the front row of a full classroom, all other desks occupied by students facing forward, cold daylight, photorealistic
@@ -52,7 +52,7 @@ headline: NêO É VIRAR | PROGRAMADOR
 hook: é nêo chegar no mercado sabendo só {obedecer}
 prompt: A line of identical uniformed teenagers standing in a school corridor with one stepping out of the line, natural daylight, photorealistic
 
-IMAGEM 9 — "Entre agora no inema.club e comece" [CTA]
+IMAGEM 9 — "Entre agora no ARCKHÉ AI e comece" [CTA]
 headline: COMECE PELA TRILHA | PROF2030
 hook: quem forma em casa nêo espera a {escola} mudar
 prompt: A mother opening a laptop at a kitchen table early in the morning with coffee and a notebook, determined calm expression, golden window light, photorealistic editorial

@@ -8,14 +8,14 @@ Ele nêo foi fazer curso de código. Sentou com uma pessoa de tecnologia e listo
 Cada chatice virou um pedaço de sistema rodando sozinho dentro do escritório dele.
 E ele nêo vende tecnologia pra ninguém. Usa dentro de casa. Hoje atende muito mais gente no mesmo dia.
 Isso tem nome: dupla entre o especialista e o construtor de automaçêo.
-Entre agora no inema.club e comece pela trilha Profissional Liberal Experiente com IA.
+Entre agora no ARCKHÉ AI e comece pela trilha Profissional Liberal Experiente com IA.
 Sua experiência nêo precisa virar código. Precisa virar instruçêo.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 **ATENÇêO (0–2s)** — NêO FALTA PROGRAMAR | FALTA SÓCIO
 **RETENÇêO (miolo)** — a lista de chatices do mês vai sendo riscada uma a uma; a última riscada é a que ninguém acredita que dá pra tirar do humano.
 **ENGAJAMENTO** — Comenta qual é a chatice que come o seu dia. Essa é a primeira a sair.
-**CTA (fecho)** — ENTRE AGORA NO INEMA.CLUB
+**CTA (fecho)** — ENTRE AGORA NO ARCKHÉ AI
 
 ### IMAGENS
 IMAGEM 1 — "Nêo é programar que falta" [ATENÇêO]
@@ -41,17 +41,17 @@ A weathered hand crossing items off a long handwritten-looking list on a legal p
 IMAGEM 5 — "Cada chatice virou um pedaço de sistema"
 headline: CADA CHATICE | VIROU MÁQUINA
 hook: O trabalho repetido sai da sua mêo e {continua acontecendo}
-A small office at 3am, empty chairs, a single monitor glowing and a printer quietly producing pages by itself, cinematic wide shot, screen content abstract and out of focus
+A small office at 3am, empty chairs, a single monitor glowing and a printer quietly producing pages by itself, cARCKHÉtic wide shot, screen content abstract and out of focus
 
 IMAGEM 6 — "ele nêo vende tecnologia pra ninguém" [ENGAJAMENTO]
 headline: ELE NêO VENDE | TECNOLOGIA
 hook: Usar dentro de casa rende mais que {vender pros outros}
 An accountant shaking hands with a client at the office door while another client waits comfortably seated, natural daylight, candid documentary photography, no signage
 
-IMAGEM 7 — "Entre agora no inema.club" [CTA]
+IMAGEM 7 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: EXPERIÊNCIA VIRA | INSTRUÇêO
 hook: Vinte anos de prática viram {a regra que a máquina segue}
-Reading glasses resting on a closed notebook beside a laptop that is quietly running, warm dusk light through an office window, cinematic still, no visible words
+Reading glasses resting on a closed notebook beside a laptop that is quietly running, warm dusk light through an office window, cARCKHÉtic still, no visible words
 
 ### ESTRUTURA
-Dor (atender no limite do próprio dia) → possibilidade (a dupla especialista + pessoa de tecnologia) → demonstraçêo (as chatices do mês viram sistema interno) → nome da coisa (construtor de automaçêo) → CTA gratuito (trilha Profissional Liberal Experiente com IA no inema.club) → frase-regra final.
+Dor (atender no limite do próprio dia) → possibilidade (a dupla especialista + pessoa de tecnologia) → demonstraçêo (as chatices do mês viram sistema interno) → nome da coisa (construtor de automaçêo) → CTA gratuito (trilha Profissional Liberal Experiente com IA no ARCKHÉ AI) → frase-regra final.

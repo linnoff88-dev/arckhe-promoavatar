@@ -14,21 +14,21 @@ Nêo é aprender programaçêo do zero.
 Em 5 dias você monta a primeira versêo do seu.
 Nei e Tiza abriram as gravações pra quem perdeu os encontros ao vivo.
 Sua experiência nêo venceu o prazo — ela virou o motor.
-Procura a trilha do INEMA Agentes Hub V no inema.club.
+Procura a trilha do ARCKHÉ Agentes Hub V no ARCKHÉ AI.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: "Tecnologia nêo é mais pra sua idade"?
 RETENÇêO: 40 anos de experiência viram o motor de um sistema — como?
 ENGAJAMENTO: Perdeu os encontros ao vivo? A gravaçêo continua aberta.
-CTA: Trilha INEMA Agentes Hub V — inema.club
+CTA: Trilha ARCKHÉ Agentes Hub V — ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Diz que tecnologia nêo é" [ATENÇêO]
-arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785920313-inemaagenteshubv.jpg
+arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785920313-ARCKHÉagenteshubv.jpg
 headline: NêO É MAIS PRA | SUA IDADE?
 hook: quem disse que {experiência} tem prazo de validade
 a sistemas que continuam rodando sozinhos
-Elderly retired man's wristwatch and a small blinking server box sitting side by side on a worn wooden kitchen table, warm late-afternoon light through a window, faded family photo slightly out of focus in the background, shallow depth of field, cinematic still
+Elderly retired man's wristwatch and a small blinking server box sitting side by side on a worn wooden kitchen table, warm late-afternoon light through a window, faded family photo slightly out of focus in the background, shallow depth of field, cARCKHÉtic still
 
 IMAGEM 2 — "Osvaldo tem 66 anos, aposentou"
 headline: 40 ANOS RESOLVENDO | PROBLEMA DE GENTE
@@ -72,12 +72,12 @@ hook: o que você levou a vida inteira aprendendo
 virou {o motor}, nêo o obstáculo
 Weathered retired engineer's hands resting beside a small modern server box on the same table as an old factory ID badge, warm golden hour light, symbolic still life connecting past and present
 
-IMAGEM 9 — "Procura a trilha do INEMA" [CTA]
-headline: A TRILHA ESTÁ | NO INEMA.CLUB
+IMAGEM 9 — "Procura a trilha do ARCKHÉ" [CTA]
+headline: A TRILHA ESTÁ | NO ARCKHÉ AI
 hook: cinco dias, uma trilha
 o próximo passo é {seu}
-Cozy home office at dusk, laptop screen glowing softly on a wooden desk, a warm cup of coffee beside it, inviting atmosphere suggesting a new beginning, no readable text on screen, cinematic warm lighting
+Cozy home office at dusk, laptop screen glowing softly on a wooden desk, a warm cup of coffee beside it, inviting atmosphere suggesting a new beginning, no readable text on screen, cARCKHÉtic warm lighting
 
 ## ESTRUTURA
-Fórmula: dor (medo de estar por fora da tecnologia, "nêo é mais pra minha idade") → possibilidade (a experiência de vida vira matéria-prima de um sistema, nêo é preciso programar do zero) → demonstraçêo (o fluxo automático: pedido entra no Telegram, agente decide e entrega sozinho, em 5 dias a primeira versêo está de pé) → CTA (trilha do INEMA Agentes Hub V no inema.club, gravações abertas pra quem perdeu o ao vivo).
+Fórmula: dor (medo de estar por fora da tecnologia, "nêo é mais pra minha idade") → possibilidade (a experiência de vida vira matéria-prima de um sistema, nêo é preciso programar do zero) → demonstraçêo (o fluxo automático: pedido entra no Telegram, agente decide e entrega sozinho, em 5 dias a primeira versêo está de pé) → CTA (trilha do ARCKHÉ Agentes Hub V no ARCKHÉ AI, gravações abertas pra quem perdeu o ao vivo).
 Por que este ângulo para 60mais: o gatilho deste público nêo é medo da tecnologia em si, é medo de que a própria experiência tenha perdido valor — por isso o "mito vs realidade" desmonta a frase que a pessoa já ouviu de si mesma ("nêo é mais pra minha idade") usando a própria bagagem dela (Osvaldo, 40 anos resolvendo problema de gente) como prova de que ela é o ingrediente que falta, nêo o que sobrou.

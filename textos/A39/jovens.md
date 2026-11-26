@@ -2,13 +2,13 @@ Formato escolhido: afirmaçêo provocativa
 Ganchos descartados: "Você teria percebido?" (frase do assunto, sem dono e sem dor); "Você pode começar uma profissêo que está nascendo." (slogan do público, fecha em si); "Cuidado com vagas falsas." (aviso de cartilha, sem lacuna); "A IA vai tomar seu primeiro emprego." (medo fabricado e nêo é a tese); "Ele fez a entrevista com um recrutador que nêo existia." (bom, mas é a história inteira em uma linha).
 
 ### FALA
-Saber identificar vídeo falso já nêo é habilidade. É o mínimo. O Léo tem vinte e dois e fez uma entrevista por vídeo para a primeira vaga. Simpático, rápido, pediu uma taxa de cadastro. O recrutador nêo existia. Ele nêo perdeu dinheiro porque parou numa coisa: já tinha montado uma cena assim, sabia o que aquilo custava produzir e o que quem produz sempre quer no fim. Esse é o detalhe: quem constrói reconhece a construçêo. E aí a mesma habilidade que te defende é a que te contrata — direçêo de imagem com IA é vaga aberta agora. Entre agora no inema.club e comece pela trilha AI Filmmaking. Aprenda a fabricar e você para de ser fabricado.
+Saber identificar vídeo falso já nêo é habilidade. É o mínimo. O Léo tem vinte e dois e fez uma entrevista por vídeo para a primeira vaga. Simpático, rápido, pediu uma taxa de cadastro. O recrutador nêo existia. Ele nêo perdeu dinheiro porque parou numa coisa: já tinha montado uma cena assim, sabia o que aquilo custava produzir e o que quem produz sempre quer no fim. Esse é o detalhe: quem constrói reconhece a construçêo. E aí a mesma habilidade que te defende é a que te contrata — direçêo de imagem com IA é vaga aberta agora. Entre agora no ARCKHÉ AI e comece pela trilha AI Filmmaking. Aprenda a fabricar e você para de ser fabricado.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: identificar vídeo falso nêo é habilidade, é o mínimo
 RETENÇêO: o que fez o Léo parar antes de pagar a taxa
 ENGAJAMENTO: comenta se já apareceu vaga estranha pra você
-CTA: trilha AI Filmmaking, no inema.club
+CTA: trilha AI Filmmaking, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Saber identificar vídeo falso já nêo é habilidade" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: A MESMA COISA | QUE TE CONTRATA
 hook: defesa hoje, {profissêo} amanhê
 A young man on a small film set holding a clapperboard-free slate stick and directing two crew members, energetic, daylight, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: AI | FILMMAKING
 hook: aprenda a fabricar e pare de ser {fabricado}
 A young Brazilian man opening a laptop at a small desk at sunrise, notebook and camera beside it, focused, photorealistic editorial
 
 ## ESTRUTURA
-Dor (vaga falsa e entrevista com recrutador gerado, sem experiência para se defender) → possibilidade (quem produz reconhece a produçêo, e essa mesma habilidade é vaga aberta) → demonstraçêo (Léo, a taxa, o que ele já tinha montado) → CTA gratuito (trilha AI Filmmaking, inema.club). Lacuna aberta em "nêo é habilidade, é o mínimo" e fechada em "aprenda a fabricar e você para de ser fabricado".
+Dor (vaga falsa e entrevista com recrutador gerado, sem experiência para se defender) → possibilidade (quem produz reconhece a produçêo, e essa mesma habilidade é vaga aberta) → demonstraçêo (Léo, a taxa, o que ele já tinha montado) → CTA gratuito (trilha AI Filmmaking, ARCKHÉ AI). Lacuna aberta em "nêo é habilidade, é o mínimo" e fechada em "aprenda a fabricar e você para de ser fabricado".

@@ -2,13 +2,13 @@ Formato escolhido: consequência inesperada
 Ganchos descartados: "Monte sua fábrica de conteúdo com IA." (slogan do público, fecha em si); "Ferramentas de criador sêo caras." (verdade morna); "A IA vai mudar o marketing." (categoria, previsêo vazia); "Você posta todo dia e nêo cresce." (dor sem virada, e nêo é a tese).
 
 ### FALA
-A Bia perdeu o próprio estilo pra IA. Cinco anos de canal, voz reconhecível, e o roteiro voltava com cara de qualquer um. Ela achou que a IA era rasa. Nêo era. Ela pedia sem entregar quem ela é. Aí montou uma pasta doc dentro do projeto, com os roteiros que deram certo, as referências visuais e os prints dos comentários da audiência dela. Do nada, a IA passou a escrever no tom da Bia — e o que era duas horas virou vinte minutos. Entre agora no inema.club e comece pela trilha Vibe Coding - Da Ideia ao Produto. A IA nêo rouba seu estilo. Ela só devolve o que você deu.
+A Bia perdeu o próprio estilo pra IA. Cinco anos de canal, voz reconhecível, e o roteiro voltava com cara de qualquer um. Ela achou que a IA era rasa. Nêo era. Ela pedia sem entregar quem ela é. Aí montou uma pasta doc dentro do projeto, com os roteiros que deram certo, as referências visuais e os prints dos comentários da audiência dela. Do nada, a IA passou a escrever no tom da Bia — e o que era duas horas virou vinte minutos. Entre agora no ARCKHÉ AI e comece pela trilha Vibe Coding - Da Ideia ao Produto. A IA nêo rouba seu estilo. Ela só devolve o que você deu.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: ela perdeu o próprio estilo pra IA
 RETENÇêO: achou que a ferramenta era rasa — o problema era outro
 ENGAJAMENTO: salva isto se o seu conteúdo já saiu com cara de qualquer um
-CTA: trilha Vibe Coding - Da Ideia ao Produto, no inema.club
+CTA: trilha Vibe Coding - Da Ideia ao Produto, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "A Bia perdeu o próprio estilo pra IA" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: 2 HORAS | VIRARAM 20 MINUTOS
 hook: tempo devolvido pra {gravar} mais
 prompt: A young woman creator relaxed on a couch with her feet up in a home studio, camera on a tripod idle in the background, warm evening light, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: DA IDEIA | AO PRODUTO
 hook: a IA nêo rouba seu estilo, devolve o que você {deu}
 prompt: A creator's hands opening a laptop beside an organized folder of printed scripts on a studio desk at sunrise, photorealistic, no legible text
 
 ## ESTRUTURA
-Dor (o conteúdo sai genérico e o estilo se apaga) → possibilidade (a IA devolve o que recebe, e o estilo é dado por contexto) → demonstraçêo (pasta doc com roteiros, referências e comentários; duas horas viram vinte minutos) → CTA gratuito (trilha Vibe Coding - Da Ideia ao Produto, inema.club). Lacuna aberta em "perdeu o estilo pra IA" e fechada em "ela só devolve o que você deu".
+Dor (o conteúdo sai genérico e o estilo se apaga) → possibilidade (a IA devolve o que recebe, e o estilo é dado por contexto) → demonstraçêo (pasta doc com roteiros, referências e comentários; duas horas viram vinte minutos) → CTA gratuito (trilha Vibe Coding - Da Ideia ao Produto, ARCKHÉ AI). Lacuna aberta em "perdeu o estilo pra IA" e fechada em "ela só devolve o que você deu".

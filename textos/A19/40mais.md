@@ -14,17 +14,17 @@ A disputa nêo é você contra a máquina. É você despreparado contra alguém 
 
 Sua experiência de vinte anos nêo perde valor — ela precisa de multiplicaçêo. Pare de aprender só o app da moda. Aprenda lógica, agentes, sistema completo.
 
-É isso que o INEMA.PRO forma. E sua equipe começa de graça no inema.club.
+É isso que o ARCKHÉ.PRO forma. E sua equipe começa de graça no ARCKHÉ AI.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): "AOS 47, ELE ACHOU QUE O PROBLEMA ERA A IDADE"
 RETENÇêO (miolo): contador visual "20 anos de experiência" que muda para "20 anos + IA = vantagem" no fecho — a virada que sustenta até o fim.
 ENGAJAMENTO: "Comenta sua idade e sua profissêo aqui embaixo."
-CTA (fecho): "COMECE GRÁTIS NO INEMA.CLUB"
+CTA (fecho): "COMECE GRÁTIS NO ARCKHÉ AI"
 
 ## IMAGENS
 IMAGEM 1 — "Aos 47 anos, o Marcos" [ATENÇêO/capa]
-A tired-looking man in his late 40s sitting at a cluttered home desk at night, staring at a printed resignation letter next to his laptop, warm desk lamp casting a harsh shadow, a humanoid robot silhouette reflected faintly in the dark window behind him, cinematic realism, shallow depth of field
+A tired-looking man in his late 40s sitting at a cluttered home desk at night, staring at a printed resignation letter next to his laptop, warm desk lamp casting a harsh shadow, a humanoid robot silhouette reflected faintly in the dark window behind him, cARCKHÉtic realism, shallow depth of field
 
 IMAGEM 2 — "O Google acabou de mostrar"
 Close-up of a matte white humanoid robot's hand gripping a small mechanical part with precision, factory floor blurred in background, cool industrial lighting, photojournalistic style
@@ -41,5 +41,5 @@ A weathered leather briefcase open on a desk, old handwritten notebooks next to 
 IMAGEM 6 — "Pare de aprender só" [ENGAJAMENTO]
 A cluttered desktop screen mockup with dozens of app icons scattered messily, contrasted against one clean organized folder icon glowing softly, minimalist tech illustration
 
-IMAGEM 7 — "É isso que o INEMA.PRO" [CTA]
-A confident man in his late 40s standing in a bright modern room, laptop under his arm, walking toward an open door with daylight streaming in, hopeful and forward-moving composition, cinematic realism
+IMAGEM 7 — "É isso que o ARCKHÉ.PRO" [CTA]
+A confident man in his late 40s standing in a bright modern room, laptop under his arm, walking toward an open door with daylight streaming in, hopeful and forward-moving composition, cARCKHÉtic realism

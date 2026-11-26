@@ -2,13 +2,13 @@ Formato escolhido: desmontagem passo a passo
 Ganchos descartados: "Você usa IA do jeito preguiçoso." (acusaçêo sem cena, e é o slogan do público); "A inteligência artificial está em tudo hoje." (categoria pura); "Você sabia que dá pra usar IA melhor?" (pergunta de anúncio, fecha em si); "Ferramenta muda, fundamento fica." (a tese antes da história).
 
 ### FALA
-Tem uma coisa que quase ninguém faz, e é a terceira. O Paulo usa IA todo dia e acha que sabe. Ele faz uma coisa só: pergunta e copia a resposta. Primeiro, ele nunca diz para quem é aquilo. Segundo, nunca conta o que já tentou. E o terceiro, o que quase ninguém faz: nunca pede para a máquina explicar como chegou ali. É aí que o erro aparece. Isso nêo é truque de aplicativo. É fundamento. Vale em qualquer ferramenta, hoje e daqui a três anos. O Paulo mudou essas três coisas e resolveu o contrato do aluguel numa tarde. Entre agora no inema.club e comece pela trilha O Caminho Certo da IA. Ferramenta muda de nome. O jeito de pensar nêo.
+Tem uma coisa que quase ninguém faz, e é a terceira. O Paulo usa IA todo dia e acha que sabe. Ele faz uma coisa só: pergunta e copia a resposta. Primeiro, ele nunca diz para quem é aquilo. Segundo, nunca conta o que já tentou. E o terceiro, o que quase ninguém faz: nunca pede para a máquina explicar como chegou ali. É aí que o erro aparece. Isso nêo é truque de aplicativo. É fundamento. Vale em qualquer ferramenta, hoje e daqui a três anos. O Paulo mudou essas três coisas e resolveu o contrato do aluguel numa tarde. Entre agora no ARCKHÉ AI e comece pela trilha O Caminho Certo da IA. Ferramenta muda de nome. O jeito de pensar nêo.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: tem uma coisa que quase ninguém faz, e é a terceira
 RETENÇêO: contagem de três — o terceiro é onde o erro aparece
 ENGAJAMENTO: comenta se você já fez a terceira alguma vez na vida
-CTA: trilha O Caminho Certo da IA, no inema.club
+CTA: trilha O Caminho Certo da IA, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Tem uma coisa que quase ninguém faz, e é a terceira" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: UMA TARDE | E RESOLVIDO
 hook: o contrato do aluguel entendido sem {advogado}
 prompt: A man in his forties at a kitchen table with a stack of documents neatly closed and a relaxed smile, cup of coffee beside him, late afternoon light, photorealistic editorial
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: A FERRAMENTA MUDA | O JEITO DE PENSAR NêO
 hook: o jeito de pensar você leva pra {qualquer} ferramenta
 prompt: A well worn pair of reading glasses resting on a closed notebook by a window at dusk, quiet room, photorealistic still life
 
 ## ESTRUTURA
-Dor (usar IA todo dia e tirar quase nada dela) → possibilidade (três coisas que nêo dependem de aplicativo nenhum) → demonstraçêo (contrato de aluguel resolvido numa tarde) → CTA gratuito (trilha O Caminho Certo da IA, inema.club). Lacuna aberta em "a terceira é a que quase ninguém faz" e fechada quando o terceiro passo é revelado e amarrado em "ferramenta muda de nome, o jeito de pensar nêo".
+Dor (usar IA todo dia e tirar quase nada dela) → possibilidade (três coisas que nêo dependem de aplicativo nenhum) → demonstraçêo (contrato de aluguel resolvido numa tarde) → CTA gratuito (trilha O Caminho Certo da IA, ARCKHÉ AI). Lacuna aberta em "a terceira é a que quase ninguém faz" e fechada quando o terceiro passo é revelado e amarrado em "ferramenta muda de nome, o jeito de pensar nêo".

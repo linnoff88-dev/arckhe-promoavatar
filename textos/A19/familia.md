@@ -12,17 +12,17 @@ O Google acabou de mostrar um robô que anda, planeja, usa as mêos e corrige o 
 
 A disputa dele nêo vai ser contra a máquina. Vai ser contra outros jovens que aprenderam a comandar agentes de IA antes dele. E quem prepara isso é você, agora, em casa.
 
-No INEMA.PRO, com acompanhamento do Nei e da Tiza, formamos isso. E sua família pode começar de graça no inema.club.
+No ARCKHÉ.PRO, com acompanhamento do Nei e da Tiza, formamos isso. E sua família pode começar de graça no ARCKHÉ AI.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): "O ERRO MAIS COMUM DOS PAIS HOJE"
 RETENÇêO (miolo): lacuna "isso nêo é ficçêo" aberta cedo, fechada em "a disputa dele vai ser contra outros jovens" — vira o alvo da preocupaçêo.
 ENGAJAMENTO: "Marca aqui o outro pai ou mêe que precisa ler isso."
-CTA (fecho): "PREPARE SEU FILHO — GRÁTIS NO INEMA.CLUB"
+CTA (fecho): "PREPARE SEU FILHO — GRÁTIS NO ARCKHÉ AI"
 
 ## IMAGENS
 IMAGEM 1 — "O erro mais comum" [ATENÇêO/capa]
-A parent proudly pinning a report card full of A grades on the refrigerator, while through the kitchen window in the background a humanoid robot is visible walking down the street unnoticed, warm domestic lighting, cinematic realism, quiet irony in composition
+A parent proudly pinning a report card full of A grades on the refrigerator, while through the kitchen window in the background a humanoid robot is visible walking down the street unnoticed, warm domestic lighting, cARCKHÉtic realism, quiet irony in composition
 
 IMAGEM 2 — "O Google acabou de"
 A matte white humanoid robot standing in a bright lab, one arm extended mid-task, engineers observing nearby, clean technical lighting
@@ -39,5 +39,5 @@ Two teenagers side by side at a shared table, one focused intently on a laptop b
 IMAGEM 6 — "E quem prepara isso" [ENGAJAMENTO]
 A parent and teenager sitting together at a kitchen table, both looking at a laptop screen with genuine curiosity, warm evening light, candid family photography
 
-IMAGEM 7 — "No INEMA.PRO, com acompanhamento" [CTA]
-A parent and child walking out of their front door together into bright morning light, both carrying bags, hopeful forward-moving composition, cinematic realism
+IMAGEM 7 — "No ARCKHÉ.PRO, com acompanhamento" [CTA]
+A parent and child walking out of their front door together into bright morning light, both carrying bags, hopeful forward-moving composition, cARCKHÉtic realism

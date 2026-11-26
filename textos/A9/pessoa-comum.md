@@ -6,11 +6,11 @@ A inteligência artificial já escreve, atende, analisa e faz o trabalho que ant
 
 Você nêo precisa entender de tecnologia pra se preparar. Precisa só começar — e a maioria nem sabe por onde.
 
-No INEMA PRO e na Comunidade VIP, com acompanhamento dos gestores da comunidade, tem gente se qualificando pra liderar essa mudança de verdade.
+No ARCKHÉ PRO e na Comunidade VIP, com acompanhamento dos gestores da comunidade, tem gente se qualificando pra liderar essa mudança de verdade.
 
-E dá pra começar de graça, sem precisar de curso caro: é só entrar no INEMA.club.
+E dá pra começar de graça, sem precisar de curso caro: é só entrar no ARCKHÉ AI.
 
-Entre agora no INEMA.club e comece pela trilha do seu perfil.
+Entre agora no ARCKHÉ AI e comece pela trilha do seu perfil.
 
 ### SOBREPOSIÇÕES DE TELA
 
@@ -24,7 +24,7 @@ Virada: "você nêo precisa entender de tecnologia — precisa só começar." Se
 "Comenta: você já sentiu que ficou pra trás nisso?"
 
 #### CTA (fecho)
-"Entre agora no INEMA.club."
+"Entre agora no ARCKHÉ AI."
 
 ### ESTRUTURA
 

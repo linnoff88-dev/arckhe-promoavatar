@@ -2,13 +2,13 @@ Formato escolhido: o que ninguém te conta
 Ganchos descartados: "Sua experiência vale mais com IA." (é o slogan do público, fecha em si); "Depois dos 40 dá pra aprender IA." (defensivo, sem lacuna); "Existem sete níveis de consciência." (categoria, nêo consequência); "Você está no nível um." (acusa sem dar o que perder).
 
 ### FALA
-Ninguém te avisa em que degrau você parou. O Ricardo, quarenta e sete anos, vinte e dois de carreira, usava IA pra melhorar e-mail e achava que estava em dia. Estava no nível um: o de quem nem sabe que tem um problema. Nêo é falta de esforço. É falta de mapa. No dia em que viu os sete níveis, entendeu que a experiência dele nêo era o atraso, era a matéria-prima. Hoje ele monta em uma tarde a proposta que a equipe levava três dias. Entre agora no inema.club e comece pela trilha O Caminho Certo da IA. Experiência sem mapa vira só teimosia.
+Ninguém te avisa em que degrau você parou. O Ricardo, quarenta e sete anos, vinte e dois de carreira, usava IA pra melhorar e-mail e achava que estava em dia. Estava no nível um: o de quem nem sabe que tem um problema. Nêo é falta de esforço. É falta de mapa. No dia em que viu os sete níveis, entendeu que a experiência dele nêo era o atraso, era a matéria-prima. Hoje ele monta em uma tarde a proposta que a equipe levava três dias. Entre agora no ARCKHÉ AI e comece pela trilha O Caminho Certo da IA. Experiência sem mapa vira só teimosia.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: ninguém te avisa em que degrau você parou
 RETENÇêO: o Ricardo achava que estava em dia — estava no nível um
 ENGAJAMENTO: marca alguém acima dos quarenta que acha que está em dia
-CTA: trilha O Caminho Certo da IA, no inema.club
+CTA: trilha O Caminho Certo da IA, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Ninguém te avisa em que degrau você parou" [ATENÇêO]
@@ -41,10 +41,10 @@ headline: UMA TARDE | NO LUGAR DE TRÊS DIAS
 hook: mesma cabeça, outro {relógio}
 prompt: A man in his forties closing a laptop on a cleared desk in late afternoon light, calm satisfied expression, empty coffee cup pushed aside, photorealistic editorial
 
-IMAGEM 7 — "Entre agora no inema.club" [CTA]
+IMAGEM 7 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: O CAMINHO | CERTO DA IA
 hook: experiência sem mapa vira só {teimosia}
 prompt: A man's hands unfolding a large paper map on a desk in morning light, no legible markings, photorealistic
 
 ## ESTRUTURA
-Dor (achar que está em dia aos 40+) → possibilidade (ver o mapa dos sete níveis) → demonstraçêo (o Ricardo, proposta em uma tarde) → CTA gratuito (trilha O Caminho Certo da IA, inema.club). Lacuna aberta em "em que degrau você parou" e fechada em "experiência sem mapa vira só teimosia".
+Dor (achar que está em dia aos 40+) → possibilidade (ver o mapa dos sete níveis) → demonstraçêo (o Ricardo, proposta em uma tarde) → CTA gratuito (trilha O Caminho Certo da IA, ARCKHÉ AI). Lacuna aberta em "em que degrau você parou" e fechada em "experiência sem mapa vira só teimosia".

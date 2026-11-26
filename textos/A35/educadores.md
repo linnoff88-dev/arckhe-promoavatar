@@ -2,13 +2,13 @@ Formato escolhido: confissêo
 Ganchos descartados: "Você nêo vai ser substituído pela IA." (é o slogan do público e acalma, nêo puxa); "Existem sete níveis de consciência." (categoria); "Seus alunos usam IA melhor que você." (provoca, mas é falso e ataca); "Professor precisa se atualizar." (frase de circular de escola).
 
 ### FALA
-Eu falei do problema errado por dois anos. Explicava o método pra quem ainda nem achava que tinha problema. Nêo entrava. A professora Rejane viveu igual: mostrava IA na sala e a turma bocejava. Existem sete níveis de consciência, e ela estava falando no nível três com gente no nível um. Quando começou pelo risco — o que se perde sem isso — a turma travou na cadeira. Aí sim veio o método. Hoje ela monta prova, plano de aula e devolutiva no mesmo tempo do cafezinho. Entre agora no inema.club e comece pela trilha O Caminho Certo da IA. Ninguém aprende a resposta de uma pergunta que nêo fez.
+Eu falei do problema errado por dois anos. Explicava o método pra quem ainda nem achava que tinha problema. Nêo entrava. A professora Rejane viveu igual: mostrava IA na sala e a turma bocejava. Existem sete níveis de consciência, e ela estava falando no nível três com gente no nível um. Quando começou pelo risco — o que se perde sem isso — a turma travou na cadeira. Aí sim veio o método. Hoje ela monta prova, plano de aula e devolutiva no mesmo tempo do cafezinho. Entre agora no ARCKHÉ AI e comece pela trilha O Caminho Certo da IA. Ninguém aprende a resposta de uma pergunta que nêo fez.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: eu falei do problema errado por dois anos
 RETENÇêO: ela falava no nível três com gente no nível um — o que mudou foi a ordem
 ENGAJAMENTO: comenta se sua turma boceja quando você fala de IA
-CTA: trilha O Caminho Certo da IA, no inema.club
+CTA: trilha O Caminho Certo da IA, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Eu falei do problema errado por dois anos" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: PROVA E PLANO | NO CAFEZINHO
 hook: o domingo à noite volta a ser {seu}
 prompt: A Brazilian woman teacher in her forties sitting in a school staff room with a fresh cup of coffee and a closed laptop, relaxed smile, warm light, photorealistic editorial portrait
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: O CAMINHO | CERTO DA IA
 hook: ninguém aprende a resposta de uma pergunta que nêo {fez}
 prompt: An empty classroom with the chairs neatly arranged and morning sunlight falling across the desks, photorealistic
 
 ## ESTRUTURA
-Dor (falar de IA e a turma nêo engajar) → possibilidade (falar no nível certo) → demonstraçêo (a professora Rejane, prova e plano no tempo do cafezinho) → CTA gratuito (trilha O Caminho Certo da IA, inema.club). Lacuna aberta na confissêo inicial e fechada em "ninguém aprende a resposta de uma pergunta que nêo fez".
+Dor (falar de IA e a turma nêo engajar) → possibilidade (falar no nível certo) → demonstraçêo (a professora Rejane, prova e plano no tempo do cafezinho) → CTA gratuito (trilha O Caminho Certo da IA, ARCKHÉ AI). Lacuna aberta na confissêo inicial e fechada em "ninguém aprende a resposta de uma pergunta que nêo fez".

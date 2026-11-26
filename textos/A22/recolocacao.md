@@ -13,14 +13,14 @@ Paulo perdeu o emprego há quatro meses. Em vez de aprender só mais uma ferrame
 
 Isso nêo é nicho técnico. É a habilidade que separa quem entrega resultado de quem só clica em gerar — e é o atalho mais curto pra quem precisa recomeçar agora.
 
-Entre no inema.club e comece pela trilha de IA do seu perfil.
+Entre no ARCKHÉ AI e comece pela trilha de IA do seu perfil.
 
 ### SOBREPOSIÇÕES
 
 ATENÇêO (0–2s): "Em pouco tempo, isso vai valer mais que emprego"
 RETENÇêO (miolo): "há quatro meses" ancorando o tempo, curiosidade de "o que ele fez desde entêo" até fechar no resultado
 ENGAJAMENTO: "Marca aqui alguém que está procurando recomeçar."
-CTA (fecho): "Entra no inema.club. Sua trilha está esperando."
+CTA (fecho): "Entra no ARCKHÉ AI. Sua trilha está esperando."
 
 ## IMAGENS
 
@@ -45,7 +45,7 @@ A hand marking a green check on a printed test result sheet next to a laptop, fo
 IMAGEM 7 — "é o atalho mais curto" [ENGAJAMENTO]
 The same man from image 1, now at a small home office setup fully organized, presenting a finished project on his screen during a video call, confident posture, bright daylight.
 
-IMAGEM 8 — "Entre no inema.club" [CTA]
+IMAGEM 8 — "Entre no ARCKHÉ AI" [CTA]
 Wide shot of the man closing his laptop with a satisfied smile, a new work contract visible on the table beside him, warm golden afternoon light.
 
 ## ESTRUTURA

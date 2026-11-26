@@ -2,13 +2,13 @@ Formato escolhido: consequência inesperada
 Ganchos descartados: "A IA pode ser o atalho do seu recomeço." (promessa do público, fecha em si); "O mercado de trabalho mudou com a IA." (categoria, sem rosto); "Está desempregado e quer mudar de área?" (pergunta de anúncio, sem lacuna); "Fundamentos sêo melhores que ferramentas." (tese antes da cena).
 
 ### FALA
-O Edu fez o curso de IA mais caro que achou. E foi isso que o tirou da vaga. Ele chegou na entrevista falando de uma ferramenta que a empresa nem usa. Nêo souberam o que perguntar depois. Cinquenta e dois anos, oito meses procurando. O que aquela vaga queria nêo tinha marca nenhuma: montar contexto, escolher o modelo, ligar as etapas em automaçêo e cuidar dos dados da empresa. Isso serve em qualquer ferramenta que eles adotem no ano que vem. É o que faz você passar de candidato a quem resolve. Entre agora no inema.club e comece pela trilha O Caminho Certo da IA. Curso de ferramenta te ensina a responder. Fundamento te ensina a resolver.
+O Edu fez o curso de IA mais caro que achou. E foi isso que o tirou da vaga. Ele chegou na entrevista falando de uma ferramenta que a empresa nem usa. Nêo souberam o que perguntar depois. Cinquenta e dois anos, oito meses procurando. O que aquela vaga queria nêo tinha marca nenhuma: montar contexto, escolher o modelo, ligar as etapas em automaçêo e cuidar dos dados da empresa. Isso serve em qualquer ferramenta que eles adotem no ano que vem. É o que faz você passar de candidato a quem resolve. Entre agora no ARCKHÉ AI e comece pela trilha O Caminho Certo da IA. Curso de ferramenta te ensina a responder. Fundamento te ensina a resolver.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: o curso mais caro que ele achou foi o que o tirou da vaga
 RETENÇêO: ele falou de uma ferramenta que a empresa nem usa
 ENGAJAMENTO: comenta quantas entrevistas você fez nos últimos seis meses
-CTA: trilha O Caminho Certo da IA, no inema.club
+CTA: trilha O Caminho Certo da IA, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "O Edu fez o curso de IA mais caro que achou" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: DE CANDIDATO | A QUEM RESOLVE
 hook: pare de se candidatar, comece a {resolver}
 prompt: A man in his fifties standing at a whiteboard in a meeting room explaining something with an open gesture while three colleagues listen, natural daylight, photorealistic editorial
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: RESPONDER É POUCO | RESOLVER É TUDO
 hook: curso de ferramenta ensina a {responder}, fundamento ensina a resolver
 prompt: A man in his early fifties buttoning his jacket in front of a mirror with a calm determined expression, morning bedroom light, photorealistic editorial
 
 ## ESTRUTURA
-Dor (investir no curso de ferramenta e ainda assim perder a vaga) → possibilidade (contexto, modelo, automaçêo, dados — o que a vaga realmente pede) → demonstraçêo (o que serve em qualquer ferramenta que a empresa adote no ano que vem, e vira o candidato em quem resolve) → CTA gratuito (trilha O Caminho Certo da IA, inema.club). Lacuna aberta em "foi isso que o tirou da vaga" e fechada em "curso de ferramenta te ensina a responder, fundamento te ensina a resolver".
+Dor (investir no curso de ferramenta e ainda assim perder a vaga) → possibilidade (contexto, modelo, automaçêo, dados — o que a vaga realmente pede) → demonstraçêo (o que serve em qualquer ferramenta que a empresa adote no ano que vem, e vira o candidato em quem resolve) → CTA gratuito (trilha O Caminho Certo da IA, ARCKHÉ AI). Lacuna aberta em "foi isso que o tirou da vaga" e fechada em "curso de ferramenta te ensina a responder, fundamento te ensina a resolver".

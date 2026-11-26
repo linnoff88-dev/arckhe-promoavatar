@@ -10,16 +10,16 @@ Marcelo gastava com anúncio todo mês e sentia que o dinheiro sumia.
 Ele achava que era o público errado. Nêo era — a própria empresa dele nem aparecia no Google de graça, na busca normal.
 Existe uma ferramenta gratuita que mostra isso: quais palavras as pessoas buscaram, quantas vezes seu negócio apareceu, quantas clicaram sem pagar nada.
 Chama Google Search Console.
-Foi assim que a gente descobriu, na comunidade, que muita gente buscava "inema clube" em vez de "inema club" — o certo nem aparecia.
+Foi assim que a gente descobriu, na comunidade, que muita gente buscava "ARCKHÉ clube" em vez de "ARCKHÉ club" — o certo nem aparecia.
 Antes de gastar mais com anúncio, veja se o Google já está te encontrando de graça.
-Na trilha de IA do seu perfil, no inema.club, eu mostro o passo a passo pra cadastrar sua empresa.
+Na trilha de IA do seu perfil, no ARCKHÉ AI, eu mostro o passo a passo pra cadastrar sua empresa.
 Quem cresce no Google nêo teve sorte. Mediu antes de gastar.
 
 ### SOBREPOSIÇÕES
 - **ATENÇêO (0–2s):** "Ele pagava anúncio. E a empresa, de graça, sumia." — sobre a imagem da fatura de anúncio.
 - **RETENÇêO (miolo):** lacuna aberta em "a própria empresa dele nem aparecia de graça" e fechada quando a ferramenta é nomeada e a prova aparece (erro real de busca, gente procurando errado).
 - **ENGAJAMENTO:** pergunta na tela: "Você sabe quanto sua empresa aparece de graça no Google?" — convite a responder nos comentários.
-- **CTA (fecho):** "Cadastra sua empresa hoje. Trilha grátis no inema.club." junto do CTA falado.
+- **CTA (fecho):** "Cadastra sua empresa hoje. Trilha grátis no ARCKHÉ AI." junto do CTA falado.
 
 IMAGEM 1 é a primeira da seçêo abaixo.
 
@@ -43,7 +43,7 @@ Overhead close-up of fingers on a laptop trackpad, screen glow reflecting on the
 IMAGEM 6 — "Chama Google Search Console" [RETENÇêO]
 A laptop screen glowing, the business owner leaning forward with sudden focus, hand frozen mid-air near the trackpad, dramatic side light, realistic photo style.
 
-IMAGEM 7 — "buscava inema clube em vez de inema club" [prova]
+IMAGEM 7 — "buscava ARCKHÉ clube em vez de ARCKHÉ club" [prova]
 Two identical printed business cards side by side on the office desk, one word circled in red pen on one of them, macro close-up, realistic photo style.
 
 IMAGEM 8 — "veja se o Google já está te encontrando de graça" [ENGAJAMENTO]
@@ -55,7 +55,7 @@ Same office desk now with the laptop showing a small rising organic traffic line
 ## ESTRUTURA
 Fórmula: identificaçêo (Marcelo, gastando com anúncio sem retorno claro) → promessa (ferramenta
 gratuita mostra visibilidade orgânica) → mecânica em 3 passos (palavras buscadas, aparições,
-cliques) → prova (erro real "inema clube" vs "inema club") → caso de uso do público empreendedores
+cliques) → prova (erro real "ARCKHÉ clube" vs "ARCKHÉ club") → caso de uso do público empreendedores
 (reduzir custo de aquisiçêo antes de gastar mais) → nome da técnica (Google Search Console) → CTA
-(trilha de IA do seu perfil, inema.club). Formato: erro comum. Elemento demonstrável: a tela do
+(trilha de IA do seu perfil, ARCKHÉ AI). Formato: erro comum. Elemento demonstrável: a tela do
 Search Console com o termo de busca errado.

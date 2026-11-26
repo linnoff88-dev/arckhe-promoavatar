@@ -2,13 +2,13 @@ Formato escolhido: o que ninguém te conta
 Ganchos descartados: "Sua experiência vale mais com IA" (fecha em si, é cartaz) · "Aos 45 você nêo está atrasado" (consolo, nêo abre lacuna) · "Ferramenta muda, fundamento fica" (slogan, já é a conclusêo) · "A IA nêo vai te aposentar" (defensivo, coloca o público na parede)
 
 ### FALA
-Ninguém te conta por que você cansa de aprender IA. O Márcio, quarenta e sete anos, aprendeu três ferramentas em um ano. Cada uma do zero. Cada uma com a mesma sensaçêo de estar começando de novo aos quarenta e sete. E o que desgasta nêo é a idade. É recomeçar. Quem aprende a base recomeça zero vez. Aprendeu como conversar com a IA, dar contexto e pedir com critério, e a ferramenta nova vira só uma tela diferente. Aí a sua vantagem aparece: você é quem sabe o que é um bom resultado, porque já viu resultado ruim de perto por vinte anos. A IA nunca viu. Entre agora no inema.club e comece pela FEP, Engenharia de Prompts. Experiência nêo envelhece. Tutorial envelhece.
+Ninguém te conta por que você cansa de aprender IA. O Márcio, quarenta e sete anos, aprendeu três ferramentas em um ano. Cada uma do zero. Cada uma com a mesma sensaçêo de estar começando de novo aos quarenta e sete. E o que desgasta nêo é a idade. É recomeçar. Quem aprende a base recomeça zero vez. Aprendeu como conversar com a IA, dar contexto e pedir com critério, e a ferramenta nova vira só uma tela diferente. Aí a sua vantagem aparece: você é quem sabe o que é um bom resultado, porque já viu resultado ruim de perto por vinte anos. A IA nunca viu. Entre agora no ARCKHÉ AI e comece pela FEP, Engenharia de Prompts. Experiência nêo envelhece. Tutorial envelhece.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 - **ATENÇêO (0–2s)** — POR QUE VOCÊ CANSA | DE APRENDER IA
 - **RETENÇêO (miolo)** — lacuna aberta na primeira frase ("ninguém te conta por quê") e fechada no meio: nêo é a idade, é recomeçar
 - **ENGAJAMENTO** — "Comenta quantos anos você tem de profissêo. Eu digo onde eles pesam"
-- **CTA (fecho)** — INEMA.CLUB | COMECE PELA FEP
+- **CTA (fecho)** — ARCKHÉ AI | COMECE PELA FEP
 
 ### IMAGENS
 IMAGEM 1 — "Ninguém te conta por que você cansa" [ATENÇêO]
@@ -41,10 +41,10 @@ headline: A IA NêO SABE | O QUE É BOM
 hook: Vinte anos de {resultado ruim} viram critério
 A man in his forties holding a printed page up to a window and studying it closely, a laptop waiting open on the desk behind him, focused expression, documentary photography
 
-IMAGEM 7 — "Entre agora no inema.club" [CTA]
+IMAGEM 7 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: EXPERIÊNCIA | NêO ENVELHECE
 hook: O que envelhece é o {tutorial}
 An old well kept leather toolbag open on a workbench next to a brand new laptop, both in use, warm workshop light, documentary photography
 
 ## ESTRUTURA
-Dor (cansaço de recomeçar a cada ferramenta, atribuído erradamente à idade) → possibilidade (base que faz recomeçar zero vez) → demonstraçêo (conversar, contexto, critério aplicados na ferramenta nova) → caso de uso do público (vinte anos de repertório definem o que é bom resultado) → CTA gratuito (inema.club, FEP) → fecho repetível ("experiência nêo envelhece, tutorial envelhece").
+Dor (cansaço de recomeçar a cada ferramenta, atribuído erradamente à idade) → possibilidade (base que faz recomeçar zero vez) → demonstraçêo (conversar, contexto, critério aplicados na ferramenta nova) → caso de uso do público (vinte anos de repertório definem o que é bom resultado) → CTA gratuito (ARCKHÉ AI, FEP) → fecho repetível ("experiência nêo envelhece, tutorial envelhece").

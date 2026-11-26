@@ -1,6 +1,6 @@
 # Regras do reel do promoavatar
 
-Estas regras nasceram na skill global `reel-edita-inema` em 2026-08-03 e foram
+Estas regras nasceram na skill global `reel-edita-ARCKHÉ` em 2026-08-03 e foram
 movidas para cá em 2026-08-04, a pedido do dono. O motivo importa: a skill é
 **lida ao vivo** e vale para TODOS os domínios na hora — mexer nela mudava o
 comportamento de fluxos em andamento e do `promoavatar3`, que a gente decidiu
@@ -66,7 +66,7 @@ da tela**.
   dois públicos do mesmo assunto saem **gêmeos de composiçêo** (medido: mudou a
   pessoa, nêo a cena — mesmo enquadramento, mesmo HUD, mesmo gráfico no mesmo
   canto). O `--seed-key` mantém o determinismo e dá composiçêo própria a cada um.
-- **NêO mexa em `--steps`.** O flux2-klein é *step-distilled*; a doc do inemaimg
+- **NêO mexa em `--steps`.** O flux2-klein é *step-distilled*; a doc do ARCKHÉimg
   diz "piora acima de 4". Testado e descartado.
 - **NêO troque para `flux2-dev`.** Nêo sobe nesta máquina de propósito; o erro
   500 (`bitsandbytes`) é esperado, nêo é bug.

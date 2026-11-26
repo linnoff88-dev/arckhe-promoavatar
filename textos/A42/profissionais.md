@@ -2,13 +2,13 @@ Formato escolhido: mito versus realidade
 Ganchos descartados: "Nêo abandone sua profissêo." (slogan do público, fecha em si); "A IA vai substituir profissionais." (previsêo batida até o osso); "Você ainda sabe o que é real na internet?" (pergunta do assunto, categoria); "Todo profissional precisa aprender IA." (dever genérico, plural sem pessoa).
 
 ### FALA
-Ela perdeu um cliente por causa de um documento que nunca assinou. Documento, assinatura, foto, tudo montado. A Cris é advogada há doze anos e sempre teve um único ativo: a palavra dela valia. O mito é que isso é problema de área de tecnologia. Nêo é. A realidade: hoje qualquer pessoa fabrica prova contra qualquer profissional, em minutos. Contador, médico, arquiteto, corretor. E quem entende como isso é feito faz o contrário: monta a própria trilha de comprovaçêo. Foi o que a Cris fez, e recuperou o cliente. Entre agora no inema.club e comece pela trilha Prof2030. Sua reputaçêo levou doze anos. Derrubar leva doze minutos.
+Ela perdeu um cliente por causa de um documento que nunca assinou. Documento, assinatura, foto, tudo montado. A Cris é advogada há doze anos e sempre teve um único ativo: a palavra dela valia. O mito é que isso é problema de área de tecnologia. Nêo é. A realidade: hoje qualquer pessoa fabrica prova contra qualquer profissional, em minutos. Contador, médico, arquiteto, corretor. E quem entende como isso é feito faz o contrário: monta a própria trilha de comprovaçêo. Foi o que a Cris fez, e recuperou o cliente. Entre agora no ARCKHÉ AI e comece pela trilha Prof2030. Sua reputaçêo levou doze anos. Derrubar leva doze minutos.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: ela perdeu um cliente por um documento que nunca assinou
 RETENÇêO: o mito é que isso é problema da área de tecnologia — nêo é
 ENGAJAMENTO: comenta sua profissêo e como você provaria que um documento é seu
-CTA: trilha Prof2030, no inema.club
+CTA: trilha Prof2030, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Ela perdeu um cliente por causa de um documento que nunca assinou" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: MONTE SUA | TRILHA DE PROVA
 hook: quem entende a fabricaçêo constrói a própria {defesa}
 prompt: A professional woman at a desk methodically organizing labeled folders and a laptop archive, deliberate and calm, afternoon light, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: PROF | 2030
 hook: doze anos para construir, doze minutos para {derrubar}
 prompt: A woman lawyer walking into her office at sunrise with a laptop bag over her shoulder, composed and ready, photorealistic editorial
 
 ## ESTRUTURA
-Dor (reputaçêo profissional atacada por provas fabricadas) → possibilidade (entender a fabricaçêo permite montar comprovaçêo própria) → demonstraçêo (Cris, o documento falso, o cliente recuperado) → CTA gratuito (trilha Prof2030, inema.club). Lacuna aberta em "o mito é que isso é problema de tecnologia" e fechada em "doze anos para construir, doze minutos para derrubar".
+Dor (reputaçêo profissional atacada por provas fabricadas) → possibilidade (entender a fabricaçêo permite montar comprovaçêo própria) → demonstraçêo (Cris, o documento falso, o cliente recuperado) → CTA gratuito (trilha Prof2030, ARCKHÉ AI). Lacuna aberta em "o mito é que isso é problema de tecnologia" e fechada em "doze anos para construir, doze minutos para derrubar".

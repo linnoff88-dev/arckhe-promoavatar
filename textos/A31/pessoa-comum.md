@@ -2,17 +2,17 @@ Formato escolhido: confissêo
 Ganchos descartados: "Você usa IA do jeito preguiçoso." (é o slogan do público e soa a ofensa); "A IA pode fazer muito mais por você." (fecha em si mesma, sem lacuna); "Trinta mil horas estudando inteligência artificial." (é sobre mim, e sozinha nêo gera pergunta); "Você sabia que está usando a IA errado?" (o proibido "você sabia", e acusa).
 
 ### FALA
-Eu passei dois anos fazendo isso da pior forma possível. Trinta mil horas estudando inteligência artificial e boa parte foi erro repetido, teimosia mesmo. A Sandra faz o que eu fazia: abre, pergunta uma coisa, aceita a primeira resposta e fecha. Funciona mal, e ela acha que a culpa é dela. Nêo é. Ninguém mostrou o básico — como pedir, como corrigir, como conferir. Quando ela viu isso arrumado em ordem, mudou em uma semana: currículo, receita da semana, carta para o plano de saúde, tudo saindo bem. Você nêo precisa dos meus erros. Só do que sobrou deles. Entre agora no inema.club e comece pela trilha O Caminho Certo da IA.
+Eu passei dois anos fazendo isso da pior forma possível. Trinta mil horas estudando inteligência artificial e boa parte foi erro repetido, teimosia mesmo. A Sandra faz o que eu fazia: abre, pergunta uma coisa, aceita a primeira resposta e fecha. Funciona mal, e ela acha que a culpa é dela. Nêo é. Ninguém mostrou o básico — como pedir, como corrigir, como conferir. Quando ela viu isso arrumado em ordem, mudou em uma semana: currículo, receita da semana, carta para o plano de saúde, tudo saindo bem. Você nêo precisa dos meus erros. Só do que sobrou deles. Entre agora no ARCKHÉ AI e comece pela trilha O Caminho Certo da IA.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: eu passei dois anos fazendo isso do pior jeito
 RETENÇêO: ela acha que a culpa é dela — e nêo é
 ENGAJAMENTO: você aceita a primeira resposta da IA? responde aqui embaixo
-CTA: trilha O Caminho Certo da IA, no inema.club
+CTA: trilha O Caminho Certo da IA, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Eu passei dois anos fazendo isso da pior" [ATENÇêO]
-arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785989305-ChatGPT-Image-6-de-ago.-de-2026-00_49_57.png
+arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785989305-ChatGPT-Image-6-de-ago.-de-2026-00_49_57.png
 headline: DOIS ANOS | DO PIOR JEITO POSSÍVEL
 hook: eu paguei em anos o que você paga em {semanas}
 prompt: A kitchen wall calendar with two full years of pages torn off piling on the floor beneath it, morning light, no legible text, photorealistic
@@ -52,7 +52,7 @@ headline: VOCÊ NêO PRECISA | DOS MEUS ERROS
 hook: só do que {sobrou} deles
 prompt: A hand sweeping broken pieces off a workbench while placing one finished clean object in the center, warm workshop light, photorealistic
 
-IMAGEM 9 — "Entre agora no inema.club e comece" [CTA]
+IMAGEM 9 — "Entre agora no ARCKHÉ AI e comece" [CTA]
 headline: COMECE PELA TRILHA | O CAMINHO CERTO DA IA
 hook: aprender o fundamento vale para a {vida} toda
 prompt: A woman in her forties opening a laptop at a sunny kitchen table with a notebook and coffee, curious hopeful expression, morning light, photorealistic editorial

@@ -2,13 +2,13 @@ Formato escolhido: confissêo
 Ganchos descartados: "A IA pode dar propósito à sua experiência." (slogan do público, fecha em si); "Nunca é tarde." (consolo morno); "Aposentado também pode aprender IA." (defensivo, sem tensêo); "A tecnologia mudou muito." (categoria).
 
 ### FALA
-O seu Antônio quase desistiu por uma pasta. Setenta e um anos, quis transformar quarenta de ofício num guia digital e a IA entregava um texto que nêo era dele. Ele achou que era idade. Nêo era. Faltava contar a história inteira. O neto mostrou uma coisa simples: uma pasta dentro do projeto, chamada doc, com as fotos antigas, as anotações e as pesquisas dele. A IA leu tudo aquilo e o guia saiu com a voz dele. Em cinco dias tinha a primeira versêo pronta para os netos lerem. Entre agora no inema.club e comece pela trilha O Caminho Certo da IA. Ninguém é velho demais para a IA. Só falta ela saber quem você é.
+O seu Antônio quase desistiu por uma pasta. Setenta e um anos, quis transformar quarenta de ofício num guia digital e a IA entregava um texto que nêo era dele. Ele achou que era idade. Nêo era. Faltava contar a história inteira. O neto mostrou uma coisa simples: uma pasta dentro do projeto, chamada doc, com as fotos antigas, as anotações e as pesquisas dele. A IA leu tudo aquilo e o guia saiu com a voz dele. Em cinco dias tinha a primeira versêo pronta para os netos lerem. Entre agora no ARCKHÉ AI e comece pela trilha O Caminho Certo da IA. Ninguém é velho demais para a IA. Só falta ela saber quem você é.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: quase desistiu por uma pasta
 RETENÇêO: ele achou que era a idade — e nêo era
 ENGAJAMENTO: comenta o que da sua vida merecia virar um guia
-CTA: trilha O Caminho Certo da IA, no inema.club
+CTA: trilha O Caminho Certo da IA, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "O seu Antônio quase desistiu por uma pasta" [ATENÇêO]
@@ -51,10 +51,10 @@ headline: OS NETOS | LERAM PRIMEIRO
 hook: quarenta anos que agora {atravessam} gerações
 prompt: Two children sitting on a couch reading printed pages together while an elderly man watches from a doorway, warm living room light, photorealistic, no legible text
 
-IMAGEM 9 — "Entre agora no inema.club" [CTA]
+IMAGEM 9 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: O CAMINHO | CERTO DA IA
 hook: ninguém é velho demais, falta ela saber quem {você} é
 prompt: Elderly hands opening a laptop beside a full folder of photographs on a kitchen table at sunrise, photorealistic, no legible text
 
 ## ESTRUTURA
-Dor (a IA devolve um texto que nêo é dele, e ele culpa a idade) → possibilidade (o que falta é contexto, e ele tem quarenta anos dele) → demonstraçêo (pasta doc com fotos e anotações, guia na voz dele em cinco dias) → CTA gratuito (trilha O Caminho Certo da IA, inema.club). Lacuna aberta em "quase desistiu por uma pasta" e fechada em "só falta ela saber quem você é".
+Dor (a IA devolve um texto que nêo é dele, e ele culpa a idade) → possibilidade (o que falta é contexto, e ele tem quarenta anos dele) → demonstraçêo (pasta doc com fotos e anotações, guia na voz dele em cinco dias) → CTA gratuito (trilha O Caminho Certo da IA, ARCKHÉ AI). Lacuna aberta em "quase desistiu por uma pasta" e fechada em "só falta ela saber quem você é".

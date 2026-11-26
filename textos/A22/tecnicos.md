@@ -15,14 +15,14 @@ Isso é orquestraçêo. Nêo é brincar de chatbot — é construir o sistema qu
 
 Mesmos modelos, mais controle. É isso que separa quem testa ferramenta de quem constrói sistema.
 
-Entre no inema.club e comece pela trilha de agentes e automaçêo com IA.
+Entre no ARCKHÉ AI e comece pela trilha de agentes e automaçêo com IA.
 
 ### SOBREPOSIÇÕES
 
 ATENÇêO (0–2s): "Prompt bom nêo é dominar IA"
 RETENÇêO (miolo): checklist técnico aparecendo item a item (escolhe modelo → adapta prompt → avalia → corrige → registra), fechando na palavra "orquestraçêo"
 ENGAJAMENTO: "Comenta qual dessas etapas seu fluxo ainda nêo tem."
-CTA (fecho): "Entra no inema.club. Sua trilha de agentes e automaçêo te espera."
+CTA (fecho): "Entra no ARCKHÉ AI. Sua trilha de agentes e automaçêo te espera."
 
 ## IMAGENS
 
@@ -47,7 +47,7 @@ Close-up of a workflow diagram node turning from red to green as an alternate pa
 IMAGEM 7 — "construir o sistema que decide" [ENGAJAMENTO]
 Wide shot of the developer now leaning back relaxed, arms crossed, watching a fully automated pipeline run across multiple monitors without touching the keyboard, confident posture, cool ambient office light.
 
-IMAGEM 8 — "Entre no inema.club" [CTA]
+IMAGEM 8 — "Entre no ARCKHÉ AI" [CTA]
 Close-up of a monitor showing a finished dashboard log with completed successful runs listed, developer's hand closing the laptop lid with quiet satisfaction, warm desk lamp light.
 
 ## ESTRUTURA

@@ -6,11 +6,11 @@ A ameaça nêo é um humanoide bonito na tela. É continuar criando do jeito ant
 
 Quem entende essa transformaçêo primeiro sai na frente — vira referência, nêo mais um perfil igual aos outros.
 
-No INEMA PRO e na Comunidade VIP, com acompanhamento dos gestores da comunidade, você se qualifica de verdade nessa mudança, além de qualquer ferramenta da moda.
+No ARCKHÉ PRO e na Comunidade VIP, com acompanhamento dos gestores da comunidade, você se qualifica de verdade nessa mudança, além de qualquer ferramenta da moda.
 
-Depois, mostra o caminho pra quem trabalha com você — de graça, no INEMA.club.
+Depois, mostra o caminho pra quem trabalha com você — de graça, no ARCKHÉ AI.
 
-Entre agora no INEMA PRO e saia na frente da própria concorrência.
+Entre agora no ARCKHÉ PRO e saia na frente da própria concorrência.
 
 ### SOBREPOSIÇÕES DE TELA
 
@@ -24,7 +24,7 @@ Lacuna de curiosidade: "tem gente já produzindo com o trabalho de uma equipe in
 "Salva isso antes que sua concorrência descubra primeiro."
 
 #### CTA (fecho)
-"Entre agora no INEMA PRO."
+"Entre agora no ARCKHÉ PRO."
 
 ### ESTRUTURA
 

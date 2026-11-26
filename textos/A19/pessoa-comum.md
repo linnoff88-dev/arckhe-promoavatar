@@ -12,17 +12,17 @@ O Google acabou de mostrar uma inteligência que controla o corpo inteiro de um 
 
 A disputa nêo é humano contra máquina. É quem se preparou contra quem nêo se preparou.
 
-Pare de aprender só o aplicativo que muda toda semana. Aprenda o fundamento — lógica, agentes, sistema completo. É isso que ensinamos no INEMA.PRO. E você pode começar de graça agora, no inema.club.
+Pare de aprender só o aplicativo que muda toda semana. Aprenda o fundamento — lógica, agentes, sistema completo. É isso que ensinamos no ARCKHÉ.PRO. E você pode começar de graça agora, no ARCKHÉ AI.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): "QUEM VAI OCUPAR SEU LUGAR? JÁ PENSOU NISSO?"
 RETENÇêO (miolo): lacuna aberta em "nêo vai ser tomado por essa máquina" fechada em "vai ser transformado por alguém que aprendeu a usar IA antes de você".
 ENGAJAMENTO: "Comenta: você já usa IA no seu dia a dia?"
-CTA (fecho): "COMECE AGORA, GRÁTIS, NO INEMA.CLUB"
+CTA (fecho): "COMECE AGORA, GRÁTIS, NO ARCKHÉ AI"
 
 ## IMAGENS
 IMAGEM 1 — "Quem vai ocupar seu" [ATENÇêO/capa]
-A person sitting alone at a plain office desk staring at an empty chair across from them where a name tag with no name sits, harsh overhead fluorescent light, tense and uncertain mood, cinematic realism
+A person sitting alone at a plain office desk staring at an empty chair across from them where a name tag with no name sits, harsh overhead fluorescent light, tense and uncertain mood, cARCKHÉtic realism
 
 IMAGEM 2 — "O Google acabou de"
 A matte white humanoid robot walking through a bright lab corridor, motion blur on its legs, clean technical lighting, photojournalistic
@@ -40,4 +40,4 @@ IMAGEM 6 — "Pare de aprender só" [ENGAJAMENTO]
 A smartphone screen filled with dozens of trending app icons scattered chaotically, blurred motion, contrasted with one clean glowing folder icon, minimalist tech illustration
 
 IMAGEM 7 — "É isso que ensinamos" [CTA]
-A person standing up from their desk with newfound confidence, laptop closed under their arm, walking toward a bright open window, hopeful forward-moving composition, cinematic realism
+A person standing up from their desk with newfound confidence, laptop closed under their arm, walking toward a bright open window, hopeful forward-moving composition, cARCKHÉtic realism

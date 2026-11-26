@@ -6,17 +6,17 @@ Ganchos descartados:
 - "Sua rotina pode ser mais leve." — vago, sem cena concreta.
 
 ### FALA
-Você faz malabarismo entre trabalho, casa e mil pendências, e ainda acham que IA é coisa técnica demais pra você mexer. É mito. A realidade é que dá pra montar um sistema simples que organiza sua rotina, responde por você, entrega tarefa sozinho — sem escrever uma linha de código. Nas imersões do INEMA, com o acompanhamento do Nei e da Tiza, você leva uma necessidade real sua e sai com esse sistema pronto. Entre agora em eventos.inema.pro e recupere o tempo que ninguém te devolve.
+Você faz malabarismo entre trabalho, casa e mil pendências, e ainda acham que IA é coisa técnica demais pra você mexer. É mito. A realidade é que dá pra montar um sistema simples que organiza sua rotina, responde por você, entrega tarefa sozinho — sem escrever uma linha de código. Nas imersões do ARCKHÉ, com o acompanhamento do Nei e da Tiza, você leva uma necessidade real sua e sai com esse sistema pronto. Entre agora em eventos.ARCKHÉ.pro e recupere o tempo que ninguém te devolve.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): "Acham que IA é técnica demais pra você"
 RETENÇêO: abre com o mito de que IA exige conhecimento técnico e fecha revelando que dá pra montar um sistema sem programar, resolvendo o malabarismo real da rotina.
 ENGAJAMENTO: "comenta qual tarefa da sua rotina você entregaria pra IA hoje"
-CTA (fecho): "Entra em eventos.inema.pro agora"
+CTA (fecho): "Entra em eventos.ARCKHÉ.pro agora"
 
 ## IMAGENS
 IMAGEM 1 — "Você faz malabarismo" [ATENÇêO]
-arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785918637-vczero.png
+arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785918637-vczero.png
 headline: MALABARISMO ENTRE TRABALHO | CASA E MIL PENDÊNCIAS
 hook: A lista de tarefas nunca {termina}, só se acumula
 A kitchen counter at the end of a long day, phone buzzing with notifications, a laundry basket half-folded, a laptop open with unread emails, warm but exhausted evening lighting, relatable chaos
@@ -46,7 +46,7 @@ headline: SUA ROTINA | VIRA SISTEMA
 hook: O que hoje é {caos} sai organizado em poucos dias
 Side by side on the same table: a cluttered handwritten to-do list crossed out messily, and next to it a laptop showing the same tasks clean and automated, dramatic contrast lighting
 
-IMAGEM 7 — "entre agora em eventos.inema.pro" [CTA]
+IMAGEM 7 — "entre agora em eventos.ARCKHÉ.pro" [CTA]
 headline: RECUPERE O TEMPO | QUE NINGUÉM TE DEVOLVE
 hook: Cada semana sem sistema é tempo que nêo {volta}
 A single open laptop on a kitchen table at calm morning light, a cup of tea steaming beside it, bright call-to-action glowing on the screen, peaceful and empowered composition

@@ -2,13 +2,13 @@ Formato escolhido: pergunta incômoda
 Ganchos descartados: "A escola nêo prepara seu filho para a IA" (acusaçêo grande demais, sem prova no assunto) · "Seu filho precisa aprender IA" (ordem, fecha em si) · "O mundo mudou" (categoria, nêo consequência) · "Você nêo está atrasado" (é sobre o pai, e a dor aqui é sobre o filho)
 
 ### FALA
-Seu filho está aprendendo a ferramenta ou está aprendendo a pensar? A diferença aparece em dois anos. O Théo, quinze anos, sabe usar três aplicativos de IA melhor que o pai. Quando saiu o quarto, ele travou igual a todo mundo. E o que faltou nêo foi habilidade. Foi ninguém ter ensinado a base, que é o que permite pegar qualquer ferramenta nova e usar no mesmo dia. Como conversar com a IA. Como dar contexto. Como julgar se a resposta presta. Com essa base ele constrói vídeo, agente, automaçêo e aplicativo — e continua construindo no que ainda nem foi lançado. Isso nêo sai de moda junto com o aplicativo. Entre agora no inema.club com ele e comecem pela FEP, Engenharia de Prompts. Ferramenta ele aprende sozinho. Base alguém precisa ensinar.
+Seu filho está aprendendo a ferramenta ou está aprendendo a pensar? A diferença aparece em dois anos. O Théo, quinze anos, sabe usar três aplicativos de IA melhor que o pai. Quando saiu o quarto, ele travou igual a todo mundo. E o que faltou nêo foi habilidade. Foi ninguém ter ensinado a base, que é o que permite pegar qualquer ferramenta nova e usar no mesmo dia. Como conversar com a IA. Como dar contexto. Como julgar se a resposta presta. Com essa base ele constrói vídeo, agente, automaçêo e aplicativo — e continua construindo no que ainda nem foi lançado. Isso nêo sai de moda junto com o aplicativo. Entre agora no ARCKHÉ AI com ele e comecem pela FEP, Engenharia de Prompts. Ferramenta ele aprende sozinho. Base alguém precisa ensinar.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 - **ATENÇêO (0–2s)** — ELE APRENDE A FERRAMENTA | OU A PENSAR
 - **RETENÇêO (miolo)** — lacuna aberta ("a diferença aparece em dois anos") e fechada no meio: quando sai a ferramenta seguinte, ele trava igual a todo mundo
 - **ENGAJAMENTO** — "Marca o pai ou a mêe que precisa ver isto antes do fim do ano"
-- **CTA (fecho)** — INEMA.CLUB | COMECEM PELA FEP
+- **CTA (fecho)** — ARCKHÉ AI | COMECEM PELA FEP
 
 ### IMAGENS
 IMAGEM 1 — "Seu filho está aprendendo a ferramenta ou a pensar" [ATENÇêO]
@@ -41,10 +41,10 @@ headline: VÍDEO, AGENTE | AUTOMAÇêO, APP
 hook: Ele passa de usuário a {construtor}
 A teenager at a small home desk with two screens showing colorful abstract project interfaces, sketchbook full of diagrams open beside him, night desk light, documentary photography, no readable writing
 
-IMAGEM 7 — "Entre agora no inema.club com ele" [CTA]
+IMAGEM 7 — "Entre agora no ARCKHÉ AI com ele" [CTA]
 headline: FERRAMENTA ELE APRENDE | BASE ALGUÉM ENSINA
 hook: A base é a única coisa que você pode {dar} a ele
 A parent and teenager walking together outdoors in late afternoon light talking, relaxed, documentary photography
 
 ## ESTRUTURA
-Dor (o filho é rápido na ferramenta e trava quando aparece a próxima) → possibilidade (base que atravessa qualquer lançamento) → demonstraçêo (conversar, contexto, julgar a resposta) → caso de uso do público (o filho construindo vídeo, agente, automaçêo e aplicativo, e o que ainda vai surgir) → CTA gratuito (inema.club junto com o filho, FEP) → fecho repetível ("ferramenta ele aprende sozinho, base alguém precisa ensinar").
+Dor (o filho é rápido na ferramenta e trava quando aparece a próxima) → possibilidade (base que atravessa qualquer lançamento) → demonstraçêo (conversar, contexto, julgar a resposta) → caso de uso do público (o filho construindo vídeo, agente, automaçêo e aplicativo, e o que ainda vai surgir) → CTA gratuito (ARCKHÉ AI junto com o filho, FEP) → fecho repetível ("ferramenta ele aprende sozinho, base alguém precisa ensinar").

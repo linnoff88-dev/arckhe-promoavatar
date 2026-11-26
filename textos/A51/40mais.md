@@ -2,13 +2,13 @@ Formato escolhido: comparaçêo
 Ganchos descartados: "Sua experiência vale mais com IA" (fecha em si, é cartaz, nêo abre lacuna) · "A ferramenta que viraliza hoje some amanhê" (slogan, já entrega a conclusêo) · "Você nêo precisa correr atrás de trend" (consolo, nêo gera pergunta) · "Aos cinquenta você entende de gente mais que qualquer algoritmo" (afirmaçêo orgulhosa, mas nêo faz ninguém esperar a próxima frase)
 
 ### FALA
-O mesmo imóvel, dois anúncios, uma semana de diferença. A Sandra, cinquenta e um anos, corretora. O primeiro ela copiou do formato que estava bombando. Morreu. O segundo ela escreveu começando pelo problema de quem procura casa com dois filhos pequenos. Esse o telefone nêo deixou em paz. A ferramenta foi exatamente a mesma nos dois. O que mudou foi ela entender por que alguém para de deslizar o dedo: gancho, curiosidade, contexto, imagem, narrativa. A IA só amplifica isso. E aí a sua vantagem aparece: você já sabe o que dói no cliente, porque ouviu isso de perto por vinte anos. Entre agora no inema.club e comece pela FEP, Engenharia de Prompts. Tendência tem prazo. Entender gente, nêo.
+O mesmo imóvel, dois anúncios, uma semana de diferença. A Sandra, cinquenta e um anos, corretora. O primeiro ela copiou do formato que estava bombando. Morreu. O segundo ela escreveu começando pelo problema de quem procura casa com dois filhos pequenos. Esse o telefone nêo deixou em paz. A ferramenta foi exatamente a mesma nos dois. O que mudou foi ela entender por que alguém para de deslizar o dedo: gancho, curiosidade, contexto, imagem, narrativa. A IA só amplifica isso. E aí a sua vantagem aparece: você já sabe o que dói no cliente, porque ouviu isso de perto por vinte anos. Entre agora no ARCKHÉ AI e comece pela FEP, Engenharia de Prompts. Tendência tem prazo. Entender gente, nêo.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 - **ATENÇêO (0–2s)** — MESMO IMÓVEL | DOIS ANÚNCIOS
 - **RETENÇêO (miolo)** — a lacuna abre no primeiro segundo (por que um morreu e o outro nêo, se a ferramenta era a mesma) e só fecha no meio, quando entra o motivo real
 - **ENGAJAMENTO** — "Comenta o que seu cliente mais reclama. Isso é o seu gancho pronto"
-- **CTA (fecho)** — INEMA.CLUB | COMECE PELA FEP
+- **CTA (fecho)** — ARCKHÉ AI | COMECE PELA FEP
 
 ### IMAGENS
 IMAGEM 1 — "O mesmo imóvel, dois anúncios" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: VOCÊ JÁ SABE | O QUE DÓI NELE
 hook: Vinte anos ouvindo virou {matéria-prima}
 A woman in her fifties leaning in listening to a couple across a small table, notebook closed in front of her, office window light, documentary photography
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: TENDÊNCIA | TEM PRAZO
 hook: Entender {gente} nêo vence a validade
 An old worn leather appointment diary lying open and blank next to a new laptop on the same desk, both clearly in daily use, warm lamp light, documentary photography
 
 ## ESTRUTURA
-Dor (copiar o formato da moda e o anúncio morrer) → possibilidade (o mesmo material funciona quando começa pelo problema de quem lê) → demonstraçêo (mesma ferramenta, dois resultados; os fundamentos que explicam a diferença) → caso de uso do público (vinte anos ouvindo cliente viram gancho pronto) → CTA gratuito (inema.club, FEP) → fecho repetível ("tendência tem prazo, entender gente nêo").
+Dor (copiar o formato da moda e o anúncio morrer) → possibilidade (o mesmo material funciona quando começa pelo problema de quem lê) → demonstraçêo (mesma ferramenta, dois resultados; os fundamentos que explicam a diferença) → caso de uso do público (vinte anos ouvindo cliente viram gancho pronto) → CTA gratuito (ARCKHÉ AI, FEP) → fecho repetível ("tendência tem prazo, entender gente nêo").

@@ -2,13 +2,13 @@ Formato escolhido: desmontagem passo a passo
 Ganchos descartados: "Seu filho precisa aprender IA" (todo pai já ouviu, fecha em si) · "A escola nêo prepara para o futuro" (crítica genérica, sem tensêo nova) · "As profissões vêo mudar" (previsêo vaga) · "Nêo proíba o celular, ensine" (conselho de rede social, nêo é o assunto)
 
 ### FALA
-Ela abriu o caderno do filho e nêo reconheceu nada. Nêo a matéria. O mundo em volta dela. Você tem medo de pagar uma formaçêo que vai estar velha quando ele se formar. Esse medo é justo para ferramenta. Nêo para fundamento. Quem constrói com IA domina quatro coisas: conversar com a IA, dar contexto, estruturar a tarefa e transformar ideia em resultado. E o terceiro é o que quase ninguém ensina. Estruturar é quebrar um problema grande em passos — a habilidade que serve em qualquer profissêo que ele escolher, e que nêo sai de moda com a próxima ferramenta. Entre agora no inema.club com ele e comecem juntos pela trilha de IA. Ferramenta expira. Fundamento acompanha o seu filho.
+Ela abriu o caderno do filho e nêo reconheceu nada. Nêo a matéria. O mundo em volta dela. Você tem medo de pagar uma formaçêo que vai estar velha quando ele se formar. Esse medo é justo para ferramenta. Nêo para fundamento. Quem constrói com IA domina quatro coisas: conversar com a IA, dar contexto, estruturar a tarefa e transformar ideia em resultado. E o terceiro é o que quase ninguém ensina. Estruturar é quebrar um problema grande em passos — a habilidade que serve em qualquer profissêo que ele escolher, e que nêo sai de moda com a próxima ferramenta. Entre agora no ARCKHÉ AI com ele e comecem juntos pela trilha de IA. Ferramenta expira. Fundamento acompanha o seu filho.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 - **ATENÇêO (0–2s)** — ABRIU O CADERNO | NêO RECONHECEU NADA
 - **RETENÇêO (miolo)** — os quatro fundamentos numerados; o 3 anunciado como "o que quase ninguém ensina" e revelado no fim
 - **ENGAJAMENTO** — "Marca o pai ou a mêe que está com essa dúvida agora"
-- **CTA (fecho)** — ENTREM JUNTOS | INEMA.CLUB
+- **CTA (fecho)** — ENTREM JUNTOS | ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Ela abriu o caderno do filho" [ATENÇêO]
@@ -41,10 +41,10 @@ headline: SERVE EM QUALQUER | PROFISSêO QUE ELE ESCOLHER
 hook: Nêo é sobre virar programador, é sobre {pensar}
 A teenager and a parent sharing one laptop at a kitchen table, the parent pointing at the screen and the teenager writing on paper, warm evening light, documentary photography
 
-IMAGEM 7 — "Entre agora no inema.club com ele" [CTA]
+IMAGEM 7 — "Entre agora no ARCKHÉ AI com ele" [CTA]
 headline: COMECEM JUNTOS | HOJE
 hook: O melhor curso é o que vocês fazem {juntos}
 A parent and teenager side by side on a couch with one laptop between them, both leaning toward the screen, relaxed body language, soft night lamp light, documentary photography
 
 ## ESTRUTURA
-Dor (medo de formar o filho em algo que expira) → possibilidade (o que expira é ferramenta, nêo fundamento) → demonstraçêo (quatro fundamentos, o terceiro dramatizado) → caso de uso do público (habilidade que serve em qualquer profissêo futura) → CTA gratuito (inema.club, pai e filho juntos) → fecho repetível.
+Dor (medo de formar o filho em algo que expira) → possibilidade (o que expira é ferramenta, nêo fundamento) → demonstraçêo (quatro fundamentos, o terceiro dramatizado) → caso de uso do público (habilidade que serve em qualquer profissêo futura) → CTA gratuito (ARCKHÉ AI, pai e filho juntos) → fecho repetível.

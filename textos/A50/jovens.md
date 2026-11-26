@@ -2,13 +2,13 @@ Formato escolhido: afirmaçêo provocativa
 Ganchos descartados: "Você pode começar uma profissêo que está nascendo" (promessa fechada, é cartaz) · "A IA vai mudar o mercado de trabalho" (categoria pura, morre) · "Você nêo precisa de experiência" (consolo, nêo abre lacuna) · "Qual IA dá dinheiro hoje?" (repete a pergunta errada do vídeo)
 
 ### FALA
-Pare de procurar a IA que dá dinheiro. O Léo, vinte e um anos, achou uma. Fez uns trabalhos, cobrou bem, e em dois meses tinha vinte pessoas oferecendo o mesmo no mesmo grupo. Sem experiência, você nêo tem como ganhar essa disputa de preço. Mas tem como nêo entrar nela. Aprenda a enxergar o serviço que ninguém está entregando, montar o processo do começo ao fim e usar IA pra entregar rápido. Isso tem nome: construtor de sistemas com IA. É uma profissêo nascendo, e ela nêo pede os dez anos de carreira que você nêo tem. Entre agora no inema.club e comece pelo Agentic Básico. Ferramenta qualquer um acha. Oportunidade se aprende a ver.
+Pare de procurar a IA que dá dinheiro. O Léo, vinte e um anos, achou uma. Fez uns trabalhos, cobrou bem, e em dois meses tinha vinte pessoas oferecendo o mesmo no mesmo grupo. Sem experiência, você nêo tem como ganhar essa disputa de preço. Mas tem como nêo entrar nela. Aprenda a enxergar o serviço que ninguém está entregando, montar o processo do começo ao fim e usar IA pra entregar rápido. Isso tem nome: construtor de sistemas com IA. É uma profissêo nascendo, e ela nêo pede os dez anos de carreira que você nêo tem. Entre agora no ARCKHÉ AI e comece pelo Agentic Básico. Ferramenta qualquer um acha. Oportunidade se aprende a ver.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 - **ATENÇêO (0–2s)** — PARE DE PROCURAR | A IA QUE DÁ DINHEIRO
 - **RETENÇêO (miolo)** — a ordem da abertura só se justifica no meio, quando o caso do Léo mostra a disputa de preço que o jovem nêo tem como vencer
 - **ENGAJAMENTO** — "Comenta qual serviço você acha que ninguém está entregando na sua cidade"
-- **CTA (fecho)** — INEMA.CLUB | COMECE PELO AGENTIC BÁSICO
+- **CTA (fecho)** — ARCKHÉ AI | COMECE PELO AGENTIC BÁSICO
 
 ### IMAGENS
 IMAGEM 1 — "Pare de procurar a IA que dá dinheiro" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: CONSTRUTOR DE | SISTEMAS COM IA
 hook: Uma profissêo que nêo pede {dez anos}
 A young man handing over a finished working setup to an older client in a small office, both looking at it, natural daylight, documentary photography
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: FERRAMENTA | QUALQUER UM ACHA
 hook: {Oportunidade} se aprende a enxergar
 A young man walking down an empty early morning street with a bag over his shoulder, the crowded queue far behind him out of focus, sunrise light, documentary photography
 
 ## ESTRUTURA
-Dor (achou a ferramenta que dava dinheiro e caiu numa guerra de preço que quem nêo tem experiência perde) → possibilidade (nêo entrar na disputa) → demonstraçêo em 3 passos (enxergar o serviço vago, montar o processo inteiro, entregar rápido com IA) → nome da coisa (construtor de sistemas com IA) → CTA gratuito (inema.club, Agentic Básico) → fecho repetível ("ferramenta qualquer um acha, oportunidade se aprende a ver").
+Dor (achou a ferramenta que dava dinheiro e caiu numa guerra de preço que quem nêo tem experiência perde) → possibilidade (nêo entrar na disputa) → demonstraçêo em 3 passos (enxergar o serviço vago, montar o processo inteiro, entregar rápido com IA) → nome da coisa (construtor de sistemas com IA) → CTA gratuito (ARCKHÉ AI, Agentic Básico) → fecho repetível ("ferramenta qualquer um acha, oportunidade se aprende a ver").

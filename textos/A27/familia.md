@@ -6,17 +6,17 @@ Ganchos descartados:
 - "Prepare seu filho para o futuro." — soa anúncio, sem tensêo.
 
 ### FALA
-A escola do seu filho está preparando ele pra que mundo, o de 2015 ou o de 2027? Dona Cristina viu o boletim do filho cheio de nota boa e uma pergunta que nêo saía da cabeça: nota boa em quê, se a profissêo que ele sonha pode nem existir do jeito que é hoje. Ela nêo trocou de escola. Ela mesma passou a mostrar pro filho como pensar com IA, criar e resolver problema de verdade, junto com ele, em casa. No INEMA.CLUB, de graça, tem trilha até pra quem nunca programou. Entre agora no inema.club. O boletim mostra o passado. O que você ensina em casa decide o futuro dele.
+A escola do seu filho está preparando ele pra que mundo, o de 2015 ou o de 2027? Dona Cristina viu o boletim do filho cheio de nota boa e uma pergunta que nêo saía da cabeça: nota boa em quê, se a profissêo que ele sonha pode nem existir do jeito que é hoje. Ela nêo trocou de escola. Ela mesma passou a mostrar pro filho como pensar com IA, criar e resolver problema de verdade, junto com ele, em casa. No ARCKHÉ AI, de graça, tem trilha até pra quem nunca programou. Entre agora no ARCKHÉ AI. O boletim mostra o passado. O que você ensina em casa decide o futuro dele.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): "Pra que mundo a escola prepara seu filho?"
 RETENÇêO: abre com a dúvida sobre o boletim sem revelar o que Cristina fez, e fecha mostrando que a resposta veio de casa, nêo da escola.
 ENGAJAMENTO: "comenta a idade do seu filho e o que mais te preocupa sobre o futuro dele"
-CTA (fecho): "Entra agora no inema.club"
+CTA (fecho): "Entra agora no ARCKHÉ AI"
 
 ## IMAGENS
 IMAGEM 1 — "a escola do seu filho está preparando" [ATENÇêO]
-arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785919537-ChatGPT_Image_16_de_jun_de_2026-_01_48_11_Copia_Copia_Copia.png
+arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785919537-ChatGPT_Image_16_de_jun_de_2026-_01_48_11_Copia_Copia_Copia.png
 headline: PREPARANDO PRA QUE | MUNDO, 2015 OU 2027?
 hook: O calendário da escola parou. O {mundo} nêo
 A school report card lying on a kitchen table next to a calendar showing an old year crossed out and a new one circled, warm evening light, symbolic still life
@@ -46,7 +46,7 @@ headline: NêO PRECISA SABER | PROGRAMAR PRA COMEÇAR
 hook: Começa do {zero}, sem exigir nada antes
 A laptop screen showing a simple, welcoming introductory lesson interface, no code visible, a cup of tea beside it, calm home office setting
 
-IMAGEM 7 — "entre agora no inema.club" [CTA]
+IMAGEM 7 — "entre agora no ARCKHÉ AI" [CTA]
 headline: O FUTURO DELE | SE ENSINA EM CASA
 hook: O boletim mostra o passado. Você decide o {futuro}
 A single laptop open on a family kitchen table at sunrise, a child's backpack resting nearby, warm golden light, a bright call-to-action interface glowing on the screen

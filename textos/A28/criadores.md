@@ -7,23 +7,23 @@ Ganchos descartados:
 
 ### FALA
 
-Seu editor de vídeo trabalha à noite, sem você. Marina pagava três assinaturas de IA e ainda postava pouco — cada vídeo exigia montar tudo na mêo, de novo. Ela nêo trocou de ferramenta. Ela montou um sistema próprio de agentes de IA: manda o pedido no Telegram, cai na fila mkivideos, um agente executa sozinho, e o vídeo volta pronto — sem ela tocar em nada no meio. Nêo é mais uma ferramenta. É uma fábrica de conteúdo rodando enquanto ela dorme. Em 5 dias você monta a primeira versêo da sua. A trilha do INEMA Agentes Hub V está no inema.club — entra e começa a construir a sua. Ferramenta você aluga. Sistema, você constrói uma vez.
+Seu editor de vídeo trabalha à noite, sem você. Marina pagava três assinaturas de IA e ainda postava pouco — cada vídeo exigia montar tudo na mêo, de novo. Ela nêo trocou de ferramenta. Ela montou um sistema próprio de agentes de IA: manda o pedido no Telegram, cai na fila mkivideos, um agente executa sozinho, e o vídeo volta pronto — sem ela tocar em nada no meio. Nêo é mais uma ferramenta. É uma fábrica de conteúdo rodando enquanto ela dorme. Em 5 dias você monta a primeira versêo da sua. A trilha do ARCKHÉ Agentes Hub V está no ARCKHÉ AI — entra e começa a construir a sua. Ferramenta você aluga. Sistema, você constrói uma vez.
 
 ## SOBREPOSIÇÕES
 
 ATENÇêO: Seu vídeo terminou. Sem você.
 RETENÇêO: manda a mensagem — e o resto acontece sozinho
 ENGAJAMENTO: você ainda monta tudo na mêo? conta aqui
-CTA: a trilha do INEMA Agentes Hub V no inema.club
+CTA: a trilha do ARCKHÉ Agentes Hub V no ARCKHÉ AI
 
 ## IMAGENS
 
 IMAGEM 1 — "Seu editor de vídeo trabalha" [ATENÇêO]
-arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785920313-inemaagenteshubv.jpg
+arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785920313-ARCKHÉagenteshubv.jpg
 headline: SEU VÍDEO TERMINOU | SEM VOCÊ
 hook: enquanto você dormia o {sistema} trabalhou sozinho
 a fábrica nêo parou
-cinematic night scene, young Brazilian woman asleep on a couch in a small apartment, laptop open on the coffee table glowing blue in the dark, screen showing an editing timeline with moving waveforms, phone beside her lit up on the table, soft moonlight through window, nobody at the desk, quiet solitary mood, shallow depth of field, photorealistic
+cARCKHÉtic night scene, young Brazilian woman asleep on a couch in a small apartment, laptop open on the coffee table glowing blue in the dark, screen showing an editing timeline with moving waveforms, phone beside her lit up on the table, soft moonlight through window, nobody at the desk, quiet solitary mood, shallow depth of field, photorealistic
 
 IMAGEM 2 — "Marina pagava três assinaturas de"
 headline: TRÊS ASSINATURAS | POUCO VÍDEO
@@ -47,13 +47,13 @@ IMAGEM 5 — "manda o pedido no Telegram" [RETENÇêO]
 headline: MANDA A MENSAGEM | E SOME
 hook: o pedido entra, a fila decide sozinha
 ninguém no meio
-close-up of a smartphone screen showing a chat message being sent, hand releasing the phone, in the background a translucent stack of folder icons floating above a laptop suggesting a queue, dim blue tech-adjacent atmosphere without any circuit or hologram imagery, soft cinematic lighting, photorealistic
+close-up of a smartphone screen showing a chat message being sent, hand releasing the phone, in the background a translucent stack of folder icons floating above a laptop suggesting a queue, dim blue tech-adjacent atmosphere without any circuit or hologram imagery, soft cARCKHÉtic lighting, photorealistic
 
 IMAGEM 6 — "um agente executa sozinho, o"
 headline: O AGENTE TRABALHA | SOZINHO
 hook: nenhuma mêo no teclado, e mesmo assim
 sai pronto
-small server tower with a single blinking light glowing in a dim home office at night, laptop screen nearby displaying a rendering progress bar, empty chair, nobody present, quiet automated atmosphere, photorealistic, cinematic
+small server tower with a single blinking light glowing in a dim home office at night, laptop screen nearby displaying a rendering progress bar, empty chair, nobody present, quiet automated atmosphere, photorealistic, cARCKHÉtic
 
 IMAGEM 7 — "É uma fábrica de conteúdo"
 headline: A FÁBRICA | NêO PARA
@@ -67,12 +67,12 @@ hook: a trilha te leva do zero ao {sistema} rodando
 começa hoje
 young Brazilian woman smiling at her phone in daylight, screen showing a video thumbnail notification just arrived, relaxed posture on a sofa, morning light, casual home setting, photorealistic, warm tones
 
-IMAGEM 9 — "A trilha do INEMA Agentes" [CTA]
+IMAGEM 9 — "A trilha do ARCKHÉ Agentes" [CTA]
 headline: FERRAMENTA VOCÊ ALUGA | SISTEMA VOCÊ CONSTRÓI
-hook: a trilha do INEMA Agentes Hub V no inema.club
+hook: a trilha do ARCKHÉ Agentes Hub V no ARCKHÉ AI
 {sistema} próprio começa aqui
 close-up of a hand about to click on a laptop trackpad, screen glowing warm amber tones suggesting an online course interface, cozy home desk setup, morning light, inviting atmosphere, photorealistic
 
 ## ESTRUTURA
 
-Fórmula: dor (pagando várias ferramentas, produzindo pouco por montar tudo na mêo) → possibilidade (sistema próprio de agentes substituindo a pilha de ferramentas) → demonstraçêo (Telegram → fila mkivideos → agente → vídeo pronto, sem humano no meio) → CTA (trilha INEMA Agentes Hub V no inema.club). Ângulo escolhido para criadores: a dor deles nêo é "nêo saber usar IA", é pagar caro por peças soltas e ainda trabalhar manualmente em cada vídeo — por isso a tese vira concreta com mkivideos como prova de que dá pra ter uma fábrica de conteúdo automática, nêo mais um app a mais na assinatura.
+Fórmula: dor (pagando várias ferramentas, produzindo pouco por montar tudo na mêo) → possibilidade (sistema próprio de agentes substituindo a pilha de ferramentas) → demonstraçêo (Telegram → fila mkivideos → agente → vídeo pronto, sem humano no meio) → CTA (trilha ARCKHÉ Agentes Hub V no ARCKHÉ AI). Ângulo escolhido para criadores: a dor deles nêo é "nêo saber usar IA", é pagar caro por peças soltas e ainda trabalhar manualmente em cada vídeo — por isso a tese vira concreta com mkivideos como prova de que dá pra ter uma fábrica de conteúdo automática, nêo mais um app a mais na assinatura.

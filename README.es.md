@@ -2,13 +2,13 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-Repo de **dominio** del flujo `/promoavatar` de inemaccbot: reels de promoción
+Repo de **dominio** del flujo `/promoavatar` de ARCKHÉccbot: reels de promoción
 para 12 públicos, con una pausa para aprobación humana.
 
 > ## Descongelado en 2026-08-09
 >
 > Entre 2026-08-06 y 2026-08-09 este repo estuvo **congelado** ("intocable"), y todo el
-> trabajo se destinaba a [`promoavatar3`](https://github.com/inematds/promoavatar3).
+> trabajo se destinaba a [`promoavatar3`](https://github.com/linnoff88-dev/promoavatar3).
 > El dueño lo autorizó: **los dos vuelven a evolucionar**.
 >
 > Eso **no** los convierte en uno solo. Siguen siendo sistemas separados: cada uno tiene su
@@ -29,7 +29,7 @@ para 12 públicos, con una pausa para aprobación humana.
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://inematds.github.io/promoavatar/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-/guia/es/**
 
 El bot escribe los guiones y SE DETIENE. Tú grabas los avatares en HeyGen; cuando
 termines, lo autorizas y el bot los descarga, arma los reels y los entrega en cada canal.
@@ -218,7 +218,7 @@ diseño, las decisiones y dónde cambiar el color y el formato están en
 > repo (`scripts/legendas.py`, capa en `montar.py`, nodo en el template,
 > `--sem-legenda` en `preparar.py`/`montar-reel.py`). Todavía falta el **flag del bot**:
 > `| legenda=nao` solo tendrá efecto después del cambio en
-> `inemaccbot/src/gateway/comandos-fluxo.ts` (`:282`, `:182-186`, `:336`) y del
+> `ARCKHÉccbot/src/gateway/comandos-fluxo.ts` (`:282`, `:182-186`, `:336`) y del
 > reinicio, que requiere que la cola esté vacía. Hasta entonces, quienes ejecuten desde la línea de comandos ya verán los subtítulos; desde el bot, todavía no.
 
 ### Subtítulos: qué viene de HeyGen y qué es nuestro
@@ -237,7 +237,7 @@ eliminación, máscara o inpainting.
 | `video_url_caption` | MP4 **con** subtítulos incrustados | **sí, cuando viene con un valor** |
 | `caption_url` | subtítulos aparte (archivo), cuando existen | no |
 
-La descarga del bot prefiere `video_url_caption` y usa `video_url` si no está disponible (`escolherUrl`, `inemaccbot/src/fila/tarefas/heygen.ts`). Es decir:
+La descarga del bot prefiere `video_url_caption` y usa `video_url` si no está disponible (`escolherUrl`, `ARCKHÉccbot/src/fila/tarefas/heygen.ts`). Es decir:
 si grabaste con subtítulos en el estudio, el reel los incluye; si grabaste sin ellos, sale sin subtítulos.
 
 **No se puede elegir nada al descargar.** La descarga es un `GET` a una URL
@@ -295,9 +295,9 @@ TODOS los reels, incluidos los que se activan directamente desde el chat.
 | **qué le pide este flujo al reel** | `prompts/reel-regras.md` + `templates/*.json` | dominio |
 | **el clip CTA del final** | `cta/cta-9x16.mp4` — reemplaza el archivo | dominio |
 | la ayuda del chat | `HELP.md` | dominio |
-| **cómo se ARMA el reel** (colores, fuentes, posiciones, SFX, modos) | `~/.claude/skills/reel-edita-inema/SKILL.md` | skill (global) |
-| lo que recibe el agente antes de llamar a la skill | `inemaccbot/prompts/reel.md` | bot |
-| colas, tiempos de espera, modelo y esfuerzo | `inemaccbot/config/skills.json` | bot |
+| **cómo se ARMA el reel** (colores, fuentes, posiciones, SFX, modos) | `~/.claude/skills/reel-edita-ARCKHÉ/SKILL.md` | skill (global) |
+| lo que recibe el agente antes de llamar a la skill | `ARCKHÉccbot/prompts/reel.md` | bot |
+| colas, tiempos de espera, modelo y esfuerzo | `ARCKHÉccbot/config/skills.json` | bot |
 
 ### El prompt del texto (`prompts/fase1-texto.md`)
 
@@ -346,27 +346,27 @@ Lo que ESTE pipeline le pide al reel está en `prompts/reel-regras.md` y en
 `templates/*.json`: los cuatro activadores, el titular a partir del `{gatilho}` del
 público y las franjas de cada layout.
 
-La skill `reel-edita-inema` es la que sabe armarlo: composición apilada 9:16, colores,
+La skill `reel-edita-ARCKHÉ` es la que sabe armarlo: composición apilada 9:16, colores,
 fuentes, corte de silencios, subtítulos palabra por palabra, SFX. Modificarla cambia
 toda la marca.
 
 **Mejorar el reel, de lo más barato a lo más caro:** reemplazar el clip de `cta/`;
 ajustar `prompts/reel-regras.md` o `templates/*.json`; y solo entonces modificar la skill.
 
-## Lo que NO es de este repo (es de inemaccbot)
+## Lo que NO es de este repo (es de ARCKHÉccbot)
 
 Este repo es **dominio**: *declara* el pipeline. Quien lo **ejecuta** es
-`inemaccbot`. Buscar aquí algo que pertenece al otro repo es la pérdida de tiempo más común, así que aquí está la lista de lo que **no** está en este repo:
+`ARCKHÉccbot`. Buscar aquí algo que pertenece al otro repo es la pérdida de tiempo más común, así que aquí está la lista de lo que **no** está en este repo:
 
 | qué | dónde está realmente |
 |---|---|
 | los comandos del chat (`/promoavatar`, `/status`, `/aprovar`, `/refazer`, `/cancelar`) y el parser de `\|` y `--` | el bot. Aquí solo existe `HELP.md`, que contiene el **texto** de la ayuda, no su código |
-| el motor de fases: colas, intentos, tiempos de espera, la congelación al crear, el propio concepto de punto de control | `inemaccbot/config/skills.json`. `flow.json` solo lo declara; quien lo obedece es el bot |
-| las tareas `heygen.gerar`, `heygen.estudio`, `heygen.baixar` — y `escolherUrl`, que decide entre el MP4 subtitulado y el limpio | `inemaccbot/src/fila/tarefas/heygen.ts` |
+| el motor de fases: colas, intentos, tiempos de espera, la congelación al crear, el propio concepto de punto de control | `ARCKHÉccbot/config/skills.json`. `flow.json` solo lo declara; quien lo obedece es el bot |
+| las tareas `heygen.gerar`, `heygen.estudio`, `heygen.baixar` — y `escolherUrl`, que decide entre el MP4 subtitulado y el limpio | `ARCKHÉccbot/src/fila/tarefas/heygen.ts` |
 | el estado de los flujos y los avatares descargados (`state/artefatos/fluxos/A<N>/`) | el repo del bot |
 | las carpetas de canal `~/projetos/yt-pub-<canal>/imports/videos` | regla derivada por el bot; aquí solo existe el **nombre** del canal |
-| **cómo se ARMA el reel** (colores, fuentes, posiciones, corte de silencios, SFX) | la skill global `~/.claude/skills/reel-edita-inema/SKILL.md`; modificarla cambia TODOS los reels de la marca |
-| el prompt que recibe el agente antes de llamar a la skill del reel | `inemaccbot/prompts/reel.md` |
+| **cómo se ARMA el reel** (colores, fuentes, posiciones, corte de silencios, SFX) | la skill global `~/.claude/skills/reel-edita-ARCKHÉ/SKILL.md`; modificarla cambia TODOS los reels de la marca |
+| el prompt que recibe el agente antes de llamar a la skill del reel | `ARCKHÉccbot/prompts/reel.md` |
 
 **Regla práctica:** si el cambio afecta a *todos* los flujos, no corresponde a este repo. Si solo afecta a promoavatar, sí.
 
@@ -382,9 +382,9 @@ Son dos archivos distintos y es común confundirlos:
 | **cómo se escribe** (tono, reglas, ganchos, imágenes) | `prompts/fase1-texto.md` |
 | **el dolor / el ángulo de un público** | `flow.json` → `alvos.<publico>.gatilho` |
 | **a qué canal va** | `flow.json` → `alvos.<publico>.canal` |
-| **el formato del archivo de salida** (FALA / SOBREPOSIÇÕES / IMAGENS / ESTRUTURA) | la skill `inemaclub-textos` |
+| **el formato del archivo de salida** (FALA / SOBREPOSIÇÕES / IMAGENS / ESTRUTURA) | la skill `ARCKHÉclub-textos` |
 
-`prompts/fase1-texto.md` indica usar la skill `inemaclub-textos` (línea 1), pero
+`prompts/fase1-texto.md` indica usar la skill `ARCKHÉclub-textos` (línea 1), pero
 **sobrescribe** su fórmula: "REGRAS DE ESCRITA (valem acima da fórmula
 padrêo da skill)". Es decir, la skill define la estructura; el prompt del flujo define las reglas.
 
@@ -422,7 +422,7 @@ El bot inyecta cinco variables que **no deben desaparecer**: `{{input}}` (el
 tema), `{{publicos}}` (los públicos reales del flujo), `{{pasta}}` (dónde guardar,
 ruta absoluta), `{{ref}}` y `{{saida}}`.
 
-Regla de convivencia con la skill: `inemaclub-textos` define la **estructura** del
+Regla de convivencia con la skill: `ARCKHÉclub-textos` define la **estructura** del
 archivo (FALA / SOBREPOSIÇÕES / IMAGENS / ESTRUTURA); este prompt define las
 **reglas** y reemplaza las de la skill cuando hay desacuerdo. ¿Cambió la estructura del archivo?
 Eso se hace en la skill y se aplica a todos, no solo a promoavatar.

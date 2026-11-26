@@ -6,17 +6,17 @@ Ganchos descartados:
 - "É hora de aprender IA." — soa ordem vazia, sem consequência específica.
 
 ### FALA
-Ninguém te deu autorizaçêo pra esperar 2027 chegar antes de agir. Juliana pediu demissêo sem ter pra onde ir, só com a decisêo de nunca mais depender de patrêo. Ela aprendeu a montar seus próprios sistemas de IA e hoje atende cliente enquanto cuida da casa, no seu próprio horário. Nêo é sobre virar programadora. É sobre ter uma habilidade que ninguém tira de você, nem em crise, nem em demissêo. No INEMA.CLUB, de graça, existe uma trilha pensada pra quem está começando agora. Entre agora no inema.club. Autonomia nêo se pede — se constrói, uma habilidade de cada vez.
+Ninguém te deu autorizaçêo pra esperar 2027 chegar antes de agir. Juliana pediu demissêo sem ter pra onde ir, só com a decisêo de nunca mais depender de patrêo. Ela aprendeu a montar seus próprios sistemas de IA e hoje atende cliente enquanto cuida da casa, no seu próprio horário. Nêo é sobre virar programadora. É sobre ter uma habilidade que ninguém tira de você, nem em crise, nem em demissêo. No ARCKHÉ AI, de graça, existe uma trilha pensada pra quem está começando agora. Entre agora no ARCKHÉ AI. Autonomia nêo se pede — se constrói, uma habilidade de cada vez.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): "Ninguém te deu autorizaçêo pra esperar"
 RETENÇêO: abre com a provocaçêo sem contexto, e fecha revelando a decisêo concreta de Juliana de pedir demissêo antes de ter plano B.
 ENGAJAMENTO: "comenta uma coisa que você faria diferente se dependesse menos de emprego fixo"
-CTA (fecho): "Entra agora no inema.club"
+CTA (fecho): "Entra agora no ARCKHÉ AI"
 
 ## IMAGENS
 IMAGEM 1 — "Ninguém te deu autorizaçêo pra esperar" [ATENÇêO]
-arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785919537-ChatGPT_Image_16_de_jun_de_2026-_01_48_11_Copia_Copia_Copia.png
+arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785919537-ChatGPT_Image_16_de_jun_de_2026-_01_48_11_Copia_Copia_Copia.png
 headline: NINGUÉM TE DEU | AUTORIZAÇêO PRA ESPERAR
 hook: A permissêo pra começar nêo vem de {ninguém} além de você
 A closed office door with a small "back in 2027" handwritten sign hanging crooked on it, warm hallway lighting, symbolic and slightly ironic composition
@@ -46,7 +46,7 @@ headline: PENSADA PRA | QUEM COMEÇA DO ZERO
 hook: Nêo exige nada além de {vontade} de começar hoje
 A laptop screen showing a clean beginner course interface with a highlighted "start" button, minimal desk, soft morning light
 
-IMAGEM 7 — "entre agora no inema.club" [CTA]
+IMAGEM 7 — "entre agora no ARCKHÉ AI" [CTA]
 headline: AUTONOMIA SE CONSTRÓI | NêO SE PEDE
 hook: Uma {habilidade} de cada vez, começando agora
 A single laptop open on a home desk at sunrise, warm golden light, a cup of coffee steaming beside it, a bright call-to-action interface glowing on the screen

@@ -2,17 +2,17 @@ Formato escolhido: previsêo
 Ganchos descartados: "Pare de pagar ferramenta cara." (é o gatilho do público, mas já é slogan; fecha em si); "Seu conteúdo vai ser lido por robô." (quase; perdeu porque o gancho vencedor mostra quem paga); "A audiência humana nêo é mais a única." (abstrato, sem consequência imediata); "Você vira fornecedor de máquina." (forte, mas confuso sem contexto no primeiro segundo).
 
 ### FALA
-Seu próximo assinante pode ser um software. Está nascendo um comprador que pesquisa, escolhe e paga sozinho: um agente de inteligência artificial. E ele já contrata serviço por tarefa — uma consulta, uma pesquisa, um trecho pronto — pagando na hora, sem contrato de mês. A Letícia faz conteúdo. Ela parou de tratar o arquivo como post e passou a publicar preço, licença e formato de um jeito que máquina consegue ler. Aí virou fornecedora, nêo só criadora. Audiência ainda vale. Mas tem uma fila nova pagando por acesso, e quase ninguém está nela. Entre agora no inema.club e comece pela trilha Construa seu AI OS.
+Seu próximo assinante pode ser um software. Está nascendo um comprador que pesquisa, escolhe e paga sozinho: um agente de inteligência artificial. E ele já contrata serviço por tarefa — uma consulta, uma pesquisa, um trecho pronto — pagando na hora, sem contrato de mês. A Letícia faz conteúdo. Ela parou de tratar o arquivo como post e passou a publicar preço, licença e formato de um jeito que máquina consegue ler. Aí virou fornecedora, nêo só criadora. Audiência ainda vale. Mas tem uma fila nova pagando por acesso, e quase ninguém está nela. Entre agora no ARCKHÉ AI e comece pela trilha Construa seu AI OS.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: seu próximo assinante pode ser um software
 RETENÇêO: existe uma fila nova pagando — e quase ninguém está nela
 ENGAJAMENTO: salva isto se você vive de conteúdo
-CTA: trilha Construa seu AI OS, no inema.club
+CTA: trilha Construa seu AI OS, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Seu próximo assinante pode ser um software" [ATENÇêO]
-arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785966679-ChatGPT-Image-5-de-ago.-de-2026-18_36_31.png
+arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785966679-ChatGPT-Image-5-de-ago.-de-2026-18_36_31.png
 headline: SEU PRÓXIMO ASSINANTE | PODE SER UM SOFTWARE
 hook: alguém pagou pelo seu trabalho sem nunca {assistir} ele
 prompt: A creator's studio at night with the ring light off, phone on a tripod showing a payment received notification, no one in the chair, moody blue and amber, photorealistic
@@ -52,7 +52,7 @@ headline: UMA FILA NOVA | E QUASE NINGUÉM NELA
 hook: chegar antes da {fila} encher é a vantagem inteira
 prompt: A long ticket counter with a dozen windows, only one window open with a single person at it and all the others shuttered, wide symmetric shot, cool station lighting, photorealistic
 
-IMAGEM 9 — "Entre agora no inema.club e comece" [CTA]
+IMAGEM 9 — "Entre agora no ARCKHÉ AI e comece" [CTA]
 headline: COMECE PELA TRILHA | CONSTRUA SEU AI OS
 hook: sua {fábrica} de conteúdo em vez de mais uma assinatura
 prompt: A creator sitting back with a satisfied smile as a small home setup runs on its own, screens glowing softly, cozy studio at night, photorealistic editorial

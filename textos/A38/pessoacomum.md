@@ -2,13 +2,13 @@ Formato escolhido: desmontagem passo a passo
 Ganchos descartados: "Você usa IA do jeito preguiçoso." (é o gatilho, mas acusa e fecha em si); "Qualquer um consegue aprender IA." (frase de cartaz, sem lacuna); "Aprender IA é como alfabetizaçêo." (é a tese, nêo é gancho); "A IA é mais fácil do que parece." (genérico, categoria).
 
 ### FALA
-Tem quatro etapas pra aprender IA, e quase todo mundo pula três. É igualzinho aprender a ler. Um: as letras — entender o que a IA é e por que ela erra. Dois: as palavras — escrever um pedido seu, nêo o dos outros. Três: as frases — juntar pedido com contexto, dizer pra quem é e pra quê. Quatro, o que quase ninguém faz: ler muito, ou seja, usar todo dia até virar natural. O Cláudio, motorista de aplicativo, fez as quatro em um mês. Hoje resolve num pedido o que ele levava a tarde inteira. Entre agora no inema.club e comece pela trilha O Caminho Certo da IA. Ninguém aprendeu a ler decorando frase.
+Tem quatro etapas pra aprender IA, e quase todo mundo pula três. É igualzinho aprender a ler. Um: as letras — entender o que a IA é e por que ela erra. Dois: as palavras — escrever um pedido seu, nêo o dos outros. Três: as frases — juntar pedido com contexto, dizer pra quem é e pra quê. Quatro, o que quase ninguém faz: ler muito, ou seja, usar todo dia até virar natural. O Cláudio, motorista de aplicativo, fez as quatro em um mês. Hoje resolve num pedido o que ele levava a tarde inteira. Entre agora no ARCKHÉ AI e comece pela trilha O Caminho Certo da IA. Ninguém aprendeu a ler decorando frase.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: quatro etapas pra aprender IA, quase todo mundo pula três
 RETENÇêO: contagem de 1 a 4 — a quarta é a que quase ninguém faz
 ENGAJAMENTO: comenta em qual das quatro etapas você está
-CTA: trilha O Caminho Certo da IA, no inema.club
+CTA: trilha O Caminho Certo da IA, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Tem quatro etapas, e quase todo mundo pula três" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: UMA TARDE | VIROU UM PEDIDO
 hook: o tempo que voltou pra {ele}
 prompt: A man closing a laptop and standing up to leave a kitchen table while daylight still floods the room, relaxed posture, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: O CAMINHO CERTO | DA IA
 hook: ninguém aprendeu a ler {decorando} frase
 prompt: An ordinary adult opening a laptop at a simple kitchen table at sunrise, mug beside it, calm face, photorealistic editorial
 
 ## ESTRUTURA
-Dor (tentar IA pulando etapas e achar que nêo serve) → possibilidade (as quatro etapas da alfabetizaçêo em IA) → demonstraçêo (Cláudio, motorista, faz as quatro em um mês e ganha a tarde de volta) → CTA gratuito (trilha O Caminho Certo da IA, inema.club). Lacuna aberta em "pula três" e fechada na etapa quatro + "ninguém aprendeu a ler decorando frase".
+Dor (tentar IA pulando etapas e achar que nêo serve) → possibilidade (as quatro etapas da alfabetizaçêo em IA) → demonstraçêo (Cláudio, motorista, faz as quatro em um mês e ganha a tarde de volta) → CTA gratuito (trilha O Caminho Certo da IA, ARCKHÉ AI). Lacuna aberta em "pula três" e fechada na etapa quatro + "ninguém aprendeu a ler decorando frase".

@@ -2,13 +2,13 @@ Formato escolhido: desmontagem passo a passo
 Ganchos descartados: "Pare de testar ferramentas e construa sistemas." (slogan do público, fecha em si); "Influenciadores de IA já existem." (categoria, e esse público já sabe); "Você sabe como um influenciador virtual é feito?" (vira "você sabia"); "A IA está criando pessoas do zero." (afirmaçêo larga, sem lacuna concreta).
 
 ### FALA
-Um perfil com público nêo precisa de nenhuma pessoa. Vou desmontar em três peças. Um: identidade fixa — o mesmo rosto e o mesmo corpo em qualquer cena. Dois: voz clonada e sincronizada com a boca. Três: uma fila que gera, publica e responde comentário sozinha, todo dia. É a três que quase ninguém faz, e é ela que separa demo de operaçêo. O Léo sabe programar, testou dez ferramentas neste mês e nêo entregou nenhum sistema. Ferramenta isolada nêo é isso aqui. Isso aqui é um pipeline, e pipeline se aprende montando um. Entre agora no inema.club e comece pela trilha FEA-IA, Engenharia de Agentes. Quem monta a terceira peça para de testar e começa a operar.
+Um perfil com público nêo precisa de nenhuma pessoa. Vou desmontar em três peças. Um: identidade fixa — o mesmo rosto e o mesmo corpo em qualquer cena. Dois: voz clonada e sincronizada com a boca. Três: uma fila que gera, publica e responde comentário sozinha, todo dia. É a três que quase ninguém faz, e é ela que separa demo de operaçêo. O Léo sabe programar, testou dez ferramentas neste mês e nêo entregou nenhum sistema. Ferramenta isolada nêo é isso aqui. Isso aqui é um pipeline, e pipeline se aprende montando um. Entre agora no ARCKHÉ AI e comece pela trilha FEA-IA, Engenharia de Agentes. Quem monta a terceira peça para de testar e começa a operar.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: um perfil com público nêo precisa de nenhuma pessoa
 RETENÇêO: sêo três peças — e é a terceira que quase ninguém faz
 ENGAJAMENTO: comenta quantas ferramentas você testou este mês
-CTA: trilha FEA-IA, Engenharia de Agentes, no inema.club
+CTA: trilha FEA-IA, Engenharia de Agentes, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Um perfil com público nêo precisa de nenhuma pessoa" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: DEZ FERRAMENTAS | ZERO SISTEMAS
 hook: mês inteiro testando e {nada} rodando em produçêo
 prompt: A developer in his thirties at a desk with three monitors full of abstract dashboards, arms folded, unsatisfied expression, night, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: FEA-IA | ENGENHARIA DE AGENTES
 hook: quem monta a terceira peça para de testar e começa a {operar}
 prompt: A developer at a clean desk at dawn with a laptop open and a whiteboard covered in hand-drawn boxes and arrows behind him, focused, photorealistic editorial
 
 ## ESTRUTURA
-Dor (testar ferramenta atrás de ferramenta e nêo entregar sistema) → possibilidade (a operaçêo é um pipeline de três peças, aprendível) → demonstraçêo (a desmontagem em identidade, voz e fila autônoma) → CTA gratuito (trilha FEA-IA, Engenharia de Agentes, inema.club). Lacuna aberta em "é a terceira que quase ninguém faz" e fechada em "quem monta a terceira peça para de testar e começa a operar".
+Dor (testar ferramenta atrás de ferramenta e nêo entregar sistema) → possibilidade (a operaçêo é um pipeline de três peças, aprendível) → demonstraçêo (a desmontagem em identidade, voz e fila autônoma) → CTA gratuito (trilha FEA-IA, Engenharia de Agentes, ARCKHÉ AI). Lacuna aberta em "é a terceira que quase ninguém faz" e fechada em "quem monta a terceira peça para de testar e começa a operar".

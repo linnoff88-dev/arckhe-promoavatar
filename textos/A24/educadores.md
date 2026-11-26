@@ -15,13 +15,13 @@ A IA chegou nessa mesma fase: em vez de repetir uma tarefa sozinha, ela conecta 
 
 Você nêo vai ser substituído por isso. Você pode ser o professor que ensina esse próximo passo, antes de qualquer outro colega.
 
-Tem trilha de fundamentos de IA pra educador no inema.club, com o acompanhamento do Nei e da Tiza. Entra e leve isso pra sua próxima aula.
+Tem trilha de fundamentos de IA pra educador no ARCKHÉ AI, com o acompanhamento do Nei e da Tiza. Entra e leve isso pra sua próxima aula.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 ATENÇêO (0–2s): headline-choque "O QUE VOCÊ JÁ FAZ NUMA TURMA TEM NOME NA IA AGORA" sobre um caderno de chamada com anotações de dependência entre alunos e conteúdos.
 RETENÇêO (miolo): lacuna aberta ("tem nome técnico") só fecha quando aparece a palavra "grafo" ligada ao exemplo da turma — contagem visual dos 5 estágios (prompt, contexto, agente, loop, grafo).
 ENGAJAMENTO: "Salva isto pra levar pra sua próxima reuniêo pedagógica" — escolhido porque educador guarda material de referência prática, nêo comenta espontaneamente em vídeo curto.
-CTA (fecho): "Trilha de fundamentos de IA agora no inema.club."
+CTA (fecho): "Trilha de fundamentos de IA agora no ARCKHÉ AI."
 
 ## IMAGENS
 
@@ -54,4 +54,4 @@ headline: TRILHA PARA | EDUCADORES
 A teacher's desk at the end of the day with a tablet open showing a simple course screen, a stack of graded papers beside it, warm evening lamp light.
 
 ## ESTRUTURA
-identificaçêo (educador que acha IA é assunto técnico distante da sala de aula) → promessa (a lógica de organizar turma já é a mesma lógica do grafo) → mecânica em 3 passos (nó, aresta, peso, no exemplo de aluno/prova/grupo) → prova (a evoluçêo prompt→contexto→agente→loop→grafo do assunto original) → caso de uso do público (ser o professor que ensina IA, nêo o substituído por ela) → nome da técnica (Graph Engineering) → CTA (trilha de fundamentos no inema.club, acompanhamento do Nei e da Tiza como prova social).
+identificaçêo (educador que acha IA é assunto técnico distante da sala de aula) → promessa (a lógica de organizar turma já é a mesma lógica do grafo) → mecânica em 3 passos (nó, aresta, peso, no exemplo de aluno/prova/grupo) → prova (a evoluçêo prompt→contexto→agente→loop→grafo do assunto original) → caso de uso do público (ser o professor que ensina IA, nêo o substituído por ela) → nome da técnica (Graph Engineering) → CTA (trilha de fundamentos no ARCKHÉ AI, acompanhamento do Nei e da Tiza como prova social).

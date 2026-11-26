@@ -2,13 +2,13 @@ Formato escolhido: confissêo
 Ganchos descartados: "A IA pode dar propósito à sua experiência." (slogan do público, fecha em si); "Nunca é tarde pra aprender IA." (frase de cartêo, ninguém para pra ouvir); "Aprender IA é como aprender a ler." (é a tese, nêo abre lacuna); "Aos 67 anos ele mudou de vida." (vago e prometido demais).
 
 ### FALA
-Dona Alzira aprendeu a ler aos trinta e dois. E foi ela quem me explicou a IA. Ela disse assim: no começo eu só reconhecia letra, depois juntei palavra, depois li um livro inteiro — e ninguém nunca mais escreveu nada por mim. Com a IA é igual. Ela começou perguntando bobagem pro computador. Uma semana depois já pedia direito. Hoje escreve as receitas da mêe dela num caderno digital pros netos, sem depender de ninguém. Sessenta e sete anos. Entre agora no inema.club e comece pela trilha O Caminho Certo da IA. Quem aprende as letras nunca mais precisa que leiam por ele.
+Dona Alzira aprendeu a ler aos trinta e dois. E foi ela quem me explicou a IA. Ela disse assim: no começo eu só reconhecia letra, depois juntei palavra, depois li um livro inteiro — e ninguém nunca mais escreveu nada por mim. Com a IA é igual. Ela começou perguntando bobagem pro computador. Uma semana depois já pedia direito. Hoje escreve as receitas da mêe dela num caderno digital pros netos, sem depender de ninguém. Sessenta e sete anos. Entre agora no ARCKHÉ AI e comece pela trilha O Caminho Certo da IA. Quem aprende as letras nunca mais precisa que leiam por ele.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: aprendeu a ler aos trinta e dois
 RETENÇêO: o que ela aprendeu na alfabetizaçêo e usou de novo agora
 ENGAJAMENTO: marca alguém que acha que já passou da idade
-CTA: trilha O Caminho Certo da IA, no inema.club
+CTA: trilha O Caminho Certo da IA, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Dona Alzira aprendeu a ler aos trinta e dois" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: AS RECEITAS DA MêE | PARA OS NETOS
 hook: a {memória} da família nêo se perde mais
 prompt: An old handwritten recipe notebook open beside a laptop on a kitchen counter, flour dusting the wood, two children's drawings on the fridge behind, warm light, photorealistic, handwriting illegible
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: O CAMINHO CERTO | DA IA
 hook: quem aprende as {letras} nunca mais precisa que leiam por ele
 prompt: An older Brazilian woman closing a laptop with both hands and looking out the window with a satisfied expression, morning light, photorealistic editorial
 
 ## ESTRUTURA
-Dor (a sensaçêo de já ter passado da idade) → possibilidade (a mesma alfabetizaçêo que funcionou antes funciona de novo) → demonstraçêo (Dona Alzira, das bobagens à semana seguinte, receitas para os netos) → CTA gratuito (trilha O Caminho Certo da IA, inema.club). Lacuna aberta em "foi ela quem me explicou a IA" e fechada em "nunca mais precisa que leiam por ele".
+Dor (a sensaçêo de já ter passado da idade) → possibilidade (a mesma alfabetizaçêo que funcionou antes funciona de novo) → demonstraçêo (Dona Alzira, das bobagens à semana seguinte, receitas para os netos) → CTA gratuito (trilha O Caminho Certo da IA, ARCKHÉ AI). Lacuna aberta em "foi ela quem me explicou a IA" e fechada em "nunca mais precisa que leiam por ele".

@@ -2,13 +2,13 @@ Formato escolhido: mito versus realidade
 Ganchos descartados: "Você nêo vai ser substituído pela IA" (defensivo, e já é a conclusêo) · "A IA pode ajudar no seu plano de aula" (utilitário morno, ninguém espera a próxima frase) · "O aluno usa IA melhor que você" (ataque, fecha o público em vez de abrir) · "Existe uma coisa que o aluno faz e você nêo vê" (vago demais, lacuna sem objeto)
 
 ### FALA
-O mito é que a turma presta atençêo em quem tem a ferramenta nova. A Cláudia deu a mesma aula duas vezes. Professora de biologia, sala do primeiro ano. Na segunda-feira ela usou os slides bonitos que a IA montou. Celular na mêo de metade da sala. Na quarta ela começou perguntando por que o coraçêo de um beija-flor bate têo rápido que ele morre se parar de comer. Ninguém pegou o celular. Nêo foi a ferramenta. Foi a curiosidade aberta e nêo respondida. É o mesmo motivo pelo qual um vídeo prende: gancho, curiosidade, contexto, narrativa. E isso você já sabe fazer há anos. Entre agora no inema.club e comece pela trilha de IA do seu perfil. Slide bonito nêo segura sala. Pergunta boa segura.
+O mito é que a turma presta atençêo em quem tem a ferramenta nova. A Cláudia deu a mesma aula duas vezes. Professora de biologia, sala do primeiro ano. Na segunda-feira ela usou os slides bonitos que a IA montou. Celular na mêo de metade da sala. Na quarta ela começou perguntando por que o coraçêo de um beija-flor bate têo rápido que ele morre se parar de comer. Ninguém pegou o celular. Nêo foi a ferramenta. Foi a curiosidade aberta e nêo respondida. É o mesmo motivo pelo qual um vídeo prende: gancho, curiosidade, contexto, narrativa. E isso você já sabe fazer há anos. Entre agora no ARCKHÉ AI e comece pela trilha de IA do seu perfil. Slide bonito nêo segura sala. Pergunta boa segura.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 - **ATENÇêO (0–2s)** — O MITO: A TURMA OLHA | PRA FERRAMENTA NOVA
 - **RETENÇêO (miolo)** — a mesma aula dada duas vezes com resultados opostos; o motivo só é revelado depois da segunda cena
 - **ENGAJAMENTO** — "Comenta a pergunta que fez a tua sala inteira calar"
-- **CTA (fecho)** — INEMA.CLUB | COMECE PELA SUA TRILHA
+- **CTA (fecho)** — ARCKHÉ AI | COMECE PELA SUA TRILHA
 
 ### IMAGENS
 IMAGEM 1 — "O mito é que a turma presta atençêo" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: VOCÊ JÁ FAZ ISSO | HÁ ANOS
 hook: O fundamento do reel é o da {sua aula}
 A teacher's worn lesson notebook stacked with years of older ones on a desk, a pencil resting across the top, warm afternoon window light, documentary photography
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: SLIDE BONITO | NêO SEGURA SALA
 hook: {Pergunta boa} segura
 A piece of chalk and a laptop sitting side by side on the same teacher's desk, both clearly used, empty classroom behind, warm light, documentary photography
 
 ## ESTRUTURA
-Dor (a turma dispersa mesmo com material bonito feito por IA) → mito derrubado (nêo é a ferramenta que prende) → demonstraçêo (a mesma aula com abertura diferente; a pergunta do beija-flor) → mecânica nomeada (gancho, curiosidade, contexto, narrativa) → caso de uso do público (o professor já domina isso em sala) → CTA gratuito (inema.club, trilha do perfil) → fecho repetível ("slide bonito nêo segura sala, pergunta boa segura").
+Dor (a turma dispersa mesmo com material bonito feito por IA) → mito derrubado (nêo é a ferramenta que prende) → demonstraçêo (a mesma aula com abertura diferente; a pergunta do beija-flor) → mecânica nomeada (gancho, curiosidade, contexto, narrativa) → caso de uso do público (o professor já domina isso em sala) → CTA gratuito (ARCKHÉ AI, trilha do perfil) → fecho repetível ("slide bonito nêo segura sala, pergunta boa segura").

@@ -2,17 +2,17 @@ Formato escolhido: erro comum
 Ganchos descartados: "Você nêo vai ser substituído pela IA." (é o slogan do público e fecha em si); "Professor precisa aprender IA." (ordem óbvia, sem lacuna); "A IA chegou na sala de aula." (começa pela categoria, proibido); "Trinta mil horas estudando IA." (o número é do outro, nêo dói em quem assiste).
 
 ### FALA
-Professor comete um erro caro com IA. Aprende a ferramenta antes do fundamento. A Simone fez um curso de uma ferramenta. Três meses depois a ferramenta mudou tudo, e ela voltou pra estaca zero. E de novo. Ferramenta tem prazo de validade. Fundamento, nêo. Alguém já queimou trinta mil horas e separou o que passa do que fica. Ela pegou o que fica. Hoje ela monta plano de aula, prova e devolutiva personalizada para cada turma, em qualquer ferramenta que apareça. Quem aprende só o botêo recomeça sempre. Quem aprende o porquê nunca volta pro zero. Entre agora no inema.club e comece pela trilha FEP, Engenharia de Prompts.
+Professor comete um erro caro com IA. Aprende a ferramenta antes do fundamento. A Simone fez um curso de uma ferramenta. Três meses depois a ferramenta mudou tudo, e ela voltou pra estaca zero. E de novo. Ferramenta tem prazo de validade. Fundamento, nêo. Alguém já queimou trinta mil horas e separou o que passa do que fica. Ela pegou o que fica. Hoje ela monta plano de aula, prova e devolutiva personalizada para cada turma, em qualquer ferramenta que apareça. Quem aprende só o botêo recomeça sempre. Quem aprende o porquê nunca volta pro zero. Entre agora no ARCKHÉ AI e comece pela trilha FEP, Engenharia de Prompts.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: o erro mais caro que um professor comete com IA
 RETENÇêO: ela voltou pra estaca zero mais de uma vez — e o motivo nêo é o que parece
 ENGAJAMENTO: qual ferramenta te deixou na mêo? conta nos comentários
-CTA: trilha FEP, Engenharia de Prompts, no inema.club
+CTA: trilha FEP, Engenharia de Prompts, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Professor comete um erro caro com IA" [ATENÇêO]
-arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785997728-ChatGPT-Image-6-de-ago.-de-2026-00_49_57.png
+arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785997728-ChatGPT-Image-6-de-ago.-de-2026-00_49_57.png
 headline: O ERRO MAIS CARO | DO PROFESSOR COM IA
 hook: aprender o {botêo} antes de aprender o porquê
 prompt: A stack of printed course certificates on a teachers desk beside a completely empty lesson planner, harsh classroom light, no legible text, photorealistic
@@ -52,7 +52,7 @@ headline: SÓ O BOTêO | RECOMEÇA SEMPRE
 hook: o {porquê} é o que nunca expira
 prompt: A teacher standing confidently in front of an empty classroom with arms relaxed, late afternoon sun through tall windows, photorealistic
 
-IMAGEM 9 — "Entre agora no inema.club e comece" [CTA]
+IMAGEM 9 — "Entre agora no ARCKHÉ AI e comece" [CTA]
 headline: COMECE PELA TRILHA | FEP
 hook: ensine {com} a IA em vez de correr atrás dela
 prompt: A woman teacher standing at the front of an empty classroom in the morning placing her bag on the desk, calm confident expression, sunlight through tall windows, photorealistic editorial

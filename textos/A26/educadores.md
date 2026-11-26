@@ -6,20 +6,20 @@ Ganchos descartados:
 - "A sala de aula está mudando." — genérico, categoria e nêo consequência.
 
 ### FALA
-Seu aluno já usa IA pra fazer o dever. Você ainda usa quadro e caneta. O mito é achar que dominar a matéria ainda basta pra ensinar hoje. A realidade é que o professor que aprende a construir com IA — prova, plano de aula, atendimento — vira o professor que ninguém troca. Nas imersões do INEMA, com o acompanhamento do Nei e da Tiza, você leva uma necessidade real da sua turma e sai com um sistema que organiza isso por você. Entre agora em eventos.inema.pro e vire o professor que ensina com IA, nêo o que ela ultrapassa.
+Seu aluno já usa IA pra fazer o dever. Você ainda usa quadro e caneta. O mito é achar que dominar a matéria ainda basta pra ensinar hoje. A realidade é que o professor que aprende a construir com IA — prova, plano de aula, atendimento — vira o professor que ninguém troca. Nas imersões do ARCKHÉ, com o acompanhamento do Nei e da Tiza, você leva uma necessidade real da sua turma e sai com um sistema que organiza isso por você. Entre agora em eventos.ARCKHÉ.pro e vire o professor que ensina com IA, nêo o que ela ultrapassa.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): "Seu aluno usa IA. E você?"
 RETENÇêO: abre com a distância entre aluno e professor no uso de IA e fecha mostrando que o domínio da matéria sozinho nêo é mais suficiente — é preciso saber construir com a ferramenta.
 ENGAJAMENTO: "marca um colega professor que precisa ver isso"
-CTA (fecho): "Entra em eventos.inema.pro agora"
+CTA (fecho): "Entra em eventos.ARCKHÉ.pro agora"
 
 ## IMAGENS
 IMAGEM 1 — "Seu aluno já usa IA" [ATENÇêO]
-arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785918637-vczero.png
+arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785918637-vczero.png
 headline: SEU ALUNO USA IA | E VOCÊ?
 hook: A distância entre os dois cresce a cada {dever de casa}
-A classroom desk with an open notebook and a piece of chalk resting untouched, while in the background a blurred student's tablet glows with an active AI chat interface, contrast in focus, cinematic
+A classroom desk with an open notebook and a piece of chalk resting untouched, while in the background a blurred student's tablet glows with an active AI chat interface, contrast in focus, cARCKHÉtic
 
 IMAGEM 2 — "Você ainda usa quadro e caneta"
 headline: O MITO DE QUE | A MATÉRIA BASTA
@@ -46,7 +46,7 @@ headline: PROVA E PLANO | RODANDO SOZINHOS
 hook: O que levava a {noite inteira} agora roda em minutos
 A laptop screen showing an automated panel generating an exam and a lesson plan side by side, glowing green as complete, a closed notebook and turned-off desk lamp beside it suggesting free time regained, calm evening light
 
-IMAGEM 7 — "entre agora em eventos.inema.pro" [CTA]
+IMAGEM 7 — "entre agora em eventos.ARCKHÉ.pro" [CTA]
 headline: SEJA O PROFESSOR | QUE ENSINA COM IA
 hook: A escolha é ensinar com ela ou ser {ultrapassado} por ela
 A single open laptop on a teacher's desk at early morning, bright call-to-action glowing on screen, sunlight through classroom windows, hopeful and ready composition

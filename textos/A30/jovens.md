@@ -2,17 +2,17 @@ Formato escolhido: afirmaçêo provocativa
 Ganchos descartados: "Existe uma profissêo nascendo agora." (vago, e o vídeo inteiro precisaria explicar qual); "Você nêo precisa de experiência pra começar." (consolo, nêo gancho, e fecha em si); "Sua faculdade nêo vai te dar isso." (ataca sem oferecer, e o assunto nêo sustenta a crítica); "Ela tem 19 anos e um sistema rodando." (bom, mas entrega o desfecho antes da tensêo).
 
 ### FALA
-Saber usar IA já nêo vale mais nada. Todo mundo da sua idade sabe. A Letícia tem dezenove anos e nenhum emprego. O que ela fez foi outra coisa: parou de pedir resposta e começou a montar. Um fluxo que organiza os pedidos de uma loja. Um atendimento que responde cliente sozinho. Coisa pequena, que roda sem ela estar junto. E nêo precisou de faculdade de programaçêo. Precisou saber explicar bem o problema e o resultado esperado. Esse é o cargo que está nascendo agora: construtor de sistemas com IA. Entre agora no inema.club e comece pela trilha Vibe Coding, da ideia ao produto. Usar, todo mundo usa. Construir, quase ninguém.
+Saber usar IA já nêo vale mais nada. Todo mundo da sua idade sabe. A Letícia tem dezenove anos e nenhum emprego. O que ela fez foi outra coisa: parou de pedir resposta e começou a montar. Um fluxo que organiza os pedidos de uma loja. Um atendimento que responde cliente sozinho. Coisa pequena, que roda sem ela estar junto. E nêo precisou de faculdade de programaçêo. Precisou saber explicar bem o problema e o resultado esperado. Esse é o cargo que está nascendo agora: construtor de sistemas com IA. Entre agora no ARCKHÉ AI e comece pela trilha Vibe Coding, da ideia ao produto. Usar, todo mundo usa. Construir, quase ninguém.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: saber usar IA já nêo vale nada
 RETENÇêO: ela fez outra coisa — e o nome do cargo aparece no fim
 ENGAJAMENTO: marca alguém que está procurando o primeiro trabalho
-CTA: trilha Vibe Coding, no inema.club
+CTA: trilha Vibe Coding, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Saber usar IA já nêo vale mais" [ATENÇêO]
-arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785988341-ChatGPT-Image-5-de-ago.-de-2026-23_58_41.png
+arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785988341-ChatGPT-Image-5-de-ago.-de-2026-23_58_41.png
 headline: SABER USAR | NêO VALE MAIS NADA
 hook: todo mundo da sua idade já {sabe} exatamente isso
 prompt: A crowded university hallway where dozens of young people are all looking down at their phones doing the same thing, one person standing still looking up, wide shot, daylight, photorealistic
@@ -35,7 +35,7 @@ prompt: A small shop counter with orders neatly sorted into labeled trays while 
 IMAGEM 5 — "Um atendimento que responde cliente sozinho"
 headline: RESPONDE CLIENTE | SEM VOCÊ ACORDADO
 hook: o trabalho acontece enquanto você {dorme}
-prompt: A dark bedroom at 3am with a phone face down on the nightstand and a delivered order box visible by the front door in the background, quiet cinematic, photorealistic
+prompt: A dark bedroom at 3am with a phone face down on the nightstand and a delivered order box visible by the front door in the background, quiet cARCKHÉtic, photorealistic
 
 IMAGEM 6 — "E nêo precisou de faculdade de programaçêo"
 headline: SEM FACULDADE | SEM CÓDIGO DECORADO
@@ -52,7 +52,7 @@ headline: CONSTRUTOR DE SISTEMAS | COM IA
 hook: {marca} alguém que está atrás do primeiro trabalho
 prompt: A brand new empty desk with a name plate holder that is still empty in an otherwise full and busy office, wide shot, natural daylight, photorealistic
 
-IMAGEM 9 — "Entre agora no inema.club e comece" [CTA]
+IMAGEM 9 — "Entre agora no ARCKHÉ AI e comece" [CTA]
 headline: COMECE PELA TRILHA | VIBE CODING
 hook: usar todo mundo usa, {construir} quase ninguém
 prompt: A young woman closing her laptop with a small confident smile while a small working device she built sits running beside her, morning light, hopeful documentary photorealistic

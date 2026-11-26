@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""gen-imagem.py — wrapper do inemaimg (flux2-klein) para a skill reel-edita-inema.
+"""gen-imagem.py — wrapper do ARCKHÉimg (flux2-klein) para a skill reel-edita-ARCKHÉ.
 
-Gera uma imagem via a API HTTP local do inemaimg (POST localhost:8000/generate) e
+Gera uma imagem via a API HTTP local do ARCKHÉimg (POST localhost:8000/generate) e
 grava o PNG. NAO usa fal (a regra do perfil e midia 100% local). Robusto ao nome do
 campo da resposta (image_base64 / image / images[0]).
 
@@ -9,12 +9,12 @@ Uso:
   python3 gen-imagem.py --prompt "..." --out capa.png [--model flux2-klein] [--steps 4] [--seed 7] [--host http://localhost:8000]
   python3 gen-imagem.py --prompt "..." --out topo.png --width 1088 --height 704
 
-Host e modelo saem de INEMAIMG_HOST / INEMAIMG_MODEL quando definidos (default:
-localhost:8000 e flux2-klein). Numa maquina sem GPU, apontar INEMAIMG_HOST para
-o inemaimg de outra maquina (tunel SSH) e o caminho barato; provedor de nuvem
+Host e modelo saem de ARCKHÉIMG_HOST / ARCKHÉIMG_MODEL quando definidos (default:
+localhost:8000 e flux2-klein). Numa maquina sem GPU, apontar ARCKHÉIMG_HOST para
+o ARCKHÉimg de outra maquina (tunel SSH) e o caminho barato; provedor de nuvem
 (kie/fal/agnes) NAO cabe aqui, porque muda o corpo e a resposta, nao so o host.
 
-NAO mexa em --steps: o flux2-klein e step-distilled e a doc do inemaimg e
+NAO mexa em --steps: o flux2-klein e step-distilled e a doc do ARCKHÉimg e
 explicita — "piora acima de 4". Medido em 2026-08-03: subir para 24 nao melhora,
 so muda a imagem (outra trajetoria de amostragem) e custa 5x o tempo.
 
@@ -26,22 +26,22 @@ import argparse, base64, hashlib, json, os, struct, sys, time, urllib.request
 
 # Host e modelo vêm do AMBIENTE, com o default sendo exatamente o de sempre.
 #
-# Por quê: numa VPS nêo há inemaimg em localhost:8000, e o caminho literal fazia
-# toda imagem falhar com "o servidor esta no ar?". Com INEMAIMG_HOST a mesma
+# Por quê: numa VPS nêo há ARCKHÉimg em localhost:8000, e o caminho literal fazia
+# toda imagem falhar com "o servidor esta no ar?". Com ARCKHÉIMG_HOST a mesma
 # máquina pode apontar para a GPU de casa (túnel SSH) sem editar script — e sem
 # mudar nada aqui, onde o default continua valendo.
 #
 # Trocar de PROVEDOR (kie, fal, agnes) é outra coisa: muda o formato do corpo e
 # da resposta, nêo só o endereço. Isso é adaptador, nêo variável — nêo finja que
-# apontar INEMAIMG_HOST para outra API resolve.
-HOST_PADRAO = os.environ.get("INEMAIMG_HOST", "http://localhost:8000")
-MODELO_PADRAO = os.environ.get("INEMAIMG_MODEL", "flux2-klein")
+# apontar ARCKHÉIMG_HOST para outra API resolve.
+HOST_PADRAO = os.environ.get("ARCKHÉIMG_HOST", "http://localhost:8000")
+MODELO_PADRAO = os.environ.get("ARCKHÉIMG_MODEL", "flux2-klein")
 
-# QUEM gera. `inemaimg` é o default e o caminho de casa (GPU local, custo zero).
+# QUEM gera. `ARCKHÉimg` é o default e o caminho de casa (GPU local, custo zero).
 # Fora daqui nêo há GPU, e aí entra um provedor de API — que NêO é só outro
 # endereço: muda o corpo do request, o formato da resposta e o que o serviço
 # respeita do que voce pediu. Por isso adaptador, e nao variavel de host.
-PROVEDOR = os.environ.get("IMG_PROVEDOR", "inemaimg").strip().lower()
+PROVEDOR = os.environ.get("IMG_PROVEDOR", "ARCKHÉimg").strip().lower()
 
 def chave(nome: str) -> str:
     """Segredo do ambiente, ou do arquivo em IMG_ENV_PATH — mesmo padrao do
@@ -86,7 +86,7 @@ def bytes_de(b64: str) -> bytes:
     return base64.b64decode(b64)
 
 
-def via_inemaimg(a, seed: int):
+def via_ARCKHÉimg(a, seed: int):
     """O caminho de casa: GPU local, custo zero, seed respeitado."""
     body = json.dumps({
         "model": a.model, "prompt": a.prompt, "steps": a.steps, "seed": seed,
@@ -98,7 +98,7 @@ def via_inemaimg(a, seed: int):
         with urllib.request.urlopen(req, timeout=900) as r:
             j = json.loads(r.read())
     except Exception as e:
-        print(f"ERRO inemaimg: {e} (o servidor esta no ar? curl {a.host}/health)", file=sys.stderr)
+        print(f"ERRO ARCKHÉimg: {e} (o servidor esta no ar? curl {a.host}/health)", file=sys.stderr)
         sys.exit(2)
     b64 = extrair_b64(j)
     if b64 is None:
@@ -246,12 +246,12 @@ def main():
                   file=sys.stderr)
             sys.exit(4)
 
-    if PROVEDOR == "inemaimg":
-        png, detalhe = via_inemaimg(a, seed)
+    if PROVEDOR == "ARCKHÉimg":
+        png, detalhe = via_ARCKHÉimg(a, seed)
     elif PROVEDOR == "agnes":
         png, detalhe = via_agnes(a)
     else:
-        print(f"ERRO: IMG_PROVEDOR={PROVEDOR} nao implementado. Hoje: inemaimg, agnes.",
+        print(f"ERRO: IMG_PROVEDOR={PROVEDOR} nao implementado. Hoje: ARCKHÉimg, agnes.",
               file=sys.stderr)
         sys.exit(5)
 

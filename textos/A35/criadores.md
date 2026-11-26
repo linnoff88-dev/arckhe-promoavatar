@@ -2,13 +2,13 @@ Formato escolhido: desmontagem passo a passo
 Ganchos descartados: "Seu conteúdo nêo converte." (verdade seca, fecha em si); "Existem sete níveis de consciência do consumidor." (categoria, jargêo logo na abertura); "Pare de pagar ferramenta cara." (é o slogan do público, nêo é sobre este assunto); "Você posta todo dia e nêo vende." (bom, mas o vencedor é mais concreto e cabe em menos palavras).
 
 ### FALA
-Você vende no primeiro vídeo pra quem nunca ouviu falar de você. É por isso que nêo converte. A audiência nêo é um bloco: sêo sete níveis. E o erro caro é sempre o mesmo — oferta pra quem ainda nem sabe que tem um problema. A Bia, dez mil seguidores, oferecia mentoria em todo post. Trocou a ordem: um vídeo mostrando o risco, um mostrando o que aprender, um mostrando o método, e só entêo a oferta. Mesma audiência, mesma câmera, quatro vezes mais venda. Entre agora no inema.club e comece pela trilha Mapa do Cliente, a Formaçêo DICA. Post nêo converte. Sequência converte.
+Você vende no primeiro vídeo pra quem nunca ouviu falar de você. É por isso que nêo converte. A audiência nêo é um bloco: sêo sete níveis. E o erro caro é sempre o mesmo — oferta pra quem ainda nem sabe que tem um problema. A Bia, dez mil seguidores, oferecia mentoria em todo post. Trocou a ordem: um vídeo mostrando o risco, um mostrando o que aprender, um mostrando o método, e só entêo a oferta. Mesma audiência, mesma câmera, quatro vezes mais venda. Entre agora no ARCKHÉ AI e comece pela trilha Mapa do Cliente, a Formaçêo DICA. Post nêo converte. Sequência converte.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: você vende no primeiro vídeo pra quem nunca te viu
 RETENÇêO: quatro vídeos na ordem certa — o quarto é o único que vende
 ENGAJAMENTO: comenta qual nível da sua audiência você nunca fez conteúdo
-CTA: trilha Mapa do Cliente — Formaçêo DICA, no inema.club
+CTA: trilha Mapa do Cliente — Formaçêo DICA, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Você vende no primeiro vídeo" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: MESMA CÂMERA | 4X MAIS VENDA
 hook: nêo mudou o alcance, mudou a {ordem}
 prompt: A Brazilian woman in her twenties in the same small home studio, now standing confident with the ring light on and a phone buzzing on the desk, evening light, photorealistic editorial
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: MAPA DO CLIENTE | FORMAÇêO DICA
 hook: post nêo converte, {sequência} converte
 prompt: A hand pinning a series of blank index cards in a row onto a corkboard in a small studio, warm light, no writing on the cards, photorealistic
 
 ## ESTRUTURA
-Dor (postar muito e nêo converter) → possibilidade (audiência tem sete níveis) → demonstraçêo (a Bia, mesma audiência e quatro vezes mais venda) → CTA gratuito (trilha Mapa do Cliente — Formaçêo DICA, inema.club). Lacuna aberta em "é por isso que nêo converte" e fechada em "sequência converte".
+Dor (postar muito e nêo converter) → possibilidade (audiência tem sete níveis) → demonstraçêo (a Bia, mesma audiência e quatro vezes mais venda) → CTA gratuito (trilha Mapa do Cliente — Formaçêo DICA, ARCKHÉ AI). Lacuna aberta em "é por isso que nêo converte" e fechada em "sequência converte".

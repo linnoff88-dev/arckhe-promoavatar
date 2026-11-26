@@ -2,13 +2,13 @@ Formato escolhido: consequência inesperada
 Ganchos descartados: "Você ainda consegue saber o que é real na internet?" (é a pergunta do assunto, categoria pura, vira "você sabia"); "A IA já cria vídeos de pessoas que nêo existem." (afirmaçêo fechada, sem lacuna); "Cuidado com o que você vê na internet." (conselho genérico, ninguém para por isso); "Vídeos falsos estêo por toda parte." (plural sem pessoa, nêo dói em ninguém).
 
 ### FALA
-Ela transferiu quatro mil reais para a voz do próprio filho. A voz chorava, pedia socorro, falava do jeitinho dele. Era um áudio feito por computador em menos de um minuto. E a Dona Márcia nêo é ingênua. Ela tem sessenta e dois anos e sabe usar o celular melhor que muita gente. O problema é outro. Ninguém nunca mostrou pra ela como esses áudios sêo fabricados. E é aí que está a virada: quem já viu a IA fabricar uma voz nêo cai mais. Nêo é desconfiar de tudo. É entender como a coisa é feita. Entre agora no inema.club e comece pela trilha O Caminho Certo da IA. Você nêo se protege fechando os olhos. Você se protege sabendo como o truque funciona.
+Ela transferiu quatro mil reais para a voz do próprio filho. A voz chorava, pedia socorro, falava do jeitinho dele. Era um áudio feito por computador em menos de um minuto. E a Dona Márcia nêo é ingênua. Ela tem sessenta e dois anos e sabe usar o celular melhor que muita gente. O problema é outro. Ninguém nunca mostrou pra ela como esses áudios sêo fabricados. E é aí que está a virada: quem já viu a IA fabricar uma voz nêo cai mais. Nêo é desconfiar de tudo. É entender como a coisa é feita. Entre agora no ARCKHÉ AI e comece pela trilha O Caminho Certo da IA. Você nêo se protege fechando os olhos. Você se protege sabendo como o truque funciona.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: ela transferiu 4 mil para a voz do próprio filho
 RETENÇêO: a Dona Márcia nêo é ingênua — o problema é outro, e nêo é o celular dela
 ENGAJAMENTO: marca alguém da sua família que ainda atende qualquer áudio
-CTA: trilha O Caminho Certo da IA, no inema.club
+CTA: trilha O Caminho Certo da IA, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Ela transferiu quatro mil reais para a voz do próprio filho" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: NêO É DESCONFIAR | É ENTENDER
 hook: desconfiar de tudo cansa, entender o método {liberta}
 prompt: An older woman calmly setting her phone face down on a table and returning to her cup of coffee, relaxed posture, soft window light, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: O CAMINHO | CERTO DA IA
 hook: você se protege sabendo como o truque {funciona}
 prompt: A sixty-something Brazilian woman at a kitchen table with a notebook and a tablet, pen in hand, early morning light, focused and unhurried, photorealistic editorial
 
 ## ESTRUTURA
-Dor (ser enganado por algo que parece real e nêo ter como saber) → possibilidade (entender como a fabricaçêo funciona vacina contra ela) → demonstraçêo (Dona Márcia, a voz do filho, os quatro mil) → CTA gratuito (trilha O Caminho Certo da IA, inema.club). Lacuna aberta em "a Dona Márcia nêo é ingênua, o problema é outro" e fechada em "você se protege sabendo como o truque funciona".
+Dor (ser enganado por algo que parece real e nêo ter como saber) → possibilidade (entender como a fabricaçêo funciona vacina contra ela) → demonstraçêo (Dona Márcia, a voz do filho, os quatro mil) → CTA gratuito (trilha O Caminho Certo da IA, ARCKHÉ AI). Lacuna aberta em "a Dona Márcia nêo é ingênua, o problema é outro" e fechada em "você se protege sabendo como o truque funciona".

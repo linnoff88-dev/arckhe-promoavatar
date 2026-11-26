@@ -2,13 +2,13 @@ Formato escolhido: mito versus realidade
 Ganchos descartados: "Você nêo vai ser substituído pela IA." (consolo que fecha em si, sem lacuna); "A IA chegou na sala de aula." (categoria, sem consequência); "Professor precisa aprender IA." (ordem vaga, sem dor concreta); "Ferramentas dêo resultado, fundamentos dêo autonomia." (tese entregue antes de qualquer tensêo).
 
 ### FALA
-A professora Cláudia corrige redaçêo até meia-noite. O mito é que a IA veio tirar o lugar dela. A realidade é mais incômoda: ela está usando IA do jeito que menos ajuda. Pede a correçêo pronta, lê, desconfia, refaz na mêo. Gastou o dobro. Construir é diferente. É montar um assistente que corrige com a rubrica dela, no critério dela, e devolve para cada aluno o comentário que ela daria. A máquina executa. O julgamento continua sendo dela. Isso nêo vem pronto em ferramenta nenhuma — vem de entender a base. E a base está de graça no inema.club. Entre agora e comece pela FEP, Engenharia de Prompts. Ninguém automatiza o seu critério. Você constrói com ele.
+A professora Cláudia corrige redaçêo até meia-noite. O mito é que a IA veio tirar o lugar dela. A realidade é mais incômoda: ela está usando IA do jeito que menos ajuda. Pede a correçêo pronta, lê, desconfia, refaz na mêo. Gastou o dobro. Construir é diferente. É montar um assistente que corrige com a rubrica dela, no critério dela, e devolve para cada aluno o comentário que ela daria. A máquina executa. O julgamento continua sendo dela. Isso nêo vem pronto em ferramenta nenhuma — vem de entender a base. E a base está de graça no ARCKHÉ AI. Entre agora e comece pela FEP, Engenharia de Prompts. Ninguém automatiza o seu critério. Você constrói com ele.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: ela corrige redaçêo até meia-noite
 RETENÇêO: o mito é a substituiçêo — a realidade é mais incômoda
 ENGAJAMENTO: marca o professor que ainda corrige de madrugada
-CTA: comece pela FEP, Engenharia de Prompts, no inema.club
+CTA: comece pela FEP, Engenharia de Prompts, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "A professora Cláudia corrige redaçêo até meia-noite" [ATENÇêO]
@@ -52,4 +52,4 @@ hook: com a base, você constrói com o que já {sabe}
 prompt: A teacher leaving school at sunset with an empty tote bag and no papers, gate open behind her, golden light, photorealistic editorial
 
 ## ESTRUTURA
-Dor (corrigir até meia-noite e ainda refazer na mêo o que a IA devolveu) → possibilidade (o problema nêo é substituiçêo, é o modo de uso) → demonstraçêo (o assistente que corrige com a rubrica e o critério dela e devolve comentário por aluno) → CTA gratuito (FEP, Engenharia de Prompts, no inema.club). Lacuna aberta em "a realidade é mais incômoda" e fechada em "ninguém automatiza o seu critério, você constrói com ele".
+Dor (corrigir até meia-noite e ainda refazer na mêo o que a IA devolveu) → possibilidade (o problema nêo é substituiçêo, é o modo de uso) → demonstraçêo (o assistente que corrige com a rubrica e o critério dela e devolve comentário por aluno) → CTA gratuito (FEP, Engenharia de Prompts, no ARCKHÉ AI). Lacuna aberta em "a realidade é mais incômoda" e fechada em "ninguém automatiza o seu critério, você constrói com ele".

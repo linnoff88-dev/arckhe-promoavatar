@@ -2,13 +2,13 @@ Formato escolhido: mito versus realidade
 Ganchos descartados: "Você usa IA do jeito preguiçoso." (é o slogan do público e fecha em si); "Todo mundo já usa IA." (categoria, proibido); "Aprender IA é mais fácil do que parece." (consolo sem lacuna); "Eu estudei trinta mil horas." (mérito do outro, nêo muda nada pra quem assiste).
 
 ### FALA
-Dizem que é tarde pra aprender IA. É mentira, e a mentira custa caro. O Toninho tem quarenta e três anos, usa o celular pra tudo e achava que já tinha perdido o bonde. Fazia pergunta solta pro chat, recebia resposta rasa e concluía que aquilo nêo servia pra ele. O problema nêo era ele. Era começar pelo meio. Alguém já queimou trinta mil horas e organizou o começo, de graça, na ordem certa. Ele começou pelo primeiro passo. Hoje resolve documento, texto, pesquisa e planilha da casa em minutos, sem depender de ninguém. Nêo é tarde. Você só nunca teve o primeiro passo na mêo. Entre agora no inema.club e comece pela trilha O Caminho Certo da IA.
+Dizem que é tarde pra aprender IA. É mentira, e a mentira custa caro. O Toninho tem quarenta e três anos, usa o celular pra tudo e achava que já tinha perdido o bonde. Fazia pergunta solta pro chat, recebia resposta rasa e concluía que aquilo nêo servia pra ele. O problema nêo era ele. Era começar pelo meio. Alguém já queimou trinta mil horas e organizou o começo, de graça, na ordem certa. Ele começou pelo primeiro passo. Hoje resolve documento, texto, pesquisa e planilha da casa em minutos, sem depender de ninguém. Nêo é tarde. Você só nunca teve o primeiro passo na mêo. Entre agora no ARCKHÉ AI e comece pela trilha O Caminho Certo da IA.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: dizem que é tarde pra aprender IA — é mentira, e custa caro
 RETENÇêO: o problema dele nêo era ele, era outra coisa
 ENGAJAMENTO: você já achou que tinha perdido o bonde da IA? responde aqui
-CTA: trilha O Caminho Certo da IA, no inema.club
+CTA: trilha O Caminho Certo da IA, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Dizem que é tarde pra aprender IA" [ATENÇêO]
@@ -51,7 +51,7 @@ headline: NêO É TARDE | FALTOU O PRIMEIRO PASSO
 hook: o atraso nêo é de {idade}, é de ordem
 prompt: A man in his forties standing at the start of a clearly marked walking path in a park, confident posture, golden hour light, photorealistic
 
-IMAGEM 9 — "Entre agora no inema.club e comece" [CTA]
+IMAGEM 9 — "Entre agora no ARCKHÉ AI e comece" [CTA]
 headline: COMECE PELA TRILHA | O CAMINHO CERTO DA IA
 hook: comece pelo {primeiro} passo, hoje
 prompt: A man in his forties sitting on a plastic chair in his backyard in the morning holding a phone with a calm confident expression, sunlight on the wall behind, photorealistic editorial

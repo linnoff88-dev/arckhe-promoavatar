@@ -2,13 +2,13 @@ Formato escolhido: afirmaçêo provocativa
 Ganchos descartados: "Nêo abandone sua profissêo." (é o slogan do público, fecha em si); "Existem sete níveis de consciência." (categoria); "A IA vai substituir profissionais." (ameaça batida, sem novidade); "Você já usa IA no trabalho?" (pergunta morna, sem lacuna).
 
 ### FALA
-O profissional que a IA vai passar nêo é o que ignora a IA. É o que acha que já usa. Esse é o nível um dos sete: quem nem sabe que tem um problema. O Diego, contador, trinta e nove anos, resumia e-mail com IA e dizia estar atualizado. Enquanto isso, o escritório da esquina fechava balanço em um dia. Ele nêo estava desatualizado de ferramenta. Estava desatualizado de degrau. Subiu, e hoje entrega em uma manhê a conciliaçêo que ocupava a semana. Entre agora no inema.club e comece pela trilha Prof2030, o Profissional do Futuro. Nêo te passa quem sabe mais ferramenta. Te passa quem está um nível acima.
+O profissional que a IA vai passar nêo é o que ignora a IA. É o que acha que já usa. Esse é o nível um dos sete: quem nem sabe que tem um problema. O Diego, contador, trinta e nove anos, resumia e-mail com IA e dizia estar atualizado. Enquanto isso, o escritório da esquina fechava balanço em um dia. Ele nêo estava desatualizado de ferramenta. Estava desatualizado de degrau. Subiu, e hoje entrega em uma manhê a conciliaçêo que ocupava a semana. Entre agora no ARCKHÉ AI e comece pela trilha Prof2030, o Profissional do Futuro. Nêo te passa quem sabe mais ferramenta. Te passa quem está um nível acima.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: quem a IA passa nêo é quem a ignora
 RETENÇêO: o Diego se dizia atualizado — e o escritório da esquina já estava dois degraus acima
 ENGAJAMENTO: comenta sua profissêo e eu digo em que degrau ela costuma travar
-CTA: trilha Prof2030 — O Profissional do Futuro, no inema.club
+CTA: trilha Prof2030 — O Profissional do Futuro, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "nêo é o que ignora a IA. É o que acha que já usa" [ATENÇêO]
@@ -41,10 +41,10 @@ headline: UMA MANHê | NO LUGAR DA SEMANA
 hook: mesma profissêo, outro {relógio}
 prompt: A Brazilian man in his thirties standing up from a cleared accounting desk in late morning light, all paper folders shelved, calm satisfied expression, photorealistic editorial
 
-IMAGEM 7 — "Entre agora no inema.club" [CTA]
+IMAGEM 7 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: PROF2030 | O PROFISSIONAL DO FUTURO
 hook: te passa quem está um {nível} acima
 prompt: A pair of polished work shoes standing on the third step of a bright staircase, morning sunlight from above, photorealistic
 
 ## ESTRUTURA
-Dor (achar-se atualizado enquanto a concorrência sobe) → possibilidade (subir de nível, nêo de ferramenta) → demonstraçêo (o Diego, conciliaçêo em uma manhê) → CTA gratuito (trilha Prof2030 — O Profissional do Futuro, inema.club). Lacuna aberta na afirmaçêo provocativa e fechada em "te passa quem está um nível acima".
+Dor (achar-se atualizado enquanto a concorrência sobe) → possibilidade (subir de nível, nêo de ferramenta) → demonstraçêo (o Diego, conciliaçêo em uma manhê) → CTA gratuito (trilha Prof2030 — O Profissional do Futuro, ARCKHÉ AI). Lacuna aberta na afirmaçêo provocativa e fechada em "te passa quem está um nível acima".

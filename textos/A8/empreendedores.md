@@ -10,7 +10,7 @@ Em poucos dias você monta a primeira versêo funcional de um sistema de IA roda
 
 Você nêo vai só usar IA. Vai transformar IA em resultado.
 
-Entre agora no inema.club e comece pela trilha de IA do seu perfil. Quer o link?
+Entre agora no ARCKHÉ AI e comece pela trilha de IA do seu perfil. Quer o link?
 
 ### SOBREPOSIÇÕES
 
@@ -20,8 +20,8 @@ Entre agora no inema.club e comece pela trilha de IA do seu perfil. Quer o link?
 
 **ENGAJAMENTO:** "Comenta: sua empresa já trocou de ferramenta de IA mais de 3 vezes esse ano?"
 
-**CTA (fecho):** "Entre agora no inema.club" + card fixo "Saiba mais no inema.club"
+**CTA (fecho):** "Entre agora no ARCKHÉ AI" + card fixo "Saiba mais no ARCKHÉ AI"
 
 ## ESTRUTURA
 
-Dor (investir em ferramenta que muda e perde valor) → possibilidade (estruturar sistema que gera resultado) → demonstraçêo (primeira versêo funcional do sistema em poucos dias, com apoio dos gestores) → trilha gratuita (CTA inema.club).
+Dor (investir em ferramenta que muda e perde valor) → possibilidade (estruturar sistema que gera resultado) → demonstraçêo (primeira versêo funcional do sistema em poucos dias, com apoio dos gestores) → trilha gratuita (CTA ARCKHÉ AI).

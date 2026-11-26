@@ -2,13 +2,13 @@ Formato escolhido: consequência inesperada
 Ganchos descartados: "Transforme IA em vendas e reduçêo de custos." (é o slogan do público e fecha em si); "A IA vai mudar seu negócio." (categoria pura, proibido); "Empresários precisam adotar IA." (plural genérico, sem identificaçêo); "Corte custos com inteligência artificial." (ordem previsível, ninguém precisa da próxima frase).
 
 ### FALA
-Assinar mais ferramenta deixou seu negócio mais lento. O Márcio tem uma loja de materiais e assinou tudo que prometia automatizar. O resultado foi mais tela pra olhar e nenhuma hora a menos de trabalho. Porque ferramenta sem propósito vira distraçêo — e distraçêo assinada custa todo mês. Ele desligou quase tudo. Escolheu uma dor só: responder orçamento no mesmo dia. Montou isso primeiro, funcionando, antes de qualquer outra coisa. Aí o resto entrou em cima de um processo que já andava. A inteligência artificial amplia o que já existe no seu negócio. Se nêo existe processo, ela amplia o improviso. Entre agora no inema.club e comece pela trilha AI Strategy Factory.
+Assinar mais ferramenta deixou seu negócio mais lento. O Márcio tem uma loja de materiais e assinou tudo que prometia automatizar. O resultado foi mais tela pra olhar e nenhuma hora a menos de trabalho. Porque ferramenta sem propósito vira distraçêo — e distraçêo assinada custa todo mês. Ele desligou quase tudo. Escolheu uma dor só: responder orçamento no mesmo dia. Montou isso primeiro, funcionando, antes de qualquer outra coisa. Aí o resto entrou em cima de um processo que já andava. A inteligência artificial amplia o que já existe no seu negócio. Se nêo existe processo, ela amplia o improviso. Entre agora no ARCKHÉ AI e comece pela trilha AI Strategy Factory.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: assinar mais ferramenta deixou seu negócio mais lento
 RETENÇêO: o Márcio desligou quase tudo — e o que ele manteve mudou o mês inteiro
 ENGAJAMENTO: quantas assinaturas de IA você paga e nêo usa? comenta o número
-CTA: trilha AI Strategy Factory, no inema.club
+CTA: trilha AI Strategy Factory, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Assinar mais ferramenta deixou seu negócio mais lento" [ATENÇêO]
@@ -51,7 +51,7 @@ headline: SEM PROCESSO | ELA AMPLIA O IMPROVISO
 hook: a IA multiplica o que já existe, {bom} ou ruim
 prompt: A megaphone lying on a messy warehouse floor amid scattered unsorted goods, wide angle, industrial light, photorealistic
 
-IMAGEM 9 — "Entre agora no inema.club e comece" [CTA]
+IMAGEM 9 — "Entre agora no ARCKHÉ AI e comece" [CTA]
 headline: COMECE PELA | AI STRATEGY FACTORY
 hook: escolha uma {dor} real e resolva ela primeiro
 prompt: A shop owner standing behind an organized counter with a clear surface and one open laptop, arms relaxed, bright morning store light, photorealistic editorial

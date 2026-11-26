@@ -2,17 +2,17 @@ Formato escolhido: mito versus realidade
 Ganchos descartados: "Nunca é tarde para aprender IA." (frase de cartaz, fecha em si, ninguém para por causa dela); "A IA veio para os jovens." (abre lacuna, mas começa reforçando o medo do público); "Sua aposentadoria pode virar renda." (promessa financeira sem lastro no assunto); "Você tem algo que a máquina nêo tem." (vago; que coisa? o gancho vencedor já entrega a tensêo sem explicar).
 
 ### FALA
-Dizem que esse mercado nêo é para você. Olha o que ele está pedindo. Está nascendo um comprador que é uma máquina: pesquisa, decide e compra sozinho. E o que trava esse mercado nêo é tecnologia. É saber até onde deixar solto e onde alguém precisa conferir. Isso é bom senso, e bom senso ninguém baixa. O Antônio se aposentou depois de anos supervisionando equipe. Hoje ele escreve as regras que dizem o que o sistema faz sozinho e o que precisa passar por gente. O mito é que a experiência ficou velha. A realidade é que ela virou peça de montagem. Entre no inema.club e comece pela trilha de IA do seu perfil.
+Dizem que esse mercado nêo é para você. Olha o que ele está pedindo. Está nascendo um comprador que é uma máquina: pesquisa, decide e compra sozinho. E o que trava esse mercado nêo é tecnologia. É saber até onde deixar solto e onde alguém precisa conferir. Isso é bom senso, e bom senso ninguém baixa. O Antônio se aposentou depois de anos supervisionando equipe. Hoje ele escreve as regras que dizem o que o sistema faz sozinho e o que precisa passar por gente. O mito é que a experiência ficou velha. A realidade é que ela virou peça de montagem. Entre no ARCKHÉ AI e comece pela trilha de IA do seu perfil.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: dizem que esse mercado nêo é para você
 RETENÇêO: o que trava esse mercado nêo é tecnologia — é outra coisa
 ENGAJAMENTO: marca alguém que acha que já passou da idade
-CTA: comece pela trilha de IA do seu perfil, no inema.club
+CTA: comece pela trilha de IA do seu perfil, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Dizem que esse mercado nêo é" [ATENÇêO]
-arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785966679-ChatGPT-Image-5-de-ago.-de-2026-18_36_31.png
+arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785966679-ChatGPT-Image-5-de-ago.-de-2026-18_36_31.png
 headline: DIZEM QUE NêO É | PARA VOCÊ
 hook: e mesmo assim é a sua {cadeira} que está vazia lá dentro
 prompt: A modern glass office lobby seen from the street through the window, inside a single empty chair at a large table, an older man standing outside on the sidewalk looking in, overcast daylight, photorealistic
@@ -52,7 +52,7 @@ headline: O MITO É QUE ELA ENVELHECEU | A REALIDADE É QUE VIROU PEÇA
 hook: experiência nêo é {lembrança} — é matéria-prima
 prompt: An old worn hand tool placed inside a modern precision machine as a working component, both surfaces sharply lit, conceptual, macro photorealistic
 
-IMAGEM 9 — "Entre no inema.club e comece pela" [CTA]
+IMAGEM 9 — "Entre no ARCKHÉ AI e comece pela" [CTA]
 headline: COMECE PELA TRILHA | DE IA DO SEU PERFIL
 hook: começar do {zero} nêo é começar tarde
 prompt: An older man opening a laptop at a bright kitchen table, tea beside him, curious and calm expression, soft morning light, photorealistic warm editorial

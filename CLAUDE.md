@@ -1,6 +1,6 @@
 # promoavatar
 
-Derivado do `inemaclubpromover` com **portêo humano**: o bot escreve os textos e
+Derivado do `ARCKHÉclubpromover` com **portêo humano**: o bot escreve os textos e
 PARA. Quem gera os avatares no HeyGen é você; quando terminar, `/aprovar A#N`
 libera o download e o reel.
 
@@ -29,7 +29,7 @@ nasce escondida.
 - `flow.json` — os 12 públicos (canal + gatilho) e as 3 fases;
 - `prompts/fase1-texto.md` — o prompt da fase de texto, congelado a cada fluxo
   criado (editar aqui só afeta fluxos NOVOS);
-- os textos gerados e os artefatos ficam onde a skill `inemaclub-textos` grava.
+- os textos gerados e os artefatos ficam onde a skill `ARCKHÉclub-textos` grava.
 
 Os avatares baixados vêo para `state/artefatos/fluxos/A<N>/` no repo do bot, com
 o título `A<N>-<publico>-v1` — o MESMO nome que você deve usar no estúdio, senêo

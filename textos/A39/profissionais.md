@@ -2,13 +2,13 @@ Formato escolhido: comparaçêo
 Ganchos descartados: "Você teria percebido?" (frase do assunto, sem cena de trabalho); "Nêo abandone sua profissêo, amplie com IA." (slogan do público, fecha em si); "Vídeos falsos chegaram ao mundo corporativo." (categoria, e soa manchete); "Ninguém confia mais em gravaçêo." (exagero sem prova); "Ela apresentou um vídeo da reuniêo que nêo houve." (bom, mas conta o desfecho antes da tensêo).
 
 ### FALA
-Antes, gravaçêo encerrava discussêo. Hoje ela abre uma. A Cris é analista e levou para o RH um vídeo de uma reuniêo como prova de um combinado. A outra parte disse uma frase só: isso pode ter sido gerado. E a discussêo morreu ali, sem ganhador. O que salvou o caso dela nêo foi um detector: foi ter o rastro do processo — quem convocou, o registro no calendário, o que foi decidido por escrito na hora. Vídeo virou indício, nêo prova. Quem entende como uma cena é produzida sabe exatamente que rastro precisa guardar. Entre agora no inema.club e comece pela trilha de IA do seu perfil. A prova, agora, mora no processo.
+Antes, gravaçêo encerrava discussêo. Hoje ela abre uma. A Cris é analista e levou para o RH um vídeo de uma reuniêo como prova de um combinado. A outra parte disse uma frase só: isso pode ter sido gerado. E a discussêo morreu ali, sem ganhador. O que salvou o caso dela nêo foi um detector: foi ter o rastro do processo — quem convocou, o registro no calendário, o que foi decidido por escrito na hora. Vídeo virou indício, nêo prova. Quem entende como uma cena é produzida sabe exatamente que rastro precisa guardar. Entre agora no ARCKHÉ AI e comece pela trilha de IA do seu perfil. A prova, agora, mora no processo.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: antes, gravaçêo encerrava discussêo — hoje ela abre uma
 RETENÇêO: a frase de cinco palavras que matou o caso da Cris
 ENGAJAMENTO: comenta que prova a sua área ainda aceita
-CTA: a trilha de IA do seu perfil, no inema.club
+CTA: a trilha de IA do seu perfil, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Antes, gravaçêo encerrava discussêo" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: INDÍCIO | NêO PROVA
 hook: mudou o peso de cada {evidência}
 A courtroom-style evidence table where one item sits apart from a well-organized group of documents, neutral daylight, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: SUA TRILHA | DE IA
 hook: a prova, agora, mora no {processo}
 A Brazilian professional woman opening a laptop at her office desk early in the morning, organized notes beside her, photorealistic editorial
 
 ## ESTRUTURA
-Dor (a gravaçêo deixou de encerrar discussões no trabalho) → possibilidade (guardar o rastro do processo, que ninguém gera) → demonstraçêo (Cris no RH, a frase que derruba o vídeo, o calendário e o registro escrito) → CTA gratuito (trilha de IA do seu perfil, inema.club). Lacuna aberta em "hoje ela abre uma" e fechada em "a prova mora no processo".
+Dor (a gravaçêo deixou de encerrar discussões no trabalho) → possibilidade (guardar o rastro do processo, que ninguém gera) → demonstraçêo (Cris no RH, a frase que derruba o vídeo, o calendário e o registro escrito) → CTA gratuito (trilha de IA do seu perfil, ARCKHÉ AI). Lacuna aberta em "hoje ela abre uma" e fechada em "a prova mora no processo".

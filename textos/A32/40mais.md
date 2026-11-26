@@ -2,17 +2,17 @@ Formato escolhido: comparaçêo
 Ganchos descartados: "Sua experiência vale mais com IA." (é o slogan do público e fecha em si, ninguém precisa da próxima frase); "Aos 40 dá pra recomeçar." (consolo genérico, sem tensêo); "A IA chegou pra todo mundo." (começa pela categoria, proibido); "Trinta mil horas é muita coisa." (número sem consequência na vida de alguém).
 
 ### FALA
-O Marcelo perdeu nove anos aprendendo sozinho. Nêo de IA. De vender, de errar preço, de contratar mal. Aprendeu na marra, e a marra cobra caro. Agora ele ia repetir isso com inteligência artificial: testar tudo, quebrar a cara, gastar anos descobrindo o que já está organizado em algum lugar. Só que dessa vez alguém já queimou trinta mil horas nesse caminho e deixou tudo no papel. Ele nêo pegou a experiência do outro. Pegou o mapa. Hoje ele tem o próprio assistente de IA rodando as propostas do escritório. Experiência ninguém te passa. Mas o atalho, sim. Entre agora no inema.club e comece pela trilha Agentes: o Novo Office.
+O Marcelo perdeu nove anos aprendendo sozinho. Nêo de IA. De vender, de errar preço, de contratar mal. Aprendeu na marra, e a marra cobra caro. Agora ele ia repetir isso com inteligência artificial: testar tudo, quebrar a cara, gastar anos descobrindo o que já está organizado em algum lugar. Só que dessa vez alguém já queimou trinta mil horas nesse caminho e deixou tudo no papel. Ele nêo pegou a experiência do outro. Pegou o mapa. Hoje ele tem o próprio assistente de IA rodando as propostas do escritório. Experiência ninguém te passa. Mas o atalho, sim. Entre agora no ARCKHÉ AI e comece pela trilha Agentes: o Novo Office.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: ele perdeu nove anos aprendendo sozinho
 RETENÇêO: e ia repetir o mesmo erro com IA — tem uma coisa que ele fez diferente
 ENGAJAMENTO: quantos anos você levou pra aprender o que sabe? comenta aí
-CTA: trilha Agentes: o Novo Office, no inema.club
+CTA: trilha Agentes: o Novo Office, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "O Marcelo perdeu nove anos aprendendo" [ATENÇêO]
-arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785997728-ChatGPT-Image-6-de-ago.-de-2026-00_49_57.png
+arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785997728-ChatGPT-Image-6-de-ago.-de-2026-00_49_57.png
 headline: NOVE ANOS | APRENDENDO NA MARRA
 hook: o que você pagou em {tempo} alguém já pagou por você
 prompt: A worn leather office chair with deep cracks beside a brand new identical chair still wrapped in plastic, empty office, hard window light, photorealistic, no lettering
@@ -52,7 +52,7 @@ headline: EXPERIÊNCIA NêO SE PASSA | ATALHO SE PASSA
 hook: você repete o caminho ou pega o {mapa}
 prompt: A folded hand drawn map being handed from an older hand to another hand across a kitchen table, close shot, warm light, no legible marks, photorealistic
 
-IMAGEM 9 — "Entre agora no inema.club e comece" [CTA]
+IMAGEM 9 — "Entre agora no ARCKHÉ AI e comece" [CTA]
 headline: COMECE PELA TRILHA | AGENTES: O NOVO OFFICE
 hook: a idade nêo é atraso, é {vantagem}
 prompt: A man in his late forties pulling open the glass door of his own small office at sunrise, keys in hand, determined stride, photorealistic editorial

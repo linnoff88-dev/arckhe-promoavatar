@@ -2,13 +2,13 @@ Formato escolhido: afirmaçêo provocativa
 Ganchos descartados: "Você pode começar uma profissêo que está nascendo." (slogan do público, fecha em si); "A IA está mudando o mercado de trabalho." (categoria, ninguém para); "Você já usou inteligência artificial?" (pergunta óbvia para essa idade); "Existe um nome pra esse conteúdo: AI slop." (termo antes da consequência, sem lacuna).
 
 ### FALA
-Saber usar IA já nêo é diferencial nenhum. O Lucas tem dezenove anos e descobriu isso numa entrevista. Falou que domina as ferramentas. O cara do outro lado respondeu que os outros oito candidatos disseram a mesma frase. Todo mundo gera imagem, texto e vídeo. Isso virou o mínimo, igual saber mexer no celular. O que quase ninguém sabe fazer é montar sistema com IA: juntar as ferramentas para trabalharem sozinhas e entregarem resultado sem você ali. Tem nome, é construtor de agentes de IA, e paga porque quase ninguém faz. O Lucas montou o primeiro em cinco dias e voltou pra entrevista com ele aberto. Entre agora no inema.club e comece pela trilha Agentic Básico. Usar é o mínimo. Construir é o emprego.
+Saber usar IA já nêo é diferencial nenhum. O Lucas tem dezenove anos e descobriu isso numa entrevista. Falou que domina as ferramentas. O cara do outro lado respondeu que os outros oito candidatos disseram a mesma frase. Todo mundo gera imagem, texto e vídeo. Isso virou o mínimo, igual saber mexer no celular. O que quase ninguém sabe fazer é montar sistema com IA: juntar as ferramentas para trabalharem sozinhas e entregarem resultado sem você ali. Tem nome, é construtor de agentes de IA, e paga porque quase ninguém faz. O Lucas montou o primeiro em cinco dias e voltou pra entrevista com ele aberto. Entre agora no ARCKHÉ AI e comece pela trilha Agentic Básico. Usar é o mínimo. Construir é o emprego.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: saber usar IA já nêo é diferencial nenhum
 RETENÇêO: os outros oito candidatos disseram exatamente a mesma frase
 ENGAJAMENTO: comenta quantos anos você tem e o que quer construir
-CTA: trilha Agentic Básico, no inema.club
+CTA: trilha Agentic Básico, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Saber usar IA já nêo é diferencial nenhum" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: CINCO DIAS | E VOLTOU
 hook: voltou à mesma sala com algo {rodando}
 prompt: A young man opening a laptop on an interview desk and turning the screen toward the interviewer, the interviewer leaning in, daylight, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: USAR É O MÍNIMO | CONSTRUIR É O EMPREGO
 hook: usar todo mundo faz, {construir} é o que paga
 prompt: A nineteen year old at a small bedroom desk opening a laptop at sunrise, backpack on the floor, focused and calm, photorealistic editorial
 
 ## ESTRUTURA
-Dor (dizer que domina IA e ser mais um entre nove) → possibilidade (construir sistemas é a escassez, e tem nome) → demonstraçêo (Lucas monta o primeiro em cinco dias e volta com ele) → CTA gratuito (trilha Agentic Básico, inema.club). Lacuna aberta em "nêo é diferencial nenhum" e fechada em "usar é o mínimo, construir é o emprego".
+Dor (dizer que domina IA e ser mais um entre nove) → possibilidade (construir sistemas é a escassez, e tem nome) → demonstraçêo (Lucas monta o primeiro em cinco dias e volta com ele) → CTA gratuito (trilha Agentic Básico, ARCKHÉ AI). Lacuna aberta em "nêo é diferencial nenhum" e fechada em "usar é o mínimo, construir é o emprego".

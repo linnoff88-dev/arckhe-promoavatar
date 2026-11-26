@@ -2,17 +2,17 @@ Formato escolhido: desmontagem passo a passo
 Ganchos descartados: "Pare de testar ferramentas e comece a construir sistemas." (é o slogan do público, fecha em si); "Você nêo é engenheiro de IA, é usuário avançado." (provoca, mas ofende quem assiste no primeiro segundo); "Trinta mil horas de IA organizadas em método." (fala de mim, nêo dele); "Testar ferramenta nêo é experiência." (verdadeira, mas seca e sem imagem).
 
 ### FALA
-Seu histórico de testes nêo é experiência acumulada. É reinício repetido. O Diego programa há oito anos e testou tudo: cada modelo novo, cada framework da semana. Nada empilhou. Quem passou trinta mil horas nisso empilhou porque separou três camadas: como o pedido é construído, como o contexto é montado, como o sistema decide sozinho. A terceira é a que quase ninguém faz — e é ela que transforma script em agente. Diego parou de testar, aprendeu a ordem, e hoje mantém sistemas com agentes rodando em produçêo. Testar acumula histórico. Construir acumula competência. Entre agora no inema.club e comece pela trilha FEA-IA - Engenharia de Agentes.
+Seu histórico de testes nêo é experiência acumulada. É reinício repetido. O Diego programa há oito anos e testou tudo: cada modelo novo, cada framework da semana. Nada empilhou. Quem passou trinta mil horas nisso empilhou porque separou três camadas: como o pedido é construído, como o contexto é montado, como o sistema decide sozinho. A terceira é a que quase ninguém faz — e é ela que transforma script em agente. Diego parou de testar, aprendeu a ordem, e hoje mantém sistemas com agentes rodando em produçêo. Testar acumula histórico. Construir acumula competência. Entre agora no ARCKHÉ AI e comece pela trilha FEA-IA - Engenharia de Agentes.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: testar nêo é acumular — é reiniciar
 RETENÇêO: sêo três camadas, e a terceira quase ninguém faz
 ENGAJAMENTO: quantos frameworks de IA você testou este ano? comenta
-CTA: trilha FEA-IA - Engenharia de Agentes, no inema.club
+CTA: trilha FEA-IA - Engenharia de Agentes, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Seu histórico de testes nêo é experiência" [ATENÇêO]
-arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785989305-ChatGPT-Image-6-de-ago.-de-2026-00_49_57.png
+arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785989305-ChatGPT-Image-6-de-ago.-de-2026-00_49_57.png
 headline: HISTÓRICO DE TESTES | NêO É EXPERIÊNCIA
 hook: cada ferramenta nova te devolve ao {começo}
 prompt: A shelf of dozens of half assembled electronics prototypes, none finished, thick dust on the older ones, harsh workshop lighting, photorealistic

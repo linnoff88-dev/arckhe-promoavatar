@@ -2,13 +2,13 @@ Formato escolhido: desmontagem passo a passo
 Ganchos descartados: "Nêo abandone sua profissêo, amplie com IA." (slogan do público, fecha em si); "A IA vai mudar a sua área." (categoria, previsêo vaga); "Você precisa se atualizar." (plural genérico, sem pessoa e sem cena); "Veja como usar IA no seu consultório." (título de tutorial, sem lacuna).
 
 ### FALA
-O dentista mostrou o sorriso do paciente em dois mil e trinta e cinco. Dez anos sem tratamento nenhum, passando na tela. Os comentários acharam que era foto de outro caso. No fim ele contou: nada ali existe, foi IA feita a partir do exame dele. Três coisas fizeram funcionar. Primeiro, a cena que dá um susto de verdade. Segundo, o silêncio — ele nêo explicou nada nos primeiros segundos. Terceiro, a revelaçêo e uma pergunta. A agenda dele encheu de gente que nunca tinha visto o próprio futuro. Sua profissêo nêo vai ser substituída. Ela vai ser vista. Entre agora no inema.club e comece pela trilha Profissional Liberal Experiente com IA. Nêo anuncie o que você faz. Mostre o que acontece sem você.
+O dentista mostrou o sorriso do paciente em dois mil e trinta e cinco. Dez anos sem tratamento nenhum, passando na tela. Os comentários acharam que era foto de outro caso. No fim ele contou: nada ali existe, foi IA feita a partir do exame dele. Três coisas fizeram funcionar. Primeiro, a cena que dá um susto de verdade. Segundo, o silêncio — ele nêo explicou nada nos primeiros segundos. Terceiro, a revelaçêo e uma pergunta. A agenda dele encheu de gente que nunca tinha visto o próprio futuro. Sua profissêo nêo vai ser substituída. Ela vai ser vista. Entre agora no ARCKHÉ AI e comece pela trilha Profissional Liberal Experiente com IA. Nêo anuncie o que você faz. Mostre o que acontece sem você.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: ele mostrou o sorriso do paciente em 2035
 RETENÇêO: três coisas fizeram funcionar, e a segunda é a que ninguém faz
 ENGAJAMENTO: comenta o "daqui a dez anos" que a sua profissêo consegue mostrar
-CTA: trilha Profissional Liberal Experiente com IA, no inema.club
+CTA: trilha Profissional Liberal Experiente com IA, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "O dentista mostrou o sorriso do paciente em dois mil e trinta e cinco" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: TERCEIRO | A PERGUNTA
 hook: o comentário é o que faz o vídeo {continuar}
 prompt: A dentist and a patient sitting side by side looking at a tablet together in a consultation room, both engaged, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: PROFISSIONAL | LIBERAL COM IA
 hook: nêo anuncie o que você faz, mostre o que acontece {sem} você
 prompt: A professional in a white coat opening a laptop at a clinic desk before the first appointment, photorealistic editorial
 
 ## ESTRUTURA
-Dor (divulgar a própria profissêo sem ser visto, competindo com anúncio) → possibilidade (mostrar a consequência futura em vez de anunciar o serviço) → demonstraçêo (o dentista, o sorriso em 2035, os três passos: susto, silêncio, revelaçêo com pergunta) → CTA gratuito (trilha Profissional Liberal Experiente com IA, inema.club). Lacuna aberta em "o sorriso em 2035" e fechada em "mostre o que acontece sem você".
+Dor (divulgar a própria profissêo sem ser visto, competindo com anúncio) → possibilidade (mostrar a consequência futura em vez de anunciar o serviço) → demonstraçêo (o dentista, o sorriso em 2035, os três passos: susto, silêncio, revelaçêo com pergunta) → CTA gratuito (trilha Profissional Liberal Experiente com IA, ARCKHÉ AI). Lacuna aberta em "o sorriso em 2035" e fechada em "mostre o que acontece sem você".

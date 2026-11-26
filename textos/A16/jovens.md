@@ -6,13 +6,13 @@ Ganchos descartados:
 4. "Os robôs nêo precisam de tela pra trabalhar." — quase igual à escolhida, menos direto no "você".
 
 ### FALA
-Enquanto você aprende a mexer em site e aplicativo, os agentes de IA já estêo indo direto pro que interessa, sem tela nenhuma — e por isso trabalham até 50 vezes mais rápido que qualquer pessoa navegando. Isso nêo é ficçêo: estêo construindo agora uma internet inteira só pra isso, separada da que você usa. E tem gente nova entrando nessa profissêo que quase ninguém sabe que existe: quem constrói e organiza esses agentes de IA. Nêo precisa ser gênio de programaçêo — precisa começar cedo, entendendo o fundamento, enquanto a maioria da sua idade só está usando IA pra fazer trabalho de escola. Essa pode ser sua primeira experiência de verdade, o diferencial que ninguém mais do seu grupo tem. No inema.club tem trilha gratuita pra quem está começando do zero. Entre agora no inema.club e comece pela trilha do seu perfil.
+Enquanto você aprende a mexer em site e aplicativo, os agentes de IA já estêo indo direto pro que interessa, sem tela nenhuma — e por isso trabalham até 50 vezes mais rápido que qualquer pessoa navegando. Isso nêo é ficçêo: estêo construindo agora uma internet inteira só pra isso, separada da que você usa. E tem gente nova entrando nessa profissêo que quase ninguém sabe que existe: quem constrói e organiza esses agentes de IA. Nêo precisa ser gênio de programaçêo — precisa começar cedo, entendendo o fundamento, enquanto a maioria da sua idade só está usando IA pra fazer trabalho de escola. Essa pode ser sua primeira experiência de verdade, o diferencial que ninguém mais do seu grupo tem. No ARCKHÉ AI tem trilha gratuita pra quem está começando do zero. Entre agora no ARCKHÉ AI e comece pela trilha do seu perfil.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): "Enquanto você clica, a IA já foi"
 RETENÇêO: lacuna "tem uma profissêo nova que quase ninguém sabe que existe" — fecha revelando "construir e organizar agentes de IA"
 ENGAJAMENTO: "comenta aqui se você já ouviu falar de alguém que faz isso"
-CTA (fecho): "Entre agora no inema.club"
+CTA (fecho): "Entre agora no ARCKHÉ AI"
 
 ## ESTRUTURA
 Dor (medo de escolher profissêo que some, falta de experiência, precisar de diferencial) → possibilidade (entrar cedo numa área nova, nomeada) → demonstraçêo (velocidade da IA sem tela vs navegaçêo) → trilha gratuita do perfil.

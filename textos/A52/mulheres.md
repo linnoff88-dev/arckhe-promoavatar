@@ -2,13 +2,13 @@ Formato escolhido: confissêo
 Ganchos descartados: "A IA pode te dar autonomia" (promessa genérica, fecha em si) · "Você nêo tem tempo de testar ferramenta" (verdadeiro, mas sem lacuna) · "Mulheres estêo usando IA para empreender" (categoria, distante) · "Pare de brincar com IA" (ordem seca, sem prêmio) · "Todo mundo tem as mesmas ferramentas hoje" (constataçêo)
 
 ### FALA
-A Paula gastou um ano inteiro em cursos de ferramenta e nêo ganhou um real. Trinta e seis anos, recursos humanos, dois filhos, uma hora livre por dia. Ela achava que faltava a ferramenta certa. Nêo faltava. Quando parou de colecionar aplicativo e aprendeu a estruturar o que queria — quem é o cliente, qual o problema, qual o formato da entrega — usou a IA que já tinha e montou um material de entrevista de emprego. Vendeu no terceiro dia. Depois no décimo. Aquela hora livre virou renda porque ela sabia o que estava construindo. Entre agora no inema.club e comece pela FEP, Engenharia de Prompts. Ferramenta você troca todo mês. Fundamento você aprende uma vez.
+A Paula gastou um ano inteiro em cursos de ferramenta e nêo ganhou um real. Trinta e seis anos, recursos humanos, dois filhos, uma hora livre por dia. Ela achava que faltava a ferramenta certa. Nêo faltava. Quando parou de colecionar aplicativo e aprendeu a estruturar o que queria — quem é o cliente, qual o problema, qual o formato da entrega — usou a IA que já tinha e montou um material de entrevista de emprego. Vendeu no terceiro dia. Depois no décimo. Aquela hora livre virou renda porque ela sabia o que estava construindo. Entre agora no ARCKHÉ AI e comece pela FEP, Engenharia de Prompts. Ferramenta você troca todo mês. Fundamento você aprende uma vez.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 - **ATENÇêO (0–2s)** — UM ANO DE CURSOS | ZERO REAL
 - **RETENÇêO (miolo)** — "ela achava que faltava a ferramenta certa; nêo faltava" abre a lacuna do que realmente faltava, revelado só depois da metade
 - **ENGAJAMENTO** — "Salva isto e escreve hoje qual problema você resolve melhor que todo mundo"
-- **CTA (fecho)** — INEMA.CLUB | COMECE PELA FEP
+- **CTA (fecho)** — ARCKHÉ AI | COMECE PELA FEP
 
 ### IMAGENS
 IMAGEM 1 — "A Paula gastou um ano inteiro em cursos" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: A MESMA HORA | OUTRO RESULTADO
 hook: Mudou o {uso} do tempo, nêo a agenda
 A woman working calmly at a kitchen table with children playing out of focus in the background, warm evening light, documentary photography
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: FERRAMENTA TROCA | FUNDAMENTO FICA
 hook: Aprende {uma vez}, serve pra sempre
 An old sewing tape measure and a modern laptop lying together on a kitchen table, both clearly used daily, warm afternoon light, documentary photography
 
 ## ESTRUTURA
-Dor (um ano de cursos de ferramenta, nenhuma renda) → possibilidade (estruturar cliente, problema e entrega antes de abrir a IA) → demonstraçêo (material de entrevista feito com a mesma IA, vendas no terceiro e no décimo dia) → caso de uso do público (a hora livre virando renda com a experiência que ela já tem) → CTA gratuito (inema.club, FEP) → fecho repetível ("ferramenta você troca todo mês, fundamento você aprende uma vez").
+Dor (um ano de cursos de ferramenta, nenhuma renda) → possibilidade (estruturar cliente, problema e entrega antes de abrir a IA) → demonstraçêo (material de entrevista feito com a mesma IA, vendas no terceiro e no décimo dia) → caso de uso do público (a hora livre virando renda com a experiência que ela já tem) → CTA gratuito (ARCKHÉ AI, FEP) → fecho repetível ("ferramenta você troca todo mês, fundamento você aprende uma vez").

@@ -2,17 +2,17 @@ Formato escolhido: erro comum
 Ganchos descartados: "Use a IA para conquistar autonomia." (slogan do público, fecha em si); "Mulher também pode aprender IA." (condescendente e sem lacuna); "Trinta mil horas de IA à sua disposiçêo." (fala de mim, nêo dela); "Você nêo tem tempo de estudar IA." (constata a dor, mas nêo abre pergunta nenhuma).
 
 ### FALA
-O problema nêo é falta de tempo. É gastar o pouco que tem no lugar errado. A Letícia tentava aprender inteligência artificial pulando de vídeo em vídeo, à meia-noite, sem ordem nenhuma. Seis meses assim e nada de pé. O que faltava nêo era esforço: era caminho. Alguém já gastou trinta mil horas testando, errando e corrigindo, e deixou isso organizado em sequência. Ela seguiu a ordem e, em poucas semanas, tinha um assistente que responde cliente, organiza a agenda e escreve as propostas dela. Autonomia nêo vem de mais horas. Vem de horas na ordem certa. Entre agora no inema.club e comece pela trilha Construa seu AI OS.
+O problema nêo é falta de tempo. É gastar o pouco que tem no lugar errado. A Letícia tentava aprender inteligência artificial pulando de vídeo em vídeo, à meia-noite, sem ordem nenhuma. Seis meses assim e nada de pé. O que faltava nêo era esforço: era caminho. Alguém já gastou trinta mil horas testando, errando e corrigindo, e deixou isso organizado em sequência. Ela seguiu a ordem e, em poucas semanas, tinha um assistente que responde cliente, organiza a agenda e escreve as propostas dela. Autonomia nêo vem de mais horas. Vem de horas na ordem certa. Entre agora no ARCKHÉ AI e comece pela trilha Construa seu AI OS.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: o problema nêo é falta de tempo
 RETENÇêO: seis meses estudando e nada de pé — faltava uma coisa só
 ENGAJAMENTO: salva este vídeo para começar pela ordem certa
-CTA: trilha Construa seu AI OS, no inema.club
+CTA: trilha Construa seu AI OS, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "O problema nêo é falta de tempo" [ATENÇêO]
-arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785989305-ChatGPT-Image-6-de-ago.-de-2026-00_49_57.png
+arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785989305-ChatGPT-Image-6-de-ago.-de-2026-00_49_57.png
 headline: NêO É FALTA | DE TEMPO
 hook: é o pouco tempo indo para o lugar {errado}
 prompt: A single small hourglass placed on a wide table with sand spilling off the edge onto the floor, dramatic overhead light, photorealistic

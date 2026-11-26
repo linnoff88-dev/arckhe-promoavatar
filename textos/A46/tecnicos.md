@@ -2,13 +2,13 @@ Formato escolhido: confissêo
 Ganchos descartados: "Pare de testar ferramentas e construa sistemas." (slogan do público, ordem sem cena); "O ecossistema de IA muda toda semana." (categoria, óbvio para este público); "Quantas ferramentas de IA você já testou?" (pergunta de enquete); "Fundamento vence ferramenta." (tese na abertura, mata a curiosidade).
 
 ### FALA
-Eu perdi dois anos testando ferramenta. Instalei tudo que lançou. Sabia os atalhos de todas. E nêo sabia explicar por que um modelo errava e o outro nêo. Quando o mercado virou, o meu conhecimento virou changelog. O que me tirou disso foram sete coisas que nêo têm marca: prompt, contexto, modelo, agentes, automaçêo, dados e raciocínio. Depois disso eu troquei a base do meu sistema três vezes sem reescrever a arquitetura. Foi a primeira vez que uma migraçêo nêo me custou um fim de semana. Entre agora no inema.club e comece pela trilha FEA-IA, Engenharia de Agentes. Quem coleciona ferramenta acumula. Quem entende o fundamento constrói.
+Eu perdi dois anos testando ferramenta. Instalei tudo que lançou. Sabia os atalhos de todas. E nêo sabia explicar por que um modelo errava e o outro nêo. Quando o mercado virou, o meu conhecimento virou changelog. O que me tirou disso foram sete coisas que nêo têm marca: prompt, contexto, modelo, agentes, automaçêo, dados e raciocínio. Depois disso eu troquei a base do meu sistema três vezes sem reescrever a arquitetura. Foi a primeira vez que uma migraçêo nêo me custou um fim de semana. Entre agora no ARCKHÉ AI e comece pela trilha FEA-IA, Engenharia de Agentes. Quem coleciona ferramenta acumula. Quem entende o fundamento constrói.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: dois anos testando ferramenta e sem saber por que o modelo errava
 RETENÇêO: sete coisas sem marca — e a migraçêo deixou de custar o fim de semana
 ENGAJAMENTO: comenta quantas ferramentas de IA você instalou e nunca mais abriu
-CTA: trilha FEA-IA, Engenharia de Agentes, no inema.club
+CTA: trilha FEA-IA, Engenharia de Agentes, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Eu perdi dois anos testando ferramenta" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: MIGRAÇêO | SEM FIM DE SEMANA
 hook: primeira migraçêo que nêo comeu meu {sábado}
 prompt: A developer closing a laptop and standing up from a tidy desk while evening light comes through the window, relaxed posture, photorealistic editorial
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: COLECIONAR ACUMULA | ENTENDER CONSTRÓI
 hook: quem entende o fundamento {constrói} em cima de qualquer coisa
 prompt: A simple sturdy structure built from raw wooden beams standing in an empty workshop, tools put away, morning light, photorealistic
 
 ## ESTRUTURA
-Dor (dois anos colecionando ferramenta e nenhum entendimento de por que o modelo erra) → possibilidade (os sete fundamentos sem marca) → demonstraçêo (base do sistema trocada três vezes sem reescrever a arquitetura) → CTA gratuito (trilha FEA-IA, Engenharia de Agentes, inema.club). Lacuna aberta em "o meu conhecimento virou changelog" e fechada em "quem coleciona ferramenta acumula, quem entende o fundamento constrói".
+Dor (dois anos colecionando ferramenta e nenhum entendimento de por que o modelo erra) → possibilidade (os sete fundamentos sem marca) → demonstraçêo (base do sistema trocada três vezes sem reescrever a arquitetura) → CTA gratuito (trilha FEA-IA, Engenharia de Agentes, ARCKHÉ AI). Lacuna aberta em "o meu conhecimento virou changelog" e fechada em "quem coleciona ferramenta acumula, quem entende o fundamento constrói".

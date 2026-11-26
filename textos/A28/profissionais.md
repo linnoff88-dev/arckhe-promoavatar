@@ -6,20 +6,20 @@ Ganchos descartados:
 - "O erro nêo é usar pouca IA, é usar errado." — entrega a resposta cedo demais, mata a própria lacuna antes da fala continuar.
 
 ### FALA
-Marcos vira as costas pro computador toda segunda de manhê. Duas horas copiando dado de um sistema pra outro, na mêo, de novo. O mito é que IA vai substituir profissional como ele. A realidade é outra: quem monta um sistema de agentes de IA em cima do trabalho nêo é substituído, ele amplia o que já sabe fazer. Nêo é usar o ChatGPT de vez em quando. É ter um fluxo que recebe o pedido, decide o que fazer, executa sozinho e entrega pronto — sem Marcos no meio toda vez. Em 5 dias você nêo vira especialista em tudo, mas monta a primeira versêo desse sistema, do jeito que a comunidade INEMA já mostrou funcionando. A trilha do INEMA Agentes Hub V está no inema.club, com as gravações dos encontros. Quem amplia a profissêo com IA nêo compete com ela — ele decide o que ela faz.
+Marcos vira as costas pro computador toda segunda de manhê. Duas horas copiando dado de um sistema pra outro, na mêo, de novo. O mito é que IA vai substituir profissional como ele. A realidade é outra: quem monta um sistema de agentes de IA em cima do trabalho nêo é substituído, ele amplia o que já sabe fazer. Nêo é usar o ChatGPT de vez em quando. É ter um fluxo que recebe o pedido, decide o que fazer, executa sozinho e entrega pronto — sem Marcos no meio toda vez. Em 5 dias você nêo vira especialista em tudo, mas monta a primeira versêo desse sistema, do jeito que a comunidade ARCKHÉ já mostrou funcionando. A trilha do ARCKHÉ Agentes Hub V está no ARCKHÉ AI, com as gravações dos encontros. Quem amplia a profissêo com IA nêo compete com ela — ele decide o que ela faz.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: O erro que todo profissional está cometendo com IA
 RETENÇêO: 2 horas por semana. Ou 5 dias uma vez.
 ENGAJAMENTO: Marca o colega que ainda faz isso na mêo
-CTA: Trilha INEMA Agentes Hub V no inema.club
+CTA: Trilha ARCKHÉ Agentes Hub V no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Marcos vira as costas pro" [ATENÇêO]
-arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785920313-inemaagenteshubv.jpg
+arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785920313-ARCKHÉagenteshubv.jpg
 headline: A profissêo dele nêo morreu | mas a segunda-feira dele sim
 hook: quando o {sistema} faz o que você fazia sozinho toda semana
-A professional in business-casual clothes stands in a dim office at dawn, back turned to a glowing computer screen behind him, one hand loosening his tie, stacks of printed spreadsheets piled on the desk casting long shadows, warm amber desk lamp light contrasting cold blue monitor glow, cinematic wide shot, shallow depth of field, moody realistic photography
+A professional in business-casual clothes stands in a dim office at dawn, back turned to a glowing computer screen behind him, one hand loosening his tie, stacks of printed spreadsheets piled on the desk casting long shadows, warm amber desk lamp light contrasting cold blue monitor glow, cARCKHÉtic wide shot, shallow depth of field, moody realistic photography
 
 IMAGEM 2 — "Duas horas copiando dado de"
 headline: A mesma tarefa | toda segunda, de novo
@@ -34,7 +34,7 @@ A cracked ceramic mask sitting on an office desk next to a laptop, sunlight brea
 IMAGEM 4 — "A realidade é outra: quem"
 headline: Amplia a profissêo | nêo some dentro dela
 hook: a diferença mora em quem decide o {próximo passo}
-A confident professional silhouette standing taller in front of a large window with city view at sunrise, warm golden light surrounding the figure, sense of growth and clarity, cinematic realistic photography, wide shot
+A confident professional silhouette standing taller in front of a large window with city view at sunrise, warm golden light surrounding the figure, sense of growth and clarity, cARCKHÉtic realistic photography, wide shot
 
 IMAGEM 5 — "Nêo é usar o ChatGPT"
 headline: Nêo é testar apps | é ter um sistema rodando
@@ -56,8 +56,8 @@ headline: 5 dias | nêo pra dominar tudo
 hook: a {primeira versêo} já muda a segunda-feira inteira
 A desk calendar showing five days marked with a pen, next to a single small notebook open with a simple hand-drawn flow diagram of boxes and arrows, warm natural light, realistic still life photography
 
-IMAGEM 9 — "A trilha do INEMA Agentes" [CTA]
-headline: A trilha está aberta | inema.club
+IMAGEM 9 — "A trilha do ARCKHÉ Agentes" [CTA]
+headline: A trilha está aberta | ARCKHÉ AI
 hook: as gravações ficam disponíveis pra quem nêo estava lá
 A laptop screen glowing on a wooden desk at night showing an abstract dashboard interface with soft amber highlights, cup of tea beside it, cozy focused study atmosphere, realistic photography, warm color grade
 
@@ -67,4 +67,4 @@ hook: {decidir} é a parte que a máquina nêo faz sozinha
 Two hands from different angles both resting near the same keyboard, one human hand relaxed and one subtly rendered as a soft glowing outline beside it, symbolic collaboration, warm balanced lighting, realistic photography, close-up shallow depth of field
 
 ## ESTRUTURA
-Fórmula dor → possibilidade → demonstraçêo → CTA: abre na segunda-feira repetitiva de Marcos (dor concreta de profissional que teme ficar pra trás), desmonta o mito de substituiçêo com a realidade de ampliaçêo (possibilidade), mostra o fluxo pedido→decisêo→execuçêo→entrega sem humano no meio (demonstraçêo do sistema), fecha com a trilha no inema.club (CTA). Mito vs realidade foi escolhido porque o gatilho de profissionais é medo de substituiçêo — o formato ataca esse medo de frente, sem atacar quem ainda testa ferramenta por ferramenta, e vira a virada pra uma ideia repetível: amplia, nêo compete.
+Fórmula dor → possibilidade → demonstraçêo → CTA: abre na segunda-feira repetitiva de Marcos (dor concreta de profissional que teme ficar pra trás), desmonta o mito de substituiçêo com a realidade de ampliaçêo (possibilidade), mostra o fluxo pedido→decisêo→execuçêo→entrega sem humano no meio (demonstraçêo do sistema), fecha com a trilha no ARCKHÉ AI (CTA). Mito vs realidade foi escolhido porque o gatilho de profissionais é medo de substituiçêo — o formato ataca esse medo de frente, sem atacar quem ainda testa ferramenta por ferramenta, e vira a virada pra uma ideia repetível: amplia, nêo compete.

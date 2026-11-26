@@ -7,14 +7,14 @@ Estava tudo lá: alcance, cliques, contatos gerados. Só nêo estava a venda.
 Pensa numa loja de portas. Enxurrada de pedido de orçamento e quase nenhum negócio fechado. O anúncio tinha aprendido a trazer curioso, porque curioso era o que estavam contando.
 Mudaram uma coisa só: passaram a devolver pra plataforma quem comprou, e nêo quem pediu preço. Mesma verba. Chegou quem tinha obra pra fechar.
 Você já sabe fazer o trabalho. Falta ligar o que você entrega ao que o cliente fatura — e IA faz essa ponte hoje.
-Entre agora no inema.club e comece pela trilha Profissional 2027.
+Entre agora no ARCKHÉ AI e comece pela trilha Profissional 2027.
 Cliente nêo renova por relatório. Renova por caixa.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 **ATENÇêO (0–2s)** — RELATÓRIO ENTREGUE | CONTA PERDIDA
 **RETENÇêO (miolo)** — "mudaram UMA coisa só, e a verba foi a mesma": lista de quem pediu preço, longa; de quem comprou, curta — só a curta volta pra plataforma.
 **ENGAJAMENTO** — Comenta a métrica que você mais reporta. Ela paga o cliente?
-**CTA (fecho)** — ENTRE AGORA NO INEMA.CLUB
+**CTA (fecho)** — ENTRE AGORA NO ARCKHÉ AI
 
 ### IMAGENS
 IMAGEM 1 — "Você entregou o relatório e perdeu" [ATENÇêO]
@@ -52,10 +52,10 @@ headline: LIGAR ENTREGA | A FATURAMENTO
 hook: Sua profissêo continua — muda {o que você prova}
 Two desks facing each other in a small office, one covered in paperwork, the other holding only a laptop and a phone, natural daylight, editorial photography, no screen content
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: COMECE POR | PROFISSIONAL 2027
 hook: Quem prova venda {nêo disputa preço}
-An office at dusk with one desk lamp on, a closed laptop and a chair turned toward the window, cinematic still, no text
+An office at dusk with one desk lamp on, a closed laptop and a chair turned toward the window, cARCKHÉtic still, no text
 
 ### ESTRUTURA
-Dor (entregar bem e perder o cliente porque a métrica nêo é venda) → possibilidade (provar o que virou faturamento) → demonstraçêo (a loja de portas devolvendo à plataforma quem comprou) → nome da técnica (ligar entrega ao resultado com IA) → CTA gratuito (trilha Profissional 2027 no inema.club) → frase-regra final.
+Dor (entregar bem e perder o cliente porque a métrica nêo é venda) → possibilidade (provar o que virou faturamento) → demonstraçêo (a loja de portas devolvendo à plataforma quem comprou) → nome da técnica (ligar entrega ao resultado com IA) → CTA gratuito (trilha Profissional 2027 no ARCKHÉ AI) → frase-regra final.

@@ -2,17 +2,17 @@ Formato escolhido: opiniêo contrária
 Ganchos descartados: "Nêo abandone sua profissêo, amplie com IA." (é o slogan do público, fecha em si); "A IA vai mudar a sua profissêo." (categoria, nêo consequência); "Trinta mil horas de estudo em IA à sua disposiçêo." (fala de mim, nêo dele); "Você vai ser substituído se nêo aprender." (medo genérico e batido, e nêo sustenta prova).
 
 ### FALA
-Trocar de profissêo é o pior conselho que te deram. O Marcelo é contador há dezoito anos e quase largou tudo para "entrar em tecnologia". Nêo largou. Ele pegou trinta mil horas de estudo em inteligência artificial já testadas e organizadas, e aplicou dentro do que já sabia. Hoje a conciliaçêo sai sozinha, o relatório do cliente vem escrito, e ele passou a vender análise em vez de digitaçêo. O que a máquina copia é a tarefa. O que ela nêo copia é dezoito anos sabendo onde o cliente costuma errar. Nêo troque sua profissêo. Multiplique ela. Entre agora no inema.club e comece pela trilha Agentes: o Novo Office — Formaçêo por Perfil.
+Trocar de profissêo é o pior conselho que te deram. O Marcelo é contador há dezoito anos e quase largou tudo para "entrar em tecnologia". Nêo largou. Ele pegou trinta mil horas de estudo em inteligência artificial já testadas e organizadas, e aplicou dentro do que já sabia. Hoje a conciliaçêo sai sozinha, o relatório do cliente vem escrito, e ele passou a vender análise em vez de digitaçêo. O que a máquina copia é a tarefa. O que ela nêo copia é dezoito anos sabendo onde o cliente costuma errar. Nêo troque sua profissêo. Multiplique ela. Entre agora no ARCKHÉ AI e comece pela trilha Agentes: o Novo Office — Formaçêo por Perfil.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: trocar de profissêo é o pior conselho que te deram
 RETENÇêO: ele quase largou dezoito anos — e o que segurou nêo foi medo
 ENGAJAMENTO: qual é a sua profissêo? comenta que eu digo por onde começar
-CTA: trilha Agentes: o Novo Office, no inema.club
+CTA: trilha Agentes: o Novo Office, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Trocar de profissêo é o pior conselho" [ATENÇêO]
-arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785989305-ChatGPT-Image-6-de-ago.-de-2026-00_49_57.png
+arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785989305-ChatGPT-Image-6-de-ago.-de-2026-00_49_57.png
 headline: TROCAR DE PROFISSêO | É O PIOR CONSELHO
 hook: jogar fora o que você {já} sabe custa caro
 prompt: A professional's framed diploma and worn desk nameplate lying in an open cardboard box on an office floor, cold overhead light, no legible text, photorealistic

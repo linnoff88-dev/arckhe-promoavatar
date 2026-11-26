@@ -6,17 +6,17 @@ Ganchos descartados:
 - "Você domina a ferramenta, nêo o sistema." — acusatório, afasta.
 
 ### FALA
-Você testou o modelo novo no dia do lançamento. E parou aí. O mito é achar que acompanhar toda ferramenta nova já te coloca na frente. A realidade é que quem sabe construir agente, definir memória, regra e validaçêo sai na frente de quem só testa. Nas imersões do INEMA, com o acompanhamento do Nei e da Tiza, você leva um caso real seu e sai com um sistema de agentes que integra API, testa e corrige sozinho. Entre agora em eventos.inema.pro e vire quem constrói o sistema, nêo quem só clica no novo.
+Você testou o modelo novo no dia do lançamento. E parou aí. O mito é achar que acompanhar toda ferramenta nova já te coloca na frente. A realidade é que quem sabe construir agente, definir memória, regra e validaçêo sai na frente de quem só testa. Nas imersões do ARCKHÉ, com o acompanhamento do Nei e da Tiza, você leva um caso real seu e sai com um sistema de agentes que integra API, testa e corrige sozinho. Entre agora em eventos.ARCKHÉ.pro e vire quem constrói o sistema, nêo quem só clica no novo.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): "Testou o modelo novo. E parou aí."
 RETENÇêO: abre com o hábito de testar ferramenta nova sem avançar e fecha revelando que quem constrói agente com memória, regra e validaçêo sai na frente de quem só testa lançamento.
 ENGAJAMENTO: "comenta quantas ferramentas de IA você testou este mês"
-CTA (fecho): "Entra em eventos.inema.pro agora"
+CTA (fecho): "Entra em eventos.ARCKHÉ.pro agora"
 
 ## IMAGENS
 IMAGEM 1 — "Você testou o modelo novo" [ATENÇêO]
-arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785918637-vczero.png
+arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785918637-vczero.png
 headline: TESTOU O MODELO NOVO | E PAROU AÍ
 hook: O lançamento vira {notificaçêo} esquecida em uma semana
 A laptop screen showing a chat interface with a single test prompt typed and abandoned, notification badges piling up unread in the corner, cool blue glow, symbolic of stalled curiosity
@@ -46,7 +46,7 @@ headline: INTEGRA, TESTA E | CORRIGE SOZINHO
 hook: O erro é encontrado e {corrigido} antes de você notar
 A laptop screen showing three connected panels — integrate, test, correct — each lit green with a live status update, an empty chair pulled slightly back as if the system runs unattended, quiet technical office
 
-IMAGEM 7 — "entre agora em eventos.inema.pro" [CTA]
+IMAGEM 7 — "entre agora em eventos.ARCKHÉ.pro" [CTA]
 headline: SEJA QUEM CONSTRÓI | NêO QUEM SÓ CLICA
 hook: O próximo lançamento nêo muda nada sem {sistema}
 A single open laptop on a technical desk at dawn, bright call-to-action glowing on the screen, a second monitor with code faintly visible beside it, ready-to-build composition

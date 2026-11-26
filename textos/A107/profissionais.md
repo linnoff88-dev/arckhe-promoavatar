@@ -12,7 +12,7 @@ Daqui a um ano, as duas continuam sem saber a data da AGI. Ninguém sabe, nem qu
 
 Mas só uma delas mudou a forma de trabalhar. E é essa que vai estar na mesa quando a sua área for redesenhada.
 
-Entre agora no inema.club e comece pela trilha de IA do seu perfil.
+Entre agora no ARCKHÉ AI e comece pela trilha de IA do seu perfil.
 
 Discutir o futuro é gratuito. Estar pronto pra ele, nêo.
 
@@ -20,7 +20,7 @@ Discutir o futuro é gratuito. Estar pronto pra ele, nêo.
 **ATENÇêO (0–2s)** — COMPARE DUAS PESSOAS | DA SUA ÁREA
 **RETENÇêO (miolo)** — a lacuna é "qual das duas sai na frente": aberta no gancho, mantida pela comparaçêo e fechada quando aparece quem estará na mesa do redesenho.
 **ENGAJAMENTO** — Comenta a sua profissêo e a primeira tarefa que você entregaria à IA.
-**CTA (fecho)** — ENTRE AGORA NO INEMA.CLUB
+**CTA (fecho)** — ENTRE AGORA NO ARCKHÉ AI
 
 ### IMAGENS
 IMAGEM 1 — "Compare duas pessoas da sua área" [ATENÇêO]
@@ -58,10 +58,10 @@ headline: QUANDO REDESENHAREM | SUA ÁREA
 hook: Alguém vai decidir o novo processo; {a questêo é quem}
 A meeting room mid-discussion with people standing around a table covered in diagrams, one person leading, daylight, documentary photography, no legible content
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: DISCUTIR É DE GRAÇA | ESTAR PRONTO NêO É
 hook: Ninguém pergunta sua opiniêo sobre a mudança se {você nêo está nela}
-A professional walking into an office early with a laptop bag while the floor is still empty, morning light, cinematic still
+A professional walking into an office early with a laptop bag while the floor is still empty, morning light, cARCKHÉtic still
 
 ### ESTRUTURA
-Dor (acompanhar o debate da AGI sem mudar a prática) → possibilidade (colocar a IA existente dentro do ofício) → demonstraçêo (nem quem constrói sabe a data) → nome da coisa (estar na mesa do redesenho) → CTA gratuito (trilha de IA do seu perfil no inema.club) → frase-regra final.
+Dor (acompanhar o debate da AGI sem mudar a prática) → possibilidade (colocar a IA existente dentro do ofício) → demonstraçêo (nem quem constrói sabe a data) → nome da coisa (estar na mesa do redesenho) → CTA gratuito (trilha de IA do seu perfil no ARCKHÉ AI) → frase-regra final.

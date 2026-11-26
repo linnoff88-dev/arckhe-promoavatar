@@ -2,13 +2,13 @@ Formato escolhido: erro comum
 Ganchos descartados: "Você pode começar uma profissêo que está nascendo." (é o slogan do público e fecha em si); "Assista menos aula." (ordem direta, mas sem tensêo nem consequência); "A IA vai criar profissões novas." (categoria pura, proibido); "Estude com quem já construiu." (conselho morno, ninguém precisa da frase seguinte).
 
 ### FALA
-Aula assistida nêo vira habilidade. Vira sensaçêo. O Enzo tem dezenove anos e o caderno cheio: curso terminado, certificado salvo, e nada construído. Ele achava que ainda faltava aula. Faltava projeto. Ninguém aprende inteligência artificial olhando: aprende repetindo, errando na frente de alguém e voltando na semana seguinte. Ele começou a entregar coisa pequena toda semana, dentro de uma turma, com o Nei e a Tiza acompanhando. Hoje ele monta agentes de inteligência artificial que atendem cliente e pesquisam sozinhos — a profissêo que quase ninguém do prédio dele sabe que existe. Entre agora no inema.club e comece pela trilha Agentic Básico. Certificado prova que você assistiu. Projeto prova que você sabe.
+Aula assistida nêo vira habilidade. Vira sensaçêo. O Enzo tem dezenove anos e o caderno cheio: curso terminado, certificado salvo, e nada construído. Ele achava que ainda faltava aula. Faltava projeto. Ninguém aprende inteligência artificial olhando: aprende repetindo, errando na frente de alguém e voltando na semana seguinte. Ele começou a entregar coisa pequena toda semana, dentro de uma turma, com o Nei e a Tiza acompanhando. Hoje ele monta agentes de inteligência artificial que atendem cliente e pesquisam sozinhos — a profissêo que quase ninguém do prédio dele sabe que existe. Entre agora no ARCKHÉ AI e comece pela trilha Agentic Básico. Certificado prova que você assistiu. Projeto prova que você sabe.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: aula assistida nêo vira habilidade, vira sensaçêo
 RETENÇêO: o Enzo achava que faltava aula — faltava outra coisa, e demorou pra ele ver
 ENGAJAMENTO: quantos cursos você terminou sem construir nada? comenta o número
-CTA: trilha Agentic Básico, no inema.club
+CTA: trilha Agentic Básico, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Aula assistida nêo vira habilidade" [ATENÇêO]
@@ -46,7 +46,7 @@ headline: ELE MONTA | AGENTES DE IA
 hook: a profissêo que o prédio dele nem sabe que {existe}
 prompt: A young man at a desk with a wall behind him covered in hand drawn boxes and arrows connected by string, focused expression, warm room light, no legible marks, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club e comece" [ENGAJAMENTO, CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI e comece" [ENGAJAMENTO, CTA]
 headline: COMECE PELA TRILHA | AGENTIC BÁSICO
 hook: pare de assistir e comece a {construir} hoje
 prompt: A nineteen year old Brazilian guy sitting on the floor of his bedroom with a laptop on a crate, sleeves pushed up, morning light, determined, photorealistic editorial

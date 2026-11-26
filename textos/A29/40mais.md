@@ -2,17 +2,17 @@ Formato escolhido: opiniêo contrária
 Ganchos descartados: "Sua experiência vale mais com IA." (fecha em si mesma, é o slogan do público, nêo um gancho); "Você nêo está atrasado na corrida da IA." (consolo, e consolo nêo segura o dedo); "O mercado novo precisa de quem já errou." (bom, mas abstrato demais para o primeiro segundo); "Aprender a ferramenta é o caminho errado." (provoca, mas soa a ataque a quem está estudando).
 
 ### FALA
-Quem sabe mexer na ferramenta vai perder essa. Está nascendo um mercado em que o cliente é um agente de inteligência artificial: ele pesquisa, decide e compra sozinho. E o problema dele nêo é técnico. É de confiança — até quanto pode gastar, o que precisa de aprovaçêo, quem responde se der errado. O Sérgio tem cinquenta e dois anos e passou a vida definindo alçada, contrato e limite de risco. Ele nêo virou programador. Ele escreveu as regras que o sistema obedece. Julgamento nêo é o que a IA substitui. É o que ela está pedindo emprestado. Entre agora no inema.club e comece pela trilha Profissional Liberal Experiente com IA.
+Quem sabe mexer na ferramenta vai perder essa. Está nascendo um mercado em que o cliente é um agente de inteligência artificial: ele pesquisa, decide e compra sozinho. E o problema dele nêo é técnico. É de confiança — até quanto pode gastar, o que precisa de aprovaçêo, quem responde se der errado. O Sérgio tem cinquenta e dois anos e passou a vida definindo alçada, contrato e limite de risco. Ele nêo virou programador. Ele escreveu as regras que o sistema obedece. Julgamento nêo é o que a IA substitui. É o que ela está pedindo emprestado. Entre agora no ARCKHÉ AI e comece pela trilha Profissional Liberal Experiente com IA.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: quem sabe mexer na ferramenta vai perder essa
 RETENÇêO: o problema nêo é técnico — e é aí que você entra
 ENGAJAMENTO: quantos anos de decisêo você tem nas costas? comenta
-CTA: trilha Profissional Liberal Experiente com IA, no inema.club
+CTA: trilha Profissional Liberal Experiente com IA, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Quem sabe mexer na ferramenta vai perder" [ATENÇêO]
-arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785966679-ChatGPT-Image-5-de-ago.-de-2026-18_36_31.png
+arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785966679-ChatGPT-Image-5-de-ago.-de-2026-18_36_31.png
 headline: SABER MEXER | NêO É MAIS A VANTAGEM
 hook: a ferramenta muda de nome a cada {seis meses}
 prompt: A drawer full of obsolete gadgets and chargers being closed by an older man's hand, one worn leather notebook sitting on top of the closed drawer, warm home office light, photorealistic
@@ -52,7 +52,7 @@ headline: JULGAMENTO NêO É SUBSTITUÍDO | É PEDIDO EMPRESTADO
 hook: a máquina precisa de alguém que já {errou} antes
 prompt: An older mentor's hands guiding a precision instrument alongside a robotic arm on the same bench, both working the same piece, warm and cool light mixing, photorealistic
 
-IMAGEM 9 — "Entre agora no inema.club e comece" [CTA]
+IMAGEM 9 — "Entre agora no ARCKHÉ AI e comece" [CTA]
 headline: COMECE PELA TRILHA | PROFISSIONAL LIBERAL EXPERIENTE
 hook: experiência multiplicada vale mais que experiência {guardada}
 prompt: A man in his fifties opening a laptop at a tidy home desk with morning coffee, relaxed determined expression, golden window light, photorealistic editorial

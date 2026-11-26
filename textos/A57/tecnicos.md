@@ -8,14 +8,14 @@ Só que o seu ativo nêo é o sistema. É o acesso ao problema real.
 Um cara que fazia integraçêo parou de vender projeto. Escolheu um setor que ele entendia mal: manutençêo predial. Achou um gestor com vinte anos de prédio e virou sócio.
 O gestor sabia cada perda do mês. Ele construiu em cima disso. Nêo vende o sistema pra ninguém: o sistema é a vantagem da empresa deles.
 Isso é participaçêo, nêo mensalidade.
-Entre agora no inema.club e comece pela trilha FEA-IA — Engenharia de Agentes.
+Entre agora no ARCKHÉ AI e comece pela trilha FEA-IA — Engenharia de Agentes.
 Quem só entrega sistema fatura projeto. Quem entra na operaçêo fatura resultado.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 **ATENÇêO (0–2s)** — VOCÊ VENDE PRA QUEM | DEVIA SER SÓCIO
 **RETENÇêO (miolo)** — "o seu ativo nêo é o sistema": a resposta certa é adiada até o meio, quando aparece que o valor está no acesso ao problema, nêo no código.
 **ENGAJAMENTO** — Comenta o setor que você conhece mal e queria dominar. Alguém ali é seu par.
-**CTA (fecho)** — ENTRE AGORA NO INEMA.CLUB
+**CTA (fecho)** — ENTRE AGORA NO ARCKHÉ AI
 
 ### IMAGENS
 IMAGEM 1 — "Você está vendendo tecnologia pra quem" [ATENÇêO]
@@ -36,7 +36,7 @@ A developer standing inside a working building maintenance room observing techni
 IMAGEM 4 — "Escolheu um setor que ele entendia mal"
 headline: ESCOLHEU UM SETOR | QUE NêO CONHECIA
 hook: A ignorância dele sobre o setor era {o motivo de precisar de um sócio}
-A developer walking through a building's basement machine room with pipes and pumps, dwarfed by the equipment, harsh utility lighting, cinematic wide shot
+A developer walking through a building's basement machine room with pipes and pumps, dwarfed by the equipment, harsh utility lighting, cARCKHÉtic wide shot
 
 IMAGEM 5 — "Achou um gestor com vinte anos de prédio"
 headline: VINTE ANOS DE PRÉDIO | MAIS QUEM CONSTRÓI
@@ -46,12 +46,12 @@ An older building manager and a younger developer inspecting equipment together 
 IMAGEM 6 — "o sistema é a vantagem da empresa deles" [ENGAJAMENTO]
 headline: NêO É PRODUTO | É VANTAGEM
 hook: O sistema nêo vai pro mercado, {fica dentro de casa}
-A locked equipment cabinet in a building utility room with a small running server rack inside, low light, cinematic detail shot, no labels
+A locked equipment cabinet in a building utility room with a small running server rack inside, low light, cARCKHÉtic detail shot, no labels
 
-IMAGEM 7 — "Entre agora no inema.club" [CTA]
+IMAGEM 7 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: PROJETO ACABA | RESULTADO FICA
 hook: Participaçêo rende o que {mensalidade nunca rendeu}
-Two people on a rooftop of a commercial building at sunset looking over the property they operate, wide cinematic still, no signage
+Two people on a rooftop of a commercial building at sunset looking over the property they operate, wide cARCKHÉtic still, no signage
 
 ### ESTRUTURA
-Dor (entregar projeto e ficar com a menor parte) → possibilidade (entrar na operaçêo como sócio) → demonstraçêo (o integrador que virou sócio de um gestor predial) → nome da coisa (participaçêo em vez de mensalidade) → CTA gratuito (trilha FEA-IA — Engenharia de Agentes no inema.club) → frase-regra final.
+Dor (entregar projeto e ficar com a menor parte) → possibilidade (entrar na operaçêo como sócio) → demonstraçêo (o integrador que virou sócio de um gestor predial) → nome da coisa (participaçêo em vez de mensalidade) → CTA gratuito (trilha FEA-IA — Engenharia de Agentes no ARCKHÉ AI) → frase-regra final.

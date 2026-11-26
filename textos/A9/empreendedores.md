@@ -6,11 +6,11 @@ A IA já escreve, atende cliente, analisa dados e executa o que antes precisava 
 
 O problema é que a maioria dos seus profissionais está ocupada demais trabalhando pra parar e entender esse cenário. Por isso, liderar essa virada é papel seu.
 
-No INEMA PRO e na Comunidade VIP, com acompanhamento dos gestores da comunidade, você se qualifica de verdade pra liderar essa transformaçêo na sua empresa.
+No ARCKHÉ PRO e na Comunidade VIP, com acompanhamento dos gestores da comunidade, você se qualifica de verdade pra liderar essa transformaçêo na sua empresa.
 
-Depois, leva toda a sua equipe pra começar de graça no INEMA.club.
+Depois, leva toda a sua equipe pra começar de graça no ARCKHÉ AI.
 
-Entre agora no INEMA PRO. A pior perda é perceber tarde demais que ninguém estava preparado.
+Entre agora no ARCKHÉ PRO. A pior perda é perceber tarde demais que ninguém estava preparado.
 
 ### SOBREPOSIÇÕES DE TELA
 
@@ -24,7 +24,7 @@ Contagem: "escreve. Atende. Analisa. Executa." — cada item já é custo ou van
 "Comenta: sua empresa já tem alguém liderando essa mudança?"
 
 #### CTA (fecho)
-"Entre agora no INEMA PRO e lidere."
+"Entre agora no ARCKHÉ PRO e lidere."
 
 ### ESTRUTURA
 

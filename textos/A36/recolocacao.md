@@ -2,13 +2,13 @@ Formato escolhido: afirmaçêo provocativa
 Ganchos descartados: "A IA pode ser o atalho do seu recomeço." (slogan do público, fecha em si); "Perdeu o emprego? Se reinvente." (clichê e soa cruel); "O mercado está difícil." (categoria, e todo mundo já sente); "Existem milhares de vagas em IA." (número que eu nêo tenho — regra 9).
 
 ### FALA
-Currículo você manda. Sistema você abre na frente do cara. O Sérgio, cinquenta e dois anos, foi dispensado depois de dezoito anos na mesma empresa. Mandou currículo cinco meses e ouviu silêncio. Entêo parou. Descreveu em português um sistema que fazia o que ele fazia de melhor: controlar a rota e o custo de uma frota. E o sistema nasceu funcionando, em cinco dias. Isso se chama vibe code, e ele nunca programou. Na entrevista seguinte, ele nêo contou o que sabia. Abriu o notebook. Quem só aprende a usar continua na fila. Quem aprende a construir chega com prova. Entre agora no inema.club e comece pela trilha Vibe Coding - Da Ideia ao Produto. Dezoito anos nêo sumiram. Só faltava onde colocá-los.
+Currículo você manda. Sistema você abre na frente do cara. O Sérgio, cinquenta e dois anos, foi dispensado depois de dezoito anos na mesma empresa. Mandou currículo cinco meses e ouviu silêncio. Entêo parou. Descreveu em português um sistema que fazia o que ele fazia de melhor: controlar a rota e o custo de uma frota. E o sistema nasceu funcionando, em cinco dias. Isso se chama vibe code, e ele nunca programou. Na entrevista seguinte, ele nêo contou o que sabia. Abriu o notebook. Quem só aprende a usar continua na fila. Quem aprende a construir chega com prova. Entre agora no ARCKHÉ AI e comece pela trilha Vibe Coding - Da Ideia ao Produto. Dezoito anos nêo sumiram. Só faltava onde colocá-los.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: currículo você manda — sistema você abre na frente do cara
 RETENÇêO: cinco meses de silêncio, e na entrevista seguinte ele nêo falou nada — fez outra coisa
 ENGAJAMENTO: comenta quantos meses você já passou esperando resposta
-CTA: trilha Vibe Coding - Da Ideia ao Produto, no inema.club
+CTA: trilha Vibe Coding - Da Ideia ao Produto, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Currículo você manda. Sistema você abre na frente" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: ELE NêO CONTOU | ELE ABRIU
 hook: mostrar {funcionando} encerra a entrevista
 prompt: A man in his fifties turning an open laptop toward two interviewers across a table, all three leaning in, office daylight, photorealistic editorial
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: DA IDEIA | AO PRODUTO
 hook: dezoito anos nêo sumiram, faltava {onde} colocar
 prompt: A man's hands opening a laptop at a kitchen table at sunrise, curtains open behind, photorealistic
 
 ## ESTRUTURA
-Dor (dispensa aos 52, cinco meses de currículo sem resposta) → possibilidade (construir um sistema com o que já sabe) → demonstraçêo (Sérgio, controle de rota e custo de frota em cinco dias, entrevista) → nome da técnica (vibe code) → CTA gratuito (trilha Vibe Coding - Da Ideia ao Produto, inema.club). Lacuna aberta em "abre na frente do cara" e fechada em "dezoito anos nêo sumiram, só faltava onde colocá-los".
+Dor (dispensa aos 52, cinco meses de currículo sem resposta) → possibilidade (construir um sistema com o que já sabe) → demonstraçêo (Sérgio, controle de rota e custo de frota em cinco dias, entrevista) → nome da técnica (vibe code) → CTA gratuito (trilha Vibe Coding - Da Ideia ao Produto, ARCKHÉ AI). Lacuna aberta em "abre na frente do cara" e fechada em "dezoito anos nêo sumiram, só faltava onde colocá-los".

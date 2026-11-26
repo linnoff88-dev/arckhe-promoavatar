@@ -2,13 +2,13 @@ Formato escolhido: previsêo
 Ganchos descartados: "A IA pode ser o atalho do seu recomeço." (slogan do público, fecha em si); "Existem influenciadores criados por IA." (categoria, nêo fala de emprego); "Perdeu o emprego? A IA pode ajudar." (soa como anúncio de curso, e é pergunta fechada); "O mercado de trabalho está mudando." (frase de jornal, sem lacuna).
 
 ### FALA
-A vaga que vai te contratar ainda nêo tem nome. Existem hoje perfis inteiros — rosto, voz, personalidade — criados por IA, com público de verdade. Alguém monta isso. Alguém é pago pra montar isso. O Sandro tem quarenta e um anos, saiu da empresa em janeiro e manda currículo pra vaga que qualquer um preenche. Aí está o erro. Ele está disputando o que já é comum, e o que é comum tem fila. O que ainda espanta nêo tem fila. Mas tem prazo: quando isso virar rotina, vira exigência de currículo, e nêo mais diferencial. Entre agora no inema.club e comece pela trilha CAIP, Certified AI Professional. Quem só disputa o que todo mundo disputa nêo recomeça: entra na fila.
+A vaga que vai te contratar ainda nêo tem nome. Existem hoje perfis inteiros — rosto, voz, personalidade — criados por IA, com público de verdade. Alguém monta isso. Alguém é pago pra montar isso. O Sandro tem quarenta e um anos, saiu da empresa em janeiro e manda currículo pra vaga que qualquer um preenche. Aí está o erro. Ele está disputando o que já é comum, e o que é comum tem fila. O que ainda espanta nêo tem fila. Mas tem prazo: quando isso virar rotina, vira exigência de currículo, e nêo mais diferencial. Entre agora no ARCKHÉ AI e comece pela trilha CAIP, Certified AI Professional. Quem só disputa o que todo mundo disputa nêo recomeça: entra na fila.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: a vaga que vai te contratar ainda nêo tem nome
 RETENÇêO: mandar currículo pra vaga com fila é o erro — e tem prazo pra corrigir
 ENGAJAMENTO: comenta há quanto tempo você está procurando
-CTA: trilha CAIP, Certified AI Professional, no inema.club
+CTA: trilha CAIP, Certified AI Professional, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "A vaga que vai te contratar ainda nêo tem nome" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: HOJE DIFERENCIAL | AMANHê EXIGÊNCIA
 hook: o que hoje impressiona logo vira {obrigaçêo}
 prompt: A stack of identical printed pages on an HR desk beside a full inbox tray, office light, no people, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: CERTIFIED AI | PROFESSIONAL
 hook: quem só disputa o que todo mundo disputa entra na {fila}
 prompt: A man in his early forties at a tidy home desk at sunrise opening a laptop, notebook and pen ready, determined, photorealistic editorial
 
 ## ESTRUTURA
-Dor (mandar currículo pra vagas com fila depois de sair do emprego) → possibilidade (o trabalho que ainda espanta nêo tem concorrência) → demonstraçêo (Sandro, janeiro, a fila em que ele entrou) → CTA gratuito (trilha CAIP, Certified AI Professional, inema.club). Lacuna aberta em "aí está o erro" e fechada em "quem só disputa o que todo mundo disputa entra na fila".
+Dor (mandar currículo pra vagas com fila depois de sair do emprego) → possibilidade (o trabalho que ainda espanta nêo tem concorrência) → demonstraçêo (Sandro, janeiro, a fila em que ele entrou) → CTA gratuito (trilha CAIP, Certified AI Professional, ARCKHÉ AI). Lacuna aberta em "aí está o erro" e fechada em "quem só disputa o que todo mundo disputa entra na fila".

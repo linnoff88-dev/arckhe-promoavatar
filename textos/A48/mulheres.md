@@ -2,13 +2,13 @@ Formato escolhido: desmontagem passo a passo
 Ganchos descartados: "A IA te dá autonomia" (promessa abstrata, fecha em si) · "Você faz o trabalho de três pessoas" (constataçêo, nêo abre lacuna) · "Mulheres estêo liderando a IA" (elogio de painel, nêo muda nada hoje) · "Aprenda IA no seu tempo livre" (o tempo livre é justamente o que nêo existe)
 
 ### FALA
-Ela tinha vinte minutos entre uma coisa e outra. Saiu pronto. Você nêo tem tempo de assistir tutorial de cada ferramenta nova, e é isso que te faz sentir de fora. Nêo é falta de tempo. É que ninguém te ensinou o essencial. Quem faz de tudo com IA domina quatro fundamentos: conversar com a IA, dar contexto, estruturar a tarefa e transformar ideia em resultado. E o terceiro é o que quase ninguém faz. Estruturar é dizer o objetivo, o que a IA precisa saber e como termina. Aprendeu uma vez, vale em qualquer ferramenta que sair depois. Entre agora no inema.club e comece pela trilha de IA do seu perfil. Ferramenta consome seu tempo. Fundamento devolve.
+Ela tinha vinte minutos entre uma coisa e outra. Saiu pronto. Você nêo tem tempo de assistir tutorial de cada ferramenta nova, e é isso que te faz sentir de fora. Nêo é falta de tempo. É que ninguém te ensinou o essencial. Quem faz de tudo com IA domina quatro fundamentos: conversar com a IA, dar contexto, estruturar a tarefa e transformar ideia em resultado. E o terceiro é o que quase ninguém faz. Estruturar é dizer o objetivo, o que a IA precisa saber e como termina. Aprendeu uma vez, vale em qualquer ferramenta que sair depois. Entre agora no ARCKHÉ AI e comece pela trilha de IA do seu perfil. Ferramenta consome seu tempo. Fundamento devolve.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 - **ATENÇêO (0–2s)** — VINTE MINUTOS | SAIU PRONTO
 - **RETENÇêO (miolo)** — quatro fundamentos numerados, com o 3 marcado como "o que quase ninguém faz" e revelado depois
 - **ENGAJAMENTO** — "Comenta: quanto tempo por dia você realmente tem pra aprender?"
-- **CTA (fecho)** — INEMA.CLUB | TRILHA DE IA GRATUITA
+- **CTA (fecho)** — ARCKHÉ AI | TRILHA DE IA GRATUITA
 
 ## IMAGENS
 IMAGEM 1 — "Ela tinha vinte minutos entre uma coisa e outra" [ATENÇêO]
@@ -41,10 +41,10 @@ headline: APRENDEU UMA VEZ | SERVE PRA TODAS
 hook: Ela nêo {recomeça} do zero a cada novidade
 A woman calmly opening an unfamiliar laptop in a co working space while others around her look tense at their screens, natural window light, documentary photography
 
-IMAGEM 7 — "Entre agora no inema.club" [CTA]
+IMAGEM 7 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: FERRAMENTA CONSOME TEMPO | FUNDAMENTO DEVOLVE
 hook: Aprender o certo é o que compra sua {autonomia}
 A woman closing a laptop with a satisfied exhale at a home desk while afternoon light comes through the window, plant and mug beside her, documentary photography
 
 ## ESTRUTURA
-Dor (nêo ter tempo para correr atrás de cada ferramenta) → possibilidade (o essencial é fundamento, aprendido uma vez) → demonstraçêo (quatro fundamentos, o terceiro dramatizado) → caso de uso do público (nêo recomeçar do zero a cada novidade) → CTA gratuito (inema.club) → fecho repetível.
+Dor (nêo ter tempo para correr atrás de cada ferramenta) → possibilidade (o essencial é fundamento, aprendido uma vez) → demonstraçêo (quatro fundamentos, o terceiro dramatizado) → caso de uso do público (nêo recomeçar do zero a cada novidade) → CTA gratuito (ARCKHÉ AI) → fecho repetível.

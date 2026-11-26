@@ -2,13 +2,13 @@ Formato escolhido: pergunta incômoda
 Ganchos descartados: "Você pode começar uma profissêo que está nascendo." (promessa do público, fecha em si); "A IA está mudando o mercado de trabalho." (categoria, sem tensêo); "Quer aprender IA de graça?" (oferta na abertura, vira anúncio nos dois primeiros segundos); "Aprenda fundamentos, nêo ferramentas." (tese entregue cedo demais).
 
 ### FALA
-Quanto vale no currículo saber usar uma ferramenta que fechou? Zero. O Léo tem dezenove anos e três cursos de IA no perfil. Todos de plataformas que já mudaram de nome. Ele acha que tem experiência. Tem histórico. A vaga que ele quer nêo pede ferramenta. Pede quem sabe montar contexto, escolher o modelo certo, colocar um agente para executar e cuidar dos dados. Isso é a profissêo nova: construtor de agentes de IA. E ela nêo depende de nenhuma marca. Em cinco dias você constrói a primeira versêo funcional de um sistema desses. Entre agora no inema.club e comece pela trilha FEA-IA, Engenharia de Agentes. Sem experiência ninguém entra. Com fundamento, você entra construindo.
+Quanto vale no currículo saber usar uma ferramenta que fechou? Zero. O Léo tem dezenove anos e três cursos de IA no perfil. Todos de plataformas que já mudaram de nome. Ele acha que tem experiência. Tem histórico. A vaga que ele quer nêo pede ferramenta. Pede quem sabe montar contexto, escolher o modelo certo, colocar um agente para executar e cuidar dos dados. Isso é a profissêo nova: construtor de agentes de IA. E ela nêo depende de nenhuma marca. Em cinco dias você constrói a primeira versêo funcional de um sistema desses. Entre agora no ARCKHÉ AI e comece pela trilha FEA-IA, Engenharia de Agentes. Sem experiência ninguém entra. Com fundamento, você entra construindo.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: quanto vale no currículo uma ferramenta que fechou? zero
 RETENÇêO: ele acha que tem experiência — tem histórico, e nêo é a mesma coisa
 ENGAJAMENTO: comenta qual curso de IA você fez e já nêo serve mais
-CTA: trilha FEA-IA, Engenharia de Agentes, no inema.club
+CTA: trilha FEA-IA, Engenharia de Agentes, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Quanto vale no currículo saber usar uma ferramenta que fechou?" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: A PROFISSêO | QUE ESTÁ NASCENDO
 hook: construtor de agentes de IA nêo depende de {marca}
 prompt: A nineteen year old standing in a small workshop assembling something at a bench with confident posture, tools around, warm afternoon light, photorealistic editorial
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: COM FUNDAMENTO | VOCÊ ENTRA CONSTRUINDO
 hook: sem experiência ninguém {entra}, com base você começa
 prompt: A young person walking into a bright open workspace carrying a backpack, seen from behind, morning sunlight through large windows, photorealistic editorial
 
 ## ESTRUTURA
-Dor (currículo cheio de cursos de ferramentas mortas e nenhuma experiência) → possibilidade (contexto, escolha de modelo, agente executando, cuidado com dados) → demonstraçêo (a profissêo nomeada — construtor de agentes de IA — e a primeira versêo funcional em cinco dias) → CTA gratuito (trilha FEA-IA, Engenharia de Agentes, inema.club). Lacuna aberta em "quanto vale uma ferramenta que fechou" e fechada em "com fundamento, você entra construindo".
+Dor (currículo cheio de cursos de ferramentas mortas e nenhuma experiência) → possibilidade (contexto, escolha de modelo, agente executando, cuidado com dados) → demonstraçêo (a profissêo nomeada — construtor de agentes de IA — e a primeira versêo funcional em cinco dias) → CTA gratuito (trilha FEA-IA, Engenharia de Agentes, ARCKHÉ AI). Lacuna aberta em "quanto vale uma ferramenta que fechou" e fechada em "com fundamento, você entra construindo".

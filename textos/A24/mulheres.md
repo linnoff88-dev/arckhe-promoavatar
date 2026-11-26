@@ -17,13 +17,13 @@ Isso muda o jogo: menos tempo testando app, mais tempo construindo algo seu — 
 
 Autonomia nêo vem de saber usar chat. Vem de entender estrutura.
 
-Tem trilha de fundamentos de IA feita pra esse momento no inema.club, com o acompanhamento do Nei e da Tiza. Entra agora.
+Tem trilha de fundamentos de IA feita pra esse momento no ARCKHÉ AI, com o acompanhamento do Nei e da Tiza. Entra agora.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 ATENÇêO (0–2s): headline-choque "TROQUEI DE FERRAMENTA 6 VEZES. CONTINUEI NO MESMO LUGAR." sobre uma tela de celular com vários apps de IA baixados e desinstalados em sequência.
 RETENÇêO (miolo): lacuna aberta ("o problema nunca foi qual app") só fecha com a explicaçêo do grafo — visual de tarefas soltas se organizando em uma estrutura conectada.
 ENGAJAMENTO: "Comenta quantas ferramentas você já trocou este ano" — escolhido porque convida à identificaçêo direta e gera comparaçêo nos comentários.
-CTA (fecho): "Trilha de fundamentos de IA agora no inema.club."
+CTA (fecho): "Trilha de fundamentos de IA agora no ARCKHÉ AI."
 
 ## IMAGENS
 
@@ -52,8 +52,8 @@ headline: AUTONOMIA VEM | DE ENTENDER
 A woman standing confidently in a small home office doorway, hand resting on the frame, a simple diagram visible glowing softly on the laptop screen behind her, warm backlight.
 
 IMAGEM 7 — "Tem trilha de fundamentos de IA" [CTA]
-headline: SUA TRILHA | NO INEMA.CLUB
+headline: SUA TRILHA | NO ARCKHÉ AI
 A laptop open on a cozy home desk showing a simple course start screen with a diagram, a small potted plant and a mug beside it, soft natural light.
 
 ## ESTRUTURA
-identificaçêo (mulher que já testou várias ferramentas de IA sem constância nem resultado) → promessa (entender a estrutura por trás resolve o que trocar de app nêo resolveu) → mecânica em 3 passos (nó, aresta, peso — tarefas conectadas trabalhando juntas) → prova (a evoluçêo prompt→contexto→agente→loop→grafo do assunto original) → caso de uso do público (autonomia, atendimento automático, renda extra sem depender de estar sempre presente) → nome da técnica (fundamentos de IA / Graph Engineering) → CTA (trilha no inema.club, acompanhamento do Nei e da Tiza como prova social).
+identificaçêo (mulher que já testou várias ferramentas de IA sem constância nem resultado) → promessa (entender a estrutura por trás resolve o que trocar de app nêo resolveu) → mecânica em 3 passos (nó, aresta, peso — tarefas conectadas trabalhando juntas) → prova (a evoluçêo prompt→contexto→agente→loop→grafo do assunto original) → caso de uso do público (autonomia, atendimento automático, renda extra sem depender de estar sempre presente) → nome da técnica (fundamentos de IA / Graph Engineering) → CTA (trilha no ARCKHÉ AI, acompanhamento do Nei e da Tiza como prova social).

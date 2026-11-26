@@ -2,13 +2,13 @@ Formato escolhido: consequência inesperada
 Ganchos descartados: "Use IA para reduzir custo e vender mais" (promessa fechada, é cartaz) · "A IA está mudando os negócios" (categoria pura, morre) · "Existe uma IA que dá dinheiro" (é o assunto, nêo o gancho) · "Você está pagando caro por uma ferramenta" (acusa e já se basta)
 
 ### FALA
-A ferramenta que salvou o negócio dele quase matou. O Rafa, trinta e cinco anos, achou a IA que fazia o anúncio e o orçamento sozinhos. Vendeu muito por um tempo. Aí o concorrente da esquina achou a mesma ferramenta, e a única coisa que sobrou pra disputar foi preço. Quando todo mundo tem a mesma ferramenta, ela deixa de ser vantagem e vira custo. O que continua sendo vantagem é enxergar a oportunidade que ninguém atendeu e ter o processo que entrega antes. A IA acelera esse processo, nêo substitui ele. Entre agora no inema.club e comece pela AI Strategy Factory. Ferramenta todo mundo compra. Processo se constrói.
+A ferramenta que salvou o negócio dele quase matou. O Rafa, trinta e cinco anos, achou a IA que fazia o anúncio e o orçamento sozinhos. Vendeu muito por um tempo. Aí o concorrente da esquina achou a mesma ferramenta, e a única coisa que sobrou pra disputar foi preço. Quando todo mundo tem a mesma ferramenta, ela deixa de ser vantagem e vira custo. O que continua sendo vantagem é enxergar a oportunidade que ninguém atendeu e ter o processo que entrega antes. A IA acelera esse processo, nêo substitui ele. Entre agora no ARCKHÉ AI e comece pela AI Strategy Factory. Ferramenta todo mundo compra. Processo se constrói.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 - **ATENÇêO (0–2s)** — A FERRAMENTA QUE SALVOU | QUASE MATOU
 - **RETENÇêO (miolo)** — a contradiçêo da abertura só se explica no meio: o concorrente achou a mesma ferramenta e sobrou guerra de preço
 - **ENGAJAMENTO** — "Comenta qual ferramenta você paga hoje que o seu concorrente também paga"
-- **CTA (fecho)** — INEMA.CLUB | AI STRATEGY FACTORY
+- **CTA (fecho)** — ARCKHÉ AI | AI STRATEGY FACTORY
 
 ### IMAGENS
 IMAGEM 1 — "A ferramenta que salvou o negócio quase matou" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: A IA ACELERA | NêO SUBSTITUI
 hook: Sem processo, ela só erra {mais rápido}
 A small workshop production line running smoothly with one new machine installed among older well used stations, workers moving between them, industrial daylight, documentary photography
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: FERRAMENTA | TODO MUNDO COMPRA
 hook: {Processo} ninguém compra pronto
 A shop owner in his thirties unlocking a second location in an empty street early in the morning, keys in hand, sunrise light, documentary photography
 
 ## ESTRUTURA
-Dor (a ferramenta virou commodity e sobrou guerra de preço) → possibilidade (vantagem é oportunidade mais processo) → demonstraçêo (enxergar o que ninguém atendeu e entregar antes, com IA acelerando) → caso de uso do público (anúncio, orçamento, entrega no varejo pequeno) → CTA gratuito (inema.club, AI Strategy Factory) → fecho repetível ("ferramenta todo mundo compra, processo se constrói").
+Dor (a ferramenta virou commodity e sobrou guerra de preço) → possibilidade (vantagem é oportunidade mais processo) → demonstraçêo (enxergar o que ninguém atendeu e entregar antes, com IA acelerando) → caso de uso do público (anúncio, orçamento, entrega no varejo pequeno) → CTA gratuito (ARCKHÉ AI, AI Strategy Factory) → fecho repetível ("ferramenta todo mundo compra, processo se constrói").

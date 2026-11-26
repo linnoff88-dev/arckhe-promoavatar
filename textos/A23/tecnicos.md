@@ -17,13 +17,13 @@ Na prática: controla dependência, distribui tarefa, evita conflito entre agent
 
 Mas o mito é achar que isso é sobre a ferramenta nova. Nêo é. É sobre entender grafo, processo e estrutura de dado — quem sabe isso assimila qualquer arquitetura que vier depois.
 
-Tem trilha de Engenharia de Agentes no inema.club com o acompanhamento do Nei e da Tiza. Entra e constrói o próximo sistema direito.
+Tem trilha de Engenharia de Agentes no ARCKHÉ AI com o acompanhamento do Nei e da Tiza. Entra e constrói o próximo sistema direito.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 ATENÇêO (0–2s): headline-choque "SEU AGENTE ESTÁ MATANDO SUA BASE DE CLIENTES — E VOCÊ NEM VIU" sobre um gráfico de linha subindo (custo caindo) e outro caindo (retençêo) no mesmo frame.
 RETENÇêO (miolo): mito x realidade lado a lado na tela ("LOOP: otimiza 1 métrica" vs "GRAFO: enxerga o sistema todo"), lacuna aberta no início ("e você nem viu") só fecha quando mostra o grafo coordenando várias métricas.
 ENGAJAMENTO: "Salva isto antes de subir seu próximo agente pra produçêo" — escolhido porque técnico salva conteúdo de referência, nêo comenta em vídeo curto.
-CTA (fecho): "Trilha de Engenharia de Agentes agora no inema.club."
+CTA (fecho): "Trilha de Engenharia de Agentes agora no ARCKHÉ AI."
 
 ## IMAGENS
 

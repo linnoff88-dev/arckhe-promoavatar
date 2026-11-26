@@ -2,17 +2,17 @@ Formato escolhido: opiniêo contrária
 Ganchos descartados: "Você pode começar uma profissêo que está nascendo." (é o slogan do público e fecha em si); "Estude IA agora." (ordem sem tensêo); "A IA vai dominar o mercado." (categoria, proibido); "Faça faculdade de tecnologia." (conselho morno, ninguém precisa da próxima frase).
 
 ### FALA
-Aprender sozinho é o caminho mais lento. Sei que soa bonito descobrir tudo na raça. Mas descobrir na raça é gastar anos pra chegar onde alguém já chegou. O Léo tem vinte anos e escolheu o contrário: pegou o que já estava mastigado. Alguém queimou trinta mil horas testando, errando e organizando isso em trilha, de graça. Ele começou pelo começo, sem pular etapa, e hoje constrói agentes de inteligência artificial que atendem, pesquisam e produzem sozinhos. Isso nêo existia como profissêo faz pouco tempo. Orgulho de aprender sozinho é caro. Quem começa pelo mapa chega antes de quem só tem coragem. Entre agora no inema.club e comece pela trilha Agentic Básico.
+Aprender sozinho é o caminho mais lento. Sei que soa bonito descobrir tudo na raça. Mas descobrir na raça é gastar anos pra chegar onde alguém já chegou. O Léo tem vinte anos e escolheu o contrário: pegou o que já estava mastigado. Alguém queimou trinta mil horas testando, errando e organizando isso em trilha, de graça. Ele começou pelo começo, sem pular etapa, e hoje constrói agentes de inteligência artificial que atendem, pesquisam e produzem sozinhos. Isso nêo existia como profissêo faz pouco tempo. Orgulho de aprender sozinho é caro. Quem começa pelo mapa chega antes de quem só tem coragem. Entre agora no ARCKHÉ AI e comece pela trilha Agentic Básico.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: aprender sozinho é o caminho mais lento
 RETENÇêO: o Léo escolheu o contrário — e chegou onde quase ninguém está
 ENGAJAMENTO: você tá aprendendo sozinho ou seguindo um caminho? comenta
-CTA: trilha Agentic Básico, no inema.club
+CTA: trilha Agentic Básico, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Aprender sozinho é o caminho mais lento" [ATENÇêO]
-arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785997728-ChatGPT-Image-6-de-ago.-de-2026-00_49_57.png
+arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785997728-ChatGPT-Image-6-de-ago.-de-2026-00_49_57.png
 headline: APRENDER SOZINHO | É O CAMINHO LENTO
 hook: coragem sem {mapa} custa anos
 prompt: A lone hiker standing at the base of a huge tangled hillside of brush while a cleared stair path runs up the same hill nearby, wide shot, daylight, photorealistic
@@ -52,7 +52,7 @@ headline: ORGULHO DE APRENDER | SOZINHO É CARO
 hook: quem começa pelo mapa chega {antes}
 prompt: Two runners on a track seen from behind, one already far ahead on a clear lane, hard afternoon light, photorealistic
 
-IMAGEM 9 — "Entre agora no inema.club e comece" [CTA]
+IMAGEM 9 — "Entre agora no ARCKHÉ AI e comece" [CTA]
 headline: COMECE PELA TRILHA | AGENTIC BÁSICO
 hook: comece hoje pelo {começo} certo
 prompt: A young man sitting cross legged on his bedroom floor with a laptop on a low stool, morning light across the wall, determined focus, photorealistic editorial

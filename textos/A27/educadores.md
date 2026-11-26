@@ -6,17 +6,17 @@ Ganchos descartados:
 - "Professores precisam se atualizar." — genérico, sem consequência específica.
 
 ### FALA
-Ninguém te conta que o aluno que sai da sua sala em 2027 vai competir com quem já aprendeu IA na escola de outro professor. A professora Ana nêo parou de ensinar sua matéria — passou a ensinar com IA dentro dela, criando prova, plano de aula e material em minutos, e discutindo com a turma como usar isso direito. Ela nêo virou técnica de informática. Continuou sendo professora, só que com mais tempo pra ensinar de verdade. No INEMA.CLUB, de graça, existe uma trilha pensada pra quem ensina. Entre agora no inema.club. O professor que usa IA nêo compete com a máquina — forma quem vai lidar com ela.
+Ninguém te conta que o aluno que sai da sua sala em 2027 vai competir com quem já aprendeu IA na escola de outro professor. A professora Ana nêo parou de ensinar sua matéria — passou a ensinar com IA dentro dela, criando prova, plano de aula e material em minutos, e discutindo com a turma como usar isso direito. Ela nêo virou técnica de informática. Continuou sendo professora, só que com mais tempo pra ensinar de verdade. No ARCKHÉ AI, de graça, existe uma trilha pensada pra quem ensina. Entre agora no ARCKHÉ AI. O professor que usa IA nêo compete com a máquina — forma quem vai lidar com ela.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): "Seu aluno vai competir com o de outro professor"
 RETENÇêO: abre com a competiçêo entre alunos de 2027 sem dizer o motivo, e fecha revelando que o diferencial nêo é a escola, é o professor que já ensina com IA.
 ENGAJAMENTO: "comenta qual tarefa da sua rotina você mais gostaria de automatizar"
-CTA (fecho): "Entra agora no inema.club"
+CTA (fecho): "Entra agora no ARCKHÉ AI"
 
 ## IMAGENS
 IMAGEM 1 — "o aluno que sai da sua sala em 2027" [ATENÇêO]
-arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785919537-ChatGPT_Image_16_de_jun_de_2026-_01_48_11_Copia_Copia_Copia.png
+arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785919537-ChatGPT_Image_16_de_jun_de_2026-_01_48_11_Copia_Copia_Copia.png
 headline: SEU ALUNO VAI | COMPETIR COM QUAL OUTRO?
 hook: Dois alunos, duas salas, {preparo} completamente diferente
 Two empty school desks side by side, one covered in printed worksheets, the other with a tablet showing an interactive learning interface, split lighting, symbolic contrast
@@ -46,7 +46,7 @@ headline: MAIS TEMPO | PRA ENSINAR DE VERDADE
 hook: O tempo que sobrou virou {atençêo} pro aluno
 A teacher kneeling beside a student's desk, engaged in one-on-one conversation, other students working calmly in the background, warm golden classroom light
 
-IMAGEM 7 — "entre agora no inema.club" [CTA]
+IMAGEM 7 — "entre agora no ARCKHÉ AI" [CTA]
 headline: FORME QUEM VAI | LIDAR COM A IA
 hook: O professor que usa IA {forma} quem sabe usar
 A single laptop open on a teacher's desk at sunrise, a stack of graded papers neatly beside it, warm golden light, a bright call-to-action interface glowing on the screen

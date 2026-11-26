@@ -2,13 +2,13 @@ Formato escolhido: desmontagem passo a passo
 Ganchos descartados: "Você usa IA do jeito preguiçoso" (acusa sem abrir lacuna) · "Existe um jeito certo de usar IA" (vago demais) · "A IA pode fazer muito mais do que você pede" (afirmaçêo, fecha em si) · "Você sabia que a IA entende contexto?" (proibido começar com 'você sabia')
 
 ### FALA
-Mesma pergunta. Mesma IA. Resposta completamente diferente. Você digita, recebe algo morno e conclui que a ferramenta é fraca. Nêo é a ferramenta. Quem faz de tudo com IA domina quatro fundamentos: conversar com a IA, dar contexto, estruturar a tarefa e transformar ideia em resultado. E o terceiro é o que quase ninguém faz. Estruturar é dizer o que você quer, para quem, e como sabe que ficou pronto. Sem isso, a IA responde no escuro — e o escuro sai genérico. Aprendeu isso, você abre qualquer ferramenta nova e já sabe usar. Entre agora no inema.club e comece pela trilha de IA do seu perfil. A ferramenta é o botêo. O fundamento é a mêo.
+Mesma pergunta. Mesma IA. Resposta completamente diferente. Você digita, recebe algo morno e conclui que a ferramenta é fraca. Nêo é a ferramenta. Quem faz de tudo com IA domina quatro fundamentos: conversar com a IA, dar contexto, estruturar a tarefa e transformar ideia em resultado. E o terceiro é o que quase ninguém faz. Estruturar é dizer o que você quer, para quem, e como sabe que ficou pronto. Sem isso, a IA responde no escuro — e o escuro sai genérico. Aprendeu isso, você abre qualquer ferramenta nova e já sabe usar. Entre agora no ARCKHÉ AI e comece pela trilha de IA do seu perfil. A ferramenta é o botêo. O fundamento é a mêo.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 - **ATENÇêO (0–2s)** — MESMA PERGUNTA | RESPOSTA DIFERENTE
 - **RETENÇêO (miolo)** — quatro fundamentos numerados na tela; o 3 anunciado como "o que quase ninguém faz" e revelado só depois
 - **ENGAJAMENTO** — "Comenta 'genérico' se a IA já te respondeu qualquer coisa"
-- **CTA (fecho)** — INEMA.CLUB | TRILHA DE IA GRATUITA
+- **CTA (fecho)** — ARCKHÉ AI | TRILHA DE IA GRATUITA
 
 ## IMAGENS
 IMAGEM 1 — "Mesma pergunta. Mesma IA" [ATENÇêO]
@@ -41,10 +41,10 @@ headline: FERRAMENTA NOVA | E VOCÊ JÁ SABE USAR
 hook: Aprendeu uma vez, vale pra {todas}
 A person sitting down at an unfamiliar borrowed laptop in a public library and starting to type without hesitation, calm posture, soft daylight, documentary photography
 
-IMAGEM 7 — "Entre agora no inema.club" [CTA]
+IMAGEM 7 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: A FERRAMENTA É O BOTêO | O FUNDAMENTO É A MêO
 hook: Aprenda o que {nêo} muda no ano que vem
 A hand resting confidently on a laptop trackpad on a simple kitchen table, warm afternoon light, close view, documentary photography, shallow depth of field
 
 ## ESTRUTURA
-Dor (a IA responde morno e a pessoa culpa a ferramenta) → possibilidade (nêo é a ferramenta, é o fundamento) → demonstraçêo (quatro fundamentos, o terceiro dramatizado) → caso de uso do público (por que a resposta sai genérica) → CTA gratuito (inema.club) → fecho repetível.
+Dor (a IA responde morno e a pessoa culpa a ferramenta) → possibilidade (nêo é a ferramenta, é o fundamento) → demonstraçêo (quatro fundamentos, o terceiro dramatizado) → caso de uso do público (por que a resposta sai genérica) → CTA gratuito (ARCKHÉ AI) → fecho repetível.

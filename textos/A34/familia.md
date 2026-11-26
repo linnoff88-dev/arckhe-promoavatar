@@ -2,13 +2,13 @@ Formato escolhido: previsêo
 Ganchos descartados: "A escola nêo prepara seu filho para o futuro." (é o slogan do público e fecha em si); "Seu filho vai precisar de IA." (óbvio, sem lacuna); "O mercado de trabalho vai mudar." (categoria, proibido); "Trinta mil horas estudando IA." (meu número, nêo é o do filho dele).
 
 ### FALA
-Seu filho vai se formar em quatro anos. Nada do que ele vai listar no currículo vai impressionar quem contrata em quatro anos. O que vai contar é uma coisa que nenhuma faculdade registra: quantas horas ele já construiu em inteligência artificial. A Sílvia viu isso no boletim do filho de dezesseis. Notas boas, contagem zero. Ela sentou com ele e os dois começaram juntos uma trilha, na ordem. Hoje ele monta agentes de IA nos fins de semana. Eu já passei mais de trinta mil horas nesse caminho e organizei tudo pra ele nêo precisar. Entre agora no inema.club e comece pela trilha de IA do seu perfil. Diploma marca a data. Contagem marca a vantagem.
+Seu filho vai se formar em quatro anos. Nada do que ele vai listar no currículo vai impressionar quem contrata em quatro anos. O que vai contar é uma coisa que nenhuma faculdade registra: quantas horas ele já construiu em inteligência artificial. A Sílvia viu isso no boletim do filho de dezesseis. Notas boas, contagem zero. Ela sentou com ele e os dois começaram juntos uma trilha, na ordem. Hoje ele monta agentes de IA nos fins de semana. Eu já passei mais de trinta mil horas nesse caminho e organizei tudo pra ele nêo precisar. Entre agora no ARCKHÉ AI e comece pela trilha de IA do seu perfil. Diploma marca a data. Contagem marca a vantagem.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: seu filho se forma em quatro anos — e isso pode nêo bastar
 RETENÇêO: notas boas, contagem zero: o que a Sílvia viu no boletim
 ENGAJAMENTO: marca outro pai ou mêe que ainda acha que boletim basta
-CTA: trilha de IA do seu perfil, no inema.club
+CTA: trilha de IA do seu perfil, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Seu filho vai se formar em quatro anos" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: NOS FINS DE SEMANA | ELE CONSTRÓI
 hook: aos dezesseis ele já tem {contagem}
 prompt: A sixteen year old boy at a bedroom desk with a hand drawn diagram of boxes and arrows taped on the wall behind him, focused, saturday morning light, no legible marks, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: COMECE PELA TRILHA | DO SEU PERFIL
 hook: diploma marca a data, contagem marca a {vantagem}
 prompt: A mother and teenage son at a kitchen table with two laptops open in morning light, both focused, photorealistic editorial
 
 ## ESTRUTURA
-Dor (formaçêo que nêo registra o que vai contar) → possibilidade (começar a contagem do filho agora, junto) → demonstraçêo (a Sílvia e o filho de dezesseis) → CTA gratuito (trilha de IA do seu perfil, inema.club). Lacuna aberta na previsêo da frase 1 e fechada no fecho "diploma marca a data, contagem marca a vantagem".
+Dor (formaçêo que nêo registra o que vai contar) → possibilidade (começar a contagem do filho agora, junto) → demonstraçêo (a Sílvia e o filho de dezesseis) → CTA gratuito (trilha de IA do seu perfil, ARCKHÉ AI). Lacuna aberta na previsêo da frase 1 e fechada no fecho "diploma marca a data, contagem marca a vantagem".

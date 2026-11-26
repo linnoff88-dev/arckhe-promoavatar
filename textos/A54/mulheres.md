@@ -7,14 +7,14 @@ Segunda de manhê, tudo de novo: preço, medida, prazo, preço.
 Pensa numa loja de portas. Enxurrada de pedido de orçamento, quase nenhuma venda. O anúncio tinha aprendido a trazer curioso.
 Mudaram uma coisa só: passaram a devolver pro Google quem comprou, e nêo quem só perguntou. Mesma verba. Chegou quem já estava com a obra parada esperando.
 O seu domingo pode voltar. A IA responde primeiro, separa quem tem intençêo de fechar e chama você só quando vale.
-Entre agora no inema.club e comece pela trilha Mapa do Cliente.
+Entre agora no ARCKHÉ AI e comece pela trilha Mapa do Cliente.
 Estar disponível nêo é estar vendendo.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 **ATENÇêO (0–2s)** — DOMINGO INTEIRO | ZERO VENDA
 **RETENÇêO (miolo)** — "mudaram UMA coisa só, e a verba foi a mesma": lista de quem pediu preço, longa; de quem comprou, curta — só a curta volta pro anúncio.
 **ENGAJAMENTO** — Marca uma amiga que responde cliente de madrugada.
-**CTA (fecho)** — ENTRE AGORA NO INEMA.CLUB
+**CTA (fecho)** — ENTRE AGORA NO ARCKHÉ AI
 
 ### IMAGENS
 IMAGEM 1 — "Ela respondeu mensagem o domingo inteiro" [ATENÇêO]
@@ -52,10 +52,10 @@ headline: SEU DOMINGO | DE VOLTA
 hook: A máquina atende primeiro e chama você {só quando vale}
 A phone left face down on a kitchen counter while a woman sits on the floor playing with a child, sunlight across the room, candid family photography, no text
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: COMECE PELO | MAPA DO CLIENTE
 hook: Autonomia é escolher {quem merece} sua atençêo
-A tidy home workspace at night with a closed laptop, a mug and a small plant, warm lamp light, cinematic still, no screen content
+A tidy home workspace at night with a closed laptop, a mug and a small plant, warm lamp light, cARCKHÉtic still, no screen content
 
 ### ESTRUTURA
-Dor (atendimento sem fim, sem venda) → possibilidade (recuperar o tempo e atender só quem fecha) → demonstraçêo (a loja de portas devolvendo ao anúncio quem comprou) → nome da técnica (triagem de intençêo com IA no atendimento) → CTA gratuito (trilha Mapa do Cliente no inema.club) → frase-regra final.
+Dor (atendimento sem fim, sem venda) → possibilidade (recuperar o tempo e atender só quem fecha) → demonstraçêo (a loja de portas devolvendo ao anúncio quem comprou) → nome da técnica (triagem de intençêo com IA no atendimento) → CTA gratuito (trilha Mapa do Cliente no ARCKHÉ AI) → frase-regra final.

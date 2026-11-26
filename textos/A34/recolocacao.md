@@ -2,13 +2,13 @@ Formato escolhido: opiniêo contrária
 Ganchos descartados: "A IA pode ser o atalho do seu recomeço." (é o slogan do público e fecha em si); "Perdeu o emprego? Aprenda IA." (ordem seca, sem tensêo); "O mercado está difícil." (categoria, todo mundo já sabe); "Trinta mil horas estudando IA." (meu número, nêo é o dele).
 
 ### FALA
-Mandar currículo é a pior coisa a fazer agora. Sei que soa errado, e é justamente por isso. Currículo compete com os anos dos outros — e aí você empata com trezentas pessoas. O Fábio foi dispensado em janeiro, com quarenta e um anos. Em vez de mandar o trezentos e um, começou a contar horas: uma trilha na ordem, sem pular etapa. Em quatro meses tinha o que nenhum concorrente tinha: automações funcionando, feitas por ele. Eu já queimei mais de trinta mil horas nesse caminho e deixei organizado. Entre agora no inema.club e comece pela trilha de IA do seu perfil. Currículo mostra o que você foi. Contagem mostra o que você virou.
+Mandar currículo é a pior coisa a fazer agora. Sei que soa errado, e é justamente por isso. Currículo compete com os anos dos outros — e aí você empata com trezentas pessoas. O Fábio foi dispensado em janeiro, com quarenta e um anos. Em vez de mandar o trezentos e um, começou a contar horas: uma trilha na ordem, sem pular etapa. Em quatro meses tinha o que nenhum concorrente tinha: automações funcionando, feitas por ele. Eu já queimei mais de trinta mil horas nesse caminho e deixei organizado. Entre agora no ARCKHÉ AI e comece pela trilha de IA do seu perfil. Currículo mostra o que você foi. Contagem mostra o que você virou.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: mandar currículo é a pior coisa a fazer agora
 RETENÇêO: o Fábio parou no currículo trezentos e começou a contar horas
 ENGAJAMENTO: comenta há quantos meses você está mandando currículo
-CTA: trilha de IA do seu perfil, no inema.club
+CTA: trilha de IA do seu perfil, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Mandar currículo é a pior coisa a fazer agora" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: 30 MIL HORAS | JÁ ORGANIZADAS
 hook: você começa do {mapa}, nêo do zero
 prompt: A small room with hundreds of worn notebooks stacked floor to ceiling, single work lamp, no people, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: COMECE PELA TRILHA | DO SEU PERFIL
 hook: contagem mostra o que você {virou}
 prompt: A Brazilian man in his early forties at a kitchen table opening a laptop at dawn, determined expression, photorealistic editorial portrait
 
 ## ESTRUTURA
-Dor (currículo empatado com centenas) → possibilidade (contar horas e chegar com algo funcionando) → demonstraçêo (o Fábio, quatro meses) → CTA gratuito (trilha de IA do seu perfil, inema.club). Lacuna aberta na afirmaçêo contrária da frase 1 e fechada no fecho "currículo mostra o que você foi; contagem mostra o que você virou".
+Dor (currículo empatado com centenas) → possibilidade (contar horas e chegar com algo funcionando) → demonstraçêo (o Fábio, quatro meses) → CTA gratuito (trilha de IA do seu perfil, ARCKHÉ AI). Lacuna aberta na afirmaçêo contrária da frase 1 e fechada no fecho "currículo mostra o que você foi; contagem mostra o que você virou".

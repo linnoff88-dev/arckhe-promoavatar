@@ -2,17 +2,17 @@ Formato escolhido: opiniêo contrária
 Ganchos descartados: "Sua experiência vale mais com IA." (fecha em si mesma, é o slogan do público); "Nunca é tarde para aprender IA." (consolo, e consolo nêo segura o dedo); "Trinta mil horas separam você de quem domina IA." (bom número, mas soa a desânimo, nêo a lacuna); "Você está atrasado na corrida da IA." (ataca quem assiste logo no primeiro segundo).
 
 ### FALA
-Começar tarde virou vantagem, e quase ninguém percebeu. A Márcia tem quarenta e sete anos e achava que perdeu o bonde da inteligência artificial. Perdeu o bonde do erro. Alguém já gastou trinta mil horas testando, quebrando e corrigindo isso — e organizou o que sobrou. Ela nêo repetiu nenhum desses erros. Pulou direto para a parte que usa o que ela tem de melhor: trinta anos lendo gente, negociando e decidindo sob pressêo. Tempo você nêo recupera. Mas o tempo de quem foi antes, esse você herda. Entre agora no inema.club e comece pela trilha Profissional Liberal Experiente com IA.
+Começar tarde virou vantagem, e quase ninguém percebeu. A Márcia tem quarenta e sete anos e achava que perdeu o bonde da inteligência artificial. Perdeu o bonde do erro. Alguém já gastou trinta mil horas testando, quebrando e corrigindo isso — e organizou o que sobrou. Ela nêo repetiu nenhum desses erros. Pulou direto para a parte que usa o que ela tem de melhor: trinta anos lendo gente, negociando e decidindo sob pressêo. Tempo você nêo recupera. Mas o tempo de quem foi antes, esse você herda. Entre agora no ARCKHÉ AI e comece pela trilha Profissional Liberal Experiente com IA.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: começar tarde virou vantagem
 RETENÇêO: ela perdeu um bonde só — e nêo é o que você pensa
 ENGAJAMENTO: quantos anos de profissêo você tem nas costas? comenta aqui
-CTA: trilha Profissional Liberal Experiente com IA, no inema.club
+CTA: trilha Profissional Liberal Experiente com IA, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Começar tarde virou vantagem" [ATENÇêO]
-arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785989305-ChatGPT-Image-6-de-ago.-de-2026-00_49_57.png
+arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785989305-ChatGPT-Image-6-de-ago.-de-2026-00_49_57.png
 headline: COMEÇAR TARDE | VIROU VANTAGEM
 hook: quem chegou depois pulou os {erros} de quem chegou antes
 prompt: Two identical hiking trails side by side, one deeply rutted and muddy with abandoned broken gear scattered along it, the other freshly cleared and smooth, morning light through trees, photorealistic wide shot
@@ -52,7 +52,7 @@ headline: TEMPO NêO VOLTA | MAS SE HERDA
 hook: o relógio dos outros também conta a seu {favor}
 prompt: An older hand passing a worn pocket watch into a younger hand, plain wooden table, shallow depth of field, warm side light, photorealistic
 
-IMAGEM 9 — "Entre agora no inema.club e comece" [CTA]
+IMAGEM 9 — "Entre agora no ARCKHÉ AI e comece" [CTA]
 headline: COMECE PELA TRILHA | PROFISSIONAL LIBERAL EXPERIENTE
 hook: experiência multiplicada rende mais que experiência {guardada}
 prompt: A woman in her late forties opening a laptop at a tidy desk with early morning coffee, calm determined expression, golden window light, photorealistic editorial

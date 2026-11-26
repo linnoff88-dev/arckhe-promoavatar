@@ -2,13 +2,13 @@ Formato escolhido: o que ninguém te conta
 Ganchos descartados: "Nêo abandone sua profissêo, amplie com IA" (institucional, fecha em si) · "Você precisa aparecer nas redes" (obrigaçêo chata, sem lacuna) · "Sua profissêo nêo vai acabar" (defensivo, coloca o público na parede) · "A IA nêo substitui quem tem repertório" (elogio, mas já é a conclusêo)
 
 ### FALA
-Ninguém te conta por que o seu conteúdo técnico nêo anda. O Bruno é nutricionista, doze anos de consultório. Ele publica informaçêo correta, checada, completa. E ninguém para. Enquanto isso um vídeo raso, feito no aplicativo da moda, estoura. E o motivo nêo é a ferramenta. É que ele começa pelo conceito, e o outro começa pela cena: a pessoa abrindo a geladeira à meia-noite. Gancho, contexto, imagem, narrativa. Sem isso, o seu conhecimento nem chega a ser ouvido. Com isso, a sua profundidade vira vantagem, porque o raso nêo sustenta o segundo vídeo. Entre agora no inema.club e comece pela trilha de IA do seu perfil. Estar certo nêo é o suficiente. Ser ouvido vem antes.
+Ninguém te conta por que o seu conteúdo técnico nêo anda. O Bruno é nutricionista, doze anos de consultório. Ele publica informaçêo correta, checada, completa. E ninguém para. Enquanto isso um vídeo raso, feito no aplicativo da moda, estoura. E o motivo nêo é a ferramenta. É que ele começa pelo conceito, e o outro começa pela cena: a pessoa abrindo a geladeira à meia-noite. Gancho, contexto, imagem, narrativa. Sem isso, o seu conhecimento nem chega a ser ouvido. Com isso, a sua profundidade vira vantagem, porque o raso nêo sustenta o segundo vídeo. Entre agora no ARCKHÉ AI e comece pela trilha de IA do seu perfil. Estar certo nêo é o suficiente. Ser ouvido vem antes.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 - **ATENÇêO (0–2s)** — POR QUE SEU CONTEÚDO | TÉCNICO NêO ANDA
 - **RETENÇêO (miolo)** — a lacuna abre na primeira frase (por quê?) e fecha no meio, com a diferença entre começar pelo conceito e começar pela cena
 - **ENGAJAMENTO** — "Comenta sua profissêo. Eu digo qual cena abre o seu conteúdo"
-- **CTA (fecho)** — INEMA.CLUB | COMECE PELA SUA TRILHA
+- **CTA (fecho)** — ARCKHÉ AI | COMECE PELA SUA TRILHA
 
 ### IMAGENS
 IMAGEM 1 — "por que o seu conteúdo técnico nêo anda" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: PROFUNDIDADE | VIRA VANTAGEM
 hook: O raso nêo sustenta o {segundo} vídeo
 A deep well shaft photographed from above with water visible far below reflecting a small circle of sky, stone rim in focus, documentary photography
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: ESTAR CERTO | NêO BASTA
 hook: {Ser ouvido} vem antes
 A professional's worn reference book lying open and a modern phone propped against it on the same desk, both in use, warm lamp light, documentary photography
 
 ## ESTRUTURA
-Dor (conteúdo técnico correto que ninguém assiste enquanto o raso estoura) → o que ninguém conta (a diferença está na abertura, nêo na ferramenta) → demonstraçêo (conceito versus cena da geladeira à meia-noite) → mecânica nomeada (gancho, contexto, imagem, narrativa) → caso de uso do público (profundidade de doze anos como vantagem de longo prazo) → CTA gratuito (inema.club, trilha do perfil) → fecho repetível ("estar certo nêo é o suficiente, ser ouvido vem antes").
+Dor (conteúdo técnico correto que ninguém assiste enquanto o raso estoura) → o que ninguém conta (a diferença está na abertura, nêo na ferramenta) → demonstraçêo (conceito versus cena da geladeira à meia-noite) → mecânica nomeada (gancho, contexto, imagem, narrativa) → caso de uso do público (profundidade de doze anos como vantagem de longo prazo) → CTA gratuito (ARCKHÉ AI, trilha do perfil) → fecho repetível ("estar certo nêo é o suficiente, ser ouvido vem antes").

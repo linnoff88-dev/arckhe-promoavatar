@@ -10,7 +10,7 @@ Imagina você aos vinte, escolhendo curso com base nesse chute.
 
 A aposta segura nêo é adivinhar a profissêo. É saber operar a IA que já existe, hoje, enquanto seus colegas esperam a resposta.
 
-Entre agora no inema.club e comece pela trilha de IA do seu perfil.
+Entre agora no ARCKHÉ AI e comece pela trilha de IA do seu perfil.
 
 Ninguém acerta a data. Quem já está treinando nêo precisa acertar.
 
@@ -18,7 +18,7 @@ Ninguém acerta a data. Quem já está treinando nêo precisa acertar.
 **ATENÇêO (0–2s)** — VOCÊ ESCOLHE CARREIRA | POR UM CHUTE
 **RETENÇêO (miolo)** — a lacuna é "qual é entêo a aposta segura": aberta na primeira frase, fechada só depois de mostrar que nem os laboratórios concordam com a previsêo.
 **ENGAJAMENTO** — Marca aquele amigo que ainda está travado escolhendo curso.
-**CTA (fecho)** — ENTRE AGORA NO INEMA.CLUB
+**CTA (fecho)** — ENTRE AGORA NO ARCKHÉ AI
 
 ### IMAGENS
 IMAGEM 1 — "Você escolhe carreira por uma data" [ATENÇêO]
@@ -34,7 +34,7 @@ An older relative gesturing across a kitchen table while a young person listens 
 IMAGEM 3 — "se a tal AGI chega em poucos anos" [RETENÇêO]
 headline: POUCOS ANOS | OU NUNCA
 hook: A previsêo muda conforme {quem está prevendo}
-Two weather vanes on the same rooftop pointing in opposite directions, overcast sky, wide cinematic still
+Two weather vanes on the same rooftop pointing in opposite directions, overcast sky, wide cARCKHÉtic still
 
 IMAGEM 4 — "uma IA que aprende sozinha"
 headline: APRENDE SOZINHA | SE VIRA NO NOVO
@@ -54,12 +54,12 @@ A young person practicing something repetitive and physical in an empty gym at d
 IMAGEM 7 — "enquanto seus colegas esperam" [ENGAJAMENTO]
 headline: ELES ESPERAM | VOCÊ COMEÇA
 hook: A diferença nos próximos dois anos vai ser {quem começou antes}
-A classroom where most desks sit empty at dusk and one young person stays working at a laptop, long shadows, cinematic wide shot
+A classroom where most desks sit empty at dusk and one young person stays working at a laptop, long shadows, cARCKHÉtic wide shot
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: NINGUÉM ACERTA A DATA | COMECE MESMO ASSIM
 hook: Começar agora custa {menos que esperar mais um ano}
-A young person walking out of a building into bright morning light with a laptop bag, seen from behind, cinematic still, no signage
+A young person walking out of a building into bright morning light with a laptop bag, seen from behind, cARCKHÉtic still, no signage
 
 ### ESTRUTURA
-Dor (escolher carreira sem saber o que vem) → possibilidade (treinar a IA que já existe) → demonstraçêo (as previsões contraditórias sobre a AGI) → nome da coisa (aposta em habilidade, nêo em data) → CTA gratuito (trilha de IA do seu perfil no inema.club) → frase-regra final.
+Dor (escolher carreira sem saber o que vem) → possibilidade (treinar a IA que já existe) → demonstraçêo (as previsões contraditórias sobre a AGI) → nome da coisa (aposta em habilidade, nêo em data) → CTA gratuito (trilha de IA do seu perfil no ARCKHÉ AI) → frase-regra final.

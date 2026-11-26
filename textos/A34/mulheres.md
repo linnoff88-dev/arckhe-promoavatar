@@ -2,13 +2,13 @@ Formato escolhido: afirmaçêo provocativa
 Ganchos descartados: "A IA pode te dar mais autonomia." (é o slogan do público e fecha em si); "Mulheres estêo usando IA." (plural genérico, sem tensêo); "Você tem pouco tempo, eu sei." (empatia sem lacuna); "Trinta mil horas me ensinaram muito." (meu número, nêo é o dela).
 
 ### FALA
-Você nêo tem falta de tempo. Tem falta de contagem. Vinte minutos por dia, todo dia, é mais do que a maioria consegue e ninguém te disse isso. A Bianca tem dois filhos, um trabalho fixo e usava esses vinte minutos rolando o feed. Trocou por uma trilha na ordem certa, sem pular etapa. Em poucos meses ela automatizou o orçamento dos clientes dela e parou de levar planilha pra cama. Eu levei mais de trinta mil horas pra organizar esse caminho — ela nêo precisou refazer nenhuma. Entre agora no inema.club e comece pela trilha O Caminho Certo da IA. A hora que você nêo conta é a única que você perde.
+Você nêo tem falta de tempo. Tem falta de contagem. Vinte minutos por dia, todo dia, é mais do que a maioria consegue e ninguém te disse isso. A Bianca tem dois filhos, um trabalho fixo e usava esses vinte minutos rolando o feed. Trocou por uma trilha na ordem certa, sem pular etapa. Em poucos meses ela automatizou o orçamento dos clientes dela e parou de levar planilha pra cama. Eu levei mais de trinta mil horas pra organizar esse caminho — ela nêo precisou refazer nenhuma. Entre agora no ARCKHÉ AI e comece pela trilha O Caminho Certo da IA. A hora que você nêo conta é a única que você perde.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: você nêo tem falta de tempo — tem falta de contagem
 RETENÇêO: vinte minutos por dia, e ninguém te disse que isso bastava
 ENGAJAMENTO: salva este vídeo e marca aqui os seus vinte minutos de amanhê
-CTA: trilha O Caminho Certo da IA, no inema.club
+CTA: trilha O Caminho Certo da IA, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Você nêo tem falta de tempo" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: A NOITE VOLTOU | A SER NOITE
 hook: o ganho nêo é técnico, é a sua {noite}
 prompt: A woman reading in bed with the bedside lamp on and no devices in sight, relaxed posture, photorealistic editorial
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: COMECE PELO | CAMINHO CERTO
 hook: a hora que nêo se conta é a única que se {perde}
 prompt: A Brazilian woman in her thirties at a kitchen table with an open laptop and morning light on her face, calm and focused, photorealistic editorial portrait
 
 ## ESTRUTURA
-Dor (sensaçêo de nêo ter tempo) → possibilidade (vinte minutos contados bastam) → demonstraçêo (a Bianca, orçamento automatizado) → CTA gratuito (trilha O Caminho Certo da IA, inema.club). Lacuna aberta na frase 1 ("falta de contagem") e fechada no fecho.
+Dor (sensaçêo de nêo ter tempo) → possibilidade (vinte minutos contados bastam) → demonstraçêo (a Bianca, orçamento automatizado) → CTA gratuito (trilha O Caminho Certo da IA, ARCKHÉ AI). Lacuna aberta na frase 1 ("falta de contagem") e fechada no fecho.

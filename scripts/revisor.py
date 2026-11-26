@@ -34,7 +34,7 @@ AQUI = Path(__file__).resolve().parent
 # global (a divisao decidida em 2026-08-03: motor na skill, editorial no
 # projeto). Procuramos primeiro ao lado deste arquivo — assim um projeto que
 # queira sua propria versao so precisa por o arquivo la.
-SKILL = Path.home() / ".claude" / "skills" / "reel-edita-inema" / "scripts"
+SKILL = Path.home() / ".claude" / "skills" / "reel-edita-ARCKHÉ" / "scripts"
 
 
 def motor(nome: str) -> str:

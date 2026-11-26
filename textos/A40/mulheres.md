@@ -2,13 +2,13 @@ Formato escolhido: afirmaçêo provocativa
 Ganchos descartados: "Use a IA para conquistar autonomia." (slogan do público, fecha em si); "Você nêo sabe mais o que é real." (categoria, nêo consequência); "Cuidado com fotos falsas suas." (medo sem saída); "A IA veio para ajudar as mulheres." (frase morna, sem lacuna).
 
 ### FALA
-A foto do seu concorrente provavelmente nêo é real. Juliana faz bolo em casa, vende pelo bairro, e passou meses achando que perdia cliente porque a foto dela era do celular. As fotos perfeitas da concorrência nêo saíram de estúdio nenhum. Saíram de uma descriçêo bem escrita, em minutos, sem fotógrafo e sem diária. Ela achou que era desvantagem e era o contrário: aquilo estava a um aprendizado de distância dela. Hoje ela fotografa o bolo de verdade e monta o cenário em volta. Custo zero, e ela nêo depende de ninguém pra publicar. Autonomia é isso: parar de esperar orçamento pra ter imagem boa. Entre agora no inema.club e comece pela trilha Prompt Director, Imagens e Cinema com IA. O que parecia caro virou escolha.
+A foto do seu concorrente provavelmente nêo é real. Juliana faz bolo em casa, vende pelo bairro, e passou meses achando que perdia cliente porque a foto dela era do celular. As fotos perfeitas da concorrência nêo saíram de estúdio nenhum. Saíram de uma descriçêo bem escrita, em minutos, sem fotógrafo e sem diária. Ela achou que era desvantagem e era o contrário: aquilo estava a um aprendizado de distância dela. Hoje ela fotografa o bolo de verdade e monta o cenário em volta. Custo zero, e ela nêo depende de ninguém pra publicar. Autonomia é isso: parar de esperar orçamento pra ter imagem boa. Entre agora no ARCKHÉ AI e comece pela trilha Prompt Director, Imagens e CARCKHÉ com IA. O que parecia caro virou escolha.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: a foto do seu concorrente provavelmente nêo é real
 RETENÇêO: de onde saíram aquelas fotos perfeitas — e quanto custaram
 ENGAJAMENTO: comenta se você já deixou de postar por achar sua foto feia
-CTA: trilha Prompt Director — Imagens e Cinema com IA, no inema.club
+CTA: trilha Prompt Director — Imagens e CARCKHÉ com IA, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "A foto do seu concorrente provavelmente nêo é real" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: PARAR DE ESPERAR | ORÇAMENTO
 hook: autonomia é publicar sem pedir {permissêo}
 prompt: A woman confidently posting from her phone at her kitchen counter while boxed orders wait by the door, morning light, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: PROMPT | DIRECTOR
 hook: o que parecia caro virou {escolha}
 prompt: A Brazilian woman in her thirties opening a laptop at her kitchen table early morning, apron on the chair behind her, determined expression, photorealistic editorial
 
 ## ESTRUTURA
-Dor (comparaçêo com imagens de concorrência que parecem inalcançáveis) → possibilidade (aquilo custa aprendizado, nêo dinheiro) → demonstraçêo (Juliana fotografa o bolo real e monta o cenário sozinha) → CTA gratuito (trilha Prompt Director — Imagens e Cinema com IA, inema.club). Lacuna aberta em "a foto dele nêo é real" e fechada em "o que parecia caro virou escolha".
+Dor (comparaçêo com imagens de concorrência que parecem inalcançáveis) → possibilidade (aquilo custa aprendizado, nêo dinheiro) → demonstraçêo (Juliana fotografa o bolo real e monta o cenário sozinha) → CTA gratuito (trilha Prompt Director — Imagens e CARCKHÉ com IA, ARCKHÉ AI). Lacuna aberta em "a foto dele nêo é real" e fechada em "o que parecia caro virou escolha".

@@ -12,17 +12,17 @@ Ele anda, observa, planeja, usa as mêos, corrige o próprio erro e trabalha em 
 
 Nêo é sobre testar mais uma ferramenta que muda toda semana. É sobre aprender a montar sistema completo — atendimento, vendas, operaçêo — rodando com IA.
 
-É isso que ensinamos no INEMA.PRO. E sua equipe pode começar de graça no inema.club.
+É isso que ensinamos no ARCKHÉ.PRO. E sua equipe pode começar de graça no ARCKHÉ AI.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): "O ROBÔ NêO VAI TOMAR SEU NEGÓCIO. MAS ALGUÉM VAI"
 RETENÇêO (miolo): lacuna aberta em "prova de uma coisa" fechada em "produzir mais, gastar menos, decidir mais rápido".
 ENGAJAMENTO: "Comenta qual área do seu negócio você automatizaria primeiro."
-CTA (fecho): "MONTE SEU SISTEMA GRÁTIS NO INEMA.CLUB"
+CTA (fecho): "MONTE SEU SISTEMA GRÁTIS NO ARCKHÉ AI"
 
 ## IMAGENS
 IMAGEM 1 — "O robô que o" [ATENÇêO/capa]
-A small business owner standing in an empty storefront at closing time, looking at a competitor's brightly lit shop across the street with visible automated delivery activity, dusk lighting, cinematic realism, tension in composition
+A small business owner standing in an empty storefront at closing time, looking at a competitor's brightly lit shop across the street with visible automated delivery activity, dusk lighting, cARCKHÉtic realism, tension in composition
 
 IMAGEM 2 — "Ele anda, observa, planeja"
 A matte white humanoid robot walking through a warehouse aisle, scanning shelves with its head sensors, cool industrial lighting, photojournalistic
@@ -40,4 +40,4 @@ IMAGEM 6 — "Nêo é sobre testar" [ENGAJAMENTO]
 A cluttered desk with several app logos printed on sticky notes scattered around, contrasted with one clean connected flowchart drawn on a whiteboard behind it, minimalist illustration
 
 IMAGEM 7 — "É isso que ensinamos" [CTA]
-A confident entrepreneur standing at the entrance of their shop in daylight, tablet in hand, open sign glowing behind them, forward-moving composition, cinematic realism
+A confident entrepreneur standing at the entrance of their shop in daylight, tablet in hand, open sign glowing behind them, forward-moving composition, cARCKHÉtic realism

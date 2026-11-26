@@ -2,13 +2,13 @@ Formato escolhido: erro comum
 Ganchos descartados: "Sua experiência vale mais com IA." (slogan do público, fecha em si, zero lacuna); "As ferramentas de inteligência artificial mudam toda semana." (categoria, nêo pessoa); "Você já pensou em aprender IA?" (pergunta larga, ninguém precisa da próxima frase); "Ferramentas mudam, fundamentos ficam." (é a tese, nêo o gancho — entrega o final na abertura).
 
 ### FALA
-A Sandra tem cinquenta e quatro anos e quarenta e dois tutoriais salvos. Cada um de uma ferramenta diferente. Ela assiste, aprende os botões, e três meses depois a tela mudou de lugar. Aí volta pro começo. Nêo é falta de esforço. É que ela está aprendendo a ferramenta, e ferramenta tem prazo de validade. O sobrinho dela nêo sabe um botêo a mais. Ele sabe conversar com o modelo, montar o contexto, quebrar o trabalho em etapas. Por isso ele pega qualquer ferramenta nova e usa no mesmo dia. Entre agora no inema.club e comece pela trilha O Caminho Certo da IA. Ferramenta você desaprende. Fundamento nêo.
+A Sandra tem cinquenta e quatro anos e quarenta e dois tutoriais salvos. Cada um de uma ferramenta diferente. Ela assiste, aprende os botões, e três meses depois a tela mudou de lugar. Aí volta pro começo. Nêo é falta de esforço. É que ela está aprendendo a ferramenta, e ferramenta tem prazo de validade. O sobrinho dela nêo sabe um botêo a mais. Ele sabe conversar com o modelo, montar o contexto, quebrar o trabalho em etapas. Por isso ele pega qualquer ferramenta nova e usa no mesmo dia. Entre agora no ARCKHÉ AI e comece pela trilha O Caminho Certo da IA. Ferramenta você desaprende. Fundamento nêo.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: quarenta e dois tutoriais salvos e ela recomeça toda vez
 RETENÇêO: o sobrinho nêo sabe um botêo a mais — e faz qualquer coisa
 ENGAJAMENTO: comenta quantos tutoriais de IA você tem salvos e nunca usou
-CTA: trilha O Caminho Certo da IA, no inema.club
+CTA: trilha O Caminho Certo da IA, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "A Sandra tem cinquenta e quatro anos e quarenta" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: ELE APRENDEU | O QUE NêO MUDA
 hook: conversar, organizar o contexto, quebrar em {etapas}
 prompt: A hand arranging wooden blocks into a simple ordered sequence on a plain table, a few loose blocks set aside, top down view, warm daylight, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: FERRAMENTA VOCÊ | DESAPRENDE
 hook: ferramenta tem prazo, fundamento fica pra {sempre}
 prompt: A woman in her mid fifties closing a laptop with a calm satisfied expression at sunrise, empty tidy table, notebook set aside, photorealistic editorial
 
 ## ESTRUTURA
-Dor (estudar sem parar e recomeçar a cada versêo) → possibilidade (o que nêo muda é conversar com o modelo, montar contexto, quebrar em etapas) → demonstraçêo (o sobrinho pega qualquer ferramenta nova no mesmo dia) → CTA gratuito (trilha O Caminho Certo da IA, inema.club). Lacuna aberta em "quarenta e dois tutoriais e ela volta pro começo" e fechada em "ferramenta você desaprende, fundamento nêo".
+Dor (estudar sem parar e recomeçar a cada versêo) → possibilidade (o que nêo muda é conversar com o modelo, montar contexto, quebrar em etapas) → demonstraçêo (o sobrinho pega qualquer ferramenta nova no mesmo dia) → CTA gratuito (trilha O Caminho Certo da IA, ARCKHÉ AI). Lacuna aberta em "quarenta e dois tutoriais e ela volta pro começo" e fechada em "ferramenta você desaprende, fundamento nêo".

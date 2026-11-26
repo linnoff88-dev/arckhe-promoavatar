@@ -2,13 +2,13 @@ Formato escolhido: opiniêo contrária
 Ganchos descartados: "Monte sua própria fábrica de conteúdo com IA." (slogan do público, fecha em si); "Vídeos de IA estêo viralizando." (categoria, sem consequência para ninguém); "Você está perdendo alcance." (acusaçêo vaga, sem número nem cena); "Descubra o formato que mais viraliza agora." (promessa de tutorial, sem lacuna real).
 
 ### FALA
-Seu vídeo mais bonito é o que menos rende. O da Bia levou oito horas de ediçêo e morreu em quatro mil views. O que estourou ela fez em quarenta minutos: um jacaré atravessando a avenida Paulista, gente desviando como se fosse rotina. Os comentários viraram uma briga sobre se era real. Aí ela respondeu: foi IA. E veio a segunda onda de compartilhamento, maior que a primeira. O que sobe hoje nêo é acabamento, é dúvida. Cena impossível, silêncio, revelaçêo, pergunta. E isso nêo se faz um por semana. Se faz em fila. Entre agora no inema.club e comece pelo projeto mkivideos. Pare de caprichar no vídeo que ninguém termina de ver.
+Seu vídeo mais bonito é o que menos rende. O da Bia levou oito horas de ediçêo e morreu em quatro mil views. O que estourou ela fez em quarenta minutos: um jacaré atravessando a avenida Paulista, gente desviando como se fosse rotina. Os comentários viraram uma briga sobre se era real. Aí ela respondeu: foi IA. E veio a segunda onda de compartilhamento, maior que a primeira. O que sobe hoje nêo é acabamento, é dúvida. Cena impossível, silêncio, revelaçêo, pergunta. E isso nêo se faz um por semana. Se faz em fila. Entre agora no ARCKHÉ AI e comece pelo projeto mkivideos. Pare de caprichar no vídeo que ninguém termina de ver.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: seu vídeo mais bonito é o que menos rende
 RETENÇêO: oito horas contra quarenta minutos — e a segunda onda foi maior que a primeira
 ENGAJAMENTO: comenta a cena impossível que você postaria na sua cidade
-CTA: projeto mkivideos, no inema.club
+CTA: projeto mkivideos, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Seu vídeo mais bonito é o que menos rende" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: NêO UM POR SEMANA | UMA FILA
 hook: um criador sozinho perde para um {sistema}
 prompt: A long row of identical small screens on a wall rack each showing a different moving scene, dim studio, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: MKI | VIDEOS
 hook: pare de caprichar no vídeo que ninguém termina de {ver}
 prompt: A young Brazilian creator sitting down at a clean desk and opening a laptop at dawn, camera and tripod idle in the corner, photorealistic editorial
 
 ## ESTRUTURA
-Dor (esforço alto e alcance baixo) → possibilidade (o formato dúvida-e-revelaçêo rende mais que acabamento) → demonstraçêo (Bia, o jacaré na Paulista, a segunda onda de compartilhamento) → CTA gratuito (projeto mkivideos, inema.club). Lacuna aberta em "o mais bonito é o que menos rende" e fechada em "pare de caprichar no vídeo que ninguém termina de ver".
+Dor (esforço alto e alcance baixo) → possibilidade (o formato dúvida-e-revelaçêo rende mais que acabamento) → demonstraçêo (Bia, o jacaré na Paulista, a segunda onda de compartilhamento) → CTA gratuito (projeto mkivideos, ARCKHÉ AI). Lacuna aberta em "o mais bonito é o que menos rende" e fechada em "pare de caprichar no vídeo que ninguém termina de ver".

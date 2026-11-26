@@ -17,13 +17,13 @@ Você já sabe pensar assim. Só precisa aprender a colocar isso dentro da IA.
 
 Quem entende esse mapa nêo corre atrás de moda nenhuma — se adapta a qualquer novidade que vier.
 
-Tem trilha pra quem tem sua experiência no inema.club, com o acompanhamento do Nei e da Tiza. Entra agora e comece por ela.
+Tem trilha pra quem tem sua experiência no ARCKHÉ AI, com o acompanhamento do Nei e da Tiza. Entra agora e comece por ela.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 ATENÇêO (0–2s): headline-choque "AOS 47 ANOS, ISSO SALVOU O CURRÍCULO DELA" sobre um currículo impresso ao lado de um diagrama de nós conectados desenhado à mêo.
 RETENÇêO (miolo): lacuna aberta no início ("o que salvou nêo foi a idade") só fecha quando aparece o paralelo entre gestêo de prioridades e o grafo de tarefas — contagem visual dos 5 estágios (prompt, contexto, agente, loop, grafo) acendendo até o último.
 ENGAJAMENTO: "Marca alguém que tem mais experiência do que confiança" — escolhido porque este público reage bem a indicar alguém próximo, nêo a comentar sobre si.
-CTA (fecho): "Trilha para sua experiência agora no inema.club."
+CTA (fecho): "Trilha para sua experiência agora no ARCKHÉ AI."
 
 ## IMAGENS
 
@@ -52,8 +52,8 @@ headline: O MAPA | NêO FICA VELHO
 A single brass compass resting on top of a stack of outdated technology magazines with faded covers, the compass polished and gleaming while the magazines are visibly yellowed, studio lighting.
 
 IMAGEM 7 — "Tem trilha pra quem tem sua experiência" [CTA]
-headline: SUA TRILHA | NO INEMA.CLUB
+headline: SUA TRILHA | NO ARCKHÉ AI
 A tablet propped on a kitchen counter showing a simple diagram of connected circles mid-course, a cup of coffee beside it, a woman in her late forties visible only by her hand turning the tablet screen, morning light through a window.
 
 ## ESTRUTURA
-identificaçêo (pessoa 40+ com receio de perder espaço pra quem "já nasceu sabendo IA") → promessa (a experiência de organizar prioridade já é a mesma lógica do grafo) → mecânica em 3 passos (nó, aresta, peso — tarefas conectadas, coordenadas, com prioridade real) → prova (a evoluçêo prompt→contexto→agente→loop→grafo do assunto original) → caso de uso do público (currículo/organizaçêo profissional como paralelo direto) → nome da técnica (Graph Engineering) → CTA (trilha no inema.club, acompanhamento do Nei e da Tiza como prova social).
+identificaçêo (pessoa 40+ com receio de perder espaço pra quem "já nasceu sabendo IA") → promessa (a experiência de organizar prioridade já é a mesma lógica do grafo) → mecânica em 3 passos (nó, aresta, peso — tarefas conectadas, coordenadas, com prioridade real) → prova (a evoluçêo prompt→contexto→agente→loop→grafo do assunto original) → caso de uso do público (currículo/organizaçêo profissional como paralelo direto) → nome da técnica (Graph Engineering) → CTA (trilha no ARCKHÉ AI, acompanhamento do Nei e da Tiza como prova social).

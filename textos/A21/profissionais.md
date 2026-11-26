@@ -10,16 +10,16 @@ Fernando é advogado e montou um site pra atrair cliente novo.
 Passava mês sem contato pelo site. Achava que faltava indicaçêo. Nêo era — o site dele nem aparecia no Google pra quem procurava advogado.
 Existe uma ferramenta gratuita que mostra isso: quais palavras as pessoas buscaram, quantas vezes o site apareceu, quantas clicaram.
 Chama Google Search Console.
-Foi assim que a gente descobriu, na comunidade, que muita gente buscava "inema clube" em vez de "inema club" — o certo nem aparecia.
+Foi assim que a gente descobriu, na comunidade, que muita gente buscava "ARCKHÉ clube" em vez de "ARCKHÉ club" — o certo nem aparecia.
 Sua profissêo nêo precisa de mais diploma. Precisa de mais gente te encontrando.
-Na trilha de IA do seu perfil, no inema.club, eu mostro o passo a passo pra cadastrar seu site.
+Na trilha de IA do seu perfil, no ARCKHÉ AI, eu mostro o passo a passo pra cadastrar seu site.
 Quem cresce no Google nêo teve sorte. Mediu.
 
 ### SOBREPOSIÇÕES
 - **ATENÇêO (0–2s):** "Site pronto. Zero contato." — sobre a imagem da caixa de mensagens vazia.
 - **RETENÇêO (miolo):** lacuna aberta em "o site dele nem aparecia" e fechada quando a ferramenta é nomeada e a prova aparece (erro real de busca, gente procurando errado).
 - **ENGAJAMENTO:** pergunta na tela: "Seu site profissional já foi cadastrado no Google?" — convite a responder nos comentários.
-- **CTA (fecho):** "Cadastra hoje. Trilha grátis no inema.club." junto do CTA falado.
+- **CTA (fecho):** "Cadastra hoje. Trilha grátis no ARCKHÉ AI." junto do CTA falado.
 
 ## IMAGENS
 
@@ -41,7 +41,7 @@ Overhead close-up of fingers on a laptop trackpad, screen glow reflecting on the
 IMAGEM 6 — "Chama Google Search Console" [RETENÇêO]
 A laptop screen glowing, the lawyer leaning forward with sudden focus, hand frozen mid-air near the trackpad, dramatic side light, realistic photo style.
 
-IMAGEM 7 — "buscava inema clube em vez de inema club" [prova]
+IMAGEM 7 — "buscava ARCKHÉ clube em vez de ARCKHÉ club" [prova]
 Two identical printed business cards side by side on the desk, one word circled in red pen on one of them, macro close-up, realistic photo style.
 
 IMAGEM 8 — "Precisa de mais gente te encontrando" [ENGAJAMENTO]
@@ -53,7 +53,7 @@ Same office desk now with the contact-form inbox showing new messages on screen,
 ## ESTRUTURA
 Fórmula: identificaçêo (Fernando, advogado com site sem contatos) → promessa (ferramenta gratuita
 mostra por quê) → mecânica em 3 passos (palavras buscadas, aparições, cliques) → prova (erro real
-"inema clube" vs "inema club") → caso de uso do público profissionais (ampliar a profissêo com
+"ARCKHÉ clube" vs "ARCKHÉ club") → caso de uso do público profissionais (ampliar a profissêo com
 visibilidade, nêo abandonar a área) → nome da técnica (Google Search Console) → CTA (trilha de IA
-do seu perfil, inema.club). Formato: erro comum. Elemento demonstrável: a tela do Search Console
+do seu perfil, ARCKHÉ AI). Formato: erro comum. Elemento demonstrável: a tela do Search Console
 com o termo de busca errado.

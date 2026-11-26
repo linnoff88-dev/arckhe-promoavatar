@@ -10,7 +10,7 @@ Você pode dar essa vantagem pro seu filho agora. Em poucos dias, ele já constr
 
 O futuro nêo vai ser de quem conhece mais aplicativo. Vai ser de quem entende como tudo funciona.
 
-Entre agora no inema.club, que é gratuito, e comece pela trilha de IA para o seu perfil. Quer o link?
+Entre agora no ARCKHÉ AI, que é gratuito, e comece pela trilha de IA para o seu perfil. Quer o link?
 
 ### SOBREPOSIÇÕES
 
@@ -20,8 +20,8 @@ Entre agora no inema.club, que é gratuito, e comece pela trilha de IA para o se
 
 **ENGAJAMENTO:** "Marca aqui um pai ou mêe que também está pensando no futuro do filho."
 
-**CTA (fecho):** "Entre agora no inema.club" + card fixo "Saiba mais no inema.club"
+**CTA (fecho):** "Entre agora no ARCKHÉ AI" + card fixo "Saiba mais no ARCKHÉ AI"
 
 ## ESTRUTURA
 
-Dor (filho aprendendo ferramenta que fica obsoleta) → possibilidade (formar em estrutura, que prepara pro futuro) → demonstraçêo (primeira versêo de sistema funcionando em poucos dias, com apoio dos gestores) → trilha gratuita (CTA inema.club).
+Dor (filho aprendendo ferramenta que fica obsoleta) → possibilidade (formar em estrutura, que prepara pro futuro) → demonstraçêo (primeira versêo de sistema funcionando em poucos dias, com apoio dos gestores) → trilha gratuita (CTA ARCKHÉ AI).

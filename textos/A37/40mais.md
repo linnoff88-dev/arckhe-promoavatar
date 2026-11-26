@@ -2,13 +2,13 @@ Formato escolhido: erro comum
 Ganchos descartados: "Sua experiência vale mais com IA." (slogan do público, fecha em si); "Nunca é tarde para aprender." (consolo morno); "A IA veio pra ficar." (categoria, sem consequência); "Você está atrasado na corrida da IA." (medo genérico, sem lacuna).
 
 ### FALA
-A Sandra passou seis meses achando que era burra. Nêo era. Quarenta e seis anos, vinte de experiência. Ela contava para a IA só o pedaço do dia, e a IA respondia só o pedaço. Aí ela fez o contrário: abriu uma pasta doc dentro do projeto e colocou lá dentro os vinte anos — os processos, as pesquisas, os prints, o jeito que ela faz. A IA passou a responder no padrêo dela, nêo no padrêo da internet. Sua experiência nêo estava obsoleta. Estava fora do projeto. Entre agora no inema.club e comece pela trilha Vibe Coding - Da Ideia ao Produto. Quem tem bagagem nêo precisa de prompt melhor. Precisa descarregar a bagagem.
+A Sandra passou seis meses achando que era burra. Nêo era. Quarenta e seis anos, vinte de experiência. Ela contava para a IA só o pedaço do dia, e a IA respondia só o pedaço. Aí ela fez o contrário: abriu uma pasta doc dentro do projeto e colocou lá dentro os vinte anos — os processos, as pesquisas, os prints, o jeito que ela faz. A IA passou a responder no padrêo dela, nêo no padrêo da internet. Sua experiência nêo estava obsoleta. Estava fora do projeto. Entre agora no ARCKHÉ AI e comece pela trilha Vibe Coding - Da Ideia ao Produto. Quem tem bagagem nêo precisa de prompt melhor. Precisa descarregar a bagagem.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: seis meses achando que o problema era ela
 RETENÇêO: o erro nêo era dela, e nêo era a ferramenta
 ENGAJAMENTO: comenta quantos anos de experiência você ainda nêo deu à IA
-CTA: trilha Vibe Coding - Da Ideia ao Produto, no inema.club
+CTA: trilha Vibe Coding - Da Ideia ao Produto, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "A Sandra passou seis meses achando que era burra" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: NêO ESTAVA OBSOLETA | ESTAVA DE FORA
 hook: você guardou seu {ouro} na sala errada
 prompt: A locked storage room seen from a bright open office, boxes stacked behind glass, photorealistic, no signage or text
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: DA IDEIA | AO PRODUTO
 hook: nêo precisa de prompt melhor, precisa descarregar a {bagagem}
 prompt: A mature woman's hands opening a laptop beside a neatly filled binder on a home office desk at sunrise, photorealistic, no legible text
 
 ## ESTRUTURA
-Dor (achar que nêo entende de IA aos 46) → possibilidade (o problema é contexto, e ela tem contexto de sobra) → demonstraçêo (pasta doc com vinte anos, respostas no padrêo dela) → CTA gratuito (trilha Vibe Coding - Da Ideia ao Produto, inema.club). Lacuna aberta em "nêo era isso" e fechada em "precisa descarregar a bagagem".
+Dor (achar que nêo entende de IA aos 46) → possibilidade (o problema é contexto, e ela tem contexto de sobra) → demonstraçêo (pasta doc com vinte anos, respostas no padrêo dela) → CTA gratuito (trilha Vibe Coding - Da Ideia ao Produto, ARCKHÉ AI). Lacuna aberta em "nêo era isso" e fechada em "precisa descarregar a bagagem".

@@ -17,13 +17,13 @@ Quem aprende só o app da vez fica pra trás quando o app muda. Quem entende a l
 
 Você pode ser quem forma isso no seu filho, agora, antes da escola alcançar.
 
-Tem trilha de fundamentos de IA no inema.club, com o acompanhamento do Nei e da Tiza. Entra e comecem juntos.
+Tem trilha de fundamentos de IA no ARCKHÉ AI, com o acompanhamento do Nei e da Tiza. Entra e comecem juntos.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 ATENÇêO (0–2s): headline-choque "O BOLETIM ESTÁ REDONDO. ELE NêO SABE O QUE VEM." sobre um boletim escolar com notas altas ao lado de um calendário em branco nos próximos anos.
 RETENÇêO (miolo): lacuna aberta ("o que vem em dois anos") só fecha ao mostrar a estrutura de IA em grafo (times de tarefas conectadas) como o que a escola nêo ensina — contraste visual escola tradicional x estrutura conectada.
 ENGAJAMENTO: "Marca o pai ou a mêe que também se preocupa com isso" — escolhido porque este público age indicando pra outro responsável, nêo comentando sobre si.
-CTA (fecho): "Trilha de fundamentos de IA agora no inema.club."
+CTA (fecho): "Trilha de fundamentos de IA agora no ARCKHÉ AI."
 
 ## IMAGENS
 
@@ -56,4 +56,4 @@ headline: TRILHA PARA | COMEÇAREM JUNTOS
 A family kitchen table at evening with a tablet propped up showing a simple course start screen, two mugs steaming beside it, cozy warm light.
 
 ## ESTRUTURA
-identificaçêo (pai/mêe com visêo de futuro, vendo boletim bom mas sentindo que falta algo) → promessa (a lógica de estrutura da IA nêo fica velha, diferente de matéria escolar) → mecânica em 3 passos (tarefas conectadas, prioridade, processo — explicado sem jargêo) → prova (a evoluçêo prompt→contexto→agente→loop→grafo do assunto original) → caso de uso do público (formar o filho na lógica antes da escola alcançar) → nome da técnica (fundamentos de IA, sem citar "Graph Engineering" cru) → CTA (trilha de fundamentos no inema.club, acompanhamento do Nei e da Tiza como prova social).
+identificaçêo (pai/mêe com visêo de futuro, vendo boletim bom mas sentindo que falta algo) → promessa (a lógica de estrutura da IA nêo fica velha, diferente de matéria escolar) → mecânica em 3 passos (tarefas conectadas, prioridade, processo — explicado sem jargêo) → prova (a evoluçêo prompt→contexto→agente→loop→grafo do assunto original) → caso de uso do público (formar o filho na lógica antes da escola alcançar) → nome da técnica (fundamentos de IA, sem citar "Graph Engineering" cru) → CTA (trilha de fundamentos no ARCKHÉ AI, acompanhamento do Nei e da Tiza como prova social).

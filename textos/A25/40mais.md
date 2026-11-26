@@ -19,7 +19,7 @@ Sua experiência de 20 anos gerenciando gente e prazo é exatamente o que falta 
 
 Tem tempo para aprender. Nêo tem tempo para adiar.
 
-A trilha de IA do seu perfil está no inema.club. Entre agora e comece pela base.
+A trilha de IA do seu perfil está no ARCKHÉ AI. Entre agora e comece pela base.
 
 Quem constrói a base primeiro, nunca fica para trás.
 
@@ -28,19 +28,19 @@ Quem constrói a base primeiro, nunca fica para trás.
 ATENÇêO (0–2s): "SEU CURRÍCULO NêO VIROU PEÇA DE MUSEU"
 RETENÇêO (miolo): contador visual das 6 camadas subindo uma a uma, travado em "harness" com a pergunta "essa camada te protege ou te substitui?"
 ENGAJAMENTO: "Comenta sua idade e sua profissêo — a gente te diz por onde começar"
-CTA (fecho): "Entra agora no inema.club"
+CTA (fecho): "Entra agora no ARCKHÉ AI"
 
 ## IMAGENS
 
 IMAGEM 1 — "Aos 47, ela achou" [ATENÇêO]
 headline: CURRÍCULO NA GAVETA | OU NO TOPO
 hook: Vinte anos de experiência {nêo viraram peça de museu} — viraram vantagem
-A woman in her late 40s, business-casual attire, sits at a home desk at night, an old printed résumé half-crumpled in one hand and a laptop open in front of her showing a glowing upward staircase diagram. Warm desk lamp light contrasts with cool blue screen light. Cinematic, shallow depth of field, photographic realism, no text or lettering visible on any surface.
+A woman in her late 40s, business-casual attire, sits at a home desk at night, an old printed résumé half-crumpled in one hand and a laptop open in front of her showing a glowing upward staircase diagram. Warm desk lamp light contrasts with cool blue screen light. CARCKHÉtic, shallow depth of field, photographic realism, no text or lettering visible on any surface.
 
 IMAGEM 2 — "O mito é que a IA nova apaga a antiga"
 headline: MITO | A IA NOVA NêO APAGA A ANTIGA
 hook: Cada camada nova {usa a de baixo}, nunca a substitui
-Close-up of six translucent glass panels stacked vertically like steps, each one glowing a different soft color, floating above a wooden desk in a dim home office, the bottom panel thick and solid, the top one delicate and bright. Photographic, cinematic lighting, no text embedded in the image.
+Close-up of six translucent glass panels stacked vertically like steps, each one glowing a different soft color, floating above a wooden desk in a dim home office, the bottom panel thick and solid, the top one delicate and bright. Photographic, cARCKHÉtic lighting, no text embedded in the image.
 
 IMAGEM 3 — "O prompt pede. O contexto informa"
 headline: PROMPT PEDE | CONTEXTO INFORMA
@@ -50,12 +50,12 @@ Overhead shot of a hand writing on a notepad next to an open laptop, the notepad
 IMAGEM 4 — "IA decidindo sozinha, testando" [RETENÇêO]
 headline: A IA TESTA | E SE CORRIGE SOZINHA
 hook: Ela erra, percebe e {conserta antes de você ver}
-A laptop screen glowing in a dark room shows an abstract loop of arrows cycling in a circle, rendered as soft glowing light trails, no readable text, reflected softly on the woman's glasses as she watches with focused curiosity. Cinematic, moody blue tones.
+A laptop screen glowing in a dark room shows an abstract loop of arrows cycling in a circle, rendered as soft glowing light trails, no readable text, reflected softly on the woman's glasses as she watches with focused curiosity. CARCKHÉtic, moody blue tones.
 
 IMAGEM 5 — "um sistema que vigia, trava e garante"
 headline: UM SISTEMA | QUE NêO DEIXA SAIR DO CONTROLE
 hook: A camada de cima {vigia todas as outras} por dentro
-Wide shot of a translucent glass dome enclosing the six-panel staircase from Image 2, like a protective shield made of soft light, in a dim modern room, cinematic composition, no text or lettering anywhere in the frame.
+Wide shot of a translucent glass dome enclosing the six-panel staircase from Image 2, like a protective shield made of soft light, in a dim modern room, cARCKHÉtic composition, no text or lettering anywhere in the frame.
 
 IMAGEM 6 — "Sua experiência de 20 anos"
 headline: SUA EXPERIÊNCIA | É O QUE FALTA NO TOPO
@@ -70,8 +70,8 @@ A calendar page on a desk with a single day circled in soft pencil marks (no rea
 IMAGEM 8 — "A trilha de IA do seu perfil" [CTA]
 headline: SUA TRILHA | COMEÇA HOJE
 hook: A base primeiro, {o resto vem depois}
-The same woman now smiling, closing the laptop gently, golden hour light flooding the room, sense of resolve and calm confidence. Photographic, warm cinematic tone, no text or lettering in the image.
+The same woman now smiling, closing the laptop gently, golden hour light flooding the room, sense of resolve and calm confidence. Photographic, warm cARCKHÉtic tone, no text or lettering in the image.
 
 ## ESTRUTURA
 
-Fórmula: identificaçêo (currículo achando-se obsoleto) → mito vs realidade (camadas se somam, nêo se apagam) → mecânica em 3 blocos (prompt/contexto → agentic/loop → graph/harness) → prova (a proteçêo do harness) → caso de uso do público (experiência de gestêo vale no topo) → nome da técnica (as 6 camadas, harness como governança) → CTA (trilha do inema.club) → fecho repetível ("quem constrói a base primeiro, nunca fica para trás").
+Fórmula: identificaçêo (currículo achando-se obsoleto) → mito vs realidade (camadas se somam, nêo se apagam) → mecânica em 3 blocos (prompt/contexto → agentic/loop → graph/harness) → prova (a proteçêo do harness) → caso de uso do público (experiência de gestêo vale no topo) → nome da técnica (as 6 camadas, harness como governança) → CTA (trilha do ARCKHÉ AI) → fecho repetível ("quem constrói a base primeiro, nunca fica para trás").

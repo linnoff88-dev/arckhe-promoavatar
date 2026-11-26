@@ -7,14 +7,14 @@ O erro é esse. O criador aprende a ferramenta, paga a assinatura, e ensina os o
 Enquanto isso, quem construiu junto com uma pessoa de tecnologia montou a própria linha de produçêo. Roteiro, corte, legenda, publicaçêo. Rodando dentro do canal dele.
 Ele nêo vende sistema pra criador nenhum. Usa no próprio canal. Publica todo dia sem virar noite.
 E o que ninguém faz é a parte simples: sentar com alguém de tecnologia e listar o que você repete toda semana. É essa lista que vira a fábrica.
-Entre agora no inema.club e comece pela trilha Formaçêo em Automaçêo Estratégica com IA.
+Entre agora no ARCKHÉ AI e comece pela trilha Formaçêo em Automaçêo Estratégica com IA.
 Ferramenta você aluga. Fábrica é sua.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 **ATENÇêO (0–2s)** — VOCÊ VIROU REVENDEDOR | DE QUEM TE COBRA
 **RETENÇêO (miolo)** — "e o que ninguém faz é a parte simples": as etapas da semana vêo aparecendo empilhadas, e só no fim se revela qual delas era a que dava pra tirar da mêo.
 **ENGAJAMENTO** — Comenta a etapa que você repete toda semana. Ela é a primeira da fábrica.
-**CTA (fecho)** — ENTRE AGORA NO INEMA.CLUB
+**CTA (fecho)** — ENTRE AGORA NO ARCKHÉ AI
 
 ### IMAGENS
 IMAGEM 1 — "Você virou revendedor das ferramentas" [ATENÇêO]
@@ -30,7 +30,7 @@ A person filming a tutorial to an empty room, phone on tripod, same shot setup r
 IMAGEM 3 — "montou a própria linha de produçêo"
 headline: ELE MONTOU | A LINHA
 hook: Roteiro, corte, legenda: cada etapa vira {uma peça sua}
-A small home studio where three screens run different stages of one process while nobody sits at the desk, night, cinematic wide shot, screens abstract and blurred
+A small home studio where three screens run different stages of one process while nobody sits at the desk, night, cARCKHÉtic wide shot, screens abstract and blurred
 
 IMAGEM 4 — "Ele nêo vende sistema pra criador nenhum"
 headline: NêO VENDE | USA
@@ -40,17 +40,17 @@ A creator relaxed on a couch with a closed laptop while a camera and light rig s
 IMAGEM 5 — "Publica todo dia sem virar noite" [RETENÇêO]
 headline: TODO DIA | SEM VIRAR NOITE
 hook: A frequência deixou de custar {as suas madrugadas}
-A dark bedroom with someone asleep while a soft glow from a laptop on the desk continues working, quiet composition, cinematic still, screen unreadable
+A dark bedroom with someone asleep while a soft glow from a laptop on the desk continues working, quiet composition, cARCKHÉtic still, screen unreadable
 
 IMAGEM 6 — "sentar com alguém de tecnologia" [ENGAJAMENTO]
 headline: A PARTE SIMPLES | QUE NINGUÉM FAZ
 hook: Um criador e {uma pessoa de tecnologia} numa mesa só
 Two people at a cluttered creative desk sketching a flow on a big sheet of paper with markers, arrows and boxes as shapes only, daylight, documentary photography, no lettering
 
-IMAGEM 7 — "Entre agora no inema.club" [CTA]
+IMAGEM 7 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: FERRAMENTA ALUGA | FÁBRICA É SUA
 hook: Alugar é despesa, construir é {patrimônio}
-An open garage converted into a tidy small production workshop at dawn, equipment arranged like an assembly line, wide cinematic shot, no signage
+An open garage converted into a tidy small production workshop at dawn, equipment arranged like an assembly line, wide cARCKHÉtic shot, no signage
 
 ### ESTRUTURA
-Dor (custo e dependência de ferramentas alugadas) → possibilidade (linha de produçêo própria) → demonstraçêo (as etapas repetidas viram sistema no canal) → nome da coisa (dupla criador + pessoa de tecnologia) → CTA gratuito (trilha Formaçêo em Automaçêo Estratégica com IA no inema.club) → frase-regra final.
+Dor (custo e dependência de ferramentas alugadas) → possibilidade (linha de produçêo própria) → demonstraçêo (as etapas repetidas viram sistema no canal) → nome da coisa (dupla criador + pessoa de tecnologia) → CTA gratuito (trilha Formaçêo em Automaçêo Estratégica com IA no ARCKHÉ AI) → frase-regra final.

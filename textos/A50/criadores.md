@@ -2,13 +2,13 @@ Formato escolhido: mito versus realidade
 Ganchos descartados: "Pare de pagar ferramenta cara" (ordem boa, mas já se basta) · "A IA mudou a criaçêo de conteúdo" (categoria, nêo consequência) · "Existe uma IA que dá dinheiro pra criador" (promessa vazia, sem tensêo) · "Você está gastando com assinatura demais" (acusa e fecha, nêo abre lacuna)
 
 ### FALA
-O mito é que existe a ferramenta que viraliza. A Bruna, vinte e nove anos, achou uma. Rendeu seis semanas boas. Aí o feed encheu do mesmo corte, da mesma voz, do mesmo formato, e o alcance dela sumiu. A realidade é outra. O que dá dinheiro nêo é a ferramenta, é ter um processo: você acha o assunto que ninguém está cobrindo, produz num dia o que levaria uma semana, e publica antes de saturar. A ferramenta troca o tempo todo dentro desse processo, e o processo continua de pé. Entre agora no inema.club e comece pelo videoprodutor. Feed satura. Fábrica, nêo.
+O mito é que existe a ferramenta que viraliza. A Bruna, vinte e nove anos, achou uma. Rendeu seis semanas boas. Aí o feed encheu do mesmo corte, da mesma voz, do mesmo formato, e o alcance dela sumiu. A realidade é outra. O que dá dinheiro nêo é a ferramenta, é ter um processo: você acha o assunto que ninguém está cobrindo, produz num dia o que levaria uma semana, e publica antes de saturar. A ferramenta troca o tempo todo dentro desse processo, e o processo continua de pé. Entre agora no ARCKHÉ AI e comece pelo videoprodutor. Feed satura. Fábrica, nêo.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 - **ATENÇêO (0–2s)** — O MITO DA FERRAMENTA | QUE VIRALIZA
 - **RETENÇêO (miolo)** — mito posto na abertura, realidade prometida e só entregue depois do caso da Bruna: o alcance sumiu, e o motivo nêo é o que parece
 - **ENGAJAMENTO** — "Salva isto pra reler antes da próxima assinatura que você for pagar"
-- **CTA (fecho)** — INEMA.CLUB | COMECE PELO VIDEOPRODUTOR
+- **CTA (fecho)** — ARCKHÉ AI | COMECE PELO VIDEOPRODUTOR
 
 ### IMAGENS
 IMAGEM 1 — "O mito é que existe a ferramenta que viraliza" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: A FERRAMENTA TROCA | O PROCESSO FICA
 hook: Troque a peça, mantenha a {linha}
 A working assembly bench where one worn tool is being swapped for a newer one while the row of parts on the bench stays untouched, workshop light, documentary photography
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: FEED SATURA | FÁBRICA NêO
 hook: Quem tem processo publica {antes de encher}
 A woman in her late twenties switching off the ring light in her studio with a full shelf of finished work behind her, calm expression, warm evening light, documentary photography
 
 ## ESTRUTURA
-Dor (a ferramenta que viralizava saturou e o alcance sumiu) → possibilidade (o que dá dinheiro é o processo, nêo a ferramenta) → demonstraçêo em 3 passos (achar o assunto vago, produzir em um dia, publicar antes de saturar) → caso de uso do público (a fábrica própria sobrevive à troca de ferramenta) → CTA gratuito (inema.club, videoprodutor) → fecho repetível ("feed satura, fábrica nêo").
+Dor (a ferramenta que viralizava saturou e o alcance sumiu) → possibilidade (o que dá dinheiro é o processo, nêo a ferramenta) → demonstraçêo em 3 passos (achar o assunto vago, produzir em um dia, publicar antes de saturar) → caso de uso do público (a fábrica própria sobrevive à troca de ferramenta) → CTA gratuito (ARCKHÉ AI, videoprodutor) → fecho repetível ("feed satura, fábrica nêo").

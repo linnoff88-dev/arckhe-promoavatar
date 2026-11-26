@@ -15,13 +15,13 @@ A virada agora é organizar isso em grafo: cada etapa do funil é uma tarefa con
 
 Na prática, isso evita conflito entre equipe e IA, distribui trabalho certo, e mostra o impacto real no negócio inteiro — nêo só num número bonito no relatório.
 
-Tem projeto pronto pra clonar no inema.club com esse tipo de fila de trabalho automatizada. Entra agora e monta o seu.
+Tem projeto pronto pra clonar no ARCKHÉ AI com esse tipo de fila de trabalho automatizada. Entra agora e monta o seu.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 ATENÇêO (0–2s): headline-choque "SEU AGENTE BAIXOU O CUSTO. E ESTÁ ESVAZIANDO SEU CAIXA." sobre um gráfico de custo caindo ao lado de outro de churn subindo.
 RETENÇêO (miolo): lacuna aberta ("você só vai ver isso no fim do mês") só fecha com a explicaçêo do funil conectado — visual de captar→qualificar→vender→reter acendendo em sequência como um grafo.
 ENGAJAMENTO: "Salva isto antes de aprovar o próximo relatório de marketing" — escolhido porque empreendedor guarda referência prática pra decisêo, nêo comenta espontaneamente.
-CTA (fecho): "Projeto pronto pra clonar agora no inema.club."
+CTA (fecho): "Projeto pronto pra clonar agora no ARCKHÉ AI."
 
 ## IMAGENS
 
@@ -54,4 +54,4 @@ headline: CLONA E | JÁ AUTOMATIZA
 A small business owner's hands typing on a laptop showing a simple automated task queue interface, a small shop counter with a card machine visible in the blurred background, natural daylight.
 
 ## ESTRUTURA
-identificaçêo (empreendedor confiando cegamente num número de marketing) → promessa (ver o negócio inteiro conectado evita o prejuízo escondido) → mecânica em 3 passos (nó, aresta, peso aplicados ao funil: captar, qualificar, vender, reter) → prova (o caso do CAC caindo e churn subindo do assunto original) → caso de uso do público (funil automatizado sem conflito entre etapas) → nome da técnica (Graph Engineering) → CTA (projeto pronto pra clonar no inema.club).
+identificaçêo (empreendedor confiando cegamente num número de marketing) → promessa (ver o negócio inteiro conectado evita o prejuízo escondido) → mecânica em 3 passos (nó, aresta, peso aplicados ao funil: captar, qualificar, vender, reter) → prova (o caso do CAC caindo e churn subindo do assunto original) → caso de uso do público (funil automatizado sem conflito entre etapas) → nome da técnica (Graph Engineering) → CTA (projeto pronto pra clonar no ARCKHÉ AI).

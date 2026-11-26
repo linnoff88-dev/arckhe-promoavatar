@@ -17,7 +17,7 @@ Quem só pergunta pro ChatGPT fica no mesmo nível de todo colega. Quem entende 
 
 Você nêo vai virar programador. Vai virar quem comanda o sistema da sua área.
 
-A trilha Prof2030 está no inema.club. Entre agora e comece pela primeira camada.
+A trilha Prof2030 está no ARCKHÉ AI. Entre agora e comece pela primeira camada.
 
 Sua profissêo nêo acaba com a IA — ela acaba pra quem nêo sobe de camada.
 
@@ -26,7 +26,7 @@ Sua profissêo nêo acaba com a IA — ela acaba pra quem nêo sobe de camada.
 ATENÇêO (0–2s): "PARE DE OUVIR QUE VAI SER SUBSTITUÍDO"
 RETENÇêO (miolo): seis camadas se acendendo até travar em "harness = controle profissional"
 ENGAJAMENTO: "Comenta sua profissêo — a gente te diz por onde começar"
-CTA (fecho): "Comece agora no inema.club"
+CTA (fecho): "Comece agora no ARCKHÉ AI"
 
 ## IMAGENS
 
@@ -38,7 +38,7 @@ A professional man in his mid-40s sits at an office desk late at night, papers a
 IMAGEM 2 — "Mito. A IA nêo substitui a profissêo"
 headline: MITO | A IA SUBSTITUI SUA PROFISSêO
 hook: Ela substitui {quem para na primeira camada}
-Six glowing translucent panels stacked above the office desk, only the first lit, five dim, city night visible through the window. Photographic, cinematic, no text.
+Six glowing translucent panels stacked above the office desk, only the first lit, five dim, city night visible through the window. Photographic, cARCKHÉtic, no text.
 
 IMAGEM 3 — "Pedir é a base. Dar contexto é o segundo passo"
 headline: PEDIR | E DAR CONTEXTO
@@ -48,17 +48,17 @@ Close-up of the man's hands typing on the laptop next to an open notebook with c
 IMAGEM 4 — "a IA decidindo, testando hipótese, corrigindo sozinha" [RETENÇêO]
 headline: ELA TESTA | HIPÓTESES SOZINHA
 hook: Ela erra e {ajusta} antes de chegar até ele
-Abstract glowing loop of light circling above the laptop screen, dark office, blue and amber tones reflecting on his glasses. Cinematic, no text.
+Abstract glowing loop of light circling above the laptop screen, dark office, blue and amber tones reflecting on his glasses. CARCKHÉtic, no text.
 
 IMAGEM 5 — "um sistema que garante que nada saia do seu controle"
 headline: UM SISTEMA | SOB SEU CONTROLE
 hook: Por cima de tudo, {a decisêo final é sua}
-Wide shot of the six-panel stack from Image 2 now fully lit and enclosed in a soft glowing shield, office calm and orderly at night. Photographic, cinematic, no lettering.
+Wide shot of the six-panel stack from Image 2 now fully lit and enclosed in a soft glowing shield, office calm and orderly at night. Photographic, cARCKHÉtic, no lettering.
 
 IMAGEM 6 — "Quem entende as camadas, amplia a própria profissêo"
 headline: AMPLIA A PROFISSêO | NêO A ABANDONA
 hook: Nêo é trocar de área — {é crescer dentro dela}
-The man now standing by the window, city lights behind him, confident calm posture, laptop closed on the desk. Photographic, cinematic.
+The man now standing by the window, city lights behind him, confident calm posture, laptop closed on the desk. Photographic, cARCKHÉtic.
 
 IMAGEM 7 — "Você nêo vai virar programador" [ENGAJAMENTO]
 headline: NêO VIRA PROGRAMADOR | VIRA QUEM COMANDA
@@ -68,8 +68,8 @@ Close-up of the man's hand resting confidently on the closed laptop, city night 
 IMAGEM 8 — "A trilha Prof2030" [CTA]
 headline: SUA TRILHA | COMEÇA AGORA
 hook: Sua profissêo acaba {só pra quem nêo sobe de camada}
-The man walking out of the office at night, briefcase in hand, city lights glowing softly, calm confident stride. Photographic, cinematic, no text.
+The man walking out of the office at night, briefcase in hand, city lights glowing softly, calm confident stride. Photographic, cARCKHÉtic, no text.
 
 ## ESTRUTURA
 
-Fórmula: identificaçêo (medo de substituiçêo trabalhando até tarde) → mito vs realidade (substitui quem para na primeira camada) → mecânica em 3 blocos (prompt/contexto → agentic/loop → harness = controle profissional) → prova (decisêo final é sua) → caso de uso do público (ampliar a profissêo, nêo abandonar) → nome da técnica (comandar o sistema da área) → CTA (trilha Prof2030 no inema.club) → fecho repetível ("sua profissêo nêo acaba com a IA, ela acaba pra quem nêo sobe de camada").
+Fórmula: identificaçêo (medo de substituiçêo trabalhando até tarde) → mito vs realidade (substitui quem para na primeira camada) → mecânica em 3 blocos (prompt/contexto → agentic/loop → harness = controle profissional) → prova (decisêo final é sua) → caso de uso do público (ampliar a profissêo, nêo abandonar) → nome da técnica (comandar o sistema da área) → CTA (trilha Prof2030 no ARCKHÉ AI) → fecho repetível ("sua profissêo nêo acaba com a IA, ela acaba pra quem nêo sobe de camada").

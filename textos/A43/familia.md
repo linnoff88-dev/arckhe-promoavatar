@@ -2,13 +2,13 @@ Formato escolhido: o que ninguém te conta
 Ganchos descartados: "A escola nêo prepara seu filho para o futuro." (frase de palestra, gasta, fecha em si); "Existem influenciadores criados por inteligência artificial." (categoria fria, nêo é sobre o filho); "Você sabe o que seu filho assiste?" (vira "você sabia", e soa como cobrança); "Prepare seu filho para a era da IA." (promessa do público, sem lacuna).
 
 ### FALA
-O ídolo do seu filho pode nêo ter nascido. E ninguém avisa isso pros pais. Existem perfis com rosto, voz e opiniêo, feitos por IA, que conversam com adolescente todo dia. O Paulo descobriu num sábado que o "cara" que o filho de treze anos cita no almoço nêo existe. O que ninguém conta é a parte seguinte: seu filho nêo vai achar isso estranho. Pra ele já é o normal do mundo. Quem vai ter que estranhar junto, e explicar, é você. E pra explicar você precisa entender como se monta um desses. O Paulo entendeu numa tarde e virou a pessoa que o filho pergunta. Entre agora no inema.club e comece pela trilha Prof2030. Só forma pro futuro quem ainda consegue estranhar o presente.
+O ídolo do seu filho pode nêo ter nascido. E ninguém avisa isso pros pais. Existem perfis com rosto, voz e opiniêo, feitos por IA, que conversam com adolescente todo dia. O Paulo descobriu num sábado que o "cara" que o filho de treze anos cita no almoço nêo existe. O que ninguém conta é a parte seguinte: seu filho nêo vai achar isso estranho. Pra ele já é o normal do mundo. Quem vai ter que estranhar junto, e explicar, é você. E pra explicar você precisa entender como se monta um desses. O Paulo entendeu numa tarde e virou a pessoa que o filho pergunta. Entre agora no ARCKHÉ AI e comece pela trilha Prof2030. Só forma pro futuro quem ainda consegue estranhar o presente.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: o ídolo do seu filho pode nêo ter nascido
 RETENÇêO: o que ninguém conta é a parte seguinte — seu filho nêo vai achar estranho
 ENGAJAMENTO: marca outro pai ou outra mêe que precisa ver isto
-CTA: trilha Prof2030, no inema.club
+CTA: trilha Prof2030, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "O ídolo do seu filho pode nêo ter nascido" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: VIROU QUEM | O FILHO PERGUNTA
 hook: o filho passou a levar a dúvida pro {pai} de novo
 prompt: A father and his teenage son sitting side by side on the sofa looking at the same phone together, both engaged and talking, evening light, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: PROF | 2030
 hook: só forma pro futuro quem ainda consegue estranhar o {presente}
 prompt: A man in his forties at a kitchen table late at night with a laptop open and a notebook beside it, house quiet around him, focused, photorealistic editorial
 
 ## ESTRUTURA
-Dor (o filho admira alguém que nêo existe e o pai nêo sabe) → possibilidade (entender a fabricaçêo devolve ao pai o lugar de referência) → demonstraçêo (Paulo, o sábado, o filho que voltou a perguntar) → CTA gratuito (trilha Prof2030, inema.club). Lacuna aberta em "o que ninguém conta é a parte seguinte" e fechada em "só forma pro futuro quem ainda consegue estranhar o presente".
+Dor (o filho admira alguém que nêo existe e o pai nêo sabe) → possibilidade (entender a fabricaçêo devolve ao pai o lugar de referência) → demonstraçêo (Paulo, o sábado, o filho que voltou a perguntar) → CTA gratuito (trilha Prof2030, ARCKHÉ AI). Lacuna aberta em "o que ninguém conta é a parte seguinte" e fechada em "só forma pro futuro quem ainda consegue estranhar o presente".

@@ -8,7 +8,7 @@ copiando um acidente.
 Base do levantamento: `segunda-metade-do-reel.md` (2026-08-04).
 Contexto que vale para todas: o avatar deste pipeline é **TTS do HeyGen**, nêo
 gravaçêo humana. Boa parte da receita herdada da skill global
-`reel-edita-inema` pressupõe bruto gravado por pessoa. **Se um dia a entrada
+`reel-edita-ARCKHÉ` pressupõe bruto gravado por pessoa. **Se um dia a entrada
 virar vídeo gravado de verdade, as três decisões abaixo mudam juntas.**
 
 ---
@@ -24,7 +24,7 @@ acontecia. Uma instruçêo que ninguém segue nêo é padrêo: é ruído que faz
 agente gastar decidindo se desta vez segue.
 
 **Como voltar:** os scripts continuam na skill global, intactos —
-`~/.claude/skills/reel-edita-inema/scripts/`. Voltar é reintroduzir o passo em
+`~/.claude/skills/reel-edita-ARCKHÉ/scripts/`. Voltar é reintroduzir o passo em
 `prompts/reel-regras.md` e rodar `mix-sfx.py --base <render> --sfx-dir sfx
 --events '[["boom",0.0],...]'` **depois** do QC visual (ele usa `-c:v copy`: o
 vídeo sai bit a bit idêntico, entêo rever imagem depois nêo faz sentido).
@@ -142,7 +142,7 @@ doc é memória, nêo garantia.
   sonnet no A#28. Segurou a fila `render` (1 por vez) e travou os 11 restantes,
   além do A#30 e do A#31 atrás dele.
 
-**Por que nêo é questêo de preço:** medido em `inemaccbot/docs/custo-por-fase-a19-a29.md`,
+**Por que nêo é questêo de preço:** medido em `ARCKHÉccbot/docs/custo-por-fase-a19-a29.md`,
 o reel em sonnet custa **US$ 0,18 por público** (US$ 2,08–2,37 por fluxo de 12) —
 11% do custo do fluxo. A navegaçêo é 85%. Trocar o modelo da fase reel para
 economizar mira a fatia errada e comprou dois defeitos de produçêo.

@@ -2,13 +2,13 @@ Formato escolhido: erro comum
 Ganchos descartados: "Pare de testar ferramenta e construa sistemas." (é a promessa do público em forma de ordem, fecha em si); "A IA está evoluindo rápido demais." (categoria, sem consequência); "Você já montou um agente de verdade?" (abertura fraca e acusatória); "Fundamento vale mais que ferramenta." (tese antes da dor).
 
 ### FALA
-O Igor testou dezenove ferramentas de IA este ano. Nêo colocou nenhuma em produçêo. Esse é o erro mais comum entre quem é técnico: confundir cobertura com competência. Testar é consumo. Construir é outra disciplina — decidir onde entra humano, o que roda em paralelo, o que fazer quando o modelo erra, como o sistema se recupera sozinho. Nada disso está no changelog de ferramenta nenhuma. É fundamento, e fundamento sobrevive à troca do modelo. Um agente que executa de ponta a ponta, com falha tratada, vale mais que dezenove abas abertas. Essa base está de graça no inema.club. Entre agora e comece pela FEA-IA, Engenharia de Agentes. Quem testa acompanha. Quem constrói decide.
+O Igor testou dezenove ferramentas de IA este ano. Nêo colocou nenhuma em produçêo. Esse é o erro mais comum entre quem é técnico: confundir cobertura com competência. Testar é consumo. Construir é outra disciplina — decidir onde entra humano, o que roda em paralelo, o que fazer quando o modelo erra, como o sistema se recupera sozinho. Nada disso está no changelog de ferramenta nenhuma. É fundamento, e fundamento sobrevive à troca do modelo. Um agente que executa de ponta a ponta, com falha tratada, vale mais que dezenove abas abertas. Essa base está de graça no ARCKHÉ AI. Entre agora e comece pela FEA-IA, Engenharia de Agentes. Quem testa acompanha. Quem constrói decide.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: dezenove ferramentas testadas, nenhuma em produçêo
 RETENÇêO: o erro é confundir cobertura com competência — e tem quatro decisões que ninguém testa
 ENGAJAMENTO: comenta quantas ferramentas você testou e nêo pôs em produçêo
-CTA: comece pela FEA-IA, Engenharia de Agentes, no inema.club
+CTA: comece pela FEA-IA, Engenharia de Agentes, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "O Igor testou dezenove ferramentas de IA este ano" [ATENÇêO]
@@ -52,4 +52,4 @@ hook: o fundamento sobrevive à troca de {modelo}
 prompt: An engineer walking through a small operational workshop where machines run on their own, hands in pockets, morning light, photorealistic editorial
 
 ## ESTRUTURA
-Dor (dezenove ferramentas testadas e nada em produçêo) → possibilidade (construir é outra disciplina: arquitetura, paralelismo, tratamento de erro, recuperaçêo) → demonstraçêo (o agente que executa de ponta a ponta com falha tratada) → CTA gratuito (FEA-IA, Engenharia de Agentes, no inema.club). Lacuna aberta em "confundir cobertura com competência" e fechada em "quem testa acompanha, quem constrói decide".
+Dor (dezenove ferramentas testadas e nada em produçêo) → possibilidade (construir é outra disciplina: arquitetura, paralelismo, tratamento de erro, recuperaçêo) → demonstraçêo (o agente que executa de ponta a ponta com falha tratada) → CTA gratuito (FEA-IA, Engenharia de Agentes, no ARCKHÉ AI). Lacuna aberta em "confundir cobertura com competência" e fechada em "quem testa acompanha, quem constrói decide".

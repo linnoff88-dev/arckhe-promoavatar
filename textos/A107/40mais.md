@@ -12,7 +12,7 @@ E o que você tem é o que nenhuma delas tem: vinte anos sabendo onde o processo
 
 Junte isso à IA que já roda hoje e você vira quem resolve, nêo quem é resolvido.
 
-Entre agora no inema.club e comece pela trilha de IA do seu perfil.
+Entre agora no ARCKHÉ AI e comece pela trilha de IA do seu perfil.
 
 Quem espera assentar aprende sempre atrasado.
 
@@ -20,7 +20,7 @@ Quem espera assentar aprende sempre atrasado.
 **ATENÇêO (0–2s)** — O ERRO DOS 40 | É ESPERAR ASSENTAR
 **RETENÇêO (miolo)** — a lacuna é "por que essa poeira nunca baixa": aberta no gancho e fechada quando aparece que nem as empresas concordam sobre o que é AGI.
 **ENGAJAMENTO** — Comenta há quanto tempo você adia aprender IA esperando a hora certa.
-**CTA (fecho)** — ENTRE AGORA NO INEMA.CLUB
+**CTA (fecho)** — ENTRE AGORA NO ARCKHÉ AI
 
 ### IMAGENS
 IMAGEM 1 — "O erro dos quarenta e poucos" [ATENÇêO]
@@ -36,7 +36,7 @@ Worn hands of an experienced professional resting on a scratched workbench cover
 IMAGEM 3 — "vem aí uma IA geral que faria tudo"
 headline: DIZEM QUE VEM | UMA QUE FAZ TUDO
 hook: Prometeram uma máquina que {resolve o que ninguém ensinou}
-An empty modern office floor with every desk cleared and chairs neatly pushed in, late afternoon light, wide cinematic still, no people
+An empty modern office floor with every desk cleared and chairs neatly pushed in, late afternoon light, wide cARCKHÉtic still, no people
 
 IMAGEM 4 — "melhor esperar a poeira baixar"
 headline: ESPERAR A POEIRA | BAIXAR
@@ -58,10 +58,10 @@ headline: QUEM RESOLVE | OU QUEM É RESOLVIDO
 hook: Experiência mais ferramenta vira {a combinaçêo que ninguém copia}
 A middle-aged professional at a laptop in a workshop office, sleeves rolled up, absorbed in work, warm practical light, documentary photography, no screen content visible
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: NêO ESPERE ASSENTAR | COMECE SUJO
 hook: Aprender atrasado é {o único jeito de ficar pra trás}
-A middle-aged person walking into a workshop at sunrise carrying a laptop bag and a thermos, seen from behind, cinematic still
+A middle-aged person walking into a workshop at sunrise carrying a laptop bag and a thermos, seen from behind, cARCKHÉtic still
 
 ### ESTRUTURA
-Dor (adiar aprender esperando a tecnologia assentar) → possibilidade (somar experiência à IA de hoje) → demonstraçêo (ninguém concorda sobre o que é ou quando chega a AGI) → nome da coisa (experiência como vantagem, nêo como peso) → CTA gratuito (trilha de IA do seu perfil no inema.club) → frase-regra final.
+Dor (adiar aprender esperando a tecnologia assentar) → possibilidade (somar experiência à IA de hoje) → demonstraçêo (ninguém concorda sobre o que é ou quando chega a AGI) → nome da coisa (experiência como vantagem, nêo como peso) → CTA gratuito (trilha de IA do seu perfil no ARCKHÉ AI) → frase-regra final.

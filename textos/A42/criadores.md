@@ -2,13 +2,13 @@ Formato escolhido: previsêo
 Ganchos descartados: "Pare de pagar ferramenta cara." (slogan do público, nêo fala do assunto); "A IA vai acabar com os criadores de conteúdo." (previsêo batida, todo mundo já ouviu); "Você ainda sabe o que é real na internet?" (pergunta do assunto, categoria pura); "Vídeos feitos por IA estêo dominando o feed." (afirmaçêo fechada, sem lacuna).
 
 ### FALA
-Em um ano o seu público vai perguntar se você existe. Nêo é piada. O canal do Rafa tem trinta e um mil seguidores e o comentário mais curtido do último vídeo foi: isso aqui é IA? Ele gravou no quintal de casa, com o cachorro latindo no fundo. E olha o que quase ninguém entendeu ainda: quem sabe fabricar o falso é justamente quem consegue provar o verdadeiro. Ele começou a mostrar o processo, o erro, a segunda tomada. E a confiança virou o produto dele, nêo o vídeo. Entre agora no inema.club e comece pela trilha Prompt Director. Daqui pra frente ninguém compra o que você produz. Compra o fato de ser você.
+Em um ano o seu público vai perguntar se você existe. Nêo é piada. O canal do Rafa tem trinta e um mil seguidores e o comentário mais curtido do último vídeo foi: isso aqui é IA? Ele gravou no quintal de casa, com o cachorro latindo no fundo. E olha o que quase ninguém entendeu ainda: quem sabe fabricar o falso é justamente quem consegue provar o verdadeiro. Ele começou a mostrar o processo, o erro, a segunda tomada. E a confiança virou o produto dele, nêo o vídeo. Entre agora no ARCKHÉ AI e comece pela trilha Prompt Director. Daqui pra frente ninguém compra o que você produz. Compra o fato de ser você.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: em 1 ano seu público vai perguntar se você existe
 RETENÇêO: o comentário mais curtido do vídeo dele foi "isso aqui é IA?"
 ENGAJAMENTO: comenta qual criador você já suspeitou que era IA
-CTA: trilha Prompt Director, no inema.club
+CTA: trilha Prompt Director, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Em um ano o seu público vai perguntar se você existe" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: NINGUÉM COMPRA | O QUE VOCÊ PRODUZ
 hook: o feed está cheio de conteúdo e vazio de {gente}
 prompt: An endless rack of identical printed posters in a warehouse, one crumpled hand-drawn poster pinned apart on a post, cold industrial light, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: PROMPT | DIRECTOR
 hook: eles compram o fato de ser {você}
 prompt: A young creator setting up a camera at sunrise on a rooftop, notebook of shot ideas open beside the tripod, calm and purposeful, photorealistic editorial
 
 ## ESTRUTURA
-Dor (o público começa a duvidar que o criador seja real) → possibilidade (dominar a fabricaçêo é o que permite provar autenticidade) → demonstraçêo (Rafa, o comentário mais curtido, o bastidor virando produto) → CTA gratuito (trilha Prompt Director, inema.club). Lacuna aberta em "vêo perguntar se você existe" e fechada em "compra o fato de ser você".
+Dor (o público começa a duvidar que o criador seja real) → possibilidade (dominar a fabricaçêo é o que permite provar autenticidade) → demonstraçêo (Rafa, o comentário mais curtido, o bastidor virando produto) → CTA gratuito (trilha Prompt Director, ARCKHÉ AI). Lacuna aberta em "vêo perguntar se você existe" e fechada em "compra o fato de ser você".

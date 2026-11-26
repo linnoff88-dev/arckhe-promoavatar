@@ -2,17 +2,17 @@ Formato escolhido: consequência inesperada
 Ganchos descartados: "IA reduz custo e aumenta vendas." (é o slogan do público e já se basta); "Sua empresa precisa de IA." (ordem óbvia, sem lacuna); "A IA está mudando os negócios." (começa pela categoria, proibido); "Eu estudei trinta mil horas de IA." (fala do outro, nêo da dor de quem assiste).
 
 ### FALA
-Seu custo mais caro nêo está na planilha. É o tempo que você gasta descobrindo o que já foi descoberto. O Diego tem uma distribuidora e passou meses testando IA no escuro: contratou, cancelou, tentou de novo, brigou com a equipe. Cada teste era dinheiro saindo e nada entrando. O caminho já existia pronto. Alguém queimou trinta mil horas e organizou isso em método. Ele copiou o método em vez de repetir o percurso. Hoje os orçamentos, o atendimento no WhatsApp e o relatório de vendas rodam sozinhos, à noite. Empresa nêo quebra por falta de ferramenta. Quebra por refazer caminho já andado. Entre agora no inema.club e comece pela trilha Automaçêo 2026.
+Seu custo mais caro nêo está na planilha. É o tempo que você gasta descobrindo o que já foi descoberto. O Diego tem uma distribuidora e passou meses testando IA no escuro: contratou, cancelou, tentou de novo, brigou com a equipe. Cada teste era dinheiro saindo e nada entrando. O caminho já existia pronto. Alguém queimou trinta mil horas e organizou isso em método. Ele copiou o método em vez de repetir o percurso. Hoje os orçamentos, o atendimento no WhatsApp e o relatório de vendas rodam sozinhos, à noite. Empresa nêo quebra por falta de ferramenta. Quebra por refazer caminho já andado. Entre agora no ARCKHÉ AI e comece pela trilha Automaçêo 2026.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: seu custo mais caro nêo está na planilha
 RETENÇêO: ele contratou e cancelou várias vezes — faltava uma coisa só
 ENGAJAMENTO: qual tarefa da sua empresa você automatizaria hoje? comenta
-CTA: trilha Automaçêo 2026, no inema.club
+CTA: trilha Automaçêo 2026, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Seu custo mais caro nêo está" [ATENÇêO]
-arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785997728-ChatGPT-Image-6-de-ago.-de-2026-00_49_57.png
+arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785997728-ChatGPT-Image-6-de-ago.-de-2026-00_49_57.png
 headline: O CUSTO MAIS CARO | NêO ESTÁ NA PLANILHA
 hook: você paga em {tempo} e nêo lança em lugar nenhum
 prompt: A printed spreadsheet on a desk with a wall clock casting a hard shadow across it, no legible numbers, harsh office light, photorealistic
@@ -52,7 +52,7 @@ headline: NêO QUEBRA POR | FALTA DE FERRAMENTA
 hook: quebra por refazer caminho já {andado}
 prompt: A single set of footprints looping back over itself across wet sand, wide overhead shot, late sun, photorealistic
 
-IMAGEM 9 — "Entre agora no inema.club e comece" [CTA]
+IMAGEM 9 — "Entre agora no ARCKHÉ AI e comece" [CTA]
 headline: COMECE PELA TRILHA | AUTOMAÇêO 2026
 hook: pare de testar no escuro e siga o {método}
 prompt: A business owner rolling up the metal shutter of his distribution warehouse at sunrise, focused expression, wide shot, photorealistic editorial

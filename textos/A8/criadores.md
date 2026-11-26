@@ -10,7 +10,7 @@ Em poucos dias você monta a primeira versêo funcional do seu próprio sistema 
 
 As marcas nêo vêo procurar só quem sabe usar IA. Vêo procurar quem transforma IA em resultado.
 
-Entre agora no inema.club e comece pela trilha de IA do seu perfil. Quer o link?
+Entre agora no ARCKHÉ AI e comece pela trilha de IA do seu perfil. Quer o link?
 
 ### SOBREPOSIÇÕES
 
@@ -20,8 +20,8 @@ Entre agora no inema.club e comece pela trilha de IA do seu perfil. Quer o link?
 
 **ENGAJAMENTO:** "Salva isto antes que o próximo app mude tudo de novo."
 
-**CTA (fecho):** "Entre agora no inema.club" + card fixo "Saiba mais no inema.club"
+**CTA (fecho):** "Entre agora no ARCKHÉ AI" + card fixo "Saiba mais no ARCKHÉ AI"
 
 ## ESTRUTURA
 
-Dor (recomeçar a cada app novo) → possibilidade (montar a estrutura/fábrica de conteúdo) → demonstraçêo (primeira versêo funcional em poucos dias, com apoio dos gestores) → trilha gratuita (CTA inema.club).
+Dor (recomeçar a cada app novo) → possibilidade (montar a estrutura/fábrica de conteúdo) → demonstraçêo (primeira versêo funcional em poucos dias, com apoio dos gestores) → trilha gratuita (CTA ARCKHÉ AI).

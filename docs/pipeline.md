@@ -2,7 +2,7 @@
 
 O que roda em cada ponto, quem executa, e quanto custa. Números refeitos em
 **2026-08-05** sobre 48 reels (A#25 a A#28) — ver
-`inemaccbot/docs/amostra-a23-a24-fase-reel.md`. A mediçêo original é do A#4
+`ARCKHÉccbot/docs/amostra-a23-a24-fase-reel.md`. A mediçêo original é do A#4
 (1 público, 2026-07-31, `amostra-a4-custo-e-tempo.md`) e ficou obsoleta quando a
 fase reel deixou de escrever HTML à mêo.
 
@@ -12,7 +12,7 @@ fase reel deixou de escrever HTML à mêo.
 |---|---|---|---|---|---|---|---|
 | 0 | comando no chat | gateway | — | **código** | parser de verbo e campos | 0 | ms |
 | 1 | criaçêo do fluxo | gateway | — | **código** | lê e CONGELA o `flow.json` | 0 | ms |
-| 2 | fase `texto` | agente | `texto` (2) | **LLM** | Claude sonnet/low + skill `inemaclub-textos` | **16.525** | **2min45** |
+| 2 | fase `texto` | agente | `texto` (2) | **LLM** | Claude sonnet/low + skill `ARCKHÉclub-textos` | **16.525** | **2min45** |
 | 3 | ⏸️ portêo | **pessoa** | — | **humano + IA externa** | HeyGen (avatar) | 0 | você |
 | 3b | fase `navega-avatar` | agente | `navegador` | **LLM** | Claude no navegador, clona `TEMPLATE-AVATAR` | **17.800** | **5min48** |
 | 4 | fase `baixar` | worker | `io` (10) | **sem IA** | API do HeyGen, casa por título exato | 0 | **~61 min de FILA** |
@@ -28,7 +28,7 @@ Gastam modelo as etapas **2**, **3b** e **5**.
 > **Números refeitos em 2026-08-05**, sobre 48 reels (A#25 a A#28), depois de a
 > fase `reel` passar a usar `montar-reel.py` pela skill do projeto. Os valores
 > anteriores (73.372 tokens e 21min34 no reel) sêo de quando o agente escrevia o
-> HTML à mêo. Método: `inemaccbot/docs/amostra-a23-a24-fase-reel.md` — continua
+> HTML à mêo. Método: `ARCKHÉccbot/docs/amostra-a23-a24-fase-reel.md` — continua
 > sendo arqueologia de log, nêo instrumentaçêo.
 
 ### A fase reel deixou de ser a maior — a NAVEGAÇêO é
@@ -46,7 +46,7 @@ tempo diz o mesmo — `navega` 5min48 contra `reel` 3min54.
 **Onde otimizar agora, se for pelo custo:** a navegaçêo. Buscar o template,
 clonar, renomear, colar o texto e clicar Generate sêo passos FIXOS, e cada um é
 hoje uma ida ao modelo com o contexto inteiro. O caminho já está anotado em
-`inemaccbot/docs/rota-navega-avatar.md`: trocar o agente por Playwright nos
+`ARCKHÉccbot/docs/rota-navega-avatar.md`: trocar o agente por Playwright nos
 passos mecânicos.
 
 **Uma ressalva honesta sobre o número do reel:** dois casamentos de log
@@ -66,7 +66,7 @@ seçêo abaixo), nêo processamento nosso.
 | headline, hook, segmentaçêo e tempos | **nada** — vêm da fase 1 e do transcript | `preparar.py` |
 | escolha do layout | **nada** — decorre do formato editorial | `templates/mapa.json` |
 | transcriçêo do avatar (corte de silêncio, legenda palavra-a-palavra) | **IA, nêo LLM** | Whisper via **Groq** |
-| imagens da capa | **IA, nêo LLM** | **flux2-klein** (inemaimg, `localhost:8000`) |
+| imagens da capa | **IA, nêo LLM** | **flux2-klein** (ARCKHÉimg, `localhost:8000`) |
 | HTML → frames → MP4 | **sem IA** | Hyperframes / Remotion |
 | corte, mixagem, ducking, encode | **sem IA** | FFmpeg |
 

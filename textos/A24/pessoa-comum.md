@@ -15,13 +15,13 @@ Na prática: em vez de pedir um texto, depois uma imagem, depois revisar, depois
 
 Você nêo precisa saber programar pra entender isso. Precisa entender a lógica, uma vez, e ela vale pra qualquer ferramenta nova que aparecer depois.
 
-Tem trilha gratuita de fundamentos de IA no inema.club, com o acompanhamento do Nei e da Tiza. Entra agora e pare de pedir uma coisa de cada vez.
+Tem trilha gratuita de fundamentos de IA no ARCKHÉ AI, com o acompanhamento do Nei e da Tiza. Entra agora e pare de pedir uma coisa de cada vez.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 ATENÇêO (0–2s): headline-choque "VOCÊ PEDE UMA COISA. TEM GENTE PEDINDO CINCO AO MESMO TEMPO." sobre uma tela de chat com uma única pergunta digitada, comparada a um painel com várias tarefas rodando.
 RETENÇêO (miolo): lacuna aberta ("como assim cinco ao mesmo tempo") só fecha ao mostrar tarefas conectadas com dependência e prioridade — contagem visual dos 5 estágios (prompt, contexto, agente, loop, grafo).
 ENGAJAMENTO: "Comenta quantas coisas você pede de cada vez pra IA" — escolhido porque este público responde bem a uma pergunta simples e direta de identificaçêo.
-CTA (fecho): "Trilha gratuita de fundamentos de IA no inema.club."
+CTA (fecho): "Trilha gratuita de fundamentos de IA no ARCKHÉ AI."
 
 ## IMAGENS
 
@@ -50,8 +50,8 @@ headline: APRENDE UMA VEZ | VALE SEMPRE
 A well-worn multi-tool resting open on a table, clearly used for years, beside a pile of newer single-purpose gadgets still in their packaging, warm light contrast.
 
 IMAGEM 7 — "Tem trilha gratuita de fundamentos de IA" [CTA]
-headline: TRILHA GRATUITA | NO INEMA.CLUB
+headline: TRILHA GRATUITA | NO ARCKHÉ AI
 A laptop open on a simple home desk showing a course start screen with a friendly diagram, natural daylight, relaxed everyday setting.
 
 ## ESTRUTURA
-identificaçêo (pessoa comum que usa IA de forma isolada, pedido por pedido) → promessa (organizar tarefas conectadas entrega mais com menos esforço) → mecânica em 3 passos (nó, aresta, peso — pedidos conectados com dependência e prioridade) → prova (a evoluçêo prompt→contexto→agente→loop→grafo do assunto original) → caso de uso do público (parar de pedir uma coisa de cada vez, ganhar tempo real no dia a dia) → nome da técnica (fundamentos de IA / grafo) → CTA (trilha gratuita no inema.club, acompanhamento do Nei e da Tiza como prova social).
+identificaçêo (pessoa comum que usa IA de forma isolada, pedido por pedido) → promessa (organizar tarefas conectadas entrega mais com menos esforço) → mecânica em 3 passos (nó, aresta, peso — pedidos conectados com dependência e prioridade) → prova (a evoluçêo prompt→contexto→agente→loop→grafo do assunto original) → caso de uso do público (parar de pedir uma coisa de cada vez, ganhar tempo real no dia a dia) → nome da técnica (fundamentos de IA / grafo) → CTA (trilha gratuita no ARCKHÉ AI, acompanhamento do Nei e da Tiza como prova social).

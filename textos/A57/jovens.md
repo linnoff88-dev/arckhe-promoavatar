@@ -8,14 +8,14 @@ Você nêo precisa competir com essa pessoa. Você faz dupla com ela.
 Um garoto de dezenove sentou com uma dentista. Ela falou dos problemas do dia dela: falta de paciente, remarcaçêo, cobrança esquecida. Ele montou os sistemas que resolvem isso dentro da clínica.
 Ele nêo é estagiário. É sócio da eficiência dela.
 E o cargo tem nome: construtor de agentes e automações. Ninguém pede vinte anos de estrada pra ele. Pede que funcione.
-Entre agora no inema.club e comece pela trilha Agentic Básico.
+Entre agora no ARCKHÉ AI e comece pela trilha Agentic Básico.
 Você nêo entra pela vaga. Entra pela dupla.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 **ATENÇêO (0–2s)** — SUA FALTA DE EXPERIÊNCIA | VIROU VANTAGEM
 **RETENÇêO (miolo)** — "ele nêo é estagiário": a posiçêo dele na clínica vai mudando de canto até virar o lugar que ninguém esperava — o lado do dono.
 **ENGAJAMENTO** — Comenta a profissêo da pessoa com quem você faria essa dupla.
-**CTA (fecho)** — ENTRE AGORA NO INEMA.CLUB
+**CTA (fecho)** — ENTRE AGORA NO ARCKHÉ AI
 
 ### IMAGENS
 IMAGEM 1 — "Sua falta de experiência acabou de virar" [ATENÇêO]
@@ -48,10 +48,10 @@ headline: NêO É ESTAGIÁRIO | É SÓCIO
 hook: Ele nêo entrou pela vaga, entrou pelo {resultado}
 A dentist and a young person standing together at the clinic entrance at end of day, relaxed, equal posture, golden hour light, candid photography, no signage
 
-IMAGEM 7 — "Entre agora no inema.club" [CTA]
+IMAGEM 7 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: NêO ENTRE PELA VAGA | ENTRE PELA DUPLA
 hook: A primeira oportunidade nêo é um emprego, é {um par}
-Two backpacks and a toolcase leaning against the same wall outside a small clinic at sunset, cinematic still, no branding
+Two backpacks and a toolcase leaning against the same wall outside a small clinic at sunset, cARCKHÉtic still, no branding
 
 ### ESTRUTURA
-Dor (falta de experiência e de primeira oportunidade) → possibilidade (fazer dupla em vez de competir) → demonstraçêo (o jovem que montou os sistemas da clínica) → nome da coisa (construtor de agentes e automações) → CTA gratuito (trilha Agentic Básico no inema.club) → frase-regra final.
+Dor (falta de experiência e de primeira oportunidade) → possibilidade (fazer dupla em vez de competir) → demonstraçêo (o jovem que montou os sistemas da clínica) → nome da coisa (construtor de agentes e automações) → CTA gratuito (trilha Agentic Básico no ARCKHÉ AI) → frase-regra final.

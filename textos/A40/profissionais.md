@@ -2,13 +2,13 @@ Formato escolhido: pergunta incômoda
 Ganchos descartados: "Nêo abandone sua profissêo." (slogan do público, fecha em si); "A IA vai acabar com sua área." (medo fabricado, contradiz a tese); "Imagem nêo é mais prova." (tese, nêo gancho); "Você está atrasado." (ataque sem lacuna).
 
 ### FALA
-Quem responde se aquele documento é verdadeiro? Você. A Renata é advogada e recebeu de um cliente uma foto que resolvia o caso. Boa demais. Ela levou duas horas pra descobrir que a cena nêo tinha acontecido, e essas duas horas quase custaram a credibilidade dela num processo. Perceba onde está a mudança: nêo é a IA fazendo o seu trabalho. É a IA criando um material que passa pela sua mesa e a responsabilidade continuando sua. Advogado, contador, perito, médico, jornalista: todos viraram, sem pedir, a última linha de checagem. E só checa bem quem sabe como aquilo é produzido. Entre agora no inema.club e comece pela trilha FEP, Engenharia de Prompts. Sua assinatura vale o que vale a sua verificaçêo.
+Quem responde se aquele documento é verdadeiro? Você. A Renata é advogada e recebeu de um cliente uma foto que resolvia o caso. Boa demais. Ela levou duas horas pra descobrir que a cena nêo tinha acontecido, e essas duas horas quase custaram a credibilidade dela num processo. Perceba onde está a mudança: nêo é a IA fazendo o seu trabalho. É a IA criando um material que passa pela sua mesa e a responsabilidade continuando sua. Advogado, contador, perito, médico, jornalista: todos viraram, sem pedir, a última linha de checagem. E só checa bem quem sabe como aquilo é produzido. Entre agora no ARCKHÉ AI e comece pela trilha FEP, Engenharia de Prompts. Sua assinatura vale o que vale a sua verificaçêo.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: quem responde se aquele documento é verdadeiro? você
 RETENÇêO: as duas horas que quase custaram a credibilidade dela
 ENGAJAMENTO: comenta se já chegou na sua mesa algo que você suspeitou ser gerado
-CTA: trilha FEP — Engenharia de Prompts, no inema.club
+CTA: trilha FEP — Engenharia de Prompts, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Quem responde se aquele documento é verdadeiro? Você." [ATENÇêO]
@@ -46,10 +46,10 @@ headline: SÓ CHECA BEM | QUEM SABE FAZER
 hook: você nêo verifica o que nêo sabe {construir}
 prompt: A professional woman at her desk building a test version of a document layout on a laptop, notes beside her, evening office light, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: ENGENHARIA | DE PROMPTS
 hook: sua assinatura vale o que vale sua {verificaçêo}
 prompt: A Brazilian professional woman opening a laptop at her office desk early in the morning, coffee and files beside it, composed expression, photorealistic editorial
 
 ## ESTRUTURA
-Dor (material sintético chega na mesa e a responsabilidade é do profissional) → possibilidade (saber produzir é o que permite verificar) → demonstraçêo (Renata, a foto boa demais, as duas horas) → CTA gratuito (trilha FEP — Engenharia de Prompts, inema.club). Lacuna aberta em "quem responde? você" e fechada em "sua assinatura vale o que vale sua verificaçêo".
+Dor (material sintético chega na mesa e a responsabilidade é do profissional) → possibilidade (saber produzir é o que permite verificar) → demonstraçêo (Renata, a foto boa demais, as duas horas) → CTA gratuito (trilha FEP — Engenharia de Prompts, ARCKHÉ AI). Lacuna aberta em "quem responde? você" e fechada em "sua assinatura vale o que vale sua verificaçêo".

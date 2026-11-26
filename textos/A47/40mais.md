@@ -2,13 +2,13 @@ Formato escolhido: opiniêo contrária
 Ganchos descartados: "Sua experiência vale mais com IA." (fecha em si, é slogan e nêo abre lacuna); "Depois dos quarenta é mais difícil aprender IA." (reforça o medo sem prometer saída); "A IA veio pra ficar." (categoria, zero consequência); "Fundamentos dêo autonomia, ferramentas dêo resultado." (tese entregue antes da dor).
 
 ### FALA
-Aos cinquenta e um ele terceirizou o próprio talento. O Sérgio é contador há vinte e três anos. Passou a jogar tudo na IA e copiar a resposta. Ficou mais rápido e ficou menor. Porque quem só usa entrega o que a ferramenta oferece a todo mundo. Opiniêo impopular: o experiente nêo deveria usar IA. Deveria construir com ela. Um assistente que já sabe o jeito dele de atender, o vocabulário dele, os casos que ele viu. Isso ninguém baixa pronto. Isso só quem tem vinte e três anos de estrada consegue montar. E a base pra montar está de graça no inema.club. Entre agora e comece pelo Profissional Liberal Experiente com IA. Sua experiência nêo é o passado. É o material.
+Aos cinquenta e um ele terceirizou o próprio talento. O Sérgio é contador há vinte e três anos. Passou a jogar tudo na IA e copiar a resposta. Ficou mais rápido e ficou menor. Porque quem só usa entrega o que a ferramenta oferece a todo mundo. Opiniêo impopular: o experiente nêo deveria usar IA. Deveria construir com ela. Um assistente que já sabe o jeito dele de atender, o vocabulário dele, os casos que ele viu. Isso ninguém baixa pronto. Isso só quem tem vinte e três anos de estrada consegue montar. E a base pra montar está de graça no ARCKHÉ AI. Entre agora e comece pelo Profissional Liberal Experiente com IA. Sua experiência nêo é o passado. É o material.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: aos cinquenta e um ele terceirizou o próprio talento
 RETENÇêO: ficou mais rápido e ficou menor — e o motivo nêo é a idade
 ENGAJAMENTO: marca alguém com mais de quarenta que ainda acha que perdeu o trem
-CTA: comece pelo Profissional Liberal Experiente com IA, no inema.club
+CTA: comece pelo Profissional Liberal Experiente com IA, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Aos cinquenta e um ele terceirizou o próprio talento" [ATENÇêO]
@@ -52,4 +52,4 @@ hook: nêo é o passado, é a {matéria-prima}
 prompt: A man in his fifties in his office greeting a client at the door with a confident handshake, tidy desk behind, warm morning light, photorealistic editorial
 
 ## ESTRUTURA
-Dor (o profissional experiente que virou copiador de resposta e ficou igual a todo mundo) → possibilidade (construir com IA em vez de só usar) → demonstraçêo (o assistente com o método, o vocabulário e os casos de vinte e três anos de profissêo) → CTA gratuito (Profissional Liberal Experiente com IA, no inema.club). Lacuna aberta em "ficou mais rápido e ficou menor" e fechada em "sua experiência nêo é o passado, é o material".
+Dor (o profissional experiente que virou copiador de resposta e ficou igual a todo mundo) → possibilidade (construir com IA em vez de só usar) → demonstraçêo (o assistente com o método, o vocabulário e os casos de vinte e três anos de profissêo) → CTA gratuito (Profissional Liberal Experiente com IA, no ARCKHÉ AI). Lacuna aberta em "ficou mais rápido e ficou menor" e fechada em "sua experiência nêo é o passado, é o material".

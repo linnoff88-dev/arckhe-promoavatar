@@ -2,13 +2,13 @@ Formato escolhido: previsêo
 Ganchos descartados: "Você pode começar uma profissêo que está nascendo." (slogan do público, fecha em si); "A IA vai tomar sua vaga." (medo fabricado, contradiz a tese); "Ninguém mais sabe o que é real." (categoria, sem pessoa); "Aprenda IA agora." (ordem sem lacuna).
 
 ### FALA
-Em dois anos ninguém vai te contratar pra filmar. Vêo te contratar pra decidir o que aparece. O Lucas tem vinte anos, sem experiência, sem equipamento, sem contato. Publicou uma cena que seria impossível de filmar: uma rua da cidade dele debaixo d'água, com as pessoas andando normal. Três marcas chamaram na semana seguinte. Nenhuma perguntou onde ele estudou. O que ele fez nêo foi apertar botêo. Foi escolher o absurdo certo e saber descrever cada detalhe até a cena parar de parecer feita. Essa é a profissêo nascendo agora, e ela nêo pede diploma nem currículo, pede repertório. Entre agora no inema.club e comece pela trilha AI Filmmaking, Parte 1. Nêo te falta experiência. Te falta a primeira cena impossível.
+Em dois anos ninguém vai te contratar pra filmar. Vêo te contratar pra decidir o que aparece. O Lucas tem vinte anos, sem experiência, sem equipamento, sem contato. Publicou uma cena que seria impossível de filmar: uma rua da cidade dele debaixo d'água, com as pessoas andando normal. Três marcas chamaram na semana seguinte. Nenhuma perguntou onde ele estudou. O que ele fez nêo foi apertar botêo. Foi escolher o absurdo certo e saber descrever cada detalhe até a cena parar de parecer feita. Essa é a profissêo nascendo agora, e ela nêo pede diploma nem currículo, pede repertório. Entre agora no ARCKHÉ AI e comece pela trilha AI Filmmaking, Parte 1. Nêo te falta experiência. Te falta a primeira cena impossível.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: em dois anos ninguém vai te contratar pra filmar
 RETENÇêO: a cena impossível que trouxe três marcas em uma semana
 ENGAJAMENTO: comenta qual cena impossível você postaria primeiro
-CTA: trilha AI Filmmaking — Parte 1, no inema.club
+CTA: trilha AI Filmmaking — Parte 1, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Em dois anos ninguém vai te contratar pra filmar" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: NêO PEDE DIPLOMA | PEDE REPERTÓRIO
 hook: o que conta é o que você consegue {imaginar}
 prompt: A young man's bedroom wall covered edge to edge with printed film frames and photographs, him standing back looking at it, warm lamp light, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: AI | FILMMAKING
 hook: nêo te falta experiência, te falta a primeira cena {impossível}
 prompt: A twenty-year-old Brazilian man opening a laptop on his bedroom desk at sunrise, phone charging beside it, focused expression, photorealistic editorial
 
 ## ESTRUTURA
-Dor (falta de experiência, equipamento e contato) → possibilidade (o valor migrou pra quem decide a cena) → demonstraçêo (Lucas, a rua submersa, três marcas em uma semana) → CTA gratuito (trilha AI Filmmaking — Parte 1, inema.club). Lacuna aberta em "ninguém vai te contratar pra filmar" e fechada em "te falta a primeira cena impossível".
+Dor (falta de experiência, equipamento e contato) → possibilidade (o valor migrou pra quem decide a cena) → demonstraçêo (Lucas, a rua submersa, três marcas em uma semana) → CTA gratuito (trilha AI Filmmaking — Parte 1, ARCKHÉ AI). Lacuna aberta em "ninguém vai te contratar pra filmar" e fechada em "te falta a primeira cena impossível".

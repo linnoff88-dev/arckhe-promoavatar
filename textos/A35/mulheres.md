@@ -2,13 +2,13 @@ Formato escolhido: pergunta incômoda
 Ganchos descartados: "Use a IA para conquistar autonomia." (é o slogan do público, fecha em si); "Existem sete níveis de consciência." (categoria); "Você nêo tem tempo pra aprender IA." (verdade que desanima, nêo abre lacuna); "Mulheres estêo ficando pra trás na IA." (generaliza e culpa, nêo convida).
 
 ### FALA
-Quantas horas do seu dia a IA já poderia estar segurando? Se você nêo sabe responder, você está no nível um: o de quem nem sabe que tem um problema. A Fernanda, trinta e cinco anos, dois filhos, usava IA pra escrever legenda bonitinha. Achava que já estava usando. Estava no primeiro degrau de sete. Quando entendeu o fundamento, montou algo que responde cliente, organiza agenda e fecha orçamento enquanto ela janta com a família. Ela nêo ganhou mais horas. Ela parou de gastar as que tinha. Entre agora no inema.club e comece pela trilha O Caminho Certo da IA. Autonomia começa quando você sabe em que degrau está.
+Quantas horas do seu dia a IA já poderia estar segurando? Se você nêo sabe responder, você está no nível um: o de quem nem sabe que tem um problema. A Fernanda, trinta e cinco anos, dois filhos, usava IA pra escrever legenda bonitinha. Achava que já estava usando. Estava no primeiro degrau de sete. Quando entendeu o fundamento, montou algo que responde cliente, organiza agenda e fecha orçamento enquanto ela janta com a família. Ela nêo ganhou mais horas. Ela parou de gastar as que tinha. Entre agora no ARCKHÉ AI e comece pela trilha O Caminho Certo da IA. Autonomia começa quando você sabe em que degrau está.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: quantas horas do seu dia a IA já poderia estar segurando?
 RETENÇêO: ela achava que já usava IA — estava no primeiro de sete degraus
 ENGAJAMENTO: comenta quantas horas por dia você perde no que a IA já faria
-CTA: trilha O Caminho Certo da IA, no inema.club
+CTA: trilha O Caminho Certo da IA, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Quantas horas do seu dia a IA já poderia estar segurando?" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: E ELA | JANTANDO EM CASA
 hook: a hora que voltou pra {mesa}
 prompt: A Brazilian family of four having dinner together at a small kitchen table, warm light, phones nowhere in sight, genuine relaxed atmosphere, photorealistic editorial
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: O CAMINHO | CERTO DA IA
 hook: autonomia começa no {degrau} que você enxerga
 prompt: A woman's hand on a stair handrail with morning sunlight falling from the top of the staircase, photorealistic
 
 ## ESTRUTURA
-Dor (dia consumido por tarefas que a IA já faria) → possibilidade (sair do nível um) → demonstraçêo (a Fernanda, atendimento e agenda rodando enquanto ela janta) → CTA gratuito (trilha O Caminho Certo da IA, inema.club). Lacuna aberta na pergunta inicial e fechada em "ela parou de gastar as horas que tinha".
+Dor (dia consumido por tarefas que a IA já faria) → possibilidade (sair do nível um) → demonstraçêo (a Fernanda, atendimento e agenda rodando enquanto ela janta) → CTA gratuito (trilha O Caminho Certo da IA, ARCKHÉ AI). Lacuna aberta na pergunta inicial e fechada em "ela parou de gastar as horas que tinha".

@@ -6,11 +6,11 @@ Você já entende de tecnologia. O problema é ficar só testando ferramenta nov
 
 Quem sai na frente nêo é quem usa a IA — é quem constrói e lidera essa transformaçêo dentro da empresa.
 
-No INEMA PRO e na Comunidade VIP, com acompanhamento dos gestores da comunidade, você vai além dos chatbots e se qualifica pra liderar isso de verdade.
+No ARCKHÉ PRO e na Comunidade VIP, com acompanhamento dos gestores da comunidade, você vai além dos chatbots e se qualifica pra liderar isso de verdade.
 
-Depois, leva sua equipe técnica pra começar de graça no INEMA.club.
+Depois, leva sua equipe técnica pra começar de graça no ARCKHÉ AI.
 
-Entre agora no INEMA PRO e construa a transformaçêo, nêo só teste ela.
+Entre agora no ARCKHÉ PRO e construa a transformaçêo, nêo só teste ela.
 
 ### SOBREPOSIÇÕES DE TELA
 
@@ -24,7 +24,7 @@ Virada: "quem sai na frente nêo é quem usa a IA — é quem constrói e lidera
 "Comenta: você já construiu um agente de IA de verdade?"
 
 #### CTA (fecho)
-"Entre agora no INEMA PRO."
+"Entre agora no ARCKHÉ PRO."
 
 ### ESTRUTURA
 

@@ -7,14 +7,14 @@ Você sabe quem entendeu e quem decorou. A nota nêo sabe.
 Pensa numa loja de portas anunciando. Chegava enxurrada de pedido de orçamento e quase nenhuma venda. Estavam medindo quem levantava a mêo, nêo quem fechava.
 Mudaram uma coisa só: passaram a devolver pro anúncio quem comprou, e nêo quem perguntou. Mesma verba. Outro tipo de gente entrando na loja.
 Sala de aula é igual. Dá pra montar com IA um acompanhamento que mostra quem realmente aprendeu, aluno por aluno, sem você corrigir cem provas.
-Entre agora no inema.club e comece pela trilha Prof2030.
+Entre agora no ARCKHÉ AI e comece pela trilha Prof2030.
 Quem mede presença colhe presença.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 **ATENÇêO (0–2s)** — PASSOU DE ANO | SEM APRENDER
 **RETENÇêO (miolo)** — "mudaram UMA coisa só": a lista de quem levantou a mêo aparece longa, a de quem fechou aparece curta — e só a curta ensina o sistema.
 **ENGAJAMENTO** — Comenta: nota mede aprendizado ou mede presença?
-**CTA (fecho)** — ENTRE AGORA NO INEMA.CLUB
+**CTA (fecho)** — ENTRE AGORA NO ARCKHÉ AI
 
 ### IMAGENS
 IMAGEM 1 — "Sua turma passou de ano" [ATENÇêO]
@@ -52,10 +52,10 @@ headline: ALUNO POR | ALUNO
 hook: Sem corrigir cem provas para saber {quem entendeu}
 A teacher seated at a kitchen table at night with a laptop and a single notebook, no towering pile of papers, warm lamp light, candid photography, no screen content
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: COMECE POR | PROF2030
 hook: O professor que mede aprendizado vira {insubstituível}
-An empty classroom in early morning with sunlight across the board and a laptop open on the teacher's desk, cinematic still, board blank, no writing
+An empty classroom in early morning with sunlight across the board and a laptop open on the teacher's desk, cARCKHÉtic still, board blank, no writing
 
 ### ESTRUTURA
-Dor (aprovar nêo é aprender, e a nota nêo distingue) → possibilidade (dá pra acompanhar quem aprendeu de verdade) → demonstraçêo (a loja de portas que passou a medir quem comprou) → nome da técnica (acompanhamento com IA, aluno por aluno) → CTA gratuito (trilha Prof2030 no inema.club) → frase-regra final.
+Dor (aprovar nêo é aprender, e a nota nêo distingue) → possibilidade (dá pra acompanhar quem aprendeu de verdade) → demonstraçêo (a loja de portas que passou a medir quem comprou) → nome da técnica (acompanhamento com IA, aluno por aluno) → CTA gratuito (trilha Prof2030 no ARCKHÉ AI) → frase-regra final.

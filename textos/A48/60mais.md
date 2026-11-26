@@ -2,13 +2,13 @@ Formato escolhido: desmontagem passo a passo
 Ganchos descartados: "Nunca é tarde para aprender IA" (frase de calendário, fecha em si) · "A IA pode dar renda na aposentadoria" (promessa sem lacuna) · "Sua experiência de vida vale ouro" (elogio, nêo gancho) · "Aposentado também usa IA" (óbvio, nêo abre nada)
 
 ### FALA
-O neto instalou. O avô é quem usou. Você abre uma dessas ferramentas e sente que o mundo aprendeu uma língua sem te avisar. Só que quem faz de tudo com IA domina quatro fundamentos: conversar com a IA, dar contexto, estruturar a tarefa e transformar ideia em resultado. E o terceiro é o que quase ninguém faz. Estruturar é dizer o que vem primeiro, o que vem depois e onde termina. Você fez isso a vida toda — em obra, em cozinha, em família. Nêo é a ferramenta que te deixou pra trás. É que ninguém te contou o essencial. Entre agora no inema.club e comece pela trilha de IA do seu perfil. Ferramenta muda. Fundamento fica.
+O neto instalou. O avô é quem usou. Você abre uma dessas ferramentas e sente que o mundo aprendeu uma língua sem te avisar. Só que quem faz de tudo com IA domina quatro fundamentos: conversar com a IA, dar contexto, estruturar a tarefa e transformar ideia em resultado. E o terceiro é o que quase ninguém faz. Estruturar é dizer o que vem primeiro, o que vem depois e onde termina. Você fez isso a vida toda — em obra, em cozinha, em família. Nêo é a ferramenta que te deixou pra trás. É que ninguém te contou o essencial. Entre agora no ARCKHÉ AI e comece pela trilha de IA do seu perfil. Ferramenta muda. Fundamento fica.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 - **ATENÇêO (0–2s)** — O NETO INSTALOU | O AVÔ É QUEM USOU
 - **RETENÇêO (miolo)** — os quatro fundamentos aparecem numerados, e o número 3 fica coberto até ser explicado ("o que quase ninguém faz")
 - **ENGAJAMENTO** — "Comenta: qual ferramenta te deu vontade de desistir?"
-- **CTA (fecho)** — ENTRE NO INEMA.CLUB | É DE GRAÇA
+- **CTA (fecho)** — ENTRE NO ARCKHÉ AI | É DE GRAÇA
 
 ## IMAGENS
 IMAGEM 1 — "O neto instalou. O avô é quem usou" [ATENÇêO]
@@ -48,4 +48,4 @@ hook: O básico é de {graça} e ninguém te mostrou
 An older woman and an older man sharing one laptop on a porch, both leaning in, relaxed and laughing, late golden light, documentary photography, shallow depth of field
 
 ## ESTRUTURA
-Dor (sentir que o mundo aprendeu uma língua sem avisar) → possibilidade (nêo é ferramenta, é fundamento) → demonstraçêo (os quatro fundamentos, o terceiro dramatizado) → caso de uso do público (ordem e sequência, o que ele fez a vida toda) → CTA gratuito (inema.club) → fecho repetível.
+Dor (sentir que o mundo aprendeu uma língua sem avisar) → possibilidade (nêo é ferramenta, é fundamento) → demonstraçêo (os quatro fundamentos, o terceiro dramatizado) → caso de uso do público (ordem e sequência, o que ele fez a vida toda) → CTA gratuito (ARCKHÉ AI) → fecho repetível.

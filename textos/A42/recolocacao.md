@@ -2,13 +2,13 @@ Formato escolhido: o que ninguém te conta
 Ganchos descartados: "A IA pode ser o atalho do seu recomeço." (slogan do público, fecha em si); "O mercado mudou e você precisa se adaptar." (frase de coach, previsível); "Você ainda sabe o que é real na internet?" (pergunta do assunto, categoria); "Está difícil conseguir emprego." (verdade fechada, sem lacuna).
 
 ### FALA
-A vaga que ele passou três semanas perseguindo nêo existia. Anúncio, empresa, entrevista por vídeo, recrutadora sorridente. Tudo fabricado. O Marcelo tem quarenta e um anos, foi dispensado em janeiro, e ainda entregou documento e dados bancários. Ninguém te conta isso quando você está desempregado: o desespero é exatamente o que o golpe usa. Mas tem o outro lado, e é o que mudou o jogo dele. Ele foi entender como aqueles vídeos sêo feitos. E ao entender, descobriu o que as empresas estêo contratando pra fazer. Passou de candidato para quem sabe operar. Entre agora no inema.club e comece pela trilha O Caminho Certo da IA. O que quase te enganou é a mesma coisa que te recoloca.
+A vaga que ele passou três semanas perseguindo nêo existia. Anúncio, empresa, entrevista por vídeo, recrutadora sorridente. Tudo fabricado. O Marcelo tem quarenta e um anos, foi dispensado em janeiro, e ainda entregou documento e dados bancários. Ninguém te conta isso quando você está desempregado: o desespero é exatamente o que o golpe usa. Mas tem o outro lado, e é o que mudou o jogo dele. Ele foi entender como aqueles vídeos sêo feitos. E ao entender, descobriu o que as empresas estêo contratando pra fazer. Passou de candidato para quem sabe operar. Entre agora no ARCKHÉ AI e comece pela trilha O Caminho Certo da IA. O que quase te enganou é a mesma coisa que te recoloca.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: a vaga que ele perseguiu por 3 semanas nêo existia
 RETENÇêO: o desespero é exatamente o que o golpe usa — mas tem o outro lado
 ENGAJAMENTO: comenta se você já foi para uma entrevista que parecia estranha
-CTA: trilha O Caminho Certo da IA, no inema.club
+CTA: trilha O Caminho Certo da IA, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "A vaga que ele passou três semanas perseguindo nêo existia" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: DE CANDIDATO | A QUEM OPERA
 hook: parou de pedir vaga e passou a resolver {problema}
 prompt: A man in his forties standing beside a desk explaining something to two seated colleagues in a small office, confident posture, daylight, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: O CAMINHO | CERTO DA IA
 hook: o que quase te enganou é o que te {recoloca}
 prompt: A man in a plain shirt opening a laptop at a small home desk at sunrise, notebook and coffee beside it, steady and hopeful, photorealistic editorial
 
 ## ESTRUTURA
-Dor (desemprego, desespero e golpe fabricado por IA em cima disso) → possibilidade (entender a fabricaçêo vira habilidade contratável) → demonstraçêo (Marcelo, a vaga inexistente, a virada de candidato a operador) → CTA gratuito (trilha O Caminho Certo da IA, inema.club). Lacuna aberta em "o desespero é o que o golpe usa — mas tem o outro lado" e fechada em "o que quase te enganou é a mesma coisa que te recoloca".
+Dor (desemprego, desespero e golpe fabricado por IA em cima disso) → possibilidade (entender a fabricaçêo vira habilidade contratável) → demonstraçêo (Marcelo, a vaga inexistente, a virada de candidato a operador) → CTA gratuito (trilha O Caminho Certo da IA, ARCKHÉ AI). Lacuna aberta em "o desespero é o que o golpe usa — mas tem o outro lado" e fechada em "o que quase te enganou é a mesma coisa que te recoloca".

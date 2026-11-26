@@ -10,16 +10,16 @@ Roberto tem vinte anos de experiência e uma empresa de manutençêo predial.
 Mesmo assim, o telefone parou de tocar. Ele achou que era o mercado. Nêo era — quase ninguém achava a empresa dele no Google.
 Existe uma ferramenta gratuita que mostra isso: quantas vezes seu negócio apareceu na busca, o que digitaram, quantas clicaram.
 Chama Google Search Console.
-Foi assim que a gente descobriu, na comunidade, que muita gente buscava "inema clube" em vez de "inema club" — o nome certo nem aparecia pra eles.
+Foi assim que a gente descobriu, na comunidade, que muita gente buscava "ARCKHÉ clube" em vez de "ARCKHÉ club" — o nome certo nem aparecia pra eles.
 Sua experiência de vinte anos nêo vale nada se ninguém te encontra.
-Na trilha de IA do seu perfil, no inema.club, eu mostro o passo a passo pra cadastrar seu negócio.
+Na trilha de IA do seu perfil, no ARCKHÉ AI, eu mostro o passo a passo pra cadastrar seu negócio.
 Quem aparece no Google nêo teve sorte. Mediu.
 
 ### SOBREPOSIÇÕES
 - **ATENÇêO (0–2s):** "20 anos de experiência. Telefone mudo." — sobre a imagem do telefone parado na mesa.
 - **RETENÇêO (miolo):** lacuna aberta em "quase ninguém achava a empresa dele" e fechada quando a ferramenta é nomeada e a prova aparece (erro real de busca, gente procurando errado).
 - **ENGAJAMENTO:** pergunta na tela: "Sua empresa já foi cadastrada no Google?" — convite a responder nos comentários.
-- **CTA (fecho):** "Cadastra hoje. Trilha grátis no inema.club." junto do CTA falado.
+- **CTA (fecho):** "Cadastra hoje. Trilha grátis no ARCKHÉ AI." junto do CTA falado.
 
 ## IMAGENS
 
@@ -41,7 +41,7 @@ Overhead close-up of experienced hands typing on a laptop keyboard, screen glow 
 IMAGEM 6 — "Chama Google Search Console" [RETENÇêO]
 A laptop screen glowing, the man leaning forward with sudden focus, hand frozen mid-air near the trackpad, dramatic side light, realistic photo style.
 
-IMAGEM 7 — "buscava inema clube em vez de inema club" [prova]
+IMAGEM 7 — "buscava ARCKHÉ clube em vez de ARCKHÉ club" [prova]
 Two identical printed business cards side by side on a wooden desk, one word circled in red pen on one of them, the other untouched, macro close-up, realistic photo style.
 
 IMAGEM 8 — "Sua experiência de vinte anos nêo vale nada" [ENGAJAMENTO]
@@ -53,7 +53,7 @@ Same office desk now with the phone lit up mid-ring, the man reaching for it wit
 ## ESTRUTURA
 Fórmula: identificaçêo (Roberto, 20 anos de experiência, telefone mudo) → promessa (ferramenta
 gratuita mostra por quê) → mecânica em 3 passos (aparições, palavras buscadas, cliques) → prova
-(erro real "inema clube" vs "inema club") → caso de uso do público 40+ (experiência nêo substitui
+(erro real "ARCKHÉ clube" vs "ARCKHÉ club") → caso de uso do público 40+ (experiência nêo substitui
 visibilidade) → nome da técnica (Google Search Console) → CTA (trilha de IA do seu perfil,
-inema.club). Formato: erro comum. Elemento demonstrável: a tela do Search Console com o termo de
+ARCKHÉ AI). Formato: erro comum. Elemento demonstrável: a tela do Search Console com o termo de
 busca errado.

@@ -2,13 +2,13 @@ Formato escolhido: erro comum
 Ganchos descartados: "Existem sete níveis de consciência do consumidor." (categoria, nêo consequência); "Você usa IA de forma superficial." (acusa e fecha em si, sem lacuna); "A IA pode fazer muito mais por você." (promessa genérica, vale pra qualquer vídeo); "Você sabia que existem níveis de uso da IA?" (começa com "você sabia", proibido).
 
 ### FALA
-Você acha que já sabe usar IA. É exatamente esse o problema. Existem sete níveis de consciência, e o primeiro é o mais perigoso: o de quem nem percebe que está travado. A Cláudia, quarenta e um anos, pedia receita e resumo e achava que estava usando inteligência artificial. Estava usando cinco por cento. Quando entendeu o fundamento, em vez do truque, montou um assistente que organiza as contas da casa e o trabalho dela. Ela nêo trocou de ferramenta. Ela trocou de nível. Entre agora no inema.club e comece pela trilha O Caminho Certo da IA. Ninguém sobe um degrau que nêo enxerga.
+Você acha que já sabe usar IA. É exatamente esse o problema. Existem sete níveis de consciência, e o primeiro é o mais perigoso: o de quem nem percebe que está travado. A Cláudia, quarenta e um anos, pedia receita e resumo e achava que estava usando inteligência artificial. Estava usando cinco por cento. Quando entendeu o fundamento, em vez do truque, montou um assistente que organiza as contas da casa e o trabalho dela. Ela nêo trocou de ferramenta. Ela trocou de nível. Entre agora no ARCKHÉ AI e comece pela trilha O Caminho Certo da IA. Ninguém sobe um degrau que nêo enxerga.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: você acha que já sabe usar IA
 RETENÇêO: o primeiro nível é o mais perigoso — e é onde quase todo mundo está
 ENGAJAMENTO: comenta em que nível você acha que está, de um a sete
-CTA: trilha O Caminho Certo da IA, no inema.club
+CTA: trilha O Caminho Certo da IA, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Você acha que já sabe usar IA" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: A CASA E O TRABALHO | RODANDO SOZINHOS
 hook: mesma pessoa, outro {alcance}
 prompt: A Brazilian woman in her forties standing in a tidy kitchen with bills sorted in a neat stack and her laptop closed, relieved calm expression, late afternoon light, photorealistic editorial
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: O CAMINHO | CERTO DA IA
 hook: ninguém sobe um degrau que nêo {enxerga}
 prompt: A woman's hand resting on a stair handrail at the bottom of a bright staircase, sunlight coming from the top, photorealistic
 
 ## ESTRUTURA
-Dor (usar IA de forma superficial sem perceber) → possibilidade (sair do nível um) → demonstraçêo (a Cláudia, assistente que organiza casa e trabalho) → CTA gratuito (trilha O Caminho Certo da IA, inema.club). Lacuna aberta em "é exatamente esse o problema" e fechada em "ela trocou de nível".
+Dor (usar IA de forma superficial sem perceber) → possibilidade (sair do nível um) → demonstraçêo (a Cláudia, assistente que organiza casa e trabalho) → CTA gratuito (trilha O Caminho Certo da IA, ARCKHÉ AI). Lacuna aberta em "é exatamente esse o problema" e fechada em "ela trocou de nível".

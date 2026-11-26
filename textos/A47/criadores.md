@@ -2,13 +2,13 @@ Formato escolhido: consequência inesperada
 Ganchos descartados: "Pare de pagar ferramenta cara." (ordem direta, mas fecha em si e vira papo de economia); "Você pode criar vídeos com IA." (categoria óbvia para este público); "Criador de conteúdo vai ser substituído?" (pergunta em aberto, sem lado); "Fundamentos dêo autonomia." (tese antes da dor, sem pessoa).
 
 ### FALA
-A Bia paga sete assinaturas pra postar todo dia. Roteiro numa, voz noutra, corte noutra, legenda noutra. Ela virou operadora de um estúdio que nêo é dela. E a consequência que ninguém avisa: quando uma dessas muda o plano, a produçêo dela para. Quem usa ferramenta aluga capacidade. Quem constrói tem fábrica. Dá pra montar a linha inteira, do roteiro ao vídeo pronto, no seu jeito, com a sua voz, rodando sozinha. Você vai além das ferramentas quando entende como elas funcionam por dentro. Essa base está de graça no inema.club. Entre agora e comece pelo videoprodutor, o produtor de vídeo profissional. Ferramenta você aluga. Fábrica você constrói.
+A Bia paga sete assinaturas pra postar todo dia. Roteiro numa, voz noutra, corte noutra, legenda noutra. Ela virou operadora de um estúdio que nêo é dela. E a consequência que ninguém avisa: quando uma dessas muda o plano, a produçêo dela para. Quem usa ferramenta aluga capacidade. Quem constrói tem fábrica. Dá pra montar a linha inteira, do roteiro ao vídeo pronto, no seu jeito, com a sua voz, rodando sozinha. Você vai além das ferramentas quando entende como elas funcionam por dentro. Essa base está de graça no ARCKHÉ AI. Entre agora e comece pelo videoprodutor, o produtor de vídeo profissional. Ferramenta você aluga. Fábrica você constrói.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: sete assinaturas para postar todo dia
 RETENÇêO: e a consequência que ninguém avisa vem quando uma delas muda o plano
 ENGAJAMENTO: comenta quantas assinaturas você paga hoje
-CTA: comece pelo videoprodutor, de graça no inema.club
+CTA: comece pelo videoprodutor, de graça no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "A Bia paga sete assinaturas pra postar todo dia" [ATENÇêO]
@@ -52,4 +52,4 @@ hook: a base é gratuita e a fábrica fica {sua}
 prompt: A young creator standing in the middle of her own organized home studio with everything in place, lights on, confident posture, photorealistic editorial
 
 ## ESTRUTURA
-Dor (sete assinaturas, produçêo refém de plano alheio) → possibilidade (a diferença entre alugar capacidade e ter a própria linha de produçêo) → demonstraçêo (a fábrica de conteúdo do roteiro ao vídeo pronto, com a voz e o jeito dela, rodando sozinha) → CTA gratuito (videoprodutor, no inema.club). Lacuna aberta em "a consequência que ninguém avisa" e fechada em "ferramenta você aluga, fábrica você constrói".
+Dor (sete assinaturas, produçêo refém de plano alheio) → possibilidade (a diferença entre alugar capacidade e ter a própria linha de produçêo) → demonstraçêo (a fábrica de conteúdo do roteiro ao vídeo pronto, com a voz e o jeito dela, rodando sozinha) → CTA gratuito (videoprodutor, no ARCKHÉ AI). Lacuna aberta em "a consequência que ninguém avisa" e fechada em "ferramenta você aluga, fábrica você constrói".

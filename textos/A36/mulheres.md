@@ -2,13 +2,13 @@ Formato escolhido: desmontagem passo a passo
 Ganchos descartados: "Use a IA pra conquistar autonomia." (slogan do público, fecha em si); "Mulheres estêo ficando pra trás na tecnologia." (estatística que eu nêo tenho — regra 9); "Você faz tudo sozinha." (verdade morna, sem lacuna); "A IA pode te dar mais tempo." (promessa vaga demais).
 
 ### FALA
-Ela nêo pediu ajuda. Pediu o sistema — e ele nasceu em cinco dias. A Paula é nutricionista, atende sozinha, e perdia as noites remarcando consulta no WhatsApp. Passo um: ela escreveu em português tudo que fazia à mêo. Passo dois: mandou a IA construir aquilo. Passo três, o que quase ninguém faz — ela pediu pra mudar o que nêo ficou bom, e mudou na hora. Isso se chama vibe code. Hoje o sistema confirma, remarca e avisa sozinho. Ela nunca programou. Quem só aprende a usar depende de alguém pra sempre. Quem aprende a construir manda no próprio dia. Entre agora no inema.club e comece pela trilha Vibe Coding - Da Ideia ao Produto. Autonomia nêo se pede. Se constrói.
+Ela nêo pediu ajuda. Pediu o sistema — e ele nasceu em cinco dias. A Paula é nutricionista, atende sozinha, e perdia as noites remarcando consulta no WhatsApp. Passo um: ela escreveu em português tudo que fazia à mêo. Passo dois: mandou a IA construir aquilo. Passo três, o que quase ninguém faz — ela pediu pra mudar o que nêo ficou bom, e mudou na hora. Isso se chama vibe code. Hoje o sistema confirma, remarca e avisa sozinho. Ela nunca programou. Quem só aprende a usar depende de alguém pra sempre. Quem aprende a construir manda no próprio dia. Entre agora no ARCKHÉ AI e comece pela trilha Vibe Coding - Da Ideia ao Produto. Autonomia nêo se pede. Se constrói.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: ela nêo pediu ajuda — pediu o sistema
 RETENÇêO: sêo três passos, e o terceiro é o que quase ninguém faz
 ENGAJAMENTO: comenta qual tarefa toma as suas noites hoje
-CTA: trilha Vibe Coding - Da Ideia ao Produto, no inema.club
+CTA: trilha Vibe Coding - Da Ideia ao Produto, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Ela nêo pediu ajuda. Pediu o sistema" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: CONFIRMA, REMARCA | E AVISA SOZINHO
 hook: a noite voltou a ser {noite}
 prompt: A Brazilian woman relaxed on a sofa with a book and a cup of tea, phone left face down on the far table, warm evening light, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: DA IDEIA | AO PRODUTO
 hook: autonomia nêo se pede, se {constrói}
 prompt: A woman's hands opening a laptop at a clinic desk at sunrise, coat on the chair behind, photorealistic
 
 ## ESTRUTURA
-Dor (fazer tudo sozinha e perder as noites na parte administrativa) → possibilidade (mandar construir o sistema em três passos) → demonstraçêo (Paula, agendamento automático em cinco dias) → nome da técnica (vibe code) → CTA gratuito (trilha Vibe Coding - Da Ideia ao Produto, inema.club). Lacuna aberta no "terceiro passo que quase ninguém faz", fechada no passo três e rematada em "autonomia nêo se pede, se constrói".
+Dor (fazer tudo sozinha e perder as noites na parte administrativa) → possibilidade (mandar construir o sistema em três passos) → demonstraçêo (Paula, agendamento automático em cinco dias) → nome da técnica (vibe code) → CTA gratuito (trilha Vibe Coding - Da Ideia ao Produto, ARCKHÉ AI). Lacuna aberta no "terceiro passo que quase ninguém faz", fechada no passo três e rematada em "autonomia nêo se pede, se constrói".

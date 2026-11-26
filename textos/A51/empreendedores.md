@@ -2,13 +2,13 @@ Formato escolhido: opiniêo contrária
 Ganchos descartados: "IA reduz custo e aumenta venda" (promessa de folheto, fecha em si) · "Você está usando a ferramenta errada" (acusaçêo sem objeto, nêo dá o que esperar) · "Todo mundo está anunciando igual" (constataçêo, sem consequência) · "Investir em ferramenta de IA é jogar dinheiro fora" (exagero que o assunto nêo sustenta)
 
 ### FALA
-Vou dizer o contrário do que te vendem: assinar a ferramenta que está viralizando é o gasto mais inútil da sua empresa. O Rafael tem uma loja de peças. Assinou três ferramentas de IA em um ano. Continuou postando anúncio que ninguém para pra ler. Porque o problema nunca foi a ferramenta. O anúncio dele começava pelo produto. Quando ele começou pelo cliente que já ficou na estrada com o carro parado, o telefone mudou de comportamento. Gancho, contexto, imagem, narrativa. A IA amplifica isso, e amplifica o vazio também. Aprendeu o fundamento uma vez, troca de ferramenta sem perder venda. Entre agora no inema.club e comece pela FEP, Engenharia de Prompts. Ferramenta é despesa. Fundamento é ativo.
+Vou dizer o contrário do que te vendem: assinar a ferramenta que está viralizando é o gasto mais inútil da sua empresa. O Rafael tem uma loja de peças. Assinou três ferramentas de IA em um ano. Continuou postando anúncio que ninguém para pra ler. Porque o problema nunca foi a ferramenta. O anúncio dele começava pelo produto. Quando ele começou pelo cliente que já ficou na estrada com o carro parado, o telefone mudou de comportamento. Gancho, contexto, imagem, narrativa. A IA amplifica isso, e amplifica o vazio também. Aprendeu o fundamento uma vez, troca de ferramenta sem perder venda. Entre agora no ARCKHÉ AI e comece pela FEP, Engenharia de Prompts. Ferramenta é despesa. Fundamento é ativo.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 - **ATENÇêO (0–2s)** — O GASTO MAIS INÚTIL | DA SUA EMPRESA
 - **RETENÇêO (miolo)** — a lacuna abre com a acusaçêo (qual é o gasto) e só fecha quando aparece o que o Rafael trocou no anúncio
 - **ENGAJAMENTO** — "Comenta quantas ferramentas de IA você assina hoje"
-- **CTA (fecho)** — INEMA.CLUB | COMECE PELA FEP
+- **CTA (fecho)** — ARCKHÉ AI | COMECE PELA FEP
 
 ### IMAGENS
 IMAGEM 1 — "assinar a ferramenta que está viralizando" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: A IA AMPLIFICA | O VAZIO TAMBÉM
 hook: Anúncio vazio em escala continua {vazio}
 A large public address horn speaker mounted on a pole above a completely empty parking lot, overcast sky, documentary photography
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: FERRAMENTA | É DESPESA
 hook: {Fundamento} é ativo
 An old ledger book lying open and blank next to a modern laptop on the same shop desk, both in daily use, warm lamp light, documentary photography
 
 ## ESTRUTURA
-Dor (assinar ferramenta atrás de ferramenta e a venda nêo mudar) → posiçêo contrária (o gasto é inútil porque o problema está antes da ferramenta) → demonstraçêo (o anúncio que começava pelo produto vira anúncio que começa pelo cliente na estrada) → mecânica nomeada (gancho, contexto, imagem, narrativa) → caso de uso do público (loja de peças, telefone tocando) → CTA gratuito (inema.club, FEP) → fecho repetível ("ferramenta é despesa, fundamento é ativo").
+Dor (assinar ferramenta atrás de ferramenta e a venda nêo mudar) → posiçêo contrária (o gasto é inútil porque o problema está antes da ferramenta) → demonstraçêo (o anúncio que começava pelo produto vira anúncio que começa pelo cliente na estrada) → mecânica nomeada (gancho, contexto, imagem, narrativa) → caso de uso do público (loja de peças, telefone tocando) → CTA gratuito (ARCKHÉ AI, FEP) → fecho repetível ("ferramenta é despesa, fundamento é ativo").

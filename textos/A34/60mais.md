@@ -2,13 +2,13 @@ Formato escolhido: pergunta incômoda
 Ganchos descartados: "A IA pode dar propósito à sua experiência." (é o slogan do público e fecha em si); "Nunca é tarde para aprender." (frase feita, fecha em si); "Aposentado também usa IA." (defensivo, sem tensêo); "Eu tenho trinta mil horas de IA." (meu número, nêo é o dele).
 
 ### FALA
-Quem vai guardar o que você sabe? Sessenta e oito anos de vida, quarenta de profissêo, e nada disso está em lugar nenhum. Foi a pergunta que o seu Antônio levou pra casa. Ele nêo queria voltar a trabalhar. Queria que aquilo nêo sumisse com ele. Começou uma trilha do zero, no ritmo dele, sem pular etapa, e hoje transforma o que aprendeu na vida em texto, áudio e material que os netos vêo ler. Eu levei mais de trinta mil horas pra organizar esse caminho, justamente pra ninguém precisar refazer. Entre agora no inema.club e comece pela trilha O Caminho Certo da IA. Experiência que ninguém registra morre junto com quem viveu.
+Quem vai guardar o que você sabe? Sessenta e oito anos de vida, quarenta de profissêo, e nada disso está em lugar nenhum. Foi a pergunta que o seu Antônio levou pra casa. Ele nêo queria voltar a trabalhar. Queria que aquilo nêo sumisse com ele. Começou uma trilha do zero, no ritmo dele, sem pular etapa, e hoje transforma o que aprendeu na vida em texto, áudio e material que os netos vêo ler. Eu levei mais de trinta mil horas pra organizar esse caminho, justamente pra ninguém precisar refazer. Entre agora no ARCKHÉ AI e comece pela trilha O Caminho Certo da IA. Experiência que ninguém registra morre junto com quem viveu.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: quem vai guardar o que você sabe?
 RETENÇêO: ele nêo queria voltar a trabalhar — queria outra coisa
 ENGAJAMENTO: comenta uma coisa que você sabe e ninguém da família aprendeu ainda
-CTA: trilha O Caminho Certo da IA, no inema.club
+CTA: trilha O Caminho Certo da IA, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Quem vai guardar o que você sabe" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: OS NETOS | VêO PODER LER
 hook: conhecimento organizado se {herda}
 prompt: A young girl sitting on the floor reading a plain bound booklet in a living room, warm afternoon light, photorealistic editorial
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: COMECE PELO | CAMINHO CERTO
 hook: o que ninguém registra morre com quem {viveu}
 prompt: A Brazilian man in his late sixties at a kitchen table opening a laptop in morning light, calm determined expression, photorealistic editorial portrait
 
 ## ESTRUTURA
-Dor (uma vida de conhecimento sem registro) → possibilidade (transformar experiência em material que fica) → demonstraçêo (seu Antônio e os netos) → CTA gratuito (trilha O Caminho Certo da IA, inema.club). Lacuna aberta na pergunta inicial e fechada no fecho.
+Dor (uma vida de conhecimento sem registro) → possibilidade (transformar experiência em material que fica) → demonstraçêo (seu Antônio e os netos) → CTA gratuito (trilha O Caminho Certo da IA, ARCKHÉ AI). Lacuna aberta na pergunta inicial e fechada no fecho.

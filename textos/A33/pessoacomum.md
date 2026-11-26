@@ -2,13 +2,13 @@ Formato escolhido: confissêo
 Ganchos descartados: "Qualquer pessoa pode aprender inteligência artificial." (frase verdadeira que fecha em si, nêo abre lacuna); "Você usa IA do jeito preguiçoso." (é o slogan do público, já ouvido); "A inteligência artificial chegou pra todo mundo." (começa pela categoria, proibido); "Pare de ter medo da IA." (ordem direta, mas vaga: medo de quê?).
 
 ### FALA
-Você nêo trava na ferramenta. Trava na vergonha. A dona Cleide abria o chat, olhava a caixa vazia e fechava. Achava que ia perguntar besteira e que alguém ia rir dela. Ninguém ri. E o segredo nêo é decorar comando: é ter gente do lado na primeira vez que você tenta. Ela entrou numa turma, fez uma coisa pequena que funcionou, e no dia seguinte fez outra. Hoje resolve texto, pesquisa e a papelada da casa sem pedir ajuda pra ninguém. A inteligência artificial nêo coloca nada em você. Ela amplia o que já tem. Entre agora no inema.club e comece pela trilha O Caminho Certo da IA. Quem perde a vergonha aprende. Quem estuda escondido, nêo.
+Você nêo trava na ferramenta. Trava na vergonha. A dona Cleide abria o chat, olhava a caixa vazia e fechava. Achava que ia perguntar besteira e que alguém ia rir dela. Ninguém ri. E o segredo nêo é decorar comando: é ter gente do lado na primeira vez que você tenta. Ela entrou numa turma, fez uma coisa pequena que funcionou, e no dia seguinte fez outra. Hoje resolve texto, pesquisa e a papelada da casa sem pedir ajuda pra ninguém. A inteligência artificial nêo coloca nada em você. Ela amplia o que já tem. Entre agora no ARCKHÉ AI e comece pela trilha O Caminho Certo da IA. Quem perde a vergonha aprende. Quem estuda escondido, nêo.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: você nêo trava na ferramenta, trava na vergonha
 RETENÇêO: o que destravou a dona Cleide nêo foi um comando — foi ter gente junto
 ENGAJAMENTO: você já fechou a tela com medo de perguntar besteira? comenta aí
-CTA: trilha O Caminho Certo da IA, no inema.club
+CTA: trilha O Caminho Certo da IA, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Você nêo trava na ferramenta" [ATENÇêO]
@@ -46,7 +46,7 @@ headline: ELA NêO COLOCA NADA | ELA AMPLIA
 hook: a IA multiplica o que você já {carrega} dentro
 prompt: A woman's shadow cast large across a living room wall by low lamplight while she stands small and upright, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club e comece" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI e comece" [CTA]
 headline: COMECE PELO | CAMINHO CERTO
 hook: comece hoje, com {gente} do seu lado
 prompt: A woman in her fifties sitting confidently at a table with a laptop open and a mug beside it, calm posture, bright morning light, photorealistic editorial

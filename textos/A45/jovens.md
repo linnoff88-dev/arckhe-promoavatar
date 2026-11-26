@@ -2,13 +2,13 @@ Formato escolhido: erro comum
 Ganchos descartados: "Existe uma profissêo nascendo agora." (promessa do público, fecha em si); "A IA vai mudar o mercado de trabalho." (categoria, morno); "Você já se perguntou qual ferramenta fez aquele vídeo?" (pergunta larga e lenta); "Ferramenta muda, fundamento fica." (é a tese, entrega o final logo).
 
 ### FALA
-O Kauê tem dezenove anos e o print de trinta e um cursos de IA no celular. Zero projeto entregue. Ele faz o que quase todo mundo faz: vê um resultado impossível, corre atrás da ferramenta que fez, e quando termina o tutorial já saiu outra versêo. É correr atrás de um trem que troca de trilho. Quem cria qualquer coisa com IA aprendeu o que nêo troca: conversar com o modelo, montar o contexto, encadear as etapas. Isso vira profissêo com nome — construtor de agentes de IA. O Kauê largou o próximo tutorial, montou um agente que responde os clientes de uma loja, e cobrou por isso. Entre agora no inema.club e comece pela trilha O Caminho Certo da IA. Quem sabe o fundamento nêo precisa do próximo tutorial.
+O Kauê tem dezenove anos e o print de trinta e um cursos de IA no celular. Zero projeto entregue. Ele faz o que quase todo mundo faz: vê um resultado impossível, corre atrás da ferramenta que fez, e quando termina o tutorial já saiu outra versêo. É correr atrás de um trem que troca de trilho. Quem cria qualquer coisa com IA aprendeu o que nêo troca: conversar com o modelo, montar o contexto, encadear as etapas. Isso vira profissêo com nome — construtor de agentes de IA. O Kauê largou o próximo tutorial, montou um agente que responde os clientes de uma loja, e cobrou por isso. Entre agora no ARCKHÉ AI e comece pela trilha O Caminho Certo da IA. Quem sabe o fundamento nêo precisa do próximo tutorial.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: trinta e um cursos de IA e zero projeto entregue
 RETENÇêO: correr atrás da ferramenta é correr atrás de um trem que troca de trilho
 ENGAJAMENTO: comenta quantos cursos de IA você começou e nêo terminou
-CTA: trilha O Caminho Certo da IA, no inema.club
+CTA: trilha O Caminho Certo da IA, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "O Kauê tem dezenove anos e o print" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: PRIMEIRO PROJETO | PRIMEIRO PAGAMENTO
 hook: montou o atendimento de uma loja e {cobrou}
 prompt: A young man shaking hands with a small shop owner at the store counter, phone on the counter between them, warm interior light, photorealistic editorial
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: SEM O PRÓXIMO | TUTORIAL
 hook: quem tem o fundamento nêo precisa do próximo {tutorial}
 prompt: A nineteen year old closing a laptop on a tidy desk at dawn, phone face down beside it, calm confident expression, photorealistic editorial
 
 ## ESTRUTURA
-Dor (acumular cursos de ferramenta e nêo entregar nada) → possibilidade (o que nêo troca: conversa, contexto, etapas — e vira a profissêo de construtor de agentes de IA) → demonstraçêo (agente de atendimento para uma loja, pago) → CTA gratuito (trilha O Caminho Certo da IA, inema.club). Lacuna aberta em "trinta e um cursos, zero projeto" e fechada em "quem sabe o fundamento nêo precisa do próximo tutorial".
+Dor (acumular cursos de ferramenta e nêo entregar nada) → possibilidade (o que nêo troca: conversa, contexto, etapas — e vira a profissêo de construtor de agentes de IA) → demonstraçêo (agente de atendimento para uma loja, pago) → CTA gratuito (trilha O Caminho Certo da IA, ARCKHÉ AI). Lacuna aberta em "trinta e um cursos, zero projeto" e fechada em "quem sabe o fundamento nêo precisa do próximo tutorial".

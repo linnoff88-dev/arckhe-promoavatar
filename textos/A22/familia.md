@@ -15,14 +15,14 @@ Existe hoje uma forma de mostrar isso na prática: uma camada que escolhe a rota
 
 Formar seu filho pra esse mundo é ensinar esse jeito de pensar, nêo só o app da vez.
 
-Entre no inema.club e comece pela trilha de IA do seu perfil.
+Entre no ARCKHÉ AI e comece pela trilha de IA do seu perfil.
 
 ### SOBREPOSIÇÕES
 
 ATENÇêO (0–2s): "O que ninguém te conta sobre a IA do seu filho"
 RETENÇêO (miolo): a lacuna "nêo é sobre tecnologia" abrindo e fechando em "é sobre decisêo" — curiosidade sustentada até o fecho
 ENGAJAMENTO: "Marca aqui um pai ou mêe que precisa ver isso."
-CTA (fecho): "Entra no inema.club. Sua trilha está esperando."
+CTA (fecho): "Entra no ARCKHÉ AI. Sua trilha está esperando."
 
 ## IMAGENS
 
@@ -47,7 +47,7 @@ Macro shot of a hand erasing a wrong line on paper and redrawing it correctly ri
 IMAGEM 7 — "Formar seu filho pra esse" [ENGAJAMENTO]
 The father and son from image 1, now both smiling, looking together at the same laptop now showing a polished finished school project image, warm cozy living room light.
 
-IMAGEM 8 — "Entre no inema.club" [CTA]
+IMAGEM 8 — "Entre no ARCKHÉ AI" [CTA]
 Wide shot of the family dinner table, laptop closed and set aside, father and son talking animatedly, sense of connection restored, golden evening light.
 
 ## ESTRUTURA

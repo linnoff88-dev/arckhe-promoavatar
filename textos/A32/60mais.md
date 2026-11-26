@@ -2,17 +2,17 @@ Formato escolhido: o que ninguém te conta
 Ganchos descartados: "Nunca é tarde para aprender IA." (frase de cartêo, fecha em si); "A IA pode dar renda na aposentadoria." (promessa sem tensêo, cheira a anúncio); "Você tem uma vida inteira de experiência." (elogio, nêo gancho); "Trinta mil horas de estudo em IA." (começa pela categoria e pelo outro, nêo por quem assiste).
 
 ### FALA
-Depois dos sessenta, o difícil nêo é aprender. É começar sem mapa. Ninguém conta isso. A dona Célia tentou três vezes. Abriu, mexeu, se perdeu, fechou. Achou que o problema era a idade. Nêo era. Ela estava tentando descobrir sozinha um caminho que já foi percorrido. Alguém queimou trinta mil horas testando, errando e organizando tudo isso em passo a passo. Ela seguiu na ordem, sem pular etapa. Hoje ela transforma as histórias da vida dela em textos, áudios e vídeos que os netos assistem. Idade nêo é atraso. Andar sem mapa é. Entre agora no inema.club e comece pela trilha de IA do seu perfil.
+Depois dos sessenta, o difícil nêo é aprender. É começar sem mapa. Ninguém conta isso. A dona Célia tentou três vezes. Abriu, mexeu, se perdeu, fechou. Achou que o problema era a idade. Nêo era. Ela estava tentando descobrir sozinha um caminho que já foi percorrido. Alguém queimou trinta mil horas testando, errando e organizando tudo isso em passo a passo. Ela seguiu na ordem, sem pular etapa. Hoje ela transforma as histórias da vida dela em textos, áudios e vídeos que os netos assistem. Idade nêo é atraso. Andar sem mapa é. Entre agora no ARCKHÉ AI e comece pela trilha de IA do seu perfil.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: o difícil nêo é aprender, é começar sem mapa
 RETENÇêO: ela tentou três vezes e achou que era a idade — nêo era
 ENGAJAMENTO: marca alguém que já disse "isso nêo é pra minha idade"
-CTA: trilha de IA do seu perfil, no inema.club
+CTA: trilha de IA do seu perfil, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Depois dos sessenta, o difícil nêo é" [ATENÇêO]
-arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785997728-ChatGPT-Image-6-de-ago.-de-2026-00_49_57.png
+arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785997728-ChatGPT-Image-6-de-ago.-de-2026-00_49_57.png
 headline: NêO É A IDADE | É A FALTA DE MAPA
 hook: ela desistiu três vezes pelo motivo {errado}
 prompt: A pair of reading glasses resting on a closed laptop beside a cold cup of coffee on a lace tablecloth, soft afternoon light, photorealistic, no lettering
@@ -52,7 +52,7 @@ headline: IDADE NêO É ATRASO | ANDAR SEM MAPA É
 hook: o atraso é começar {sozinho}
 prompt: An older woman standing at a crossroads path in a park holding a folded paper map, calm confident posture, golden hour, photorealistic
 
-IMAGEM 9 — "Entre agora no inema.club e comece" [CTA]
+IMAGEM 9 — "Entre agora no ARCKHÉ AI e comece" [CTA]
 headline: COMECE PELA TRILHA | DO SEU PERFIL
 hook: existe uma porta de entrada com o seu {nome}
 prompt: An older woman sitting down in her favorite armchair with a tablet resting on the armrest and a shawl over her shoulders, morning light, calm smile, photorealistic editorial

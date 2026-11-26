@@ -2,13 +2,13 @@ Formato escolhido: desmontagem passo a passo
 Ganchos descartados: "Sua experiência vale mais com IA" (fecha em si, nêo abre lacuna) · "A IA nêo vai te substituir" (consolo genérico, já ouvido) · "Você nêo está atrasado na IA" (afirmaçêo, nenhuma tensêo) · "Aprender ferramenta na sua idade é perda de tempo" (ataca o público em vez do problema)
 
 ### FALA
-Ele nunca tinha aberto aquele programa. Entregou na mesma tarde. Você passou a carreira inteira aprendendo o sistema da empresa, e agora recomeça do zero a cada ferramenta nova de IA. Nêo precisa. Quem faz de tudo com IA domina quatro fundamentos: conversar com a IA, dar contexto, estruturar a tarefa e transformar ideia em resultado. E o terceiro é onde quase todo mundo trava. Estruturar é quebrar o trabalho em passos claros — o que você já faz há anos com equipe. Sua experiência nêo é atraso. É a parte difícil, e você já tem. Entre agora no inema.club e comece pela trilha de IA do seu perfil. Ferramenta você aprende numa tarde. Fundamento você usa a vida inteira.
+Ele nunca tinha aberto aquele programa. Entregou na mesma tarde. Você passou a carreira inteira aprendendo o sistema da empresa, e agora recomeça do zero a cada ferramenta nova de IA. Nêo precisa. Quem faz de tudo com IA domina quatro fundamentos: conversar com a IA, dar contexto, estruturar a tarefa e transformar ideia em resultado. E o terceiro é onde quase todo mundo trava. Estruturar é quebrar o trabalho em passos claros — o que você já faz há anos com equipe. Sua experiência nêo é atraso. É a parte difícil, e você já tem. Entre agora no ARCKHÉ AI e comece pela trilha de IA do seu perfil. Ferramenta você aprende numa tarde. Fundamento você usa a vida inteira.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 - **ATENÇêO (0–2s)** — NUNCA TINHA ABERTO | ENTREGOU NA MESMA TARDE
 - **RETENÇêO (miolo)** — contagem dos quatro fundamentos na tela (1 · 2 · 3 · 4), com o "3" marcado como "onde quase todo mundo trava" e só revelado depois
 - **ENGAJAMENTO** — "Marca alguém que acha que começou tarde na IA"
-- **CTA (fecho)** — ENTRE NO INEMA.CLUB | COMECE PELOS FUNDAMENTOS
+- **CTA (fecho)** — ENTRE NO ARCKHÉ AI | COMECE PELOS FUNDAMENTOS
 
 ## IMAGENS
 IMAGEM 1 — "Ele nunca tinha aberto aquele programa" [ATENÇêO]
@@ -47,4 +47,4 @@ hook: O que leva anos você {já tem}
 A single well worn work jacket hanging on a hook beside a freshly plugged in laptop charger, home office at golden hour, warm quiet light, documentary photography, shallow depth of field
 
 ## ESTRUTURA
-Dor (recomeçar do zero a cada ferramenta) → possibilidade (nêo é ferramenta, é fundamento) → demonstraçêo (os quatro fundamentos nomeados, o terceiro dramatizado) → caso de uso do público (quebrar trabalho em passos, o que ele já faz com equipe) → CTA gratuito (inema.club, trilha de IA do perfil) → fecho repetível.
+Dor (recomeçar do zero a cada ferramenta) → possibilidade (nêo é ferramenta, é fundamento) → demonstraçêo (os quatro fundamentos nomeados, o terceiro dramatizado) → caso de uso do público (quebrar trabalho em passos, o que ele já faz com equipe) → CTA gratuito (ARCKHÉ AI, trilha de IA do perfil) → fecho repetível.

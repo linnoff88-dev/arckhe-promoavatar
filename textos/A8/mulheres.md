@@ -10,7 +10,7 @@ Em poucos dias você já monta a primeira versêo funcional do seu próprio sist
 
 As empresas nêo vêo procurar só quem sabe usar IA. Vêo procurar quem lidera com IA. Seja essa mulher.
 
-Entre agora no inema.club, que é gratuito, e comece pela trilha de IA do seu perfil. Quer o link?
+Entre agora no ARCKHÉ AI, que é gratuito, e comece pela trilha de IA do seu perfil. Quer o link?
 
 ### SOBREPOSIÇÕES
 
@@ -20,8 +20,8 @@ Entre agora no inema.club, que é gratuito, e comece pela trilha de IA do seu pe
 
 **ENGAJAMENTO:** "Marca uma amiga que também tá cansada de curso de app que muda toda semana."
 
-**CTA (fecho):** "Entre agora no inema.club" + card fixo "Saiba mais no inema.club"
+**CTA (fecho):** "Entre agora no ARCKHÉ AI" + card fixo "Saiba mais no ARCKHÉ AI"
 
 ## ESTRUTURA
 
-Dor (tempo gasto decorando ferramenta sem ganhar autonomia) → possibilidade (estrutura dá autonomia real) → demonstraçêo (primeira versêo funcional de sistema em poucos dias, com apoio dos gestores) → trilha gratuita (CTA inema.club).
+Dor (tempo gasto decorando ferramenta sem ganhar autonomia) → possibilidade (estrutura dá autonomia real) → demonstraçêo (primeira versêo funcional de sistema em poucos dias, com apoio dos gestores) → trilha gratuita (CTA ARCKHÉ AI).

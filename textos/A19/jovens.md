@@ -12,17 +12,17 @@ O Google acabou de mostrar um robô que anda, enxerga, planeja, usa as mêos e c
 
 Enquanto todo mundo corre atrás do app da moda, você pode aprender o que fica: lógica, agentes, como montar um sistema do zero.
 
-É isso que o INEMA.PRO ensina. E você pode começar de graça agora, no inema.club.
+É isso que o ARCKHÉ.PRO ensina. E você pode começar de graça agora, no ARCKHÉ AI.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): "SEU EMPREGO NêO VAI SER ROUBADO POR UM ROBÔ"
 RETENÇêO (miolo): lacuna "nêo é o robô que decide sua vaga" aberta cedo, fechada em "é quem sabe operar sistemas como esse".
 ENGAJAMENTO: "Comenta que profissêo você quer seguir."
-CTA (fecho): "COMECE AGORA, GRÁTIS, NO INEMA.CLUB"
+CTA (fecho): "COMECE AGORA, GRÁTIS, NO ARCKHÉ AI"
 
 ## IMAGENS
 IMAGEM 1 — "Seu primeiro emprego nêo" [ATENÇêO/capa]
-Two young people around 20 years old sitting for the same job interview in a waiting room, one nervously checking their phone, the other calmly reviewing a tablet with a simple automated project dashboard, tense contrast in body language, cinematic realism
+Two young people around 20 years old sitting for the same job interview in a waiting room, one nervously checking their phone, the other calmly reviewing a tablet with a simple automated project dashboard, tense contrast in body language, cARCKHÉtic realism
 
 IMAGEM 2 — "O Google acabou de"
 A matte white humanoid robot walking across a factory floor, motion blur on its legs, cool industrial lighting, photojournalistic style
@@ -40,4 +40,4 @@ IMAGEM 6 — "lógica, agentes, como montar" [ENGAJAMENTO]
 A young person standing in front of a whiteboard covered in simple connected boxes and arrows, marker in hand, natural daylight from a window, documentary style
 
 IMAGEM 7 — "É isso que o" [CTA]
-A young person walking out of a building into bright daylight, backpack on shoulder, laptop bag in hand, confident stride, cinematic wide shot
+A young person walking out of a building into bright daylight, backpack on shoulder, laptop bag in hand, confident stride, cARCKHÉtic wide shot

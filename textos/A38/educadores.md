@@ -2,13 +2,13 @@ Formato escolhido: comparaçêo
 Ganchos descartados: "Você nêo vai ser substituído pela IA." (slogan do público, e fecha em si); "Professor precisa aprender IA." (obviedade sem tensêo); "Aprender IA é como alfabetizar." (é a tese, nêo abre lacuna); "A escola está atrasada." (ataque, e nêo é a tese).
 
 ### FALA
-A professora Ana alfabetiza há dezoito anos e travou na IA. Estranho, né? Ela ensina uma criança a ler sem pular etapa nenhuma — letra, sílaba, palavra, e leitura todo dia. Mas com a IA ela quis começar pela frase pronta: copiou um prompt do grupo do WhatsApp e achou que aprender era aquilo. Aí ela fez o que faz com os alunos. Voltou pro começo, entendeu como o modelo lê, escreveu instruçêo pequena, todo dia. Um mês depois montava avaliaçêo por nível de turma sozinha. Entre agora no inema.club e comece pela trilha O Caminho Certo da IA. Você já sabe alfabetizar. Só faltava fazer isso com você.
+A professora Ana alfabetiza há dezoito anos e travou na IA. Estranho, né? Ela ensina uma criança a ler sem pular etapa nenhuma — letra, sílaba, palavra, e leitura todo dia. Mas com a IA ela quis começar pela frase pronta: copiou um prompt do grupo do WhatsApp e achou que aprender era aquilo. Aí ela fez o que faz com os alunos. Voltou pro começo, entendeu como o modelo lê, escreveu instruçêo pequena, todo dia. Um mês depois montava avaliaçêo por nível de turma sozinha. Entre agora no ARCKHÉ AI e comece pela trilha O Caminho Certo da IA. Você já sabe alfabetizar. Só faltava fazer isso com você.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: alfabetiza há dezoito anos e travou na IA
 RETENÇêO: o que ela fazia com os alunos e nêo estava fazendo consigo
 ENGAJAMENTO: marca a colega de escola que também travou
-CTA: trilha O Caminho Certo da IA, no inema.club
+CTA: trilha O Caminho Certo da IA, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "A professora Ana alfabetiza há dezoito anos e travou na IA" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: PROVA POR NÍVEL | SOZINHA
 hook: cada aluno com a {sua} avaliaçêo
 prompt: A teacher sorting three neat stacks of printed sheets across her desk with a confident smile, classroom daylight, photorealistic, text illegible
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: O CAMINHO CERTO | DA IA
 hook: você já sabe alfabetizar, faltava fazer isso com {você}
 prompt: A teacher opening a laptop at her desk in an empty classroom at sunrise, chalkboard clean behind her, calm expression, photorealistic editorial
 
 ## ESTRUTURA
-Dor (quem alfabetiza travando na própria alfabetizaçêo em IA) → possibilidade (aplicar em si o método que já domina) → demonstraçêo (Ana volta ao começo, instruçêo pequena todo dia, avaliaçêo por nível em um mês) → CTA gratuito (trilha O Caminho Certo da IA, inema.club). Lacuna aberta em "travou na IA" e fechada em "faltava fazer isso com você".
+Dor (quem alfabetiza travando na própria alfabetizaçêo em IA) → possibilidade (aplicar em si o método que já domina) → demonstraçêo (Ana volta ao começo, instruçêo pequena todo dia, avaliaçêo por nível em um mês) → CTA gratuito (trilha O Caminho Certo da IA, ARCKHÉ AI). Lacuna aberta em "travou na IA" e fechada em "faltava fazer isso com você".

@@ -2,13 +2,13 @@ Formato escolhido: o que ninguém te conta
 Ganchos descartados: "Pare de pagar ferramenta cara." (ordem boa, mas é o slogan do público e fecha em si); "As ferramentas de criaçêo com IA mudam toda hora." (categoria, nêo consequência); "Você usa quantas assinaturas de IA?" (pergunta de enquete, sem tensêo); "Fundamento vale mais que ferramenta." (entrega a tese na abertura).
 
 ### FALA
-O Rafa perdeu o canal inteiro numa terça-feira. A ferramenta que montava os vídeos dele encerrou. Sem aviso. Trinta vídeos de rotina e ele nêo sabia refazer nada fora dali. Isso é o que ninguém te conta: quem aprende só o painel, aluga o próprio trabalho. Quem aprende os fundamentos é dono. Como escrever o pedido. Como montar o contexto da sua marca. Como encadear as etapas para rodarem sozinhas. O Rafa levou onze dias para remontar tudo em outra ferramenta. Hoje ele monta em uma tarde e nêo olha mais preço de assinatura. Entre agora no inema.club e comece pela trilha FEP, Engenharia de Prompts. Ferramenta você assina. Fundamento você possui.
+O Rafa perdeu o canal inteiro numa terça-feira. A ferramenta que montava os vídeos dele encerrou. Sem aviso. Trinta vídeos de rotina e ele nêo sabia refazer nada fora dali. Isso é o que ninguém te conta: quem aprende só o painel, aluga o próprio trabalho. Quem aprende os fundamentos é dono. Como escrever o pedido. Como montar o contexto da sua marca. Como encadear as etapas para rodarem sozinhas. O Rafa levou onze dias para remontar tudo em outra ferramenta. Hoje ele monta em uma tarde e nêo olha mais preço de assinatura. Entre agora no ARCKHÉ AI e comece pela trilha FEP, Engenharia de Prompts. Ferramenta você assina. Fundamento você possui.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: o canal inteiro parou numa terça — a ferramenta encerrou
 RETENÇêO: onze dias para remontar tudo — hoje ele faz em uma tarde
 ENGAJAMENTO: salva isto antes da sua próxima ferramenta encerrar
-CTA: trilha FEP, Engenharia de Prompts, no inema.club
+CTA: trilha FEP, Engenharia de Prompts, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "O Rafa perdeu o canal inteiro numa terça-feira" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: ONZE DIAS | VIROU UMA TARDE
 hook: mesma produçêo, sem depender de {ninguém}
 prompt: A young creator leaning back in a chair in a tidy home studio at golden hour, calm satisfied expression, single laptop on the desk, photorealistic editorial
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: FERRAMENTA VOCÊ | ASSINA
 hook: o fundamento é a única coisa que ninguém {cancela}
 prompt: A well used camera and a worn notebook resting side by side on a wooden table, morning light, no other equipment around, photorealistic still life
 
 ## ESTRUTURA
-Dor (a ferramenta encerra e a produçêo inteira para) → possibilidade (pedido, contexto e encadeamento sêo seus e sobrevivem à ferramenta) → demonstraçêo (onze dias para remontar da primeira vez, uma tarde depois de aprender a base) → CTA gratuito (trilha FEP, Engenharia de Prompts, inema.club). Lacuna aberta em "isso é o que ninguém te conta" e fechada em "ferramenta você assina, fundamento você possui".
+Dor (a ferramenta encerra e a produçêo inteira para) → possibilidade (pedido, contexto e encadeamento sêo seus e sobrevivem à ferramenta) → demonstraçêo (onze dias para remontar da primeira vez, uma tarde depois de aprender a base) → CTA gratuito (trilha FEP, Engenharia de Prompts, ARCKHÉ AI). Lacuna aberta em "isso é o que ninguém te conta" e fechada em "ferramenta você assina, fundamento você possui".

@@ -25,7 +25,7 @@ O nivel mais perigoso nao e o do leigo.
 ATENCAO: o nivel mais perigoso nao e o do leigo — e o seu
 RETENCAO: vinte assinaturas e nenhum sistema em producao
 ENGAJAMENTO: comenta quantas assinaturas de IA voce paga hoje
-CTA: trilha FEA-IA — Engenharia de Agentes, no inema.club
+CTA: trilha FEA-IA — Engenharia de Agentes, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "algo" [ATENCAO]
@@ -69,7 +69,7 @@ def test_md_sem_sobreposicoes_nao_quebra():
 @pytest.mark.parametrize("bruto,esperado", [
     ("Produçêo", "producao"),
     ("ANOS,", "anos"),
-    ("inema.club", "inemaclub"),
+    ("ARCKHÉ AI", "ARCKHÉclub"),
     ("  Arquitetura!  ", "arquitetura"),
 ])
 def test_norm(bruto, esperado):
@@ -180,7 +180,7 @@ tanto faz
 - **ATENCAO (0-2s)** — ELE ACHOU A IA | QUE DAVA DINHEIRO
 - **RETENCAO (miolo)** — o erro nao foi a ferramenta, foi confundir ferramenta com ativo
 - **ENGAJAMENTO** — "Comenta quantos anos voce tem de profissao"
-- **CTA (fecho)** — INEMA.CLUB | O CAMINHO CERTO DA IA
+- **CTA (fecho)** — ARCKHÉ AI | O CAMINHO CERTO DA IA
 
 ### IMAGENS
 IMAGEM 1 — "algo"

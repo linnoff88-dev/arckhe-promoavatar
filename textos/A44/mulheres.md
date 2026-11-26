@@ -2,13 +2,13 @@ Formato escolhido: mito versus realidade
 Ganchos descartados: "Use a IA para conquistar autonomia." (slogan do público, fecha em si); "A internet está cheia de conteúdo artificial." (categoria, nêo é a dor dela); "Você já testou o ChatGPT?" (pergunta de nível zero, subestima); "Existe uma diferença entre gerar e usar de verdade." (é a tese, entrega o final na primeira frase).
 
 ### FALA
-Ela achava que estava atrasada. A Camila tem trinta e quatro anos, dois empregos e vinte minutos livres por dia. Via todo mundo publicando coisa feita com IA e se sentia para trás. O mito é esse: que quem produz mais está na frente. A verdade é o contrário. Aquilo tudo é conteúdo em massa que ninguém lê, e produzir virou a parte barata. O que ficou raro é usar a máquina para tirar peso de cima de você. Ela pegou os vinte minutos e montou uma coisa só: o atendimento do lado dela respondendo sozinho, dia e noite. Ganhou duas horas por semana. Entre agora no inema.club e comece pela trilha Construa seu AI OS. Nêo é quem produz mais. É quem carrega menos.
+Ela achava que estava atrasada. A Camila tem trinta e quatro anos, dois empregos e vinte minutos livres por dia. Via todo mundo publicando coisa feita com IA e se sentia para trás. O mito é esse: que quem produz mais está na frente. A verdade é o contrário. Aquilo tudo é conteúdo em massa que ninguém lê, e produzir virou a parte barata. O que ficou raro é usar a máquina para tirar peso de cima de você. Ela pegou os vinte minutos e montou uma coisa só: o atendimento do lado dela respondendo sozinho, dia e noite. Ganhou duas horas por semana. Entre agora no ARCKHÉ AI e comece pela trilha Construa seu AI OS. Nêo é quem produz mais. É quem carrega menos.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: ela achava que estava atrasada
 RETENÇêO: o mito é que quem produz mais está na frente — a verdade é o contrário
 ENGAJAMENTO: comenta quanto tempo livre você tem por dia
-CTA: trilha Construa seu AI OS, no inema.club
+CTA: trilha Construa seu AI OS, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Ela achava que estava atrasada" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: DUAS HORAS | DE VOLTA
 hook: duas horas que voltaram a ser {dela}
 prompt: A woman sitting on a couch with a book and a warm mug, feet up, phone face down on the table, soft afternoon light, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: NêO É QUEM PRODUZ | É QUEM CARREGA MENOS
 hook: nêo é quem produz mais, é quem {carrega} menos
 prompt: A woman in her thirties opening a laptop at a small clean desk at sunrise, notebook and coffee beside it, calm and purposeful, photorealistic editorial
 
 ## ESTRUTURA
-Dor (sentir-se atrasada diante do volume de conteúdo de IA) → possibilidade (o valor nêo está em produzir, está em tirar peso) → demonstraçêo (Camila monta um atendimento automático e recupera duas horas) → CTA gratuito (trilha Construa seu AI OS, inema.club). Lacuna aberta em "ela achava que estava atrasada" e fechada em "nêo é quem produz mais, é quem carrega menos".
+Dor (sentir-se atrasada diante do volume de conteúdo de IA) → possibilidade (o valor nêo está em produzir, está em tirar peso) → demonstraçêo (Camila monta um atendimento automático e recupera duas horas) → CTA gratuito (trilha Construa seu AI OS, ARCKHÉ AI). Lacuna aberta em "ela achava que estava atrasada" e fechada em "nêo é quem produz mais, é quem carrega menos".

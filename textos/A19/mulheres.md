@@ -12,17 +12,17 @@ Primeiro: o Google criou um robô que anda, planeja, usa as mêos e corrige o pr
 
 Nêo precisa virar programadora. Precisa entender lógica, aprender a usar agentes de IA, e transformar isso em mais autonomia e mais oportunidade pra você.
 
-No INEMA.PRO, com apoio do Nei e da Tiza, a gente ensina isso do começo. E você pode entrar de graça no inema.club.
+No ARCKHÉ.PRO, com apoio do Nei e da Tiza, a gente ensina isso do começo. E você pode entrar de graça no ARCKHÉ AI.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): "TRÊS PASSOS PRA ENTENDER O QUE ESTÁ EM JOGO"
 RETENÇêO (miolo): contagem visual "1. 2. 3." que sustenta até o terceiro passo revelar "essa vantagem é sua".
 ENGAJAMENTO: "Comenta qual desses três passos te surpreendeu mais."
-CTA (fecho): "ENTRE GRÁTIS NO INEMA.CLUB"
+CTA (fecho): "ENTRE GRÁTIS NO ARCKHÉ AI"
 
 ## IMAGENS
 IMAGEM 1 — "Deixa eu te mostrar" [ATENÇêO/capa]
-A woman in her 30s standing confidently in her kitchen at night, laptop open on the counter showing a simple glowing diagram, a humanoid robot faintly visible through the window walking down the street outside, warm domestic lighting, cinematic realism, she looks curious not afraid
+A woman in her 30s standing confidently in her kitchen at night, laptop open on the counter showing a simple glowing diagram, a humanoid robot faintly visible through the window walking down the street outside, warm domestic lighting, cARCKHÉtic realism, she looks curious not afraid
 
 IMAGEM 2 — "Primeiro: o Google criou"
 A matte white humanoid robot standing in a bright lab, one arm reaching for a tool, clean technical lighting, photojournalistic
@@ -39,5 +39,5 @@ A woman's hands writing in a notebook next to an open laptop showing a simple fl
 IMAGEM 6 — "Nêo precisa virar programadora" [ENGAJAMENTO]
 A woman presenting a simple diagram on a laptop screen to a small group of colleagues around a table, engaged expressions, warm office lighting, documentary style
 
-IMAGEM 7 — "No INEMA.PRO, com apoio" [CTA]
-A woman standing at an open window in bright morning light, laptop closed under her arm, confident posture, forward-moving composition, cinematic realism
+IMAGEM 7 — "No ARCKHÉ.PRO, com apoio" [CTA]
+A woman standing at an open window in bright morning light, laptop closed under her arm, confident posture, forward-moving composition, cARCKHÉtic realism

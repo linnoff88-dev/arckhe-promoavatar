@@ -1,14 +1,14 @@
 ---
 name: reel-promoavatar
-description: Monta o reel 9:16 do promoavatar a partir do MP4 do avatar HeyGen, usando os motores DESTE repo (scripts/montar-reel.py). Use quando um job da fase `reel` do fluxo promoavatar chegar. Nêo use para outros domínios — para reel genérico é a skill global reel-edita-inema.
+description: Monta o reel 9:16 do promoavatar a partir do MP4 do avatar HeyGen, usando os motores DESTE repo (scripts/montar-reel.py). Use quando um job da fase `reel` do fluxo promoavatar chegar. Nêo use para outros domínios — para reel genérico é a skill global reel-edita-ARCKHÉ.
 ---
 
 # reel-promoavatar — o reel deste projeto, com os motores deste projeto
 
 ## Por que esta skill existe
 
-A skill global `reel-edita-inema` tem **cópias próprias** de `preparar.py` e
-`montar.py` em `~/.claude/skills/reel-edita-inema/scripts/`. No A#23 o agente
+A skill global `reel-edita-ARCKHÉ` tem **cópias próprias** de `preparar.py` e
+`montar.py` em `~/.claude/skills/reel-edita-ARCKHÉ/scripts/`. No A#23 o agente
 rodou aquelas cópias em vez das deste repo, e o resultado foi medido:
 
 - `template: None` no manifesto — o layout nêo foi resolvido, e os dois públicos

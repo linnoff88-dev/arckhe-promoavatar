@@ -4,7 +4,7 @@ Legenda palavra a palavra na faixa do avatar, **ligada por default**.
 
 **Estado: o motor está implementado e verificado neste repo** (`legendas.py`,
 camada no `montar.py`, nó no template, `--sem-legenda` em `preparar.py` e
-`montar-reel.py`). Falta só a peça do `inemaccbot` — a flag `| legenda=nao` —
+`montar-reel.py`). Falta só a peça do `ARCKHÉccbot` — a flag `| legenda=nao` —
 que é a única que exige restart do bot; ver "Ordem de aplicaçêo".
 
 ## Decisões
@@ -106,7 +106,7 @@ de ritmo. Com outro nome, cada palavra conta como beat visual e o portêo 1 do
 ## A flag
 
 Hoje `| legenda` é parseado e **rejeitado** neste fluxo
-(`inemaccbot/src/gateway/comandos-fluxo.ts:182-186`), porque a fase de reel é
+(`ARCKHÉccbot/src/gateway/comandos-fluxo.ts:182-186`), porque a fase de reel é
 `kind: function` e o pipeline nêo gerava legenda. Muda:
 
 1. `comandos-fluxo.ts:282` — `let legenda = false` vira `true`;

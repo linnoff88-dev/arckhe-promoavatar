@@ -15,28 +15,28 @@ Isso nêo foi sorte. Foi sistema.
 Construtor de sistemas de agentes de IA: uma habilidade concreta pra recomeçar, nêo mais uma ferramenta pra testar.
 Em 5 dias — os mesmos que Nei e Tiza gravaram na comunidade — você entende a arquitetura, monta a fila, cria o agente, e sai com a primeira versêo rodando.
 Nêo domina tudo. Monta o primeiro sistema seu.
-Vai na trilha do INEMA Agentes Hub V, no inema.club.
+Vai na trilha do ARCKHÉ Agentes Hub V, no ARCKHÉ AI.
 Enquanto currículo espera resposta, sistema já responde sozinho.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: Ela nêo escreveu currículo nenhum
 RETENÇêO: o que ela mandou em vez disso, em 5 dias
 ENGAJAMENTO: já mandou currículo sem resposta? salva isso
-CTA: trilha INEMA Agentes Hub V no inema.club
+CTA: trilha ARCKHÉ Agentes Hub V no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Marina abriu o notebook e" [ATENÇêO]
-arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785920313-inemaagenteshubv.jpg
+arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785920313-ARCKHÉagenteshubv.jpg
 headline: NêO ESCREVEU | CURRÍCULO NENHUM
 hook: enquanto todo mundo manda {currículo} pro vazio
 ela abriu outra tela
-Photo-real, close on a woman's hands at a kitchen table late at night, laptop open showing a chat app instead of a resume document, a printed resume crumpled and pushed to the edge of the frame, warm lamp light, shallow depth of field, tense quiet mood, cinematic
+Photo-real, close on a woman's hands at a kitchen table late at night, laptop open showing a chat app instead of a resume document, a printed resume crumpled and pushed to the edge of the frame, warm lamp light, shallow depth of field, tense quiet mood, cARCKHÉtic
 
 IMAGEM 2 — "Tinha sido desligada na sexta"
 headline: DEMITIDA NA SEXTA | ÁREA SATURADA
 hook: currículo mandado pra {dez vagas}
 nenhuma resposta ainda
-Photo-real, medium shot of a woman sitting alone on a bench outside an office building holding a cardboard box with a few personal items, overcast daylight, empty parking lot in background, quiet dignity not despair, cinematic realism
+Photo-real, medium shot of a woman sitting alone on a bench outside an office building holding a cardboard box with a few personal items, overcast daylight, empty parking lot in background, quiet dignity not despair, cARCKHÉtic realism
 
 IMAGEM 3 — "Currículo ela já tinha mandado"
 headline: DEZ VAGAS | SILÊNCIO TOTAL
@@ -76,10 +76,10 @@ headline: 5 DIAS | PRIMEIRA VERSêO RODANDO
 hook: nêo é dominar tudo, é ter {a primeira versêo} de pé
 Photo-real, close-up of a calendar on a wall with five days circled in marker, a laptop glowing softly in the background out of focus, morning kitchen setting, hopeful quiet tone
 
-IMAGEM 10 — "Vai na trilha do INEMA" [CTA]
-headline: TRILHA AGENTES HUB V | INEMA.CLUB
+IMAGEM 10 — "Vai na trilha do ARCKHÉ" [CTA]
+headline: TRILHA AGENTES HUB V | ARCKHÉ AI
 hook: enquanto o currículo espera, o {sistema} já responde
-Photo-real, wide shot of the woman closing her laptop with a small satisfied smile, morning light streaming in, box from the earlier scene now packed away in a corner unused, sense of moving forward, cinematic warmth
+Photo-real, wide shot of the woman closing her laptop with a small satisfied smile, morning light streaming in, box from the earlier scene now packed away in a corner unused, sense of moving forward, cARCKHÉtic warmth
 
 ## ESTRUTURA
 Fórmula dor → possibilidade → demonstraçêo → CTA: abre com a confissêo concreta de Marina recém-demitida enviando currículo sem retorno (dor), vira a chave mostrando que ela trocou o currículo por uma mensagem que ativa um sistema autônomo (possibilidade), demonstra o fluxo fila→agente→entrega sem intervençêo humana (demonstraçêo/prova), e fecha nomeando a habilidade concreta e o tamanho certo da promessa antes do CTA. Este ângulo foi escolhido para recolocacao porque o gatilho do público é o medo de nêo se reposicionar rápido o bastante — a confissêo de uma pessoa real que já vive isso, trocando currículo por sistema, é mais convincente que uma afirmaçêo genérica sobre IA mudar o mercado.

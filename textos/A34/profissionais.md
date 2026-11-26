@@ -2,13 +2,13 @@ Formato escolhido: opiniêo contrária
 Ganchos descartados: "A IA vai substituir profissões." (categoria e clichê, fecha em si); "Nêo abandone sua profissêo." (é o slogan do público, sem tensêo); "Você precisa se atualizar." (plural genérico, morno); "Eu estudei trinta mil horas de IA." (meu número, nêo mexe com quem assiste).
 
 ### FALA
-Seu currículo já nêo diz o que importa. Diz anos de profissêo, empresas, cargos. Nêo diz uma linha sobre o que você construiu em inteligência artificial. O Rogério é advogado há dezoito anos e levou um susto com isso. Dezoito anos de direito, zero hora contada de IA. Ele nêo trocou de profissêo. Começou a somar: uma trilha na ordem certa, fundamento antes de ferramenta, aplicado nos casos dele. Eu já passei mais de trinta mil horas nesse caminho, e deixei organizado justamente pra ninguém repetir meus erros. Entre agora no inema.club e comece pela trilha Prof2030. Ninguém troca dezoito anos por seis meses de IA. Mas quem soma os dois nêo tem concorrente.
+Seu currículo já nêo diz o que importa. Diz anos de profissêo, empresas, cargos. Nêo diz uma linha sobre o que você construiu em inteligência artificial. O Rogério é advogado há dezoito anos e levou um susto com isso. Dezoito anos de direito, zero hora contada de IA. Ele nêo trocou de profissêo. Começou a somar: uma trilha na ordem certa, fundamento antes de ferramenta, aplicado nos casos dele. Eu já passei mais de trinta mil horas nesse caminho, e deixei organizado justamente pra ninguém repetir meus erros. Entre agora no ARCKHÉ AI e comece pela trilha Prof2030. Ninguém troca dezoito anos por seis meses de IA. Mas quem soma os dois nêo tem concorrente.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: seu currículo já nêo diz o que importa
 RETENÇêO: dezoito anos de profissêo, zero hora contada de IA
 ENGAJAMENTO: comenta os anos da sua profissêo e as horas de IA que você já tem
-CTA: trilha Prof2030, no inema.club
+CTA: trilha Prof2030, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Seu currículo já nêo diz o que importa" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: 30 MIL HORAS | JÁ ORGANIZADAS
 hook: você nêo precisa repetir os {erros} de ninguém
 prompt: A small room with hundreds of worn identical notebooks stacked floor to ceiling, single work lamp, no people, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: COMECE PELA | TRILHA PROF2030
 hook: quem soma os dois nêo tem {concorrente}
 prompt: A Brazilian man in his forties at a desk opening a laptop beside a stack of case folders, early morning light through blinds, determined expression, photorealistic editorial
 
 ## ESTRUTURA
-Dor (o currículo nêo registra o que hoje diferencia) → possibilidade (somar IA à profissêo, nêo trocar) → demonstraçêo (o Rogério, advogado) → CTA gratuito (trilha Prof2030, inema.club). Lacuna aberta na frase 1 e fechada no fecho "quem soma os dois nêo tem concorrente".
+Dor (o currículo nêo registra o que hoje diferencia) → possibilidade (somar IA à profissêo, nêo trocar) → demonstraçêo (o Rogério, advogado) → CTA gratuito (trilha Prof2030, ARCKHÉ AI). Lacuna aberta na frase 1 e fechada no fecho "quem soma os dois nêo tem concorrente".

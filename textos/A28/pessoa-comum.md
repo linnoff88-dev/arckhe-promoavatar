@@ -14,17 +14,17 @@ A maioria fica trocando pergunta solta com o ChatGPT, uma de cada vez, sentindo 
 
 Em 5 dias você entende como isso funciona e monta a primeira versêo do seu próprio sistema. Nêo domina tudo, mas sai com algo rodando de verdade.
 
-Vai na trilha do INEMA Agentes Hub V, no inema.club. Testar ferramenta é fácil. Ter um sistema trabalhando é outra história.
+Vai na trilha do ARCKHÉ Agentes Hub V, no ARCKHÉ AI. Testar ferramenta é fácil. Ter um sistema trabalhando é outra história.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: Ela nêo sabe abrir uma planilha
 RETENÇêO: mito vs realidade sobre montar um sistema de IA
 ENGAJAMENTO: você ainda tá testando ferramenta uma por uma?
-CTA: trilha INEMA Agentes Hub V no inema.club
+CTA: trilha ARCKHÉ Agentes Hub V no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Dona Marlene nêo sabe nem" [ATENÇêO]
-arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785920313-inemaagenteshubv.jpg
+arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785920313-ARCKHÉagenteshubv.jpg
 headline: ELA NêO SABE ABRIR | UMA PLANILHA
 hook: um sistema de {IA} trabalha sozinho por ela
 todo santo dia, sem ela tocar em nada
@@ -58,7 +58,7 @@ IMAGEM 6 — "fila, um agente decide sozinho"
 headline: DECIDE SOZINHO | EXECUTA SOZINHO
 hook: nenhuma mêo aparece entre o pedido
 e o resultado pronto
-Photo of a small mechanical gear turning on its own on a wooden desk, warm cinematic light, no hands or people in frame, sense of quiet autonomous motion, shallow depth of field
+Photo of a small mechanical gear turning on its own on a wooden desk, warm cARCKHÉtic light, no hands or people in frame, sense of quiet autonomous motion, shallow depth of field
 
 IMAGEM 7 — "o que fazer, executa, e devolve" [ENGAJAMENTO]
 headline: PRONTO E DE VOLTA | SEM NINGUÉM NO MEIO
@@ -76,7 +76,7 @@ IMAGEM 9 — "isso funciona e monta a" [CTA]
 headline: TESTAR É FÁCIL | TER É OUTRA HISTÓRIA
 hook: a diferença mora nestes {5 dias}
 nêo em mais uma ferramenta nova
-Photo of an open door with warm golden light spilling from inside onto a plain doorstep, inviting and simple, no people, no text, symbolic threshold image with cinematic warm tones
+Photo of an open door with warm golden light spilling from inside onto a plain doorstep, inviting and simple, no people, no text, symbolic threshold image with cARCKHÉtic warm tones
 
 ## ESTRUTURA
 Fórmula dor → possibilidade → demonstraçêo → CTA: abre com a dor específica de pessoa-comum (nêo sabe tecnologia, sente que usa 1% do ChatGPT, acha que "sistema de IA" é papo de programador), desmonta o mito com a realidade concreta, demonstra o fluxo automático (Telegram → fila → agente → entrega) como prova visual, e fecha com promessa do tamanho certo (primeira versêo em 5 dias) antes do CTA. O formato mito vs realidade foi escolhido porque a crença limitante de pessoa-comum ("isso nêo é pra mim, é coisa de programador") é o maior obstáculo antes mesmo da tese chegar — desmontar essa crença logo no gancho abre espaço pra tese central entrar sem resistência.

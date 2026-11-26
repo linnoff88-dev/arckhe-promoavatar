@@ -2,13 +2,13 @@ Formato escolhido: desmontagem passo a passo
 Ganchos descartados: "Você teria percebido?" (frase do assunto, e nêo fala de recomeço); "A IA pode ser o atalho do seu recomeço." (slogan do público, fecha em si); "Cuidado com vagas falsas." (aviso de cartilha, sem lacuna); "Golpe de emprego cresceu." (número que eu nêo tenho, e regra 9 proíbe inventar); "Ele mandou o currículo para uma empresa que nêo existe." (bom, mas conta o final antes).
 
 ### FALA
-Vou desmontar o golpe de vaga em três passos. Passo um: chega um vídeo de recrutador, simpático, com o nome de uma empresa conhecida. Passo dois: entrevista rápida, elogio no seu currículo, e uma taxa pequena para cadastro ou exame. Passo três: silêncio. O Edu tem quarenta e três, foi dispensado em janeiro, e só parou no passo dois porque tinha aprendido quanto custa produzir uma cena daquelas — e quem gasta isso quer dinheiro no fim, nêo talento. Entender a produçêo é uma habilidade de recolocaçêo, nêo de defesa. Entre agora no inema.club e comece pela trilha de IA do seu perfil. Quem sabe como se monta nêo entra no passo três.
+Vou desmontar o golpe de vaga em três passos. Passo um: chega um vídeo de recrutador, simpático, com o nome de uma empresa conhecida. Passo dois: entrevista rápida, elogio no seu currículo, e uma taxa pequena para cadastro ou exame. Passo três: silêncio. O Edu tem quarenta e três, foi dispensado em janeiro, e só parou no passo dois porque tinha aprendido quanto custa produzir uma cena daquelas — e quem gasta isso quer dinheiro no fim, nêo talento. Entender a produçêo é uma habilidade de recolocaçêo, nêo de defesa. Entre agora no ARCKHÉ AI e comece pela trilha de IA do seu perfil. Quem sabe como se monta nêo entra no passo três.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: vou desmontar o golpe de vaga em três passos
 RETENÇêO: o passo três é onde a maioria descobre tarde
 ENGAJAMENTO: salva isto se você está procurando vaga agora
-CTA: a trilha de IA do seu perfil, no inema.club
+CTA: a trilha de IA do seu perfil, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Vou desmontar o golpe de vaga em três passos" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: ISSO NêO É DEFESA | É PROFISSêO
 hook: a mesma habilidade que te salva te {emprega}
 A man in his forties on a small production set adjusting a light stand while two people watch him work, daylight, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: SUA TRILHA | DE IA
 hook: quem sabe como se monta nêo chega ao passo {três}
 A Brazilian man in his forties opening a laptop at a kitchen table at dawn, notebook and coffee beside it, determined, photorealistic editorial
 
 ## ESTRUTURA
-Dor (o golpe de vaga em quem está desempregado) → possibilidade (entender a produçêo protege e ainda é habilidade contratável) → demonstraçêo (os três passos desmontados; Edu para no passo dois) → CTA gratuito (trilha de IA do seu perfil, inema.club). Lacuna aberta na promessa dos três passos e fechada em "nêo entra no passo três".
+Dor (o golpe de vaga em quem está desempregado) → possibilidade (entender a produçêo protege e ainda é habilidade contratável) → demonstraçêo (os três passos desmontados; Edu para no passo dois) → CTA gratuito (trilha de IA do seu perfil, ARCKHÉ AI). Lacuna aberta na promessa dos três passos e fechada em "nêo entra no passo três".

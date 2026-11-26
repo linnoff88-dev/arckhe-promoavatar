@@ -2,13 +2,13 @@ Formato escolhido: confissêo
 Ganchos descartados: "Pare de pagar ferramenta cara" (ordem boa, mas já é o final) · "A IA que você paga vai morrer" (previsêo sem lastro no assunto) · "Ferramenta muda, fundamento fica" (slogan, é a conclusêo) · "Você nêo está atrasado" (consolo, sem tensêo para quem já produz)
 
 ### FALA
-Eu já perdi um fluxo inteiro de conteúdo porque uma ferramenta mudou. Meses de atalho, preset e macete que só serviam ali dentro. E o que eu perdi nêo foram os presets. Foi a única coisa que estava segurando minha frequência de publicaçêo. Foi aí que eu virei a chave. Aprendi a base: como conversar com a IA, como dar contexto de canal e de público, como definir o que é bom antes de gerar. Isso nêo mora em ferramenta nenhuma. Hoje eu monto roteiro, imagem, corte e legenda em qualquer coisa que apareça, no mesmo dia, sem tutorial. A ferramenta virou peça trocável da minha fábrica. Entre agora no inema.club e comece pela FEP, Engenharia de Prompts. Preset você perde. Repertório nêo.
+Eu já perdi um fluxo inteiro de conteúdo porque uma ferramenta mudou. Meses de atalho, preset e macete que só serviam ali dentro. E o que eu perdi nêo foram os presets. Foi a única coisa que estava segurando minha frequência de publicaçêo. Foi aí que eu virei a chave. Aprendi a base: como conversar com a IA, como dar contexto de canal e de público, como definir o que é bom antes de gerar. Isso nêo mora em ferramenta nenhuma. Hoje eu monto roteiro, imagem, corte e legenda em qualquer coisa que apareça, no mesmo dia, sem tutorial. A ferramenta virou peça trocável da minha fábrica. Entre agora no ARCKHÉ AI e comece pela FEP, Engenharia de Prompts. Preset você perde. Repertório nêo.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 - **ATENÇêO (0–2s)** — PERDI UM FLUXO INTEIRO | POR UMA ATUALIZAÇêO
 - **RETENÇêO (miolo)** — lacuna aberta ("o que eu perdi nêo foram os presets") e fechada no meio: era o que segurava a frequência de publicaçêo
 - **ENGAJAMENTO** — "Salva isto para a próxima vez que sua ferramenta atualizar"
-- **CTA (fecho)** — INEMA.CLUB | COMECE PELA FEP
+- **CTA (fecho)** — ARCKHÉ AI | COMECE PELA FEP
 
 ### IMAGENS
 IMAGEM 1 — "Eu já perdi um fluxo inteiro de conteúdo" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: A FERRAMENTA VIROU | PEÇA TROCÁVEL
 hook: Peça se troca. A {fábrica} continua
 A mechanic style workshop shelf with interchangeable tool heads in slots and one slot empty, close view, warm workshop light, documentary photography
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: PRESET VOCÊ PERDE | REPERTÓRIO NêO
 hook: O que ninguém {atualiza} é o seu repertório
 A creator hitting record on a camera in a tidy studio with confident posture, warm light, documentary photography
 
 ## ESTRUTURA
-Dor (fluxo de conteúdo perdido numa atualizaçêo, frequência de publicaçêo caindo junto) → possibilidade (base fora da ferramenta) → demonstraçêo (conversar, contexto de canal e público, definir o que é bom antes de gerar) → caso de uso do público (roteiro, imagem, corte e legenda em qualquer ferramenta, no mesmo dia) → CTA gratuito (inema.club, FEP) → fecho repetível ("preset você perde, repertório nêo").
+Dor (fluxo de conteúdo perdido numa atualizaçêo, frequência de publicaçêo caindo junto) → possibilidade (base fora da ferramenta) → demonstraçêo (conversar, contexto de canal e público, definir o que é bom antes de gerar) → caso de uso do público (roteiro, imagem, corte e legenda em qualquer ferramenta, no mesmo dia) → CTA gratuito (ARCKHÉ AI, FEP) → fecho repetível ("preset você perde, repertório nêo").

@@ -6,11 +6,11 @@ A inteligência artificial já escreve, atende, analisa e faz o trabalho de equi
 
 Você pode ser essa pessoa. Quem entende essa transformaçêo vira referência, ganha autonomia, abre novas oportunidades.
 
-No INEMA PRO e na Comunidade VIP, com acompanhamento dos gestores da comunidade, você se qualifica de verdade pra liderar essa mudança.
+No ARCKHÉ PRO e na Comunidade VIP, com acompanhamento dos gestores da comunidade, você se qualifica de verdade pra liderar essa mudança.
 
-Depois, leva esse conhecimento pra outras mulheres ao seu redor — de graça, no INEMA.club.
+Depois, leva esse conhecimento pra outras mulheres ao seu redor — de graça, no ARCKHÉ AI.
 
-Entre agora no INEMA PRO e ocupe esse espaço antes que outra pessoa ocupe.
+Entre agora no ARCKHÉ PRO e ocupe esse espaço antes que outra pessoa ocupe.
 
 ### SOBREPOSIÇÕES DE TELA
 
@@ -24,7 +24,7 @@ Lacuna: "pouca gente está se preparando" — fechada com "e isso é oportunidad
 "Marca uma amiga que precisa ver isso agora."
 
 #### CTA (fecho)
-"Entre agora no INEMA PRO."
+"Entre agora no ARCKHÉ PRO."
 
 ### ESTRUTURA
 

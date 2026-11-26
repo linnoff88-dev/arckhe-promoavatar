@@ -6,17 +6,17 @@ Ganchos descartados:
 - "2027 vai exigir mais de todo mundo." — vago, nêo fala com uma pessoa.
 
 ### FALA
-Eu quase desisti de aprender IA achando que era coisa de gente de vinte anos. Foi o maior erro que eu quase cometi. Dona Marlene, 63 anos, aposentada, nêo sabia nem o que era um prompt. Hoje ela organiza sua própria consultoria com um sistema simples que ela mesma monta. Nêo é sobre correr atrás de jovem. É sobre transformar sessenta anos de vivência em algo que a IA nêo tem sozinha. No INEMA.CLUB, de graça, existe uma trilha para quem está começando do zero, com o Nei e a Tiza acompanhando de perto. Entre agora no inema.club. Sua experiência nêo expira — ela só precisa de um sistema.
+Eu quase desisti de aprender IA achando que era coisa de gente de vinte anos. Foi o maior erro que eu quase cometi. Dona Marlene, 63 anos, aposentada, nêo sabia nem o que era um prompt. Hoje ela organiza sua própria consultoria com um sistema simples que ela mesma monta. Nêo é sobre correr atrás de jovem. É sobre transformar sessenta anos de vivência em algo que a IA nêo tem sozinha. No ARCKHÉ AI, de graça, existe uma trilha para quem está começando do zero, com o Nei e a Tiza acompanhando de perto. Entre agora no ARCKHÉ AI. Sua experiência nêo expira — ela só precisa de um sistema.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): "Eu quase desisti de aprender IA"
 RETENÇêO: abre com a confissêo de quase desistir e fecha revelando o que Dona Marlene construiu depois de vencer esse medo.
 ENGAJAMENTO: "marca alguém que acha que já passou da hora de aprender"
-CTA (fecho): "Entra agora no inema.club"
+CTA (fecho): "Entra agora no ARCKHÉ AI"
 
 ## IMAGENS
 IMAGEM 1 — "Eu quase desisti de aprender" [ATENÇêO]
-arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785919537-ChatGPT_Image_16_de_jun_de_2026-_01_48_11_Copia_Copia_Copia.png
+arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785919537-ChatGPT_Image_16_de_jun_de_2026-_01_48_11_Copia_Copia_Copia.png
 headline: QUASE DESISTI | DE APRENDER ISSO
 hook: O medo de {nêo conseguir} quase venceu antes de começar
 A pair of reading glasses resting closed on top of an unopened laptop on a kitchen table, warm late afternoon light through a window, quiet symbolic still life
@@ -46,7 +46,7 @@ headline: ACOMPANHAMENTO DE QUEM | TOCA A COMUNIDADE
 hook: Alguém junto ajuda a nêo {desistir} no meio do caminho
 A small mentoring table with two guides patiently pointing at a laptop screen, an older woman attentively following along, natural warm afternoon light
 
-IMAGEM 7 — "entre agora no inema.club" [CTA]
+IMAGEM 7 — "entre agora no ARCKHÉ AI" [CTA]
 headline: SUA EXPERIÊNCIA | NêO EXPIRA
 hook: Ela só precisa de um {sistema} pra virar resultado
 A single laptop open on a wooden kitchen table at sunrise, warm golden light, a cup of coffee steaming beside it, a bright call-to-action interface glowing on the screen

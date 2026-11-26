@@ -2,13 +2,13 @@ Formato escolhido: comparaçêo
 Ganchos descartados: "Sua experiência vale mais com IA." (frase-slogan, fecha em si, nenhuma lacuna); "As ferramentas de IA mudam toda semana." (fala da categoria, nêo de uma pessoa); "Você tem medo de ficar para trás na IA?" (pergunta larga, ninguém precisa da próxima frase); "Fundamentos duram, ferramentas nêo." (é a tese inteira entregue na abertura, mata a curiosidade).
 
 ### FALA
-Marcos aprendeu três ferramentas de IA em dois anos. Duas já nêo existem. Ele tem cinquenta e um anos e sente que corre atrás de um trem que nêo para. Mas o problema nêo é a idade dele. É que ninguém ensinou a ele o que fica. Prompt, contexto, modelo, dados. Isso continua igual quando a ferramenta some. O colega mais novo nêo decorou tela nenhuma. Ele entendeu como o modelo raciocina, e por isso troca de ferramenta num sábado à tarde. Sua experiência de trinta anos só multiplica se estiver montada em cima do que dura. Entre agora no inema.club e comece pela trilha O Caminho Certo da IA. Ferramenta a gente troca. Fundamento a gente carrega.
+Marcos aprendeu três ferramentas de IA em dois anos. Duas já nêo existem. Ele tem cinquenta e um anos e sente que corre atrás de um trem que nêo para. Mas o problema nêo é a idade dele. É que ninguém ensinou a ele o que fica. Prompt, contexto, modelo, dados. Isso continua igual quando a ferramenta some. O colega mais novo nêo decorou tela nenhuma. Ele entendeu como o modelo raciocina, e por isso troca de ferramenta num sábado à tarde. Sua experiência de trinta anos só multiplica se estiver montada em cima do que dura. Entre agora no ARCKHÉ AI e comece pela trilha O Caminho Certo da IA. Ferramenta a gente troca. Fundamento a gente carrega.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: três ferramentas aprendidas, duas já nêo existem
 RETENÇêO: o colega mais novo nêo decorou tela nenhuma — e troca de ferramenta num sábado
 ENGAJAMENTO: comenta quantas ferramentas de IA você aprendeu e já morreram
-CTA: trilha O Caminho Certo da IA, no inema.club
+CTA: trilha O Caminho Certo da IA, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Marcos aprendeu três ferramentas de IA" [ATENÇêO]
@@ -46,10 +46,10 @@ headline: TRINTA ANOS DE | EXPERIÊNCIA
 hook: sua bagagem só multiplica sobre uma {base} firme
 prompt: An old heavy toolbox opened on a workbench with well used hand tools inside, all clean and organized, warm workshop light, photorealistic
 
-IMAGEM 8 — "Entre agora no inema.club" [CTA]
+IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: FERRAMENTA A GENTE | TROCA
 hook: o fundamento é o que você {carrega} pra próxima
 prompt: A man in his early fifties walking out of a workshop at sunrise carrying a single well worn toolbox, calm satisfied expression, empty street behind him, photorealistic editorial
 
 ## ESTRUTURA
-Dor (aprender ferramenta atrás de ferramenta e ver tudo virar sucata) → possibilidade (o que fica é prompt, contexto, modelo, dados) → demonstraçêo (o colega mais novo troca de ferramenta num sábado porque entende o raciocínio do modelo) → CTA gratuito (trilha O Caminho Certo da IA, inema.club). Lacuna aberta em "duas já nêo existem" e fechada em "ferramenta a gente troca, fundamento a gente carrega".
+Dor (aprender ferramenta atrás de ferramenta e ver tudo virar sucata) → possibilidade (o que fica é prompt, contexto, modelo, dados) → demonstraçêo (o colega mais novo troca de ferramenta num sábado porque entende o raciocínio do modelo) → CTA gratuito (trilha O Caminho Certo da IA, ARCKHÉ AI). Lacuna aberta em "duas já nêo existem" e fechada em "ferramenta a gente troca, fundamento a gente carrega".

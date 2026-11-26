@@ -17,14 +17,14 @@ Existe uma camada que faz isso: escolhe a ferramenta certa pra cada pedido, corr
 
 Você nêo precisa aprender termo técnico nenhum. Precisa só de alguém — ou algo — que acerte por trás.
 
-Entre no inema.club e comece pela trilha de IA do seu perfil.
+Entre no ARCKHÉ AI e comece pela trilha de IA do seu perfil.
 
 ### SOBREPOSIÇÕES
 
 ATENÇêO (0–2s): "Eu achava que o erro era meu"
 RETENÇêO (miolo): a lacuna "nêo era ela" só fecha depois — a curiosidade de quem é o culpado entêo
 ENGAJAMENTO: "Marca aqui quem também já desistiu de uma ferramenta achando que era burrice sua."
-CTA (fecho): "Entra no inema.club. Sua trilha está pronta pra você."
+CTA (fecho): "Entra no ARCKHÉ AI. Sua trilha está pronta pra você."
 
 ## IMAGENS
 
@@ -49,7 +49,7 @@ A photograph slowly straightening itself on a wall, shown mid-motion slightly ti
 IMAGEM 7 — "Você nêo precisa aprender" [ENGAJAMENTO]
 The same elderly woman from image 1, now smiling, showing her tablet screen turned toward the camera displaying a beautifully finished family photo collage, warm evening kitchen light, joyful expression.
 
-IMAGEM 8 — "Entre no inema.club" [CTA]
+IMAGEM 8 — "Entre no ARCKHÉ AI" [CTA]
 Wide shot of the woman printing the finished photo on a small home printer, family photos already on the wall behind her, warm cozy home atmosphere, golden light.
 
 ## ESTRUTURA
