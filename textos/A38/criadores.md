@@ -1,22 +1,22 @@
 Formato escolhido: o que ninguém te conta
-Ganchos descartados: "Monte sua fábrica de conteúdo com IA." (slogan do público, ordem sem tensão); "Pare de pagar ferramenta cara." (é o gatilho, não o gancho — e o assunto não é preço); "Aprender IA é como alfabetização." (é a tese, fecha em si); "Seus vídeos estão todos iguais." (crítica gratuita, afasta).
+Ganchos descartados: "Monte sua fábrica de conteúdo com IA." (slogan do público, ordem sem tensêo); "Pare de pagar ferramenta cara." (é o gatilho, nêo o gancho — e o assunto nêo é preço); "Aprender IA é como alfabetizaçêo." (é a tese, fecha em si); "Seus vídeos estêo todos iguais." (crítica gratuita, afasta).
 
 ### FALA
-A Bia posta todo dia e tudo dela parece o vídeo de outra pessoa. Ninguém te conta por quê: ela não escreve pedido, ela cola o pedido que viralizou pra alguém. É decorar frase sem saber as letras — sai igualzinho ao original, e o original já cansou. Bia fez o caminho chato. Entendeu como o modelo lê uma instrução, aprendeu a descrever a própria voz, o próprio jeito de cortar. Mesmo tema da semana passada, roteiro que ninguém mais tinha. E aí o comentário mudou de "que legal" pra "isso é a sua cara". Entre agora no inema.club e comece pela trilha FEP, Engenharia de Prompts. Prompt copiado entrega conteúdo copiado.
+A Bia posta todo dia e tudo dela parece o vídeo de outra pessoa. Ninguém te conta por quê: ela nêo escreve pedido, ela cola o pedido que viralizou pra alguém. É decorar frase sem saber as letras — sai igualzinho ao original, e o original já cansou. Bia fez o caminho chato. Entendeu como o modelo lê uma instruçêo, aprendeu a descrever a própria voz, o próprio jeito de cortar. Mesmo tema da semana passada, roteiro que ninguém mais tinha. E aí o comentário mudou de "que legal" pra "isso é a sua cara". Entre agora no inema.club e comece pela trilha FEP, Engenharia de Prompts. Prompt copiado entrega conteúdo copiado.
 
 ## SOBREPOSIÇÕES
-ATENÇÃO: posta todo dia e parece o vídeo de outra pessoa
-RETENÇÃO: o motivo de todo conteúdo dela sair igual ao dos outros
+ATENÇêO: posta todo dia e parece o vídeo de outra pessoa
+RETENÇêO: o motivo de todo conteúdo dela sair igual ao dos outros
 ENGAJAMENTO: comenta "minha cara" se seu conteúdo já é seu de verdade
 CTA: trilha FEP — Engenharia de Prompts, no inema.club
 
 ## IMAGENS
-IMAGEM 1 — "tudo dela parece o vídeo de outra pessoa" [ATENÇÃO]
+IMAGEM 1 — "tudo dela parece o vídeo de outra pessoa" [ATENÇêO]
 headline: POSTA TODO DIA | PARECE DE OUTRO
 hook: volume alto, voz {emprestada}
 prompt: A young woman in a small home studio standing between two identical ring lights, holding a phone, expression flat and unsure, night, photorealistic editorial
 
-IMAGEM 2 — "ela cola o pedido que viralizou pra alguém" [RETENÇÃO]
+IMAGEM 2 — "ela cola o pedido que viralizou pra alguém" [RETENÇêO]
 headline: ELA COLA | O PEDIDO DOS OUTROS
 hook: a receita de outro cozinha o prato {dele}
 prompt: A woman carefully copying markings from one sheet of tracing paper onto another at a desk, hunched posture, lamp light, photorealistic, marks abstract and unreadable
@@ -52,4 +52,4 @@ hook: prompt copiado entrega conteúdo {copiado}
 prompt: A young woman opening a laptop at her editing desk at sunrise, camera and tripod behind her, focused calm expression, photorealistic editorial
 
 ## ESTRUTURA
-Dor (conteúdo diário que sai igual ao de todo mundo) → possibilidade (aprender a escrever a instrução, não colar a dos outros) → demonstração (Bia descreve a própria voz e o mesmo tema vira outro vídeo) → CTA gratuito (trilha FEP — Engenharia de Prompts, inema.club). Lacuna aberta em "parece o vídeo de outra pessoa" e fechada em "prompt copiado entrega conteúdo copiado".
+Dor (conteúdo diário que sai igual ao de todo mundo) → possibilidade (aprender a escrever a instruçêo, nêo colar a dos outros) → demonstraçêo (Bia descreve a própria voz e o mesmo tema vira outro vídeo) → CTA gratuito (trilha FEP — Engenharia de Prompts, inema.club). Lacuna aberta em "parece o vídeo de outra pessoa" e fechada em "prompt copiado entrega conteúdo copiado".

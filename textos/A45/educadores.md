@@ -1,22 +1,22 @@
-Formato escolhido: confissão
-Ganchos descartados: "O professor não vai ser substituído pela IA." (slogan do público, fecha em si); "A escola está atrasada em inteligência artificial." (categoria, e acusa em vez de abrir lacuna); "Você já usou IA para preparar aula?" (pergunta larga, resposta automática); "Ferramentas mudam, fundamentos ficam." (é a tese, entrega o final na abertura).
+Formato escolhido: confissêo
+Ganchos descartados: "O professor nêo vai ser substituído pela IA." (slogan do público, fecha em si); "A escola está atrasada em inteligência artificial." (categoria, e acusa em vez de abrir lacuna); "Você já usou IA para preparar aula?" (pergunta larga, resposta automática); "Ferramentas mudam, fundamentos ficam." (é a tese, entrega o final na abertura).
 
 ### FALA
-Eu treinei uma escola inteira numa ferramenta que morreu em cinco meses. Vinte e três professores, três sábados de formação, tudo perdido. E o erro foi meu: eu ensinei os botões. Na segunda vez mudei. Ensinei a conversar com o modelo, a dar contexto do aluno, a quebrar a aula em etapas e revisar o que voltou. Aí a ferramenta trocou de novo — e ninguém precisou de treinamento. A professora de história montou o plano do bimestre inteiro numa ferramenta que ela nunca tinha aberto. Entre agora no inema.club e comece pela trilha O Caminho Certo da IA. Quem aprende ferramenta faz formação todo ano. Quem aprende fundamento faz uma vez.
+Eu treinei uma escola inteira numa ferramenta que morreu em cinco meses. Vinte e três professores, três sábados de formaçêo, tudo perdido. E o erro foi meu: eu ensinei os botões. Na segunda vez mudei. Ensinei a conversar com o modelo, a dar contexto do aluno, a quebrar a aula em etapas e revisar o que voltou. Aí a ferramenta trocou de novo — e ninguém precisou de treinamento. A professora de história montou o plano do bimestre inteiro numa ferramenta que ela nunca tinha aberto. Entre agora no inema.club e comece pela trilha O Caminho Certo da IA. Quem aprende ferramenta faz formaçêo todo ano. Quem aprende fundamento faz uma vez.
 
 ## SOBREPOSIÇÕES
-ATENÇÃO: treinei uma escola inteira numa ferramenta que morreu em cinco meses
-RETENÇÃO: na segunda vez mudei uma coisa — e a troca seguinte não custou nada
-ENGAJAMENTO: marca um colega que já perdeu formação assim
+ATENÇêO: treinei uma escola inteira numa ferramenta que morreu em cinco meses
+RETENÇêO: na segunda vez mudei uma coisa — e a troca seguinte nêo custou nada
+ENGAJAMENTO: marca um colega que já perdeu formaçêo assim
 CTA: trilha O Caminho Certo da IA, no inema.club
 
 ## IMAGENS
-IMAGEM 1 — "Eu treinei uma escola inteira numa ferramenta" [ATENÇÃO]
+IMAGEM 1 — "Eu treinei uma escola inteira numa ferramenta" [ATENÇêO]
 headline: TREINEI A ESCOLA | MORREU EM 5 MESES
-hook: três sábados de formação jogados {fora}
+hook: três sábados de formaçêo jogados {fora}
 prompt: An empty school computer lab with all monitors dark and chairs pushed back, a stack of unused printed handouts on the front desk, late afternoon light through high windows, photorealistic editorial
 
-IMAGEM 2 — "Vinte e três professores, três sábados de formação"
+IMAGEM 2 — "Vinte e três professores, três sábados de formaçêo"
 headline: VINTE E TRÊS | PROFESSORES
 hook: sábado inteiro de gente boa {ocupada}
 prompt: A group of adult teachers seated in a school library taking notes during a weekend workshop, coffee cups and folders on the tables, natural daylight, photorealistic
@@ -26,7 +26,7 @@ headline: O ERRO | FOI MEU
 hook: eu ensinei o que ia {sumir}
 prompt: A hand erasing a chalkboard covered in step by step interface diagrams, half already wiped away, classroom light, photorealistic
 
-IMAGEM 4 — "Na segunda vez mudei." [RETENÇÃO]
+IMAGEM 4 — "Na segunda vez mudei." [RETENÇêO]
 headline: NA SEGUNDA VEZ | MUDEI UMA COISA
 hook: mudou uma coisa e o resto parou de {quebrar}
 prompt: A teacher standing at the front of an empty classroom rearranging cards into a new order on a magnetic board, morning light, photorealistic
@@ -52,4 +52,4 @@ hook: fundamento se aprende uma vez e {serve} sempre
 prompt: A teacher locking a classroom door at the end of the day holding a single slim notebook, hallway empty, warm end of day light, photorealistic editorial
 
 ## ESTRUTURA
-Dor (formação inteira perdida quando a ferramenta morre) → possibilidade (ensinar conversa, contexto e etapas em vez de botões) → demonstração (troca de ferramenta sem treinamento; plano de bimestre numa ferramenta nunca aberta) → CTA gratuito (trilha O Caminho Certo da IA, inema.club). Lacuna aberta em "o erro foi meu" e fechada em "quem aprende fundamento faz uma vez".
+Dor (formaçêo inteira perdida quando a ferramenta morre) → possibilidade (ensinar conversa, contexto e etapas em vez de botões) → demonstraçêo (troca de ferramenta sem treinamento; plano de bimestre numa ferramenta nunca aberta) → CTA gratuito (trilha O Caminho Certo da IA, inema.club). Lacuna aberta em "o erro foi meu" e fechada em "quem aprende fundamento faz uma vez".

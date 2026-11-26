@@ -1,25 +1,25 @@
 Formato escolhido: erro comum
-Ganchos descartados: "Nunca é tarde para aprender IA" (frase de cartão, já se basta e não prende) · "A aposentadoria não precisa ser o fim" (consolo, não abre lacuna) · "Você tem algo que ninguém com vinte anos tem" (elogio vago, não nomeia o quê) · "Aprenda IA em casa" (promessa morna, poderia ser anúncio de qualquer curso)
+Ganchos descartados: "Nunca é tarde para aprender IA" (frase de cartêo, já se basta e nêo prende) · "A aposentadoria nêo precisa ser o fim" (consolo, nêo abre lacuna) · "Você tem algo que ninguém com vinte anos tem" (elogio vago, nêo nomeia o quê) · "Aprenda IA em casa" (promessa morna, poderia ser anúncio de qualquer curso)
 
 ### FALA
 Ele parou de correr atrás de cliente aos sessenta e três.
-Não foi porque desistiu. Foi porque descobriu que corria atrás da pessoa errada.
+Nêo foi porque desistiu. Foi porque descobriu que corria atrás da pessoa errada.
 Pensa numa loja de portas. O telefone tocava o dia inteiro, todo mundo pedindo preço, quase ninguém comprando.
-Mudaram uma coisa só: passaram a avisar o anúncio quem tinha comprado, e não quem tinha perguntado. Mesma verba. Começou a chegar quem estava com a obra pronta.
-Você já sabe reconhecer quem tem intenção de verdade. Levou uma vida pra aprender isso. Agora dá pra ensinar isso a um sistema.
+Mudaram uma coisa só: passaram a avisar o anúncio quem tinha comprado, e nêo quem tinha perguntado. Mesma verba. Começou a chegar quem estava com a obra pronta.
+Você já sabe reconhecer quem tem intençêo de verdade. Levou uma vida pra aprender isso. Agora dá pra ensinar isso a um sistema.
 Entre agora no inema.club e comece pela trilha de IA do seu perfil.
-Correr menos e acertar mais é experiência, não sorte.
+Correr menos e acertar mais é experiência, nêo sorte.
 
-### SOBREPOSIÇÕES DE TELA (fase do reel — NÃO falar)
-**ATENÇÃO (0–2s)** — ELE PAROU DE CORRER | AOS 63
-**RETENÇÃO (miolo)** — "mudaram UMA coisa só, e a verba foi a mesma": a lista de quem pediu preço aparece longa, a de quem comprou curta; só a curta volta pro anúncio.
-**ENGAJAMENTO** — Salva isto e mostra pra alguém que ainda acha que ligação demais é sinal de negócio bom.
+### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
+**ATENÇêO (0–2s)** — ELE PAROU DE CORRER | AOS 63
+**RETENÇêO (miolo)** — "mudaram UMA coisa só, e a verba foi a mesma": a lista de quem pediu preço aparece longa, a de quem comprou curta; só a curta volta pro anúncio.
+**ENGAJAMENTO** — Salva isto e mostra pra alguém que ainda acha que ligaçêo demais é sinal de negócio bom.
 **CTA (fecho)** — ENTRE AGORA NO INEMA.CLUB
 
 ### IMAGENS
-IMAGEM 1 — "Ele parou de correr atrás" [ATENÇÃO]
+IMAGEM 1 — "Ele parou de correr atrás" [ATENÇêO]
 headline: ELE PAROU DE CORRER | AOS 63
-hook: Não desistiu — descobriu que corria atrás {da pessoa errada}
+hook: Nêo desistiu — descobriu que corria atrás {da pessoa errada}
 A pair of worn dress shoes left neatly beside an armchair while a car key hangs unused on a hook by the front door, warm afternoon light through a curtain, documentary photography, no text
 
 IMAGEM 2 — "Foi porque descobriu que corria"
@@ -39,12 +39,12 @@ A counter covered with handwritten note slips piled high beside a silent, dark c
 
 IMAGEM 5 — "Mudaram uma coisa só"
 headline: MUDARAM | UMA COISA SÓ
-hook: Avisaram o anúncio quem {comprou}, não quem perguntou
+hook: Avisaram o anúncio quem {comprou}, nêo quem perguntou
 An older hand circling one slip with a wax pencil on a long paper strip across a desk, the rest untouched, warm lamp light, macro photography, circle mark only
 
 IMAGEM 6 — "Começou a chegar quem estava"
 headline: CHEGOU QUEM | JÁ TINHA A OBRA
-hook: Menos ligação, {mais entrega} saindo pela porta
+hook: Menos ligaçêo, {mais entrega} saindo pela porta
 A van being loaded with a full stack of doors while a rolled blueprint sits on the seat, midday sun, documentary photography, no branding
 
 IMAGEM 7 — "Você já sabe reconhecer quem tem" [ENGAJAMENTO]
@@ -54,8 +54,8 @@ An older person and a younger person seated at a kitchen table with a laptop bet
 
 IMAGEM 8 — "Entre agora no inema.club" [CTA]
 headline: COMECE PELA | SUA TRILHA
-hook: Sua experiência vira {método}, não lembrança
+hook: Sua experiência vira {método}, nêo lembrança
 A quiet kitchen table at night with an open laptop turned slightly away, reading glasses folded beside it, warm light, cinematic still, no text on screen
 
 ### ESTRUTURA
-Dor (esforço demais atrás de quem nunca compra) → possibilidade (a intuição de uma vida pode virar critério de um sistema) → demonstração (a loja de portas avisando o anúncio quem comprou) → nome da técnica (captação que aprende com o comprador) → CTA gratuito (a trilha de IA do seu perfil no inema.club) → frase-regra final.
+Dor (esforço demais atrás de quem nunca compra) → possibilidade (a intuiçêo de uma vida pode virar critério de um sistema) → demonstraçêo (a loja de portas avisando o anúncio quem comprou) → nome da técnica (captaçêo que aprende com o comprador) → CTA gratuito (a trilha de IA do seu perfil no inema.club) → frase-regra final.

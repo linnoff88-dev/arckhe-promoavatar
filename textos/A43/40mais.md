@@ -1,19 +1,19 @@
 Formato escolhido: pergunta incômoda
-Ganchos descartados: "Sua experiência vale mais com IA." (slogan do público, fecha em si, zero lacuna); "Hoje existem influenciadores criados por inteligência artificial." (categoria, não pessoa); "Você confia no que vê na internet?" (pergunta larga demais, todo mundo responde de cabeça); "Aos quarenta e oito ele decidiu estudar IA." (previsível, não abre pergunta nenhuma).
+Ganchos descartados: "Sua experiência vale mais com IA." (slogan do público, fecha em si, zero lacuna); "Hoje existem influenciadores criados por inteligência artificial." (categoria, nêo pessoa); "Você confia no que vê na internet?" (pergunta larga demais, todo mundo responde de cabeça); "Aos quarenta e oito ele decidiu estudar IA." (previsível, nêo abre pergunta nenhuma).
 
 ### FALA
-Quantos dos rostos que você viu hoje eram de gente? O Ricardo tem quarenta e oito anos e nunca precisou responder isso. Ele leu sala, leu cliente, leu gente por três décadas. Foi essa leitura que o fez chegar onde chegou. Só que agora tem rosto com voz, jeito e opinião que nunca esteve numa sala. E não é ser enganado uma vez que assusta. É acostumar. Quando você acostuma, para de contar quantos eram de gente, e a sua melhor ferramenta desliga sozinha. O Ricardo passou uma tarde vendo como se monta uma dessas pessoas. Voltou a contar. Entre agora no inema.club e comece pela trilha Profissional Liberal Experiente com IA. Experiência que para de perguntar vira só hábito.
+Quantos dos rostos que você viu hoje eram de gente? O Ricardo tem quarenta e oito anos e nunca precisou responder isso. Ele leu sala, leu cliente, leu gente por três décadas. Foi essa leitura que o fez chegar onde chegou. Só que agora tem rosto com voz, jeito e opiniêo que nunca esteve numa sala. E nêo é ser enganado uma vez que assusta. É acostumar. Quando você acostuma, para de contar quantos eram de gente, e a sua melhor ferramenta desliga sozinha. O Ricardo passou uma tarde vendo como se monta uma dessas pessoas. Voltou a contar. Entre agora no inema.club e comece pela trilha Profissional Liberal Experiente com IA. Experiência que para de perguntar vira só hábito.
 
 ## SOBREPOSIÇÕES
-ATENÇÃO: quantos dos rostos que você viu hoje eram de gente
-RETENÇÃO: não é ser enganado uma vez que assusta — é acostumar
+ATENÇêO: quantos dos rostos que você viu hoje eram de gente
+RETENÇêO: nêo é ser enganado uma vez que assusta — é acostumar
 ENGAJAMENTO: comenta quantos anos você tem de leitura de gente
 CTA: trilha Profissional Liberal Experiente com IA, no inema.club
 
 ## IMAGENS
-IMAGEM 1 — "Quantos dos rostos que você viu hoje eram de gente?" [ATENÇÃO]
+IMAGEM 1 — "Quantos dos rostos que você viu hoje eram de gente?" [ATENÇêO]
 headline: QUANTOS DELES | ERAM GENTE
-hook: você olhou dezenas de rostos hoje e não contou {nenhum}
+hook: você olhou dezenas de rostos hoje e nêo contou {nenhum}
 prompt: A man in his late forties standing alone in a hallway at the end of the workday, phone in hand, looking up from it with an unsettled expression, blurred office windows behind him, photorealistic editorial
 
 IMAGEM 2 — "O Ricardo tem quarenta e oito anos"
@@ -26,14 +26,14 @@ headline: FOI ISSO QUE | O TROUXE ATÉ AQUI
 hook: a carreira inteira construída em cima de {ler} pessoas
 prompt: A tidy office desk with a worn leather notebook, a well-used pen and framed photos of coworkers, warm side light, no people, photorealistic
 
-IMAGEM 4 — "agora tem rosto com voz, jeito e opinião que nunca esteve numa sala"
+IMAGEM 4 — "agora tem rosto com voz, jeito e opiniêo que nunca esteve numa sala"
 headline: NUNCA ESTEVE | EM SALA NENHUMA
-hook: opinião, jeito e voz sem ninguém {atrás} deles
+hook: opiniêo, jeito e voz sem ninguém {atrás} deles
 prompt: A conference room with a large screen switched on and glowing, twelve empty chairs pushed neatly around the table, lights dimmed, photorealistic
 
-IMAGEM 5 — "E não é ser enganado uma vez que assusta. É acostumar." [RETENÇÃO]
-headline: O RISCO NÃO É | CAIR UMA VEZ
-hook: o que desliga o seu faro é o {costume}, não o golpe
+IMAGEM 5 — "E nêo é ser enganado uma vez que assusta. É acostumar." [RETENÇêO]
+headline: O RISCO NêO É | CAIR UMA VEZ
+hook: o que desliga o seu faro é o {costume}, nêo o golpe
 prompt: A man in his forties asleep in an armchair with the phone still lit on the armrest, television glow on his face, late night, photorealistic
 
 IMAGEM 6 — "a sua melhor ferramenta desliga sozinha"
@@ -52,4 +52,4 @@ hook: experiência que para de perguntar vira só {hábito}
 prompt: A man in his late forties opening a laptop at a clean home desk at sunrise, coffee mug and keys set aside, calm and deliberate, photorealistic editorial
 
 ## ESTRUTURA
-Dor (a leitura de gente que sustentou a carreira já não alcança) → possibilidade (entender como o rosto é montado religa o faro) → demonstração (Ricardo, a tarde, a volta a contar) → CTA gratuito (trilha Profissional Liberal Experiente com IA, inema.club). Lacuna aberta em "não é ser enganado uma vez que assusta" e fechada em "experiência que para de perguntar vira só hábito".
+Dor (a leitura de gente que sustentou a carreira já nêo alcança) → possibilidade (entender como o rosto é montado religa o faro) → demonstraçêo (Ricardo, a tarde, a volta a contar) → CTA gratuito (trilha Profissional Liberal Experiente com IA, inema.club). Lacuna aberta em "nêo é ser enganado uma vez que assusta" e fechada em "experiência que para de perguntar vira só hábito".

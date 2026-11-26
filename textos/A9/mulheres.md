@@ -1,10 +1,10 @@
 ### FALA
 
-A pior ameaça não é um humanoide ocupar seu lugar. É continuar na mesma rotina enquanto tudo ao redor já mudou.
+A pior ameaça nêo é um humanoide ocupar seu lugar. É continuar na mesma rotina enquanto tudo ao redor já mudou.
 
 A inteligência artificial já escreve, atende, analisa e faz o trabalho de equipes inteiras. Isso é espaço pra quem se prepara primeiro — e pouca gente está se preparando.
 
-Você pode ser essa pessoa. Quem entende essa transformação vira referência, ganha autonomia, abre novas oportunidades.
+Você pode ser essa pessoa. Quem entende essa transformaçêo vira referência, ganha autonomia, abre novas oportunidades.
 
 No INEMA PRO e na Comunidade VIP, com acompanhamento dos gestores da comunidade, você se qualifica de verdade pra liderar essa mudança.
 
@@ -14,11 +14,11 @@ Entre agora no INEMA PRO e ocupe esse espaço antes que outra pessoa ocupe.
 
 ### SOBREPOSIÇÕES DE TELA
 
-#### ATENÇÃO (0–2s)
+#### ATENÇêO (0–2s)
 "Enquanto você segue na mesma rotina, o espaço já está sendo ocupado."
 
-#### RETENÇÃO (miolo)
-Lacuna: "pouca gente está se preparando" — fechada com "e isso é oportunidade, não ameaça".
+#### RETENÇêO (miolo)
+Lacuna: "pouca gente está se preparando" — fechada com "e isso é oportunidade, nêo ameaça".
 
 #### ENGAJAMENTO
 "Marca uma amiga que precisa ver isso agora."
@@ -28,4 +28,4 @@ Lacuna: "pouca gente está se preparando" — fechada com "e isso é oportunidad
 
 ### ESTRUTURA
 
-Dor → possibilidade → demonstração → trilha gratuita. Gatilho `mulheres`: autonomia e oportunidade real, evitando espaço vazio de mercado.
+Dor → possibilidade → demonstraçêo → trilha gratuita. Gatilho `mulheres`: autonomia e oportunidade real, evitando espaço vazio de mercado.

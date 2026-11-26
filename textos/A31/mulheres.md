@@ -1,19 +1,19 @@
 Formato escolhido: erro comum
-Ganchos descartados: "Use a IA para conquistar autonomia." (slogan do público, fecha em si); "Mulher também pode aprender IA." (condescendente e sem lacuna); "Trinta mil horas de IA à sua disposição." (fala de mim, não dela); "Você não tem tempo de estudar IA." (constata a dor, mas não abre pergunta nenhuma).
+Ganchos descartados: "Use a IA para conquistar autonomia." (slogan do público, fecha em si); "Mulher também pode aprender IA." (condescendente e sem lacuna); "Trinta mil horas de IA à sua disposiçêo." (fala de mim, nêo dela); "Você nêo tem tempo de estudar IA." (constata a dor, mas nêo abre pergunta nenhuma).
 
 ### FALA
-O problema não é falta de tempo. É gastar o pouco que tem no lugar errado. A Letícia tentava aprender inteligência artificial pulando de vídeo em vídeo, à meia-noite, sem ordem nenhuma. Seis meses assim e nada de pé. O que faltava não era esforço: era caminho. Alguém já gastou trinta mil horas testando, errando e corrigindo, e deixou isso organizado em sequência. Ela seguiu a ordem e, em poucas semanas, tinha um assistente que responde cliente, organiza a agenda e escreve as propostas dela. Autonomia não vem de mais horas. Vem de horas na ordem certa. Entre agora no inema.club e comece pela trilha Construa seu AI OS.
+O problema nêo é falta de tempo. É gastar o pouco que tem no lugar errado. A Letícia tentava aprender inteligência artificial pulando de vídeo em vídeo, à meia-noite, sem ordem nenhuma. Seis meses assim e nada de pé. O que faltava nêo era esforço: era caminho. Alguém já gastou trinta mil horas testando, errando e corrigindo, e deixou isso organizado em sequência. Ela seguiu a ordem e, em poucas semanas, tinha um assistente que responde cliente, organiza a agenda e escreve as propostas dela. Autonomia nêo vem de mais horas. Vem de horas na ordem certa. Entre agora no inema.club e comece pela trilha Construa seu AI OS.
 
 ## SOBREPOSIÇÕES
-ATENÇÃO: o problema não é falta de tempo
-RETENÇÃO: seis meses estudando e nada de pé — faltava uma coisa só
+ATENÇêO: o problema nêo é falta de tempo
+RETENÇêO: seis meses estudando e nada de pé — faltava uma coisa só
 ENGAJAMENTO: salva este vídeo para começar pela ordem certa
 CTA: trilha Construa seu AI OS, no inema.club
 
 ## IMAGENS
-IMAGEM 1 — "O problema não é falta de tempo" [ATENÇÃO]
+IMAGEM 1 — "O problema nêo é falta de tempo" [ATENÇêO]
 arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785989305-ChatGPT-Image-6-de-ago.-de-2026-00_49_57.png
-headline: NÃO É FALTA | DE TEMPO
+headline: NêO É FALTA | DE TEMPO
 hook: é o pouco tempo indo para o lugar {errado}
 prompt: A single small hourglass placed on a wide table with sand spilling off the edge onto the floor, dramatic overhead light, photorealistic
 
@@ -27,13 +27,13 @@ headline: DE VÍDEO EM VÍDEO | À MEIA-NOITE
 hook: cada aula começava do {zero} outra vez
 prompt: A tangled pile of loose bookmarks and torn paper scraps spilling out of a closed notebook on a bed, night lamp light, photorealistic
 
-IMAGEM 4 — "Seis meses assim e nada de pé" [RETENÇÃO]
+IMAGEM 4 — "Seis meses assim e nada de pé" [RETENÇêO]
 headline: SEIS MESES | E NADA DE PÉ
-hook: esforço sem sequência não vira {resultado}
+hook: esforço sem sequência nêo vira {resultado}
 prompt: A half built shelf lying disassembled on a living room floor with tools scattered around it, morning light, photorealistic
 
-IMAGEM 5 — "O que faltava não era esforço: era caminho"
-headline: NÃO FALTAVA ESFORÇO | FALTAVA CAMINHO
+IMAGEM 5 — "O que faltava nêo era esforço: era caminho"
+headline: NêO FALTAVA ESFORÇO | FALTAVA CAMINHO
 hook: ninguém tinha mostrado a {ordem}
 prompt: A dense forest with no visible trail on one side and a clearly marked stepped path on the other, morning mist, wide shot, photorealistic
 
@@ -52,10 +52,10 @@ headline: ATÉ AS PROPOSTAS | SAEM SOZINHAS
 hook: sobra tempo para o que só {ela} faz
 prompt: A woman in her thirties sitting relaxed with a coffee at a sunny kitchen table, phone untouched, calm satisfied expression, morning light, photorealistic
 
-IMAGEM 9 — "Autonomia não vem de mais horas" [CTA]
-headline: NÃO É MAIS HORAS | É HORAS NA ORDEM CERTA
+IMAGEM 9 — "Autonomia nêo vem de mais horas" [CTA]
+headline: NêO É MAIS HORAS | É HORAS NA ORDEM CERTA
 hook: comece pela trilha {Construa seu AI OS}
 prompt: A woman opening a laptop at a clean desk in early morning with a numbered handwritten checklist beside her, focused determined expression, golden window light, no legible text, photorealistic editorial
 
 ## ESTRUTURA
-Fórmula dor→possibilidade→demonstração→CTA. Tese central: 30 mil horas não podem ser vividas de novo, mas podem ser herdadas — e a herança corta anos de tentativa e erro. Para mulheres o ângulo é erro comum, ligado ao gatilho do público (autonomia e produtividade): o erro é estudar sem sequência no pouco tempo que sobra. Lacuna aberta em "não é falta de tempo" e fechada em "horas na ordem certa". Elemento demonstrável: o assistente que responde cliente, organiza agenda e escreve propostas. Único número do assunto é 30 mil horas; os seis meses são da história da personagem, não estatística. CTA em curso real do catálogo.
+Fórmula dor→possibilidade→demonstraçêo→CTA. Tese central: 30 mil horas nêo podem ser vividas de novo, mas podem ser herdadas — e a herança corta anos de tentativa e erro. Para mulheres o ângulo é erro comum, ligado ao gatilho do público (autonomia e produtividade): o erro é estudar sem sequência no pouco tempo que sobra. Lacuna aberta em "nêo é falta de tempo" e fechada em "horas na ordem certa". Elemento demonstrável: o assistente que responde cliente, organiza agenda e escreve propostas. Único número do assunto é 30 mil horas; os seis meses sêo da história da personagem, nêo estatística. CTA em curso real do catálogo.

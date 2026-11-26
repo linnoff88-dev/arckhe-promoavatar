@@ -1,30 +1,30 @@
-Formato escolhido: afirmação provocativa
-Ganchos descartados: "Pare de pagar ferramenta cara." (é o slogan do público e já se basta); "Monte sua fábrica de conteúdo com IA." (promessa sem tensão, cara de anúncio); "Criar conteúdo ficou mais fácil com IA." (começa pela categoria); "Trinta mil horas testando IA." (número do outro, não dor de quem assiste).
+Formato escolhido: afirmaçêo provocativa
+Ganchos descartados: "Pare de pagar ferramenta cara." (é o slogan do público e já se basta); "Monte sua fábrica de conteúdo com IA." (promessa sem tensêo, cara de anúncio); "Criar conteúdo ficou mais fácil com IA." (começa pela categoria); "Trinta mil horas testando IA." (número do outro, nêo dor de quem assiste).
 
 ### FALA
-Você paga assinatura para não aprender. É isso que a conta esconde. O Rafa tinha quatro ferramentas de IA no cartão, uma pra roteiro, uma pra imagem, uma pra voz, uma pra corte. E toda vez que uma mudava o preço ou sumia, o canal dele parava. Ferramenta ele tinha. Fundamento, nenhum. Alguém já queimou trinta mil horas testando, quebrando e organizando isso em método. Ele aprendeu o fundamento uma vez e montou a própria linha: roteiro, imagem, narração e corte rodando no computador dele. A ferramenta muda todo mês. Quem entende o que está por baixo não recomeça nunca. Entre agora no inema.club e comece pela trilha Prompt Director.
+Você paga assinatura para nêo aprender. É isso que a conta esconde. O Rafa tinha quatro ferramentas de IA no cartêo, uma pra roteiro, uma pra imagem, uma pra voz, uma pra corte. E toda vez que uma mudava o preço ou sumia, o canal dele parava. Ferramenta ele tinha. Fundamento, nenhum. Alguém já queimou trinta mil horas testando, quebrando e organizando isso em método. Ele aprendeu o fundamento uma vez e montou a própria linha: roteiro, imagem, narraçêo e corte rodando no computador dele. A ferramenta muda todo mês. Quem entende o que está por baixo nêo recomeça nunca. Entre agora no inema.club e comece pela trilha Prompt Director.
 
 ## SOBREPOSIÇÕES
-ATENÇÃO: você paga assinatura para não aprender
-RETENÇÃO: quatro assinaturas e o canal parava mesmo assim — falta uma peça
-ENGAJAMENTO: quantas assinaturas de IA tem no seu cartão hoje? comenta o número
+ATENÇêO: você paga assinatura para nêo aprender
+RETENÇêO: quatro assinaturas e o canal parava mesmo assim — falta uma peça
+ENGAJAMENTO: quantas assinaturas de IA tem no seu cartêo hoje? comenta o número
 CTA: trilha Prompt Director, no inema.club
 
 ## IMAGENS
-IMAGEM 1 — "Você paga assinatura para não aprender" [ATENÇÃO]
+IMAGEM 1 — "Você paga assinatura para nêo aprender" [ATENÇêO]
 arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785997728-ChatGPT-Image-6-de-ago.-de-2026-00_49_57.png
-headline: VOCÊ PAGA | PARA NÃO APRENDER
+headline: VOCÊ PAGA | PARA NêO APRENDER
 hook: a assinatura compra o resultado e cobra a {dependência}
 prompt: A credit card lying on a desk with four separate paper receipts curling out in different directions, hard overhead light, no legible print, photorealistic
 
 IMAGEM 2 — "O Rafa tinha quatro ferramentas de IA"
-headline: QUATRO FERRAMENTAS | UM SÓ CARTÃO
+headline: QUATRO FERRAMENTAS | UM SÓ CARTêO
 hook: cada etapa do vídeo tinha seu {pedágio}
 prompt: A young Brazilian content creator at a messy desk with four separate monitors and devices crowding the space, tangled cables, night light, photorealistic
 
-IMAGEM 3 — "E toda vez que uma mudava o preço" [RETENÇÃO]
+IMAGEM 3 — "E toda vez que uma mudava o preço" [RETENÇêO]
 headline: UMA MUDOU | O CANAL PAROU
-hook: seu negócio inteiro em cima de uma {locação}
+hook: seu negócio inteiro em cima de uma {locaçêo}
 prompt: A domino chain mid fall where the first tile has already tipped, dark tabletop, dramatic side light, photorealistic close shot
 
 IMAGEM 4 — "Ferramenta ele tinha. Fundamento, nenhum"
@@ -39,7 +39,7 @@ prompt: A shelf crowded with obsolete cameras, microphones and capture cards sta
 
 IMAGEM 6 — "Ele aprendeu o fundamento uma vez"
 headline: APRENDEU UMA VEZ | VALE PRA SEMPRE
-hook: fundamento é como {pedalar}, não se desaprende
+hook: fundamento é como {pedalar}, nêo se desaprende
 prompt: An adult hand steadying a bicycle by the saddle on an empty street at dawn, close low angle, photorealistic
 
 IMAGEM 7 — "e montou a própria linha: roteiro, imagem"
@@ -58,4 +58,4 @@ hook: pare de alugar, comece a {construir}
 prompt: A young creator switching on a single desk light in a small home studio at dawn, camera and microphone already set, calm focus, photorealistic editorial
 
 ## ESTRUTURA
-Fórmula dor→possibilidade→demonstração→CTA. Tese central: você está pagando com anos e com assinatura o preço de um conhecimento que já foi organizado por alguém. Formato afirmação provocativa (a assinatura é o preço de não aprender), ligado ao gatilho do público criadores: parar de pagar ferramenta cara e montar a própria fábrica de conteúdo. Pessoa concreta: Rafa, quatro assinaturas no cartão e o canal parando a cada mudança de preço. Lacuna aberta em "você paga para não aprender" e fechada em "quem entende o que está por baixo não recomeça nunca". Elemento demonstrável: roteiro, imagem, narração e corte rodando na própria máquina. Nenhum preço citado — o assunto não traz preço; o único número é 30 mil horas. CTA em curso real do catálogo.
+Fórmula dor→possibilidade→demonstraçêo→CTA. Tese central: você está pagando com anos e com assinatura o preço de um conhecimento que já foi organizado por alguém. Formato afirmaçêo provocativa (a assinatura é o preço de nêo aprender), ligado ao gatilho do público criadores: parar de pagar ferramenta cara e montar a própria fábrica de conteúdo. Pessoa concreta: Rafa, quatro assinaturas no cartêo e o canal parando a cada mudança de preço. Lacuna aberta em "você paga para nêo aprender" e fechada em "quem entende o que está por baixo nêo recomeça nunca". Elemento demonstrável: roteiro, imagem, narraçêo e corte rodando na própria máquina. Nenhum preço citado — o assunto nêo traz preço; o único número é 30 mil horas. CTA em curso real do catálogo.

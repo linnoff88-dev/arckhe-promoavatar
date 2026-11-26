@@ -1,7 +1,7 @@
 Formato escolhido: mito versus realidade
 Ganchos descartados:
-- "IA pode te dar mais autonomia." — afirmação verdadeira, mas fecha em si.
-- "Você já pensou em ganhar tempo com IA?" — pergunta óbvia, sem tensão.
+- "IA pode te dar mais autonomia." — afirmaçêo verdadeira, mas fecha em si.
+- "Você já pensou em ganhar tempo com IA?" — pergunta óbvia, sem tensêo.
 - "Mulher também pode aprender tecnologia." — defensivo, nega em vez de afirmar.
 - "Sua rotina pode ser mais leve." — vago, sem cena concreta.
 
@@ -9,13 +9,13 @@ Ganchos descartados:
 Você faz malabarismo entre trabalho, casa e mil pendências, e ainda acham que IA é coisa técnica demais pra você mexer. É mito. A realidade é que dá pra montar um sistema simples que organiza sua rotina, responde por você, entrega tarefa sozinho — sem escrever uma linha de código. Nas imersões do INEMA, com o acompanhamento do Nei e da Tiza, você leva uma necessidade real sua e sai com esse sistema pronto. Entre agora em eventos.inema.pro e recupere o tempo que ninguém te devolve.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): "Acham que IA é técnica demais pra você"
-RETENÇÃO: abre com o mito de que IA exige conhecimento técnico e fecha revelando que dá pra montar um sistema sem programar, resolvendo o malabarismo real da rotina.
+ATENÇêO (0–2s): "Acham que IA é técnica demais pra você"
+RETENÇêO: abre com o mito de que IA exige conhecimento técnico e fecha revelando que dá pra montar um sistema sem programar, resolvendo o malabarismo real da rotina.
 ENGAJAMENTO: "comenta qual tarefa da sua rotina você entregaria pra IA hoje"
 CTA (fecho): "Entra em eventos.inema.pro agora"
 
 ## IMAGENS
-IMAGEM 1 — "Você faz malabarismo" [ATENÇÃO]
+IMAGEM 1 — "Você faz malabarismo" [ATENÇêO]
 arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785918637-vczero.png
 headline: MALABARISMO ENTRE TRABALHO | CASA E MIL PENDÊNCIAS
 hook: A lista de tarefas nunca {termina}, só se acumula
@@ -26,7 +26,7 @@ headline: O MITO DE QUE | É TÉCNICO DEMAIS
 hook: Ninguém disse que precisa saber {programar} pra usar
 A simple, friendly-looking laptop interface glowing on a kitchen table, no complicated code visible, just clean readable panels, warm approachable lighting, contrast to intimidating tech clichés
 
-IMAGEM 3 — "sistema simples que organiza sua rotina" [RETENÇÃO]
+IMAGEM 3 — "sistema simples que organiza sua rotina" [RETENÇêO]
 headline: A REALIDADE | SEM CÓDIGO NENHUM
 hook: Organiza, responde e entrega enquanto você faz {outra coisa}
 A laptop screen on a kitchen counter showing three simple labeled panels — schedule, messages, tasks — each lit green and updating automatically, a hand reaching for a coffee cup instead of the keyboard
@@ -48,8 +48,8 @@ Side by side on the same table: a cluttered handwritten to-do list crossed out m
 
 IMAGEM 7 — "entre agora em eventos.inema.pro" [CTA]
 headline: RECUPERE O TEMPO | QUE NINGUÉM TE DEVOLVE
-hook: Cada semana sem sistema é tempo que não {volta}
+hook: Cada semana sem sistema é tempo que nêo {volta}
 A single open laptop on a kitchen table at calm morning light, a cup of tea steaming beside it, bright call-to-action glowing on the screen, peaceful and empowered composition
 
 ## ESTRUTURA
-Dor→possibilidade→demonstração→CTA. Tese: a crença de que IA é técnica demais impede mulheres sobrecarregadas de recuperar tempo; a realidade é que dá pra montar sistema simples sem programar. Posição cravada: acessibilidade vence complexidade técnica — sustentado pela promessa do assunto (prático, organizado, mesmo sem saber programar).
+Dor→possibilidade→demonstraçêo→CTA. Tese: a crença de que IA é técnica demais impede mulheres sobrecarregadas de recuperar tempo; a realidade é que dá pra montar sistema simples sem programar. Posiçêo cravada: acessibilidade vence complexidade técnica — sustentado pela promessa do assunto (prático, organizado, mesmo sem saber programar).

@@ -2,20 +2,20 @@ Formato escolhido: mito versus realidade
 Ganchos descartados:
 - "Nunca é tarde para aprender IA." — frase feita, já ouvida mil vezes.
 - "Você sabia que sua experiência tem valor?" — pergunta óbvia, fecha em si.
-- "Aos 63 anos ela começou de novo." — sem o que ela ganhou, não move.
-- "IA não é só para jovens." — defensivo, nega em vez de afirmar.
+- "Aos 63 anos ela começou de novo." — sem o que ela ganhou, nêo move.
+- "IA nêo é só para jovens." — defensivo, nega em vez de afirmar.
 
 ### FALA
 Acham que essa história de IA é coisa pra quem tem vinte e poucos anos. É mito. A realidade é que quem mais tem o que ensinar é justamente quem viveu mais — e a IA é a ferramenta que organiza isso em conhecimento, aula, curso, negócio. Nas imersões do INEMA, com o acompanhamento do Nei e da Tiza, do seu lado a cada passo, você pega tudo que já viveu e transforma num sistema que funciona sozinho, sem precisar programar nada. Entre agora em eventos.inema.pro e comece a colher o que você já plantou a vida inteira.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): "Acham que IA é só pra jovem"
-RETENÇÃO: abre com o mito da idade e fecha revelando que quem tem mais anos vividos tem mais matéria-prima para a IA transformar em algo que dá retorno.
+ATENÇêO (0–2s): "Acham que IA é só pra jovem"
+RETENÇêO: abre com o mito da idade e fecha revelando que quem tem mais anos vividos tem mais matéria-prima para a IA transformar em algo que dá retorno.
 ENGAJAMENTO: "salva isto pra assistir de novo com calma"
 CTA (fecho): "Entra em eventos.inema.pro agora"
 
 ## IMAGENS
-IMAGEM 1 — "Acham que essa história de IA" [ATENÇÃO]
+IMAGEM 1 — "Acham que essa história de IA" [ATENÇêO]
 arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785918637-vczero.png
 headline: ACHAM QUE IA | É SÓ PRA JOVEM
 hook: A régua de {idade} está no lugar errado
@@ -26,9 +26,9 @@ headline: O MITO QUE | TE TIRA DE JOGO
 hook: Ninguém perguntou quantos anos tem quem mais {sabe} algo
 A vintage typewriter and a modern laptop placed side by side on the same desk, both equally lit, neither one dimmed or dominant, balanced composition, warm afternoon light
 
-IMAGEM 3 — "quem mais tem o que ensinar" [RETENÇÃO]
+IMAGEM 3 — "quem mais tem o que ensinar" [RETENÇêO]
 headline: A REALIDADE | QUE PESA A SEU FAVOR
-hook: Décadas de {vivência} são o combustível que falta pra máquina
+hook: Décadas de {vivência} sêo o combustível que falta pra máquina
 A weathered hand resting on an open notebook filled with decades of handwritten notes, next to a glowing tablet reflecting the same handwriting reorganized into a clean digital page, warm golden light
 
 IMAGEM 4 — "a IA é a ferramenta que organiza isso"
@@ -52,4 +52,4 @@ hook: A vida inteira virou {matéria-prima}, hoje é o dia de usar
 A single open laptop on a porch table at golden hour, warm sunset light, a bright call-to-action glowing on the screen, inviting and calm
 
 ## ESTRUTURA
-Dor→possibilidade→demonstração→CTA. Tese: a crença de que IA é "coisa de jovem" é falsa — quem viveu mais tem mais matéria-prima pra IA organizar em conhecimento, renda e propósito. Posição cravada: idade não é barreira, é vantagem de conteúdo — a evidência (transformar vivência em sistema) sustenta esse lado.
+Dor→possibilidade→demonstraçêo→CTA. Tese: a crença de que IA é "coisa de jovem" é falsa — quem viveu mais tem mais matéria-prima pra IA organizar em conhecimento, renda e propósito. Posiçêo cravada: idade nêo é barreira, é vantagem de conteúdo — a evidência (transformar vivência em sistema) sustenta esse lado.

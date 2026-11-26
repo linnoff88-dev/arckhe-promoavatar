@@ -1,17 +1,17 @@
 Formato escolhido: o que ninguém te conta
-Ganchos descartados: "A IA pode transformar sua experiência em renda." (slogan do público, sem lacuna); "Idoso é o principal alvo dos golpes com IA." (categoria e clichê de jornal); "Você ainda sabe o que é real na internet?" (pergunta do assunto, vira "você sabia"); "Nunca é tarde para aprender inteligência artificial." (frase de cartão-postal, previsível).
+Ganchos descartados: "A IA pode transformar sua experiência em renda." (slogan do público, sem lacuna); "Idoso é o principal alvo dos golpes com IA." (categoria e clichê de jornal); "Você ainda sabe o que é real na internet?" (pergunta do assunto, vira "você sabia"); "Nunca é tarde para aprender inteligência artificial." (frase de cartêo-postal, previsível).
 
 ### FALA
-O neto dela mandou um vídeo pedindo dinheiro. Aparecia no quarto dele, com a camiseta do time, falando arrastado como sempre. O neto estava na aula. Dona Cida tem setenta e um anos e passou a semana com vergonha de contar pra alguém. E ninguém conta isso pra ela: não é a idade que faz cair. É nunca ter visto a coisa sendo montada. Quem viu uma vez o computador colar um rosto num vídeo enxerga o defeito na hora. Meus alunos de setenta anos aprendem isso numa tarde. Não é decorar aplicativo. É entender o que a máquina faz. Entre agora no inema.club e comece pela trilha O Caminho Certo da IA. Não é a idade que engana. É a falta de mostrar.
+O neto dela mandou um vídeo pedindo dinheiro. Aparecia no quarto dele, com a camiseta do time, falando arrastado como sempre. O neto estava na aula. Dona Cida tem setenta e um anos e passou a semana com vergonha de contar pra alguém. E ninguém conta isso pra ela: nêo é a idade que faz cair. É nunca ter visto a coisa sendo montada. Quem viu uma vez o computador colar um rosto num vídeo enxerga o defeito na hora. Meus alunos de setenta anos aprendem isso numa tarde. Nêo é decorar aplicativo. É entender o que a máquina faz. Entre agora no inema.club e comece pela trilha O Caminho Certo da IA. Nêo é a idade que engana. É a falta de mostrar.
 
 ## SOBREPOSIÇÕES
-ATENÇÃO: o neto mandou um vídeo pedindo dinheiro — e estava na aula
-RETENÇÃO: ninguém conta isso pra ela: não é a idade que faz cair
+ATENÇêO: o neto mandou um vídeo pedindo dinheiro — e estava na aula
+RETENÇêO: ninguém conta isso pra ela: nêo é a idade que faz cair
 ENGAJAMENTO: marca um avô ou uma avó que precisa ver isso hoje
 CTA: trilha O Caminho Certo da IA, no inema.club
 
 ## IMAGENS
-IMAGEM 1 — "O neto dela mandou um vídeo pedindo dinheiro" [ATENÇÃO]
+IMAGEM 1 — "O neto dela mandou um vídeo pedindo dinheiro" [ATENÇêO]
 headline: O NETO PEDIU | DINHEIRO NO VÍDEO
 hook: naquele momento o neto estava sentado em {aula}
 prompt: An elderly Brazilian woman in a floral housedress sitting on the edge of her bed holding a phone away from her face, small bedroom with framed family photos, soft morning light, photorealistic editorial
@@ -31,8 +31,8 @@ headline: UMA SEMANA | SEM CONTAR
 hook: a vergonha é o que faz o golpe seguir {funcionando}
 prompt: An elderly woman sitting alone at a kitchen table with an untouched plate, staring at nothing, late afternoon shadows, photorealistic editorial
 
-IMAGEM 5 — "não é a idade que faz cair. É nunca ter visto a coisa sendo montada." [RETENÇÃO]
-headline: NÃO É A IDADE | É NUNCA TER VISTO
+IMAGEM 5 — "nêo é a idade que faz cair. É nunca ter visto a coisa sendo montada." [RETENÇêO]
+headline: NêO É A IDADE | É NUNCA TER VISTO
 hook: ninguém reconhece um truque que nunca viu ser {armado}
 prompt: A magician's table seen from behind, cloth lifted to reveal the simple mechanism underneath, warm stage light, no audience, photorealistic
 
@@ -48,8 +48,8 @@ prompt: A small group of older Brazilian adults seated around a table with table
 
 IMAGEM 8 — "Entre agora no inema.club" [CTA]
 headline: O CAMINHO | CERTO DA IA
-hook: não é a idade que engana, é a falta de {mostrar}
+hook: nêo é a idade que engana, é a falta de {mostrar}
 prompt: An elderly woman with reading glasses seated confidently at a desk with a tablet and a cup of tea, calm morning light through a window, photorealistic editorial
 
 ## ESTRUTURA
-Dor (ser alvo fácil e sentir vergonha disso) → possibilidade (ver a fabricação uma vez basta para reconhecer sempre) → demonstração (Dona Cida, o vídeo do neto, o neto na aula) → CTA gratuito (trilha O Caminho Certo da IA, inema.club). Lacuna aberta em "ninguém conta isso pra ela" e fechada em "não é a idade que engana, é a falta de mostrar".
+Dor (ser alvo fácil e sentir vergonha disso) → possibilidade (ver a fabricaçêo uma vez basta para reconhecer sempre) → demonstraçêo (Dona Cida, o vídeo do neto, o neto na aula) → CTA gratuito (trilha O Caminho Certo da IA, inema.club). Lacuna aberta em "ninguém conta isso pra ela" e fechada em "nêo é a idade que engana, é a falta de mostrar".

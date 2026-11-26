@@ -131,7 +131,7 @@ def tempos_dos_segmentos(transcript: dict, imagens: list,
             pref = alvo[:tam]
             for i in range(len(palavras) - tam + 1):
                 if palavras[i:i + tam] == pref:
-                    return float(ws[i].get("start", 0)), ("transcrição"
+                    return float(ws[i].get("start", 0)), ("transcriçêo"
                                                           if tam == len(alvo) else f"prefixo {tam}p")
         # Ultimo recurso antes de interpolar: a palavra mais DISTINTIVA da frase
         # (longa e que aparece uma vez so). Recua pela posicao dela na citacao,

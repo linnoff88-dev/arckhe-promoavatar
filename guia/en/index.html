@@ -218,7 +218,7 @@ A&lt;N&gt;-&lt;publico&gt;-v1
 <div class="step"><div class="b">1</div><div>
 <h3>Check in shadow mode before spending</h3>
 <p><code>| sombra</code> prints phase × audience × queue × task and <strong>doesn’t queue anything</strong>. Running all 12 audiences means 12 avatars recorded by hand — normally, you filter.</p>
-<pre><span class="k">/promoavatar Não comece aprendendo ferramentas | sombra</span></pre>
+<pre><span class="k">/promoavatar Nêo comece aprendendo ferramentas | sombra</span></pre>
 </div></div>
 <div class="step"><div class="b">2</div><div>
 <h3>Create the flow</h3>
@@ -312,7 +312,7 @@ inemaccbot/config/skills.json</pre>
 <p><code>y</code> + <code>altura</code> of the tracks have to <strong>close 1920</strong> (<code>y</code> is absolute positioning; they don't stack by themselves — a missing strip means a black strip). The <code>fonte</code> is what feeds the strip: <code>imagens</code> · <code>avatar</code> · <code>texto</code> (o <code>hook</code>) · <code>explicativo</code>. E <code>escurecer</code> is the veil beneath the headline: too low, and the text disappears against the light parts of the photo.</p>
 <p><strong>b) change which format goes into which layout</strong> → <code>templates/mapa.json</code>. The keys exist <strong>with and without accents</strong>, on purpose:</p>
 <pre>"mito versus realidade": "diptico",
-"comparação": "diptico",
+"comparaçêo": "diptico",
 "comparacao": "diptico"</pre>
 <p>A format outside the map falls back to the root default — don’t invent a layout. <strong>c)</strong> To lock in an audience’s layout, use the field <code>template</code> within the target.</p>
 </div>
@@ -321,7 +321,7 @@ inemaccbot/config/skills.json</pre>
 <p>File: <code>flow.json</code>, key <code>alvos</code>.</p>
 <pre>"empreendedores": {
   "canal": "lives1",
-  "gatilho": "Transforme IA em redução de custos…",
+  "gatilho": "Transforme IA em reduçêo de custos…",
   "template": "diptico"   <span class="c"># optional</span>
 }</pre>
 <p>O <code>gatilho</code> is that audience's pain point (prompt rule 2 says to use it). Adding means one more entry; removing means delete it. To run just a few without changing anything, use <code>--alvo=</code> during creation.</p>

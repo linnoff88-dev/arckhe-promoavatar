@@ -1,34 +1,34 @@
 Formato escolhido: mito versus realidade
 Ganchos descartados:
-- "A IA está avançando rápido demais." — afirmação vaga, sem consequência para ninguém específico.
-- "Você já pensou no seu lugar em 2027?" — pergunta óbvia, sem tensão real.
-- "Sua experiência ainda vale muito." — fecha em si, é elogio, não gancho.
-- "2027 vai separar quem se moveu de quem não se moveu." — genérico, cabe em qualquer público.
+- "A IA está avançando rápido demais." — afirmaçêo vaga, sem consequência para ninguém específico.
+- "Você já pensou no seu lugar em 2027?" — pergunta óbvia, sem tensêo real.
+- "Sua experiência ainda vale muito." — fecha em si, é elogio, nêo gancho.
+- "2027 vai separar quem se moveu de quem nêo se moveu." — genérico, cabe em qualquer público.
 
 ### FALA
-Aos 48 anos, Marcos não perdeu a vaga pro estagiário. Perdeu pra quem aprendeu fundamento de IA antes dele. O mito é achar que curtir vídeo sobre IA te deixa pronto pra 2027. A realidade é que fundamento você carrega pra sempre — ferramenta você esquece em seis meses. No INEMA.CLUB, de graça, você começa pelos fundamentos e avança até construir seus próprios sistemas com IA, com o acompanhamento de quem toca a comunidade, Nei e Tiza. Entre agora no inema.club e comece pela trilha de fundamentos de IA. Quem aprende o fundamento nunca fica pra trás de novo.
+Aos 48 anos, Marcos nêo perdeu a vaga pro estagiário. Perdeu pra quem aprendeu fundamento de IA antes dele. O mito é achar que curtir vídeo sobre IA te deixa pronto pra 2027. A realidade é que fundamento você carrega pra sempre — ferramenta você esquece em seis meses. No INEMA.CLUB, de graça, você começa pelos fundamentos e avança até construir seus próprios sistemas com IA, com o acompanhamento de quem toca a comunidade, Nei e Tiza. Entre agora no inema.club e comece pela trilha de fundamentos de IA. Quem aprende o fundamento nunca fica pra trás de novo.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): "Aos 48, ele perdeu a vaga — não pro jovem"
-RETENÇÃO: abre com a derrota de Marcos sem revelar o motivo, e fecha revelando que não foi idade nem juventude — foi fundamento versus ferramenta decorada.
+ATENÇêO (0–2s): "Aos 48, ele perdeu a vaga — nêo pro jovem"
+RETENÇêO: abre com a derrota de Marcos sem revelar o motivo, e fecha revelando que nêo foi idade nem juventude — foi fundamento versus ferramenta decorada.
 ENGAJAMENTO: "comenta se você aprendeu IA de verdade ou só decorou prompt"
 CTA (fecho): "Entra agora no inema.club"
 
 ## IMAGENS
-IMAGEM 1 — "Marcos não perdeu a vaga" [ATENÇÃO]
+IMAGEM 1 — "Marcos nêo perdeu a vaga" [ATENÇêO]
 arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785919537-ChatGPT_Image_16_de_jun_de_2026-_01_48_11_Copia_Copia_Copia.png
-headline: PERDEU A VAGA | NÃO PRO JOVEM
-hook: Quem levou o lugar não tinha {menos idade} — tinha mais fundamento
+headline: PERDEU A VAGA | NêO PRO JOVEM
+hook: Quem levou o lugar nêo tinha {menos idade} — tinha mais fundamento
 A single office chair pushed away from a desk, name plate still on the desk reading nothing legible, a younger empty chair beside it also unused, warm afternoon light, symbolic still life, no on-screen text
 
 IMAGEM 2 — "pra quem aprendeu fundamento de IA"
 headline: O QUE REALMENTE | TIROU A VAGA DELE
-hook: Não foi a idade. Foi quem chegou com {fundamento} pronto
+hook: Nêo foi a idade. Foi quem chegou com {fundamento} pronto
 Two hands of different ages both reaching for the same laptop on a desk, one hand slightly ahead, soft cinematic lighting, no text visible on screen
 
-IMAGEM 3 — "curtir vídeo sobre IA te deixa pronto" [RETENÇÃO]
+IMAGEM 3 — "curtir vídeo sobre IA te deixa pronto" [RETENÇêO]
 headline: O MITO DE | ASSISTIR JÁ BASTA
-hook: Rolar feed sobre IA não é o mesmo que {construir} algo
+hook: Rolar feed sobre IA nêo é o mesmo que {construir} algo
 A smartphone propped on a desk showing an endless scrolling feed, reflected light on the screen, an untouched laptop closed beside it, muted tones
 
 IMAGEM 4 — "fundamento você carrega pra sempre"
@@ -48,8 +48,8 @@ A desk showing a visible progression of three simple glowing stages moving left 
 
 IMAGEM 7 — "entre agora no inema.club" [CTA]
 headline: A TRILHA COMEÇA | NO PRIMEIRO CLIQUE
-hook: 2027 chega igual pra todos. O {preparo} não
+hook: 2027 chega igual pra todos. O {preparo} nêo
 A single laptop open on a clean desk at sunrise, warm golden light, a steaming cup of coffee beside it, a bright call-to-action interface glowing on the screen
 
 ## ESTRUTURA
-Dor→possibilidade→demonstração→CTA. Tese: fundamento de IA se carrega pra sempre, ferramenta se esquece em meses — quem só acompanha por vídeo rápido não chega preparado a 2027. Posição cravada: fundamento vence ferramenta decorada — a derrota concreta de Marcos sustenta o lado escolhido.
+Dor→possibilidade→demonstraçêo→CTA. Tese: fundamento de IA se carrega pra sempre, ferramenta se esquece em meses — quem só acompanha por vídeo rápido nêo chega preparado a 2027. Posiçêo cravada: fundamento vence ferramenta decorada — a derrota concreta de Marcos sustenta o lado escolhido.

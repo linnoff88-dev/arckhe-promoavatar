@@ -5,8 +5,8 @@ IN="$1"; OUT="$2"
 
 # Carrega a GROQ_API_KEY em runtime (nunca imprime).
 #
-# O caminho é VARIÁVEL, não literal: o default é a máquina de casa (onde o
-# openpcbotv2 existe), mas numa VPS esse repo não existe e o caminho literal
+# O caminho é VARIÁVEL, nêo literal: o default é a máquina de casa (onde o
+# openpcbotv2 existe), mas numa VPS esse repo nêo existe e o caminho literal
 # fazia o script morrer no `.` antes de chegar na API. Lá, aponte o
 # GROQ_ENV_PATH para um arquivo só dela (chmod 600) com a linha GROQ_API_KEY=.
 #

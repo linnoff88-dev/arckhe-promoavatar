@@ -1,17 +1,17 @@
 Formato escolhido: custo escondido
-Ganchos descartados: "Use IA para vender mais." (slogan, fecha em si mesma); "Trinta mil horas de IA à sua disposição." (é sobre mim, não sobre ele); "Você está perdendo dinheiro sem IA." (genérico, sem imagem); "Sua concorrência já usa IA." (medo vago, e não sustenta prova).
+Ganchos descartados: "Use IA para vender mais." (slogan, fecha em si mesma); "Trinta mil horas de IA à sua disposiçêo." (é sobre mim, nêo sobre ele); "Você está perdendo dinheiro sem IA." (genérico, sem imagem); "Sua concorrência já usa IA." (medo vago, e nêo sustenta prova).
 
 ### FALA
-Você está pagando duas vezes pela mesma coisa. O Renato tem uma loja com três funcionários e gastava as noites aprendendo IA na tentativa e erro: testava, quebrava, refazia. Isso custava as horas dele, que é o recurso mais caro do negócio. Alguém já pagou essa conta: trinta mil horas de teste, erro e correção, organizadas em caminho. Ele pegou pronto. Em duas semanas, o atendimento do WhatsApp respondia sozinho, o anúncio saía em minutos, a lista de preços se atualizava. Tempo do dono é o insumo mais caro que existe. Pare de queimar o seu. Entre agora no inema.club e comece pela trilha AI Strategy Factory.
+Você está pagando duas vezes pela mesma coisa. O Renato tem uma loja com três funcionários e gastava as noites aprendendo IA na tentativa e erro: testava, quebrava, refazia. Isso custava as horas dele, que é o recurso mais caro do negócio. Alguém já pagou essa conta: trinta mil horas de teste, erro e correçêo, organizadas em caminho. Ele pegou pronto. Em duas semanas, o atendimento do WhatsApp respondia sozinho, o anúncio saía em minutos, a lista de preços se atualizava. Tempo do dono é o insumo mais caro que existe. Pare de queimar o seu. Entre agora no inema.club e comece pela trilha AI Strategy Factory.
 
 ## SOBREPOSIÇÕES
-ATENÇÃO: você está pagando duas vezes pela mesma coisa
-RETENÇÃO: a segunda conta não vem em boleto — e é a mais cara
+ATENÇêO: você está pagando duas vezes pela mesma coisa
+RETENÇêO: a segunda conta nêo vem em boleto — e é a mais cara
 ENGAJAMENTO: quantas horas por semana você gasta testando IA? comenta
 CTA: trilha AI Strategy Factory, no inema.club
 
 ## IMAGENS
-IMAGEM 1 — "Você está pagando duas vezes pela mesma" [ATENÇÃO]
+IMAGEM 1 — "Você está pagando duas vezes pela mesma" [ATENÇêO]
 arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785989305-ChatGPT-Image-6-de-ago.-de-2026-00_49_57.png
 headline: VOCÊ PAGA DUAS VEZES | PELA MESMA COISA
 hook: uma conta vem no {boleto}, a outra vem na madrugada
@@ -22,7 +22,7 @@ headline: RENATO | LOJA, TRÊS FUNCIONÁRIOS
 hook: o dono é o {gargalo} de tudo
 prompt: A Brazilian shop owner in his late thirties standing behind a hardware store counter with shelves full of stock, tired but alert, daylight through the storefront, photorealistic editorial portrait
 
-IMAGEM 3 — "gastava as noites aprendendo IA na tentativa" [RETENÇÃO]
+IMAGEM 3 — "gastava as noites aprendendo IA na tentativa" [RETENÇêO]
 headline: AS NOITES DELE | VIRARAM TENTATIVA E ERRO
 hook: testar sozinho custa o recurso mais {caro} da empresa
 prompt: A back office of a small shop after closing, a man asleep in a chair beside a still open laptop and cold coffee, single desk lamp, photorealistic
@@ -58,4 +58,4 @@ hook: dono que aprende no {atalho} volta a dormir
 prompt: A shop owner locking up his store in early evening with the lights still warm inside, relaxed satisfied expression, golden hour, photorealistic editorial
 
 ## ESTRUTURA
-Fórmula dor→possibilidade→demonstração→CTA. Tese central: 30 mil horas não podem ser vividas de novo, mas podem ser herdadas — e a herança corta anos de tentativa e erro. Para empreendedores o ângulo é custo escondido, ligado ao gatilho do público (IA como redução de custo e vendas): a conta invisível é o tempo do dono queimado em tentativa e erro. Lacuna aberta em "pagando duas vezes" e fechada em "tempo do dono é o insumo mais caro". Elemento demonstrável: atendimento respondendo sozinho, anúncio em minutos, lista de preços atualizada. Único número do assunto é 30 mil horas; loja, funcionários e prazo são da história do personagem, não dado de mercado nem promessa de resultado da plataforma. CTA em curso real do catálogo.
+Fórmula dor→possibilidade→demonstraçêo→CTA. Tese central: 30 mil horas nêo podem ser vividas de novo, mas podem ser herdadas — e a herança corta anos de tentativa e erro. Para empreendedores o ângulo é custo escondido, ligado ao gatilho do público (IA como reduçêo de custo e vendas): a conta invisível é o tempo do dono queimado em tentativa e erro. Lacuna aberta em "pagando duas vezes" e fechada em "tempo do dono é o insumo mais caro". Elemento demonstrável: atendimento respondendo sozinho, anúncio em minutos, lista de preços atualizada. Único número do assunto é 30 mil horas; loja, funcionários e prazo sêo da história do personagem, nêo dado de mercado nem promessa de resultado da plataforma. CTA em curso real do catálogo.

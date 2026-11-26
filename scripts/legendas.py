@@ -39,7 +39,7 @@ MIN_LETRAS = 4
 # Rotulos das linhas de SOBREPOSICOES — sao estrutura, nao conteudo. A fase de
 # texto ja escreveu isto de duas formas:
 #   ATENCAO: o nivel mais perigoso...            (A#35 e anteriores)
-#   - **ATENÇÃO (0–2s)** — ELE ACHOU A IA...     (A#49 em diante)
+#   - **ATENÇêO (0–2s)** — ELE ACHOU A IA...     (A#49 em diante)
 # Os dois precisam ser aparados, senao "atencao"/"engajamento" viram acento.
 MARCADOR = re.compile(r"^\s*[-*+•]\s*")
 ROTULO = re.compile(
@@ -84,7 +84,7 @@ def keywords_do_md(texto: str) -> set:
 
 
 def _limpar(bruto: str) -> str:
-    """Tira pontuação das pontas e sobe para caixa alta.
+    """Tira pontuaçêo das pontas e sobe para caixa alta.
 
     `ANOS,` vira `ANOS`: em legenda de uma palavra a virgula nao separa nada,
     so suja. Um token que era so pontuacao vira "" e o chamador descarta.

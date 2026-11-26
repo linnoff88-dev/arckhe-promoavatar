@@ -74,8 +74,8 @@ Descrever como os roteiros se diferenciam em:
 
 ## Intervalo recomendado
 
-Definir apenas como orientação editorial, sem inventar regras rígidas.
+Definir apenas como orientaçêo editorial, sem inventar regras rígidas.
 
 ## Observações
 
-Registrar riscos de repetição, afirmações que precisam de comprovação e pontos que exigem revisão humana.
+Registrar riscos de repetiçêo, afirmações que precisam de comprovaçêo e pontos que exigem revisêo humana.

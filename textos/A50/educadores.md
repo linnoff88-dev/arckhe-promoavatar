@@ -1,27 +1,27 @@
-Formato escolhido: opinião contrária
-Ganchos descartados: "Você não vai ser substituído pela IA" (defensivo e já resolvido, fecha em si) · "A IA chegou na sala de aula" (categoria, sem consequência) · "Professor precisa aprender IA" (ordem óbvia, não abre lacuna) · "Existe uma IA que dá dinheiro pra professor" (soa a golpe e desvia da dor real)
+Formato escolhido: opiniêo contrária
+Ganchos descartados: "Você nêo vai ser substituído pela IA" (defensivo e já resolvido, fecha em si) · "A IA chegou na sala de aula" (categoria, sem consequência) · "Professor precisa aprender IA" (ordem óbvia, nêo abre lacuna) · "Existe uma IA que dá dinheiro pra professor" (soa a golpe e desvia da dor real)
 
 ### FALA
-Aprender a ferramenta da moda atrapalha o professor. Eu sei que soa errado. A Cláudia, quarenta e três anos, aprendeu três plataformas de correção em um ano. A escola trocou de plataforma nas três. E ela recomeçou nas três. O que ela deveria ter aprendido é o que nenhuma troca apaga: como pedir à IA com contexto, como checar se o que voltou presta, como transformar isso num processo que ela repete toda semana. Aí a plataforma vira detalhe, e ela ganha as horas de volta. Entre agora no inema.club e comece pela FEP, Engenharia de Prompts. Plataforma a escola troca. Método é seu.
+Aprender a ferramenta da moda atrapalha o professor. Eu sei que soa errado. A Cláudia, quarenta e três anos, aprendeu três plataformas de correçêo em um ano. A escola trocou de plataforma nas três. E ela recomeçou nas três. O que ela deveria ter aprendido é o que nenhuma troca apaga: como pedir à IA com contexto, como checar se o que voltou presta, como transformar isso num processo que ela repete toda semana. Aí a plataforma vira detalhe, e ela ganha as horas de volta. Entre agora no inema.club e comece pela FEP, Engenharia de Prompts. Plataforma a escola troca. Método é seu.
 
-### SOBREPOSIÇÕES DE TELA (fase do reel — NÃO falar)
-- **ATENÇÃO (0–2s)** — APRENDER A FERRAMENTA | ATRAPALHA O PROFESSOR
-- **RETENÇÃO (miolo)** — a tese contrária abre a lacuna ("soa errado, e por quê?") e ela só fecha depois do caso da Cláudia, com o que ela deveria ter aprendido
+### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
+- **ATENÇêO (0–2s)** — APRENDER A FERRAMENTA | ATRAPALHA O PROFESSOR
+- **RETENÇêO (miolo)** — a tese contrária abre a lacuna ("soa errado, e por quê?") e ela só fecha depois do caso da Cláudia, com o que ela deveria ter aprendido
 - **ENGAJAMENTO** — "Comenta quantas plataformas a sua escola já trocou"
 - **CTA (fecho)** — INEMA.CLUB | COMECE PELA FEP
 
 ### IMAGENS
-IMAGEM 1 — "Aprender a ferramenta da moda atrapalha" [ATENÇÃO]
+IMAGEM 1 — "Aprender a ferramenta da moda atrapalha" [ATENÇêO]
 headline: A FERRAMENTA DA MODA | ATRAPALHA
 hook: A frase que nenhum {curso te diz}
 A teacher in her forties standing in an empty classroom in front of three different unplugged devices lined up on the desk, arms crossed, late afternoon window light, documentary photography, no legible text
 
 IMAGEM 2 — "A Cláudia, quarenta e três anos, aprendeu três plataformas"
 headline: TRÊS PLATAFORMAS | EM UM ANO
-hook: Três treinamentos que {não somam}
+hook: Três treinamentos que {nêo somam}
 Three different closed training folders stacked on a teacher's desk beside a cold cup of coffee and a pile of ungraded papers, overhead classroom light, documentary photography
 
-IMAGEM 3 — "A escola trocou de plataforma nas três" [RETENÇÃO]
+IMAGEM 3 — "A escola trocou de plataforma nas três" [RETENÇêO]
 headline: A ESCOLA TROCOU | NAS TRÊS
 hook: Você começa de novo {toda vez}
 A school storage room with obsolete equipment from different eras stacked on shelves, dusty and disconnected, dim window light, documentary photography
@@ -47,4 +47,4 @@ hook: O {método} é seu e vai com você
 A teacher walking out of a school building at the end of the day carrying only her own notebook, other people entering behind her, golden hour light, documentary photography
 
 ## ESTRUTURA
-Dor (aprender plataforma que a escola troca e recomeçar do zero toda vez) → possibilidade (aprender o que nenhuma troca apaga) → demonstração em 3 passos (pedir com contexto, checar o resultado, virar processo semanal) → caso de uso do público (correção e planejamento com as horas de volta) → CTA gratuito (inema.club, FEP) → fecho repetível ("plataforma a escola troca, método é seu").
+Dor (aprender plataforma que a escola troca e recomeçar do zero toda vez) → possibilidade (aprender o que nenhuma troca apaga) → demonstraçêo em 3 passos (pedir com contexto, checar o resultado, virar processo semanal) → caso de uso do público (correçêo e planejamento com as horas de volta) → CTA gratuito (inema.club, FEP) → fecho repetível ("plataforma a escola troca, método é seu").

@@ -2,9 +2,9 @@
 
 Enquanto você edita vídeo sozinho, a IA já escreve, atende, analisa e produz o que antes levava uma equipe inteira.
 
-A ameaça não é um humanoide bonito na tela. É continuar criando do jeito antigo enquanto o resto acelera.
+A ameaça nêo é um humanoide bonito na tela. É continuar criando do jeito antigo enquanto o resto acelera.
 
-Quem entende essa transformação primeiro sai na frente — vira referência, não mais um perfil igual aos outros.
+Quem entende essa transformaçêo primeiro sai na frente — vira referência, nêo mais um perfil igual aos outros.
 
 No INEMA PRO e na Comunidade VIP, com acompanhamento dos gestores da comunidade, você se qualifica de verdade nessa mudança, além de qualquer ferramenta da moda.
 
@@ -14,10 +14,10 @@ Entre agora no INEMA PRO e saia na frente da própria concorrência.
 
 ### SOBREPOSIÇÕES DE TELA
 
-#### ATENÇÃO (0–2s)
+#### ATENÇêO (0–2s)
 "Você ainda edita tudo sozinho?"
 
-#### RETENÇÃO (miolo)
+#### RETENÇêO (miolo)
 Lacuna de curiosidade: "tem gente já produzindo com o trabalho de uma equipe inteira sozinha" — fechada depois com o caminho pra chegar lá.
 
 #### ENGAJAMENTO
@@ -28,4 +28,4 @@ Lacuna de curiosidade: "tem gente já produzindo com o trabalho de uma equipe in
 
 ### ESTRUTURA
 
-Dor → possibilidade → demonstração → trilha gratuita. Gatilho `criadores`: sair do trabalho manual repetitivo para produção com escala de equipe, virando referência no nicho.
+Dor → possibilidade → demonstraçêo → trilha gratuita. Gatilho `criadores`: sair do trabalho manual repetitivo para produçêo com escala de equipe, virando referência no nicho.

@@ -1,20 +1,20 @@
 Formato escolhido: erro comum
-Ganchos descartados: "Pare de testar ferramentas." (é o gatilho do público dito cru, fecha em si); "O modelo não é o seu diferencial." (verdade, mas já entrega a tese antes da tensão); "Sua demo nunca virou produção." (boa, porém quase igual ao fecho e gastaria a virada); "Agentes não são difíceis de construir." (afirmação discutível e sem lacuna nenhuma).
+Ganchos descartados: "Pare de testar ferramentas." (é o gatilho do público dito cru, fecha em si); "O modelo nêo é o seu diferencial." (verdade, mas já entrega a tese antes da tensêo); "Sua demo nunca virou produçêo." (boa, porém quase igual ao fecho e gastaria a virada); "Agentes nêo sêo difíceis de construir." (afirmaçêo discutível e sem lacuna nenhuma).
 
 ### FALA
-Você testou dez frameworks e não entregou nenhum. Esse é o vício de quem é técnico: trocar de ferramenta é mais confortável que colocar coisa em produção. O Bruno quebrou isso escolhendo um problema feio e chato: o relatório manual que a equipe montava toda sexta. Descreveu o processo, definiu os dados, deixou um agente rodando com verificação no fim. Porque resposta convincente não é resposta correta. E ficou de pé. O que sustenta um sistema não é o modelo do momento. É contexto, dados e processo bem definidos. Entre agora no inema.club e comece pela trilha FEA-IA, de Engenharia de Agentes. Demo qualquer um faz. Sistema separa.
+Você testou dez frameworks e nêo entregou nenhum. Esse é o vício de quem é técnico: trocar de ferramenta é mais confortável que colocar coisa em produçêo. O Bruno quebrou isso escolhendo um problema feio e chato: o relatório manual que a equipe montava toda sexta. Descreveu o processo, definiu os dados, deixou um agente rodando com verificaçêo no fim. Porque resposta convincente nêo é resposta correta. E ficou de pé. O que sustenta um sistema nêo é o modelo do momento. É contexto, dados e processo bem definidos. Entre agora no inema.club e comece pela trilha FEA-IA, de Engenharia de Agentes. Demo qualquer um faz. Sistema separa.
 
 ## SOBREPOSIÇÕES
-ATENÇÃO: dez frameworks testados, zero entregue
-RETENÇÃO: tem uma etapa no fim do fluxo que quase ninguém coloca
+ATENÇêO: dez frameworks testados, zero entregue
+RETENÇêO: tem uma etapa no fim do fluxo que quase ninguém coloca
 ENGAJAMENTO: comenta qual processo chato da sua equipe você automatizaria
 CTA: trilha FEA-IA, Engenharia de Agentes, no inema.club
 
 ## IMAGENS
-IMAGEM 1 — "Você testou dez frameworks e não entregou" [ATENÇÃO]
+IMAGEM 1 — "Você testou dez frameworks e nêo entregou" [ATENÇêO]
 arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785988341-ChatGPT-Image-5-de-ago.-de-2026-23_58_41.png
 headline: DEZ TESTADOS | ZERO ENTREGUE
-hook: a bancada cheia e nada em {produção}
+hook: a bancada cheia e nada em {produçêo}
 prompt: A developer's desk covered with a dozen half assembled electronics kits, none finished, one clean empty shipping box to the side, top down, cold desk lamp light, photorealistic
 
 IMAGEM 2 — "Esse é o vício de quem é técnico"
@@ -34,20 +34,20 @@ prompt: Four people around a table late on a Friday manually collating paper rep
 
 IMAGEM 5 — "Descreveu o processo, definiu os dados"
 headline: PROCESSO ESCRITO | DADOS DEFINIDOS
-hook: o sistema começa no {papel}, não no framework
+hook: o sistema começa no {papel}, nêo no framework
 prompt: A whiteboard filled with a clean hand drawn flow of boxes and arrows, marker resting in the tray, meeting room daylight, photorealistic
 
-IMAGEM 6 — "deixou um agente rodando com verificação" [RETENÇÃO]
+IMAGEM 6 — "deixou um agente rodando com verificaçêo" [RETENÇêO]
 headline: RODANDO SOZINHO | COM CONFERÊNCIA NO FIM
 hook: a etapa final que quase ninguém {coloca}
 prompt: An automated production line with a single quality inspection station at the end where a person checks the final item, industrial interior, warm light, photorealistic
 
-IMAGEM 7 — "Porque resposta convincente não é resposta correta"
-headline: CONVINCENTE | NÃO É CORRETO
-hook: parecer certo é {fácil}, estar certo não é
+IMAGEM 7 — "Porque resposta convincente nêo é resposta correta"
+headline: CONVINCENTE | NêO É CORRETO
+hook: parecer certo é {fácil}, estar certo nêo é
 prompt: A perfectly polished machined part that visibly does not fit the slot it was made for, close macro on the gap, hard workshop light, photorealistic
 
-IMAGEM 8 — "O que sustenta um sistema não é o modelo" [ENGAJAMENTO]
+IMAGEM 8 — "O que sustenta um sistema nêo é o modelo" [ENGAJAMENTO]
 headline: CONTEXTO, DADOS | E PROCESSO
 hook: qual {processo} chato da sua equipe você automatizaria
 prompt: A solid concrete foundation being inspected while a flashy prefabricated facade panel leans unused against a wall, construction site, daylight, photorealistic
@@ -58,4 +58,4 @@ hook: demo qualquer um faz, {sistema} separa
 prompt: A developer watching a running production dashboard board of physical status lights all steady green in a small server room, calm posture, cool ambient light, photorealistic
 
 ## ESTRUTURA
-Fórmula dor→possibilidade→demonstração→CTA. Tese central: conversar com IA não muda nada — ela só vale quando vira sistema em cima do que você já sabe. Para técnicos o ângulo é erro comum, atacando o gatilho do público (testar ferramenta em vez de construir sistema): a lacuna abre em "dez frameworks e nenhuma entrega" e fecha na etapa de verificação no fim do fluxo, que quase ninguém coloca. Elemento demonstrável: o relatório manual de sexta-feira virando agente com conferência, sustentado por contexto, dados e processo. Nenhum número, data ou prazo inventado. CTA em curso real do catálogo e fecho com regra repetível ("demo qualquer um faz, sistema separa").
+Fórmula dor→possibilidade→demonstraçêo→CTA. Tese central: conversar com IA nêo muda nada — ela só vale quando vira sistema em cima do que você já sabe. Para técnicos o ângulo é erro comum, atacando o gatilho do público (testar ferramenta em vez de construir sistema): a lacuna abre em "dez frameworks e nenhuma entrega" e fecha na etapa de verificaçêo no fim do fluxo, que quase ninguém coloca. Elemento demonstrável: o relatório manual de sexta-feira virando agente com conferência, sustentado por contexto, dados e processo. Nenhum número, data ou prazo inventado. CTA em curso real do catálogo e fecho com regra repetível ("demo qualquer um faz, sistema separa").

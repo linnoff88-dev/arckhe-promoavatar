@@ -1,17 +1,17 @@
-Formato escolhido: comparação
-Ganchos descartados: "Não abandone sua profissão, amplie com IA." (slogan do público, fecha em si); "A IA está transformando as profissões." (categoria, ninguém para); "Você tem medo de ser substituído?" (pergunta de medo, gera defesa); "Existe um nome pra isso: AI slop." (termo antes da dor).
+Formato escolhido: comparaçêo
+Ganchos descartados: "Nêo abandone sua profissêo, amplie com IA." (slogan do público, fecha em si); "A IA está transformando as profissões." (categoria, ninguém para); "Você tem medo de ser substituído?" (pergunta de medo, gera defesa); "Existe um nome pra isso: AI slop." (termo antes da dor).
 
 ### FALA
-Dois contadores, mesma cidade, mesma ferramenta. O Daniel manda a IA gerar parecer atrás de parecer e entrega tudo rápido. O outro usa a mesma IA para uma coisa só: achar o que o cliente não perguntou. Um virou impressora. O outro virou consultor. E o mercado já sabe a diferença, porque parecer bonito qualquer um gera agora, inclusive o próprio cliente, de graça, no celular. O que ninguém gera é o julgamento de quem viu mil casos parecidos. Sua profissão não corre risco. Correr risco é a parte dela que virou botão. Entre agora no inema.club e comece pela trilha Profissional Liberal Experiente com IA. Se a máquina faz o que você faz, o problema nunca foi a máquina.
+Dois contadores, mesma cidade, mesma ferramenta. O Daniel manda a IA gerar parecer atrás de parecer e entrega tudo rápido. O outro usa a mesma IA para uma coisa só: achar o que o cliente nêo perguntou. Um virou impressora. O outro virou consultor. E o mercado já sabe a diferença, porque parecer bonito qualquer um gera agora, inclusive o próprio cliente, de graça, no celular. O que ninguém gera é o julgamento de quem viu mil casos parecidos. Sua profissêo nêo corre risco. Correr risco é a parte dela que virou botêo. Entre agora no inema.club e comece pela trilha Profissional Liberal Experiente com IA. Se a máquina faz o que você faz, o problema nunca foi a máquina.
 
 ## SOBREPOSIÇÕES
-ATENÇÃO: dois contadores, mesma cidade, mesma ferramenta
-RETENÇÃO: um virou impressora, o outro virou consultor — a diferença é uma só
-ENGAJAMENTO: comenta sua profissão e há quantos anos você está nela
+ATENÇêO: dois contadores, mesma cidade, mesma ferramenta
+RETENÇêO: um virou impressora, o outro virou consultor — a diferença é uma só
+ENGAJAMENTO: comenta sua profissêo e há quantos anos você está nela
 CTA: trilha Profissional Liberal Experiente com IA, no inema.club
 
 ## IMAGENS
-IMAGEM 1 — "Dois contadores, mesma cidade, mesma ferramenta" [ATENÇÃO]
+IMAGEM 1 — "Dois contadores, mesma cidade, mesma ferramenta" [ATENÇêO]
 headline: MESMA FERRAMENTA | DESTINOS OPOSTOS
 hook: dois profissionais iguais e um só vai {sobrar}
 prompt: Two similar office doors side by side in the same corridor, one with a line of people waiting outside it and the other with nobody, daylight, photorealistic editorial
@@ -21,14 +21,14 @@ headline: PARECER ATRÁS | DE PARECER
 hook: entrega rápido, entrega muito, entrega {qualquer} um
 prompt: An office printer feeding a thick continuous stack of documents into an overflowing tray, a man in a shirt watching it, fluorescent light, photorealistic
 
-IMAGEM 3 — "O outro usa a mesma IA para achar o que o cliente não perguntou"
-headline: ACHAR O QUE | NÃO FOI PERGUNTADO
-hook: o valor está na pergunta que o cliente não {fez}
+IMAGEM 3 — "O outro usa a mesma IA para achar o que o cliente nêo perguntou"
+headline: ACHAR O QUE | NêO FOI PERGUNTADO
+hook: o valor está na pergunta que o cliente nêo {fez}
 prompt: A professional across a desk from a client, leaning forward and pointing at a single line on a page, the client surprised, warm office light, no legible text, photorealistic
 
-IMAGEM 4 — "Um virou impressora. O outro virou consultor." [RETENÇÃO]
+IMAGEM 4 — "Um virou impressora. O outro virou consultor." [RETENÇêO]
 headline: UM VIROU | IMPRESSORA
-hook: um entrega papel, o outro entrega {decisão}
+hook: um entrega papel, o outro entrega {decisêo}
 prompt: An office desk split by the frame edge, one side buried in stacked paper and the other holding a single closed folder and two coffee cups, daylight, photorealistic
 
 IMAGEM 5 — "parecer bonito qualquer um gera agora, inclusive o cliente"
@@ -38,11 +38,11 @@ prompt: A man in a car parked outside an office building using his phone, office
 
 IMAGEM 6 — "o julgamento de quem viu mil casos parecidos"
 headline: MIL CASOS | NA CABEÇA
-hook: julgamento não se gera, se {acumula}
+hook: julgamento nêo se gera, se {acumula}
 prompt: A wall of old labeled archive boxes and worn folders in an office storage room, one pulled halfway out, dusty light, photorealistic
 
-IMAGEM 7 — "Correr risco é a parte dela que virou botão" [ENGAJAMENTO]
-headline: O RISCO NÃO É VOCÊ | É A PARTE MECÂNICA
+IMAGEM 7 — "Correr risco é a parte dela que virou botêo" [ENGAJAMENTO]
+headline: O RISCO NêO É VOCÊ | É A PARTE MECÂNICA
 hook: some a tarefa repetida, fica o {critério}
 prompt: A professional clearing a desk of paperwork into a box and leaving only a notebook and pen, evening office light, photorealistic
 
@@ -52,4 +52,4 @@ hook: se a máquina faz igual, o problema nunca foi a {máquina}
 prompt: A professional in their forties opening a laptop at a clean office desk at sunrise, single folder beside it, calm and focused, photorealistic editorial
 
 ## ESTRUTURA
-Dor (a parte mecânica da profissão virou botão e o cliente já aperta sozinho) → possibilidade (o julgamento acumulado é o que não se gera) → demonstração (a comparação dos dois contadores e o que cada um virou) → CTA gratuito (trilha Profissional Liberal Experiente com IA, inema.club). Lacuna aberta em "dois contadores, mesma ferramenta" e fechada em "se a máquina faz o que você faz, o problema nunca foi a máquina".
+Dor (a parte mecânica da profissêo virou botêo e o cliente já aperta sozinho) → possibilidade (o julgamento acumulado é o que nêo se gera) → demonstraçêo (a comparaçêo dos dois contadores e o que cada um virou) → CTA gratuito (trilha Profissional Liberal Experiente com IA, inema.club). Lacuna aberta em "dois contadores, mesma ferramenta" e fechada em "se a máquina faz o que você faz, o problema nunca foi a máquina".

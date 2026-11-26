@@ -1,6 +1,6 @@
 {
   "nome": "imagem-plena",
-  "descricao": "A imagem ocupa o QUADRO INTEIRO e o avatar entra num recorte arredondado no TOPO-DIREITA. O canto inferior é proibido: em produção a interface da rede (legenda, @, botões) cobre o rodapé e o avatar simplesmente não apareceria. Inverte o peso: a imagem conta a história, a pessoa comenta. Bom para 'pergunta incômoda', 'previsão', 'consequência inesperada'.",
+  "descricao": "A imagem ocupa o QUADRO INTEIRO e o avatar entra num recorte arredondado no TOPO-DIREITA. O canto inferior é proibido: em produçêo a interface da rede (legenda, @, botões) cobre o rodapé e o avatar simplesmente nêo apareceria. Inverte o peso: a imagem conta a história, a pessoa comenta. Bom para 'pergunta incômoda', 'previsêo', 'consequência inesperada'.",
   "canvas": {
     "largura": 1080,
     "altura": 1920

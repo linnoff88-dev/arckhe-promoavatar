@@ -1,17 +1,17 @@
-Formato escolhido: confissão
-Ganchos descartados: "Nunca é tarde para aprender IA" (frase de cartão, fecha em si) · "A IA pode dar propósito na aposentadoria" (promessa vaga, sem lacuna) · "Você tem mais a ensinar do que imagina" (elogio, não pergunta) · "Aos sessenta você não precisa correr" (consolo morno) · "A tecnologia mudou, você não" (soa como crítica e não abre nada)
+Formato escolhido: confissêo
+Ganchos descartados: "Nunca é tarde para aprender IA" (frase de cartêo, fecha em si) · "A IA pode dar propósito na aposentadoria" (promessa vaga, sem lacuna) · "Você tem mais a ensinar do que imagina" (elogio, nêo pergunta) · "Aos sessenta você nêo precisa correr" (consolo morno) · "A tecnologia mudou, você nêo" (soa como crítica e nêo abre nada)
 
 ### FALA
-Seu Jorge passou onze meses só olhando telas novas. Sessenta e oito anos, quarenta de banco. Instalava um aplicativo, achava bonito, largava. Até o dia em que a neta perguntou uma coisa simples: e o que você quer fazer com isso? Ele não sabia responder. Aí sentou e escreveu o que sabia de verdade — como explicar juros pra quem tem medo de conta. Em duas semanas virou uma série de textos que hoje o pessoal da igreja imprime e passa adiante. A ferramenta era a mesma dos onze meses perdidos. O que faltava era ele saber o que queria dizer. Entre agora no inema.club e comece pela FEP, Engenharia de Prompts. Quem tem o que dizer não precisa de ferramenta nova.
+Seu Jorge passou onze meses só olhando telas novas. Sessenta e oito anos, quarenta de banco. Instalava um aplicativo, achava bonito, largava. Até o dia em que a neta perguntou uma coisa simples: e o que você quer fazer com isso? Ele nêo sabia responder. Aí sentou e escreveu o que sabia de verdade — como explicar juros pra quem tem medo de conta. Em duas semanas virou uma série de textos que hoje o pessoal da igreja imprime e passa adiante. A ferramenta era a mesma dos onze meses perdidos. O que faltava era ele saber o que queria dizer. Entre agora no inema.club e comece pela FEP, Engenharia de Prompts. Quem tem o que dizer nêo precisa de ferramenta nova.
 
-### SOBREPOSIÇÕES DE TELA (fase do reel — NÃO falar)
-- **ATENÇÃO (0–2s)** — ONZE MESES | SÓ OLHANDO
-- **RETENÇÃO (miolo)** — a pergunta da neta é plantada no começo do miolo e a resposta dele só aparece perto do fim; quem começou quer saber o que ele finalmente fez
+### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
+- **ATENÇêO (0–2s)** — ONZE MESES | SÓ OLHANDO
+- **RETENÇêO (miolo)** — a pergunta da neta é plantada no começo do miolo e a resposta dele só aparece perto do fim; quem começou quer saber o que ele finalmente fez
 - **ENGAJAMENTO** — "Marca alguém que tem muito o que ensinar e acha que ficou pra trás"
 - **CTA (fecho)** — INEMA.CLUB | COMECE PELA FEP
 
 ### IMAGENS
-IMAGEM 1 — "Seu Jorge passou onze meses" [ATENÇÃO]
+IMAGEM 1 — "Seu Jorge passou onze meses" [ATENÇêO]
 headline: ONZE MESES | NADA FEITO
 hook: Ele tinha tudo, menos a {pergunta} certa
 A tablet lying face up on a crocheted armchair cover in a modest living room, screen dark, dust visible in the afternoon light, documentary photography, no legible text
@@ -22,11 +22,11 @@ hook: Quarenta anos explicando {dinheiro} a gente
 An older man in a buttoned shirt sitting at a small dining table, hands folded, calm expression, window light from the side, documentary photography
 
 IMAGEM 3 — "Instalava um aplicativo, achava bonito, largava"
-headline: INSTALAR | NÃO É COMEÇAR
+headline: INSTALAR | NêO É COMEÇAR
 hook: Bonito por dez minutos, {inútil} no décimo primeiro
 A cheap phone screen full of app icons held in an older person's hand, thumb hovering without pressing, kitchen counter in background, documentary photography
 
-IMAGEM 4 — "Até o dia em que a neta perguntou" [RETENÇÃO]
+IMAGEM 4 — "Até o dia em que a neta perguntou" [RETENÇêO]
 headline: A NETA FEZ | UMA PERGUNTA SÓ
 hook: E o que você quer {fazer} com isso
 A teenage girl leaning over the shoulder of an older man at a table, both looking at the same closed notebook, warm lamp light, documentary photography
@@ -43,7 +43,7 @@ A small stack of freshly printed pages held together with a paper clip on a chur
 
 IMAGEM 7 — "A ferramenta era a mesma" [ENGAJAMENTO]
 headline: MESMA FERRAMENTA | OUTRO HOMEM
-hook: Mudou o {rumo}, não o aplicativo
+hook: Mudou o {rumo}, nêo o aplicativo
 The same tablet from before, now propped upright next to a used coffee cup and an open notebook, clearly part of a daily routine, warm light, documentary photography
 
 IMAGEM 8 — "Entre agora no inema.club" [CTA]
@@ -52,4 +52,4 @@ hook: A experiência é sua. Falta a {alavanca}
 An old fountain pen and a modern tablet lying together on a lace tablecloth, both within reach of an empty chair, warm afternoon light, documentary photography
 
 ## ESTRUTURA
-Dor (onze meses instalando aplicativo e largando) → possibilidade (uma pergunta simples mudou o uso) → demonstração (o que ele sabia virou série de textos em duas semanas, com a mesma ferramenta) → caso de uso do público (quarenta anos de experiência viram conteúdo que circula) → CTA gratuito (inema.club, FEP) → fecho repetível ("quem tem o que dizer não precisa de ferramenta nova").
+Dor (onze meses instalando aplicativo e largando) → possibilidade (uma pergunta simples mudou o uso) → demonstraçêo (o que ele sabia virou série de textos em duas semanas, com a mesma ferramenta) → caso de uso do público (quarenta anos de experiência viram conteúdo que circula) → CTA gratuito (inema.club, FEP) → fecho repetível ("quem tem o que dizer nêo precisa de ferramenta nova").

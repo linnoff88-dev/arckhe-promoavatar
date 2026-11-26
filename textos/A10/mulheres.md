@@ -1,4 +1,4 @@
-## Versão única
+## Versêo única
 ### FALA (texto para o HeyGen — falar exatamente isto)
 Quantas vezes você assinou um app de imagem com IA e parou de usar depois de duas semanas?
 
@@ -12,11 +12,11 @@ Com o acompanhamento do Nei e da Tiza, você ganha autonomia pra criar sem depen
 
 Entre agora no inema.club e comece pela trilha de IA do seu perfil.
 
-### SOBREPOSIÇÕES DE TELA (fase do reel — NÃO falar)
-ATENÇÃO (0–2s): "Assinou e parou de usar em duas semanas? Isso tem outro jeito"
-RETENÇÃO: card "você aprova o custo antes" seguido de "reaproveita em outros projetos seus"
+### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
+ATENÇêO (0–2s): "Assinou e parou de usar em duas semanas? Isso tem outro jeito"
+RETENÇêO: card "você aprova o custo antes" seguido de "reaproveita em outros projetos seus"
 ENGAJAMENTO: "Salva este vídeo pra usar quando for criar sua próxima arte"
 CTA (fecho): "Saiba mais no inema.club"
 
 ## ESTRUTURA
-Dor (assinatura abandonada, dependência de ferramenta cara) → possibilidade (/generate, pague por uso, autonomia) → demonstração (aprova custo, guarda prompt, reaproveita) → prova social (Nei e Tiza) → CTA (trilha de IA do seu perfil, inema.club).
+Dor (assinatura abandonada, dependência de ferramenta cara) → possibilidade (/generate, pague por uso, autonomia) → demonstraçêo (aprova custo, guarda prompt, reaproveita) → prova social (Nei e Tiza) → CTA (trilha de IA do seu perfil, inema.club).

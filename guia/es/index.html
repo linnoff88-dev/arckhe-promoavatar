@@ -218,7 +218,7 @@ A&lt;N&gt;-&lt;publico&gt;-v1
 <div class="step"><div class="b">1</div><div>
 <h3>Comprueba en modo sombra antes de gastar</h3>
 <p><code>| sombra</code> imprime fase × público × fila × tarea y <strong>no pone nada en la cola</strong>. Ejecutar los 12 públicos significa grabar 12 avatares a mano — lo normal es filtrar.</p>
-<pre><span class="k">/promoavatar Não comece aprendendo ferramentas | sombra</span></pre>
+<pre><span class="k">/promoavatar Nêo comece aprendendo ferramentas | sombra</span></pre>
 </div></div>
 <div class="step"><div class="b">2</div><div>
 <h3>Crea el flujo</h3>
@@ -312,7 +312,7 @@ inemaccbot/config/skills.json</pre>
 <p><code>y</code> + <code>altura</code> de las franjas tienen que <strong>cerrar 1920</strong> (<code>y</code> es posición absoluta, no se apilan solas — la franja que falta queda negra). La <code>fonte</code> es lo que alimenta la franja: <code>imagens</code> · <code>avatar</code> · <code>texto</code> (o <code>hook</code>) · <code>explicativo</code>. E <code>escurecer</code> es el velo bajo el titular: demasiado bajo, el texto desaparece en las zonas claras de la foto.</p>
 <p><strong>b) cambiar qué formato corresponde a cada diseño</strong> → <code>templates/mapa.json</code>. Las claves existen <strong>con y sin acento</strong>, a propósito:</p>
 <pre>"mito versus realidade": "diptico",
-"comparação": "diptico",
+"comparaçêo": "diptico",
 "comparacao": "diptico"</pre>
 <p>El formato que no esté en el mapa usa el predeterminado de la raíz; no inventes un diseño. <strong>c)</strong> Para fijar el diseño de un público, usa el campo <code>template</code> dentro del público.</p>
 </div>
@@ -321,7 +321,7 @@ inemaccbot/config/skills.json</pre>
 <p>Archivo: <code>flow.json</code>, clave <code>alvos</code>.</p>
 <pre>"empreendedores": {
   "canal": "lives1",
-  "gatilho": "Transforme IA em redução de custos…",
+  "gatilho": "Transforme IA em reduçêo de custos…",
   "template": "diptico"   <span class="c"># opcional</span>
 }</pre>
 <p>O <code>gatilho</code> es el dolor de ese público (la regla 2 del prompt indica que debes usarlo). Agregar = una entrada más; eliminar = bórralo. Para ejecutar solo algunos sin cambiar nada, usa <code>--alvo=</code> en la creación.</p>

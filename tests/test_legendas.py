@@ -67,7 +67,7 @@ def test_md_sem_sobreposicoes_nao_quebra():
 # ---------- normalizacao ----------
 
 @pytest.mark.parametrize("bruto,esperado", [
-    ("Produção", "producao"),
+    ("Produçêo", "producao"),
     ("ANOS,", "anos"),
     ("inema.club", "inemaclub"),
     ("  Arquitetura!  ", "arquitetura"),
@@ -125,7 +125,7 @@ def test_ultima_palavra_tem_duracao_propria():
 
 
 def test_keyword_marca_kw():
-    r = legendas.montar(tr(("Produção", 1.0, 1.4), ("e", 1.4, 1.5)), {"producao"})
+    r = legendas.montar(tr(("Produçêo", 1.0, 1.4), ("e", 1.4, 1.5)), {"producao"})
     assert r[0]["kw"] is True
     assert r[1]["kw"] is False
 
@@ -157,15 +157,15 @@ def test_transcript_vazio_devolve_lista_vazia():
 
 def test_cli_grava_json(tmp_path):
     t = tmp_path / "transcript.json"
-    t.write_text(json.dumps(tr(("Produção", 1.0, 1.5), ("importa", 1.5, 2.0))))
+    t.write_text(json.dumps(tr(("Produçêo", 1.0, 1.5), ("importa", 1.5, 2.0))))
     md = tmp_path / "pub.md"
     md.write_text(MD.replace("nenhum sistema em producao",
-                             "nenhum sistema em produção"), encoding="utf-8")
+                             "nenhum sistema em produçêo"), encoding="utf-8")
     out = tmp_path / "legendas.json"
     assert legendas.main(["--transcript", str(t), "--md", str(md),
                           "--out", str(out)]) == 0
     dados = json.loads(out.read_text())
-    assert [p["palavra"] for p in dados] == ["PRODUÇÃO", "IMPORTA"]
+    assert [p["palavra"] for p in dados] == ["PRODUÇêO", "IMPORTA"]
     assert dados[0]["kw"] is True
 
 

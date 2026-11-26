@@ -26,19 +26,19 @@ import argparse, base64, hashlib, json, os, struct, sys, time, urllib.request
 
 # Host e modelo vêm do AMBIENTE, com o default sendo exatamente o de sempre.
 #
-# Por quê: numa VPS não há inemaimg em localhost:8000, e o caminho literal fazia
+# Por quê: numa VPS nêo há inemaimg em localhost:8000, e o caminho literal fazia
 # toda imagem falhar com "o servidor esta no ar?". Com INEMAIMG_HOST a mesma
 # máquina pode apontar para a GPU de casa (túnel SSH) sem editar script — e sem
 # mudar nada aqui, onde o default continua valendo.
 #
 # Trocar de PROVEDOR (kie, fal, agnes) é outra coisa: muda o formato do corpo e
-# da resposta, não só o endereço. Isso é adaptador, não variável — não finja que
+# da resposta, nêo só o endereço. Isso é adaptador, nêo variável — nêo finja que
 # apontar INEMAIMG_HOST para outra API resolve.
 HOST_PADRAO = os.environ.get("INEMAIMG_HOST", "http://localhost:8000")
 MODELO_PADRAO = os.environ.get("INEMAIMG_MODEL", "flux2-klein")
 
 # QUEM gera. `inemaimg` é o default e o caminho de casa (GPU local, custo zero).
-# Fora daqui não há GPU, e aí entra um provedor de API — que NÃO é só outro
+# Fora daqui nêo há GPU, e aí entra um provedor de API — que NêO é só outro
 # endereço: muda o corpo do request, o formato da resposta e o que o serviço
 # respeita do que voce pediu. Por isso adaptador, e nao variavel de host.
 PROVEDOR = os.environ.get("IMG_PROVEDOR", "inemaimg").strip().lower()

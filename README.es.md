@@ -135,7 +135,7 @@ Solo se ejecuta una por flujo. Las cuatro automáticas son fases con la clave `o
 | navegador | `navega-avatar` (`opcional: navega`) | agente LLM que clona el `TEMPLATE-AVATAR` |
 
 Dos de estos flags están documentados en el chat: **`| api`** (ver la sección
-"OS AVATARES: SUA MÃO OU A API" de `HELP.md`) y **`| estudio`**. Los de
+"OS AVATARES: SUA MêO OU A API" de `HELP.md`) y **`| estudio`**. Los de
 `creditos` y `navega` existen como fases en `flow.json`, pero **no están en
 `HELP.md`**: el nombre del flag en el chat viene del campo `opcional`, así que confírmalo
 antes de usarlo.
@@ -386,7 +386,7 @@ Son dos archivos distintos y es común confundirlos:
 
 `prompts/fase1-texto.md` indica usar la skill `inemaclub-textos` (línea 1), pero
 **sobrescribe** su fórmula: "REGRAS DE ESCRITA (valem acima da fórmula
-padrão da skill)". Es decir, la skill define la estructura; el prompt del flujo define las reglas.
+padrêo da skill)". Es decir, la skill define la estructura; el prompt del flujo define las reglas.
 
 Los 12 públicos son las claves de `alvos` en `flow.json`:
 
@@ -479,7 +479,7 @@ busca el texto que escribió la fase de texto, así que las dos grafías existen
 
 ```json
 "mito versus realidade": "diptico",
-"comparação": "diptico",
+"comparaçêo": "diptico",
 "comparacao": "diptico",
 ```
 
@@ -499,7 +499,7 @@ obligatorias y una opcional:
 ```json
 "empreendedores": {
   "canal": "lives24",
-  "gatilho": "Transforme IA em redução de custos, vendas e novos negócios.",
+  "gatilho": "Transforme IA em reduçêo de custos, vendas e novos negócios.",
   "template": "diptico"
 }
 ```
@@ -584,7 +584,7 @@ El layout depende de la línea `Formato escolhido:` que la fase de texto guarda 
 
 ```
 "mito versus realidade" → diptico        "pergunta incômoda" → imagem-plena
-"comparação"            → diptico        ...
+"comparaçêo"            → diptico        ...
 ```
 
 **Prioridad** (resuelta por `preparar.py`):
@@ -664,7 +664,7 @@ pero no sobre `--template`):
 ```json
 "empreendedores": {
   "canal": "lives24",
-  "gatilho": "Transforme IA em redução de custos...",
+  "gatilho": "Transforme IA em reduçêo de custos...",
   "template": "diptico"
 }
 ```

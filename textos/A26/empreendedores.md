@@ -1,7 +1,7 @@
 Formato escolhido: mito versus realidade
 Ganchos descartados:
-- "IA reduz custo do seu negócio." — afirmação verdadeira, mas fecha em si.
-- "Você já pensou em automatizar sua empresa?" — pergunta óbvia, sem tensão.
+- "IA reduz custo do seu negócio." — afirmaçêo verdadeira, mas fecha em si.
+- "Você já pensou em automatizar sua empresa?" — pergunta óbvia, sem tensêo.
 - "Seu concorrente já usa IA." — genérico, sem número nem cena.
 - "Empresa pequena também pode usar IA." — defensivo, nega em vez de afirmar.
 
@@ -9,13 +9,13 @@ Ganchos descartados:
 Você contratou gente pra fazer o que um sistema de IA faz em segundos. O mito é achar que IA é só um chatbot bonitinho no site. A realidade é que dá pra montar um sistema que atende, responde, organiza pedido e valida venda, sozinho, o dia inteiro. Nas imersões do INEMA, com o acompanhamento do Nei e da Tiza, você leva um problema real da sua empresa e sai com esse sistema já rodando. Entre agora em eventos.inema.pro e pare de pagar por trabalho que a IA já faz sozinha.
 
 ### SOBREPOSIÇÕES
-ATENÇÃO (0–2s): "Você contratou pra fazer o que a IA faz em segundos"
-RETENÇÃO: abre com o custo de contratar gente pra tarefa repetitiva e fecha revelando o tamanho real do que um sistema de IA cobre sozinho — atendimento, pedido, validação.
+ATENÇêO (0–2s): "Você contratou pra fazer o que a IA faz em segundos"
+RETENÇêO: abre com o custo de contratar gente pra tarefa repetitiva e fecha revelando o tamanho real do que um sistema de IA cobre sozinho — atendimento, pedido, validaçêo.
 ENGAJAMENTO: "comenta qual tarefa do seu negócio você terceirizaria pra IA hoje"
 CTA (fecho): "Entra em eventos.inema.pro agora"
 
 ## IMAGENS
-IMAGEM 1 — "Você contratou gente" [ATENÇÃO]
+IMAGEM 1 — "Você contratou gente" [ATENÇêO]
 arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785918637-vczero.png
 headline: VOCÊ CONTRATOU PRA FAZER | O QUE A IA FAZ EM SEGUNDOS
 hook: A folha de pagamento cresce por uma tarefa que já é {automática}
@@ -26,9 +26,9 @@ headline: O MITO DO | CHATBOT BONITINHO
 hook: Reduzir isso a {enfeite} de site é o erro que custa caro
 A small decorative chat widget icon glowing faintly in the corner of an otherwise empty, dim website mockup on a monitor, understated and underwhelming, symbolic of underuse
 
-IMAGEM 3 — "atende, responde, organiza pedido e valida venda" [RETENÇÃO]
+IMAGEM 3 — "atende, responde, organiza pedido e valida venda" [RETENÇêO]
 headline: A REALIDADE | QUE RODA SOZINHA
-hook: Atendimento, pedido e {validação} funcionando sem ninguém tocar
+hook: Atendimento, pedido e {validaçêo} funcionando sem ninguém tocar
 A laptop screen showing four connected panels — chat, order, validation, sale — each lit green and updating live, an untouched phone beside it, quiet busy office at night
 
 IMAGEM 4 — "sozinho, o dia inteiro"
@@ -48,8 +48,8 @@ A laptop on a small business counter at early morning showing a dashboard with c
 
 IMAGEM 7 — "entre agora em eventos.inema.pro" [CTA]
 headline: PARE DE PAGAR | POR TRABALHO QUE A IA FAZ
-hook: Cada dia sem sistema é {custo} que não precisava existir
+hook: Cada dia sem sistema é {custo} que nêo precisava existir
 A single open laptop on a business desk at dawn, bright call-to-action glowing on the screen, an empty invoice tray beside it, sunlight streaming in, ready-to-work composition
 
 ## ESTRUTURA
-Dor→possibilidade→demonstração→CTA. Tese: reduzir IA a um chatbot decorativo é o que impede o empreendedor de cortar custo real; a virada é construir um sistema que substitui tarefa repetitiva de verdade. Posição cravada: sistema de IA compete direto com folha de pagamento em tarefas repetitivas — sustentado pela promessa do assunto (executar, decidir, validar).
+Dor→possibilidade→demonstraçêo→CTA. Tese: reduzir IA a um chatbot decorativo é o que impede o empreendedor de cortar custo real; a virada é construir um sistema que substitui tarefa repetitiva de verdade. Posiçêo cravada: sistema de IA compete direto com folha de pagamento em tarefas repetitivas — sustentado pela promessa do assunto (executar, decidir, validar).

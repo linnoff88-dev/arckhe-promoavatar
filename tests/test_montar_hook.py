@@ -1,4 +1,4 @@
-"""Posição e corpo do texto da faixa de BASE (o `hook`) no reel empilhado.
+"""Posiçêo e corpo do texto da faixa de BASE (o `hook`) no reel empilhado.
 
 Pedido do dono em 2026-08-13, olhando reels prontos: o texto da base ficava
 centralizado na vertical, no meio de 608 px — parecia solto, longe do avatar.

@@ -1,27 +1,27 @@
-Formato escolhido: previsão
-Ganchos descartados: "A escola não prepara seu filho para o futuro." (é o slogan do público e fecha em si); "Seu filho vai precisar de IA." (óbvio, sem lacuna); "O mercado de trabalho vai mudar." (categoria, proibido); "Trinta mil horas estudando IA." (meu número, não é o do filho dele).
+Formato escolhido: previsêo
+Ganchos descartados: "A escola nêo prepara seu filho para o futuro." (é o slogan do público e fecha em si); "Seu filho vai precisar de IA." (óbvio, sem lacuna); "O mercado de trabalho vai mudar." (categoria, proibido); "Trinta mil horas estudando IA." (meu número, nêo é o do filho dele).
 
 ### FALA
-Seu filho vai se formar em quatro anos. Nada do que ele vai listar no currículo vai impressionar quem contrata em quatro anos. O que vai contar é uma coisa que nenhuma faculdade registra: quantas horas ele já construiu em inteligência artificial. A Sílvia viu isso no boletim do filho de dezesseis. Notas boas, contagem zero. Ela sentou com ele e os dois começaram juntos uma trilha, na ordem. Hoje ele monta agentes de IA nos fins de semana. Eu já passei mais de trinta mil horas nesse caminho e organizei tudo pra ele não precisar. Entre agora no inema.club e comece pela trilha de IA do seu perfil. Diploma marca a data. Contagem marca a vantagem.
+Seu filho vai se formar em quatro anos. Nada do que ele vai listar no currículo vai impressionar quem contrata em quatro anos. O que vai contar é uma coisa que nenhuma faculdade registra: quantas horas ele já construiu em inteligência artificial. A Sílvia viu isso no boletim do filho de dezesseis. Notas boas, contagem zero. Ela sentou com ele e os dois começaram juntos uma trilha, na ordem. Hoje ele monta agentes de IA nos fins de semana. Eu já passei mais de trinta mil horas nesse caminho e organizei tudo pra ele nêo precisar. Entre agora no inema.club e comece pela trilha de IA do seu perfil. Diploma marca a data. Contagem marca a vantagem.
 
 ## SOBREPOSIÇÕES
-ATENÇÃO: seu filho se forma em quatro anos — e isso pode não bastar
-RETENÇÃO: notas boas, contagem zero: o que a Sílvia viu no boletim
-ENGAJAMENTO: marca outro pai ou mãe que ainda acha que boletim basta
+ATENÇêO: seu filho se forma em quatro anos — e isso pode nêo bastar
+RETENÇêO: notas boas, contagem zero: o que a Sílvia viu no boletim
+ENGAJAMENTO: marca outro pai ou mêe que ainda acha que boletim basta
 CTA: trilha de IA do seu perfil, no inema.club
 
 ## IMAGENS
-IMAGEM 1 — "Seu filho vai se formar em quatro anos" [ATENÇÃO]
+IMAGEM 1 — "Seu filho vai se formar em quatro anos" [ATENÇêO]
 headline: ELE SE FORMA | EM QUATRO ANOS
-hook: e o {crachá} pode não abrir porta nenhuma
+hook: e o {crachá} pode nêo abrir porta nenhuma
 prompt: An empty graduation gown on a hanger against a bedroom door with a packed backpack on the floor beneath it, morning light, photorealistic
 
 IMAGEM 2 — "Nada do que ele vai listar vai impressionar"
-headline: A LISTA DELE | NÃO VAI IMPRESSIONAR
+headline: A LISTA DELE | NêO VAI IMPRESSIONAR
 hook: todo mundo chega com a {mesma} lista
 prompt: A row of nearly identical framed certificates leaning unhung against a wall on the floor, hard daylight, no legible text, photorealistic
 
-IMAGEM 3 — "uma coisa que nenhuma faculdade registra" [RETENÇÃO]
+IMAGEM 3 — "uma coisa que nenhuma faculdade registra" [RETENÇêO]
 headline: NENHUMA FACULDADE | REGISTRA ISSO
 hook: a linha que falta em todo {histórico}
 prompt: A school report card face down on a kitchen table beside a cold cup of coffee, evening lamp light, no legible print, photorealistic
@@ -52,4 +52,4 @@ hook: diploma marca a data, contagem marca a {vantagem}
 prompt: A mother and teenage son at a kitchen table with two laptops open in morning light, both focused, photorealistic editorial
 
 ## ESTRUTURA
-Dor (formação que não registra o que vai contar) → possibilidade (começar a contagem do filho agora, junto) → demonstração (a Sílvia e o filho de dezesseis) → CTA gratuito (trilha de IA do seu perfil, inema.club). Lacuna aberta na previsão da frase 1 e fechada no fecho "diploma marca a data, contagem marca a vantagem".
+Dor (formaçêo que nêo registra o que vai contar) → possibilidade (começar a contagem do filho agora, junto) → demonstraçêo (a Sílvia e o filho de dezesseis) → CTA gratuito (trilha de IA do seu perfil, inema.club). Lacuna aberta na previsêo da frase 1 e fechada no fecho "diploma marca a data, contagem marca a vantagem".

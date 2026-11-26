@@ -1,17 +1,17 @@
 Formato escolhido: desmontagem passo a passo
-Ganchos descartados: "Pare de pagar ferramenta cara" (verdadeiro, mas é o CTA disfarçado, não abre lacuna) · "A ferramenta não faz o vídeo viralizar" (já entrega a conclusão na primeira frase) · "Todo mundo está usando a mesma trend" (constatação morna, sem consequência) · "Seu vídeo não morreu por causa do algoritmo" (defensivo, obriga a explicar o algoritmo em vez do assunto)
+Ganchos descartados: "Pare de pagar ferramenta cara" (verdadeiro, mas é o CTA disfarçado, nêo abre lacuna) · "A ferramenta nêo faz o vídeo viralizar" (já entrega a conclusêo na primeira frase) · "Todo mundo está usando a mesma trend" (constataçêo morna, sem consequência) · "Seu vídeo nêo morreu por causa do algoritmo" (defensivo, obriga a explicar o algoritmo em vez do assunto)
 
 ### FALA
-A Bia postou o mesmo vídeo duas vezes e só o segundo estourou. Editora de conteúdo, três anos de canal. Primeira vez: ela abriu apresentando o tema. Segunda vez: cortou os quatro primeiros segundos fora e começou pelo momento em que dá errado. Mesma edição. Mesma ferramenta. O que ela trocou foi o gancho. Depois trocou o ritmo do corte, e aí a curiosidade ficou aberta até o fim. É isso que decide: gancho, curiosidade, contexto, imagem, narrativa, velocidade. A IA só empurra mais rápido o que já prende, ou o que já é morno. Entre agora no inema.club e comece pelo video-plan-editor. A ferramenta viraliza uma vez. Quem entende o motivo viraliza de novo.
+A Bia postou o mesmo vídeo duas vezes e só o segundo estourou. Editora de conteúdo, três anos de canal. Primeira vez: ela abriu apresentando o tema. Segunda vez: cortou os quatro primeiros segundos fora e começou pelo momento em que dá errado. Mesma ediçêo. Mesma ferramenta. O que ela trocou foi o gancho. Depois trocou o ritmo do corte, e aí a curiosidade ficou aberta até o fim. É isso que decide: gancho, curiosidade, contexto, imagem, narrativa, velocidade. A IA só empurra mais rápido o que já prende, ou o que já é morno. Entre agora no inema.club e comece pelo video-plan-editor. A ferramenta viraliza uma vez. Quem entende o motivo viraliza de novo.
 
-### SOBREPOSIÇÕES DE TELA (fase do reel — NÃO falar)
-- **ATENÇÃO (0–2s)** — MESMO VÍDEO | SÓ UM ESTOUROU
-- **RETENÇÃO (miolo)** — a lacuna abre na primeira frase (o que mudou, se o vídeo era o mesmo) e fecha em duas etapas: primeiro o gancho, depois o ritmo do corte
+### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
+- **ATENÇêO (0–2s)** — MESMO VÍDEO | SÓ UM ESTOUROU
+- **RETENÇêO (miolo)** — a lacuna abre na primeira frase (o que mudou, se o vídeo era o mesmo) e fecha em duas etapas: primeiro o gancho, depois o ritmo do corte
 - **ENGAJAMENTO** — "Salva isto e aplica no teu último vídeo que morreu"
 - **CTA (fecho)** — INEMA.CLUB | VIDEO-PLAN-EDITOR
 
 ### IMAGENS
-IMAGEM 1 — "postou o mesmo vídeo duas vezes" [ATENÇÃO]
+IMAGEM 1 — "postou o mesmo vídeo duas vezes" [ATENÇêO]
 headline: MESMO VÍDEO | SÓ UM ESTOUROU
 hook: A diferença estava nos {quatro segundos}
 Two identical film clapperboards lying side by side on a studio floor, one covered in dust, the other freshly handled, hard side light, documentary photography, no legible text
@@ -26,14 +26,14 @@ headline: ELA ABRIU | APRESENTANDO
 hook: Apresentar é dar tempo pro {dedo deslizar}
 An audience of empty folding chairs facing a small stage with a microphone on a stand, house lights still up, documentary photography
 
-IMAGEM 4 — "cortou os quatro primeiros segundos fora" [RETENÇÃO]
+IMAGEM 4 — "cortou os quatro primeiros segundos fora" [RETENÇêO]
 headline: CORTOU OS QUATRO | PRIMEIROS SEGUNDOS
 hook: Ela começou onde a coisa {dá errado}
 A strip of film negative cut with scissors on a light table, the trimmed head of the strip curling away to the side, close overhead view, cool lamp light
 
-IMAGEM 5 — "Mesma edição. Mesma ferramenta."
-headline: MESMA EDIÇÃO | OUTRO DESTINO
-hook: A ferramenta não foi o que {mudou}
+IMAGEM 5 — "Mesma ediçêo. Mesma ferramenta."
+headline: MESMA EDIÇêO | OUTRO DESTINO
+hook: A ferramenta nêo foi o que {mudou}
 Two identical camera bodies on a shelf with the same lens mounted on each, one with a worn strap, one still boxed beside it, even studio light, documentary photography
 
 IMAGEM 6 — "Depois trocou o ritmo do corte"
@@ -52,4 +52,4 @@ hook: Quem entende o motivo viraliza {de novo}
 A worn director's notebook open and blank on a desk beside a modern camera rig and a laptop, warm studio light, documentary photography
 
 ## ESTRUTURA
-Dor (o vídeo bom morre e a criadora culpa a ferramenta ou o algoritmo) → possibilidade (o mesmo material funciona quando o começo e o ritmo mudam) → demonstração passo a passo (cortar os primeiros segundos, começar pelo erro, ajustar o ritmo do corte) → caso de uso do público (canal de três anos que repostou e estourou) → CTA gratuito (inema.club, video-plan-editor) → fecho repetível ("a ferramenta viraliza uma vez, quem entende o motivo viraliza de novo").
+Dor (o vídeo bom morre e a criadora culpa a ferramenta ou o algoritmo) → possibilidade (o mesmo material funciona quando o começo e o ritmo mudam) → demonstraçêo passo a passo (cortar os primeiros segundos, começar pelo erro, ajustar o ritmo do corte) → caso de uso do público (canal de três anos que repostou e estourou) → CTA gratuito (inema.club, video-plan-editor) → fecho repetível ("a ferramenta viraliza uma vez, quem entende o motivo viraliza de novo").

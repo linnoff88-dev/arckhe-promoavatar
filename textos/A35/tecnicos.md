@@ -1,17 +1,17 @@
-Formato escolhido: opinião contrária
-Ganchos descartados: "Pare de testar ferramenta." (é o slogan do público e é ordem sem tensão); "Existem sete níveis de consciência." (categoria); "Você não é tão avançado quanto pensa." (ataca sem dar o que perder); "Testar dez ferramentas por semana não é evolução." (bom, mas mais longo e menos concreto que o vencedor).
+Formato escolhido: opiniêo contrária
+Ganchos descartados: "Pare de testar ferramenta." (é o slogan do público e é ordem sem tensêo); "Existem sete níveis de consciência." (categoria); "Você nêo é têo avançado quanto pensa." (ataca sem dar o que perder); "Testar dez ferramentas por semana nêo é evoluçêo." (bom, mas mais longo e menos concreto que o vencedor).
 
 ### FALA
-O nível mais perigoso não é o do leigo. É o seu. Você testa dez ferramentas por semana e chama isso de estar na frente. Isso é nível um: quem nem sabe que tem um problema. O Rafa, dev há oito anos, tinha vinte assinaturas e nenhum sistema em produção. Trocou o teste por arquitetura: um agente, uma fila, um estado que sobrevive a reinício. Um sistema só, rodando há seis meses sem ele encostar. Vinte assinaturas viraram uma. Entre agora no inema.club e comece pela trilha FEA-IA, Engenharia de Agentes. Testar ferramenta é consumo. Colocar em produção é engenharia.
+O nível mais perigoso nêo é o do leigo. É o seu. Você testa dez ferramentas por semana e chama isso de estar na frente. Isso é nível um: quem nem sabe que tem um problema. O Rafa, dev há oito anos, tinha vinte assinaturas e nenhum sistema em produçêo. Trocou o teste por arquitetura: um agente, uma fila, um estado que sobrevive a reinício. Um sistema só, rodando há seis meses sem ele encostar. Vinte assinaturas viraram uma. Entre agora no inema.club e comece pela trilha FEA-IA, Engenharia de Agentes. Testar ferramenta é consumo. Colocar em produçêo é engenharia.
 
 ## SOBREPOSIÇÕES
-ATENÇÃO: o nível mais perigoso não é o do leigo — é o seu
-RETENÇÃO: vinte assinaturas e nenhum sistema em produção — o que ele trocou
+ATENÇêO: o nível mais perigoso nêo é o do leigo — é o seu
+RETENÇêO: vinte assinaturas e nenhum sistema em produçêo — o que ele trocou
 ENGAJAMENTO: comenta quantas assinaturas de IA você paga hoje
 CTA: trilha FEA-IA — Engenharia de Agentes, no inema.club
 
 ## IMAGENS
-IMAGEM 1 — "O nível mais perigoso não é o do leigo. É o seu" [ATENÇÃO]
+IMAGEM 1 — "O nível mais perigoso nêo é o do leigo. É o seu" [ATENÇêO]
 headline: O NÍVEL MAIS PERIGOSO | É O SEU
 hook: quem sabe demais para de {perguntar}
 prompt: A developer's desk with three monitors all showing different unfinished dashboards and a thick layer of dust on the keyboard tray, night light, no people, photorealistic editorial
@@ -21,13 +21,13 @@ headline: DEZ FERRAMENTAS | POR SEMANA
 hook: novidade vicia igual {rede social}
 prompt: A pile of shrink-wrapped identical boxes stacked on a desk, most never opened, single desk lamp, photorealistic
 
-IMAGEM 3 — "Isso é nível um" [RETENÇÃO]
+IMAGEM 3 — "Isso é nível um" [RETENÇêO]
 headline: ISSO É | NÍVEL UM
 hook: movimento constante, zero {deslocamento}
 prompt: A hamster wheel sitting on a modern developer desk between a mechanical keyboard and a monitor, photorealistic
 
 IMAGEM 4 — "O Rafa, dev há oito anos, tinha vinte assinaturas"
-headline: 20 ASSINATURAS | ZERO EM PRODUÇÃO
+headline: 20 ASSINATURAS | ZERO EM PRODUÇêO
 hook: pagando por potência que nunca {ligou}
 prompt: A Brazilian man in his early thirties in a hoodie at a desk lit only by monitor glow, arms crossed, unconvinced expression, photorealistic editorial portrait
 
@@ -48,8 +48,8 @@ prompt: An empty developer chair pushed under a desk with one monitor still show
 
 IMAGEM 8 — "Entre agora no inema.club" [CTA]
 headline: FEA-IA | ENGENHARIA DE AGENTES
-hook: testar é consumo, produção é {engenharia}
+hook: testar é consumo, produçêo é {engenharia}
 prompt: A single tidy desk with one monitor, one notebook and one mug, everything else cleared away, morning light, photorealistic
 
 ## ESTRUTURA
-Dor (testar ferramentas sem colocar nada em produção) → possibilidade (trocar consumo por arquitetura) → demonstração (o Rafa, sistema rodando há seis meses sozinho) → CTA gratuito (trilha FEA-IA — Engenharia de Agentes, inema.club). Lacuna aberta em "o nível mais perigoso é o seu" e fechada em "testar ferramenta é consumo, colocar em produção é engenharia".
+Dor (testar ferramentas sem colocar nada em produçêo) → possibilidade (trocar consumo por arquitetura) → demonstraçêo (o Rafa, sistema rodando há seis meses sozinho) → CTA gratuito (trilha FEA-IA — Engenharia de Agentes, inema.club). Lacuna aberta em "o nível mais perigoso é o seu" e fechada em "testar ferramenta é consumo, colocar em produçêo é engenharia".

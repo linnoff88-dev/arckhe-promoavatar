@@ -510,7 +510,7 @@ matches the text written by the text phase, so both spellings are intentional):
 
 ```json
 "mito versus realidade": "diptico",
-"comparação": "diptico",
+"comparaçêo": "diptico",
 "comparacao": "diptico",
 ```
 
@@ -531,7 +531,7 @@ optional key:
 ```json
 "empreendedores": {
   "canal": "lives24",
-  "gatilho": "Transforme IA em redução de custos, vendas e novos negócios.",
+  "gatilho": "Transforme IA em reduçêo de custos, vendas e novos negócios.",
   "template": "diptico"
 }
 ```
@@ -619,7 +619,7 @@ does the mapping:
 
 ```
 "mito versus realidade" → diptico        "pergunta incômoda" → imagem-plena
-"comparação"            → diptico        ...
+"comparaçêo"            → diptico        ...
 ```
 
 **Precedence** (handled by `preparar.py`):
@@ -700,7 +700,7 @@ Set an audience’s layout directly in `flow.json` (overrides the map, but not
 ```json
 "empreendedores": {
   "canal": "lives24",
-  "gatilho": "Transforme IA em redução de custos...",
+  "gatilho": "Transforme IA em reduçêo de custos...",
   "template": "diptico"
 }
 ```

@@ -2,9 +2,9 @@
 
 E se, quando você conseguir seu primeiro emprego, ele já tiver sido feito por uma IA?
 
-A ameaça não é um humanoide parecido com gente. É a IA já escrever, programar, atender e analisar o que antes era trabalho de equipe inteira — hoje, não daqui a dez anos.
+A ameaça nêo é um humanoide parecido com gente. É a IA já escrever, programar, atender e analisar o que antes era trabalho de equipe inteira — hoje, nêo daqui a dez anos.
 
-Mas quem entende essa transformação primeiro não perde espaço. Ganha a frente. Vira quem lidera essa mudança dentro das empresas.
+Mas quem entende essa transformaçêo primeiro nêo perde espaço. Ganha a frente. Vira quem lidera essa mudança dentro das empresas.
 
 No INEMA PRO e na Comunidade VIP, com acompanhamento dos gestores da comunidade, você se prepara de verdade pra isso, cedo, antes da maioria.
 
@@ -14,11 +14,11 @@ Entre agora no INEMA PRO e comece antes de todo mundo.
 
 ### SOBREPOSIÇÕES DE TELA
 
-#### ATENÇÃO (0–2s)
+#### ATENÇêO (0–2s)
 "E se seu primeiro emprego já tiver sido feito por uma IA?"
 
-#### RETENÇÃO (miolo)
-Virada: "quem entende primeiro não perde espaço — ganha a frente." Segura até o CTA mostrar como sair na frente.
+#### RETENÇêO (miolo)
+Virada: "quem entende primeiro nêo perde espaço — ganha a frente." Segura até o CTA mostrar como sair na frente.
 
 #### ENGAJAMENTO
 "Comenta: você já sentiu medo disso?"
@@ -28,4 +28,4 @@ Virada: "quem entende primeiro não perde espaço — ganha a frente." Segura at
 
 ### ESTRUTURA
 
-Dor → possibilidade → demonstração → trilha gratuita. Gatilho `jovens`: medo do primeiro emprego sumir, virado em vantagem de quem se prepara cedo.
+Dor → possibilidade → demonstraçêo → trilha gratuita. Gatilho `jovens`: medo do primeiro emprego sumir, virado em vantagem de quem se prepara cedo.

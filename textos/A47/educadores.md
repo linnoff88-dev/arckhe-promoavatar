@@ -1,34 +1,34 @@
 Formato escolhido: mito versus realidade
-Ganchos descartados: "Você não vai ser substituído pela IA." (consolo que fecha em si, sem lacuna); "A IA chegou na sala de aula." (categoria, sem consequência); "Professor precisa aprender IA." (ordem vaga, sem dor concreta); "Ferramentas dão resultado, fundamentos dão autonomia." (tese entregue antes de qualquer tensão).
+Ganchos descartados: "Você nêo vai ser substituído pela IA." (consolo que fecha em si, sem lacuna); "A IA chegou na sala de aula." (categoria, sem consequência); "Professor precisa aprender IA." (ordem vaga, sem dor concreta); "Ferramentas dêo resultado, fundamentos dêo autonomia." (tese entregue antes de qualquer tensêo).
 
 ### FALA
-A professora Cláudia corrige redação até meia-noite. O mito é que a IA veio tirar o lugar dela. A realidade é mais incômoda: ela está usando IA do jeito que menos ajuda. Pede a correção pronta, lê, desconfia, refaz na mão. Gastou o dobro. Construir é diferente. É montar um assistente que corrige com a rubrica dela, no critério dela, e devolve para cada aluno o comentário que ela daria. A máquina executa. O julgamento continua sendo dela. Isso não vem pronto em ferramenta nenhuma — vem de entender a base. E a base está de graça no inema.club. Entre agora e comece pela FEP, Engenharia de Prompts. Ninguém automatiza o seu critério. Você constrói com ele.
+A professora Cláudia corrige redaçêo até meia-noite. O mito é que a IA veio tirar o lugar dela. A realidade é mais incômoda: ela está usando IA do jeito que menos ajuda. Pede a correçêo pronta, lê, desconfia, refaz na mêo. Gastou o dobro. Construir é diferente. É montar um assistente que corrige com a rubrica dela, no critério dela, e devolve para cada aluno o comentário que ela daria. A máquina executa. O julgamento continua sendo dela. Isso nêo vem pronto em ferramenta nenhuma — vem de entender a base. E a base está de graça no inema.club. Entre agora e comece pela FEP, Engenharia de Prompts. Ninguém automatiza o seu critério. Você constrói com ele.
 
 ## SOBREPOSIÇÕES
-ATENÇÃO: ela corrige redação até meia-noite
-RETENÇÃO: o mito é a substituição — a realidade é mais incômoda
+ATENÇêO: ela corrige redaçêo até meia-noite
+RETENÇêO: o mito é a substituiçêo — a realidade é mais incômoda
 ENGAJAMENTO: marca o professor que ainda corrige de madrugada
 CTA: comece pela FEP, Engenharia de Prompts, no inema.club
 
 ## IMAGENS
-IMAGEM 1 — "A professora Cláudia corrige redação até meia-noite" [ATENÇÃO]
+IMAGEM 1 — "A professora Cláudia corrige redaçêo até meia-noite" [ATENÇêO]
 headline: MEIA-NOITE | E A PILHA CONTINUA
-hook: o dia acabou e a pilha {não}
+hook: o dia acabou e a pilha {nêo}
 prompt: A teacher in her forties at a dining table late at night with a tall pile of handwritten student papers and a single lamp, family asleep house dark behind, photorealistic editorial
 
 IMAGEM 2 — "O mito é que a IA veio tirar o lugar dela"
-headline: O MITO | É A SUBSTITUIÇÃO
+headline: O MITO | É A SUBSTITUIÇêO
 hook: o medo é sair de cena, o problema é {outro}
 prompt: An empty teacher chair at the front of a full classroom of students looking forward, morning light through tall windows, photorealistic
 
-IMAGEM 3 — "A realidade é mais incômoda" [RETENÇÃO]
+IMAGEM 3 — "A realidade é mais incômoda" [RETENÇêO]
 headline: A REALIDADE | É PIOR
 hook: o jeito que você usa está te custando {tempo}
 prompt: An hourglass tipped on a stack of school papers with sand already run out, desk light, photorealistic still life
 
-IMAGEM 4 — "Pede a correção pronta, lê, desconfia, refaz na mão"
-headline: PEDE, DESCONFIA | REFAZ NA MÃO
-hook: correção que você refaz custou o {dobro}
+IMAGEM 4 — "Pede a correçêo pronta, lê, desconfia, refaz na mêo"
+headline: PEDE, DESCONFIA | REFAZ NA MêO
+hook: correçêo que você refaz custou o {dobro}
 prompt: A printed page heavily crossed out by hand with a red pen resting on it beside a closed laptop, night desk light, photorealistic macro
 
 IMAGEM 5 — "Construir é diferente"
@@ -52,4 +52,4 @@ hook: com a base, você constrói com o que já {sabe}
 prompt: A teacher leaving school at sunset with an empty tote bag and no papers, gate open behind her, golden light, photorealistic editorial
 
 ## ESTRUTURA
-Dor (corrigir até meia-noite e ainda refazer na mão o que a IA devolveu) → possibilidade (o problema não é substituição, é o modo de uso) → demonstração (o assistente que corrige com a rubrica e o critério dela e devolve comentário por aluno) → CTA gratuito (FEP, Engenharia de Prompts, no inema.club). Lacuna aberta em "a realidade é mais incômoda" e fechada em "ninguém automatiza o seu critério, você constrói com ele".
+Dor (corrigir até meia-noite e ainda refazer na mêo o que a IA devolveu) → possibilidade (o problema nêo é substituiçêo, é o modo de uso) → demonstraçêo (o assistente que corrige com a rubrica e o critério dela e devolve comentário por aluno) → CTA gratuito (FEP, Engenharia de Prompts, no inema.club). Lacuna aberta em "a realidade é mais incômoda" e fechada em "ninguém automatiza o seu critério, você constrói com ele".

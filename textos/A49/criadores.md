@@ -1,19 +1,19 @@
-Formato escolhido: confissão
-Ganchos descartados: "Pare de pagar ferramenta cara" (ordem boa, mas já é o final) · "A IA que você paga vai morrer" (previsão sem lastro no assunto) · "Ferramenta muda, fundamento fica" (slogan, é a conclusão) · "Você não está atrasado" (consolo, sem tensão para quem já produz)
+Formato escolhido: confissêo
+Ganchos descartados: "Pare de pagar ferramenta cara" (ordem boa, mas já é o final) · "A IA que você paga vai morrer" (previsêo sem lastro no assunto) · "Ferramenta muda, fundamento fica" (slogan, é a conclusêo) · "Você nêo está atrasado" (consolo, sem tensêo para quem já produz)
 
 ### FALA
-Eu já perdi um fluxo inteiro de conteúdo porque uma ferramenta mudou. Meses de atalho, preset e macete que só serviam ali dentro. E o que eu perdi não foram os presets. Foi a única coisa que estava segurando minha frequência de publicação. Foi aí que eu virei a chave. Aprendi a base: como conversar com a IA, como dar contexto de canal e de público, como definir o que é bom antes de gerar. Isso não mora em ferramenta nenhuma. Hoje eu monto roteiro, imagem, corte e legenda em qualquer coisa que apareça, no mesmo dia, sem tutorial. A ferramenta virou peça trocável da minha fábrica. Entre agora no inema.club e comece pela FEP, Engenharia de Prompts. Preset você perde. Repertório não.
+Eu já perdi um fluxo inteiro de conteúdo porque uma ferramenta mudou. Meses de atalho, preset e macete que só serviam ali dentro. E o que eu perdi nêo foram os presets. Foi a única coisa que estava segurando minha frequência de publicaçêo. Foi aí que eu virei a chave. Aprendi a base: como conversar com a IA, como dar contexto de canal e de público, como definir o que é bom antes de gerar. Isso nêo mora em ferramenta nenhuma. Hoje eu monto roteiro, imagem, corte e legenda em qualquer coisa que apareça, no mesmo dia, sem tutorial. A ferramenta virou peça trocável da minha fábrica. Entre agora no inema.club e comece pela FEP, Engenharia de Prompts. Preset você perde. Repertório nêo.
 
-### SOBREPOSIÇÕES DE TELA (fase do reel — NÃO falar)
-- **ATENÇÃO (0–2s)** — PERDI UM FLUXO INTEIRO | POR UMA ATUALIZAÇÃO
-- **RETENÇÃO (miolo)** — lacuna aberta ("o que eu perdi não foram os presets") e fechada no meio: era o que segurava a frequência de publicação
+### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
+- **ATENÇêO (0–2s)** — PERDI UM FLUXO INTEIRO | POR UMA ATUALIZAÇêO
+- **RETENÇêO (miolo)** — lacuna aberta ("o que eu perdi nêo foram os presets") e fechada no meio: era o que segurava a frequência de publicaçêo
 - **ENGAJAMENTO** — "Salva isto para a próxima vez que sua ferramenta atualizar"
 - **CTA (fecho)** — INEMA.CLUB | COMECE PELA FEP
 
 ### IMAGENS
-IMAGEM 1 — "Eu já perdi um fluxo inteiro de conteúdo" [ATENÇÃO]
-headline: PERDI UM FLUXO INTEIRO | POR UMA ATUALIZAÇÃO
-hook: Meses de trabalho que {não migram}
+IMAGEM 1 — "Eu já perdi um fluxo inteiro de conteúdo" [ATENÇêO]
+headline: PERDI UM FLUXO INTEIRO | POR UMA ATUALIZAÇêO
+hook: Meses de trabalho que {nêo migram}
 A content creator sitting in a small studio with a ring light on and camera set up, but staring at a laptop with arms crossed, nothing being recorded, evening light, documentary photography, no legible text
 
 IMAGEM 2 — "Meses de atalho, preset e macete"
@@ -21,7 +21,7 @@ headline: ATALHOS QUE SÓ | SERVIAM ALI
 hook: Tudo preso {dentro} de uma ferramenta
 A drawer full of proprietary charger cables and adapters that no longer fit anything, close overhead view, desk lamp light, documentary photography
 
-IMAGEM 3 — "Foi a única coisa que estava segurando minha frequência" [RETENÇÃO]
+IMAGEM 3 — "Foi a única coisa que estava segurando minha frequência" [RETENÇêO]
 headline: O QUE SEGURAVA | A FREQUÊNCIA
 hook: Sem fluxo, o {calendário} cai
 A content calendar wall planner with the first half of the month densely filled with sticky notes and the second half bare, home studio wall, daylight, documentary photography, no readable writing
@@ -33,7 +33,7 @@ A creator's hands closing a laptop and opening a plain paper notebook instead on
 
 IMAGEM 5 — "como dar contexto de canal e de público"
 headline: CONTEXTO DE CANAL | E DE PÚBLICO
-hook: Você conhece sua {audiência}. A IA não
+hook: Você conhece sua {audiência}. A IA nêo
 A creator studying printed thumbnails of their own videos spread out on the floor, kneeling and comparing them, natural daylight, documentary photography, no legible text
 
 IMAGEM 6 — "roteiro, imagem, corte e legenda em qualquer coisa" [ENGAJAMENTO]
@@ -47,9 +47,9 @@ hook: Peça se troca. A {fábrica} continua
 A mechanic style workshop shelf with interchangeable tool heads in slots and one slot empty, close view, warm workshop light, documentary photography
 
 IMAGEM 8 — "Entre agora no inema.club" [CTA]
-headline: PRESET VOCÊ PERDE | REPERTÓRIO NÃO
+headline: PRESET VOCÊ PERDE | REPERTÓRIO NêO
 hook: O que ninguém {atualiza} é o seu repertório
 A creator hitting record on a camera in a tidy studio with confident posture, warm light, documentary photography
 
 ## ESTRUTURA
-Dor (fluxo de conteúdo perdido numa atualização, frequência de publicação caindo junto) → possibilidade (base fora da ferramenta) → demonstração (conversar, contexto de canal e público, definir o que é bom antes de gerar) → caso de uso do público (roteiro, imagem, corte e legenda em qualquer ferramenta, no mesmo dia) → CTA gratuito (inema.club, FEP) → fecho repetível ("preset você perde, repertório não").
+Dor (fluxo de conteúdo perdido numa atualizaçêo, frequência de publicaçêo caindo junto) → possibilidade (base fora da ferramenta) → demonstraçêo (conversar, contexto de canal e público, definir o que é bom antes de gerar) → caso de uso do público (roteiro, imagem, corte e legenda em qualquer ferramenta, no mesmo dia) → CTA gratuito (inema.club, FEP) → fecho repetível ("preset você perde, repertório nêo").

@@ -9,11 +9,11 @@
     },
     "jovens": {
       "canal": "lives22",
-      "gatilho": "Você pode começar uma profissão que ainda está nascendo."
+      "gatilho": "Você pode começar uma profissêo que ainda está nascendo."
     },
     "profissionais": {
       "canal": "lives23",
-      "gatilho": "Não abandone sua profissão. Aprenda a ampliá-la com IA."
+      "gatilho": "Nêo abandone sua profissêo. Aprenda a ampliá-la com IA."
     },
     "mulheres": {
       "canal": "lives4",
@@ -21,7 +21,7 @@
     },
     "empreendedores": {
       "canal": "lives24",
-      "gatilho": "Transforme IA em redução de custos, vendas e novos negócios."
+      "gatilho": "Transforme IA em reduçêo de custos, vendas e novos negócios."
     },
     "tecnicos": {
       "canal": "lives6",
@@ -37,7 +37,7 @@
     },
     "educadores": {
       "canal": "lives9",
-      "gatilho": "Você não vai ser substituído pela IA — mas pode ser o professor que ensina com ela."
+      "gatilho": "Você nêo vai ser substituído pela IA — mas pode ser o professor que ensina com ela."
     },
     "criadores": {
       "canal": "lives11",
@@ -49,7 +49,7 @@
     },
     "familia": {
       "canal": "lives31",
-      "gatilho": "As formações de hoje não preparam seu filho para o mundo que vem — você pode formá-lo para o próximo momento da IA."
+      "gatilho": "As formações de hoje nêo preparam seu filho para o mundo que vem — você pode formá-lo para o próximo momento da IA."
     }
   },
   "fases": [

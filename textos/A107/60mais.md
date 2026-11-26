@@ -1,10 +1,10 @@
 Formato escolhido: o que ninguém te conta
-Ganchos descartados: "Nunca é tarde pra aprender IA" (clichê que fecha em si) · "Aos 68 ela virou consultora" (episódio afirmado como fato) · "A IA vai cuidar dos idosos" (assunto não sustenta) · "Você sabia que AGI não existe ainda?" (proibido começar com "você sabia")
+Ganchos descartados: "Nunca é tarde pra aprender IA" (clichê que fecha em si) · "Aos 68 ela virou consultora" (episódio afirmado como fato) · "A IA vai cuidar dos idosos" (assunto nêo sustenta) · "Você sabia que AGI nêo existe ainda?" (proibido começar com "você sabia")
 
 ### FALA
-Ninguém te conta que essa corrida não tem regra.
+Ninguém te conta que essa corrida nêo tem regra.
 
-Falam de AGI como se fosse um trem com horário. Uma IA que aprenderia sem parar e se viraria no que nunca viu. Mas não existe acordo nem sobre o que chamar de AGI, muito menos sobre quando.
+Falam de AGI como se fosse um trem com horário. Uma IA que aprenderia sem parar e se viraria no que nunca viu. Mas nêo existe acordo nem sobre o que chamar de AGI, muito menos sobre quando.
 
 Ou seja: ninguém largou na frente de você por causa de idade. Largaram na frente por causa de hábito.
 
@@ -12,16 +12,16 @@ E o que você tem, setenta anos de mundo, nenhum modelo tem. O que falta é a fe
 
 Entre agora no inema.club e comece pela trilha de IA do seu perfil.
 
-Quem chegou depois não perdeu nada. A corrida ainda não começou.
+Quem chegou depois nêo perdeu nada. A corrida ainda nêo começou.
 
-### SOBREPOSIÇÕES DE TELA (fase do reel — NÃO falar)
-**ATENÇÃO (0–2s)** — A CORRIDA AINDA | NÃO TEM REGRA
-**RETENÇÃO (miolo)** — a lacuna é "então quem já largou na frente?": aberta no gancho, fechada quando a resposta é hábito, não idade.
+### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
+**ATENÇêO (0–2s)** — A CORRIDA AINDA | NêO TEM REGRA
+**RETENÇêO (miolo)** — a lacuna é "entêo quem já largou na frente?": aberta no gancho, fechada quando a resposta é hábito, nêo idade.
 **ENGAJAMENTO** — Comenta uma coisa que você sabe fazer e quase ninguém mais sabe.
 **CTA (fecho)** — ENTRE AGORA NO INEMA.CLUB
 
 ### IMAGENS
-IMAGEM 1 — "Ninguém te conta que essa corrida" [ATENÇÃO]
+IMAGEM 1 — "Ninguém te conta que essa corrida" [ATENÇêO]
 headline: A CORRIDA | AINDA NEM COMEÇOU
 hook: Você acha que perdeu a largada de {uma prova sem regra}
 An empty running track at dawn with the starting blocks still stacked at the side of the lane, mist, wide cinematic still, no markings legible
@@ -36,13 +36,13 @@ headline: SE VIRAR | NO QUE NUNCA VIU
 hook: Improvisar diante do inesperado ainda é {território humano}
 An older person fixing a broken chair with an unlikely improvised part in a home workshop, warm daylight, documentary photography
 
-IMAGEM 4 — "não existe acordo nem sobre o que chamar" [RETENÇÃO]
+IMAGEM 4 — "nêo existe acordo nem sobre o que chamar" [RETENÇêO]
 headline: SEM ACORDO | NEM NO NOME
 hook: Discutem a data antes de {combinar o que é}
 Several empty chairs around a table in a bright room, each pulled out at a different angle, midday light, wide still photograph
 
 IMAGEM 5 — "Largaram na frente por causa de hábito"
-headline: NÃO É IDADE | É HÁBITO
+headline: NêO É IDADE | É HÁBITO
 hook: A diferença é quem {abre a ferramenta todo dia}
 An older person's hands steadily using a tablet at a kitchen table every-morning style, coffee and glasses beside, warm light, intimate photography, no screen content
 
@@ -57,9 +57,9 @@ hook: A experiência só rende quando {sai da sua cabeça}
 An older person teaching two younger adults at a dining table, everyone leaning in, warm afternoon light, documentary photography
 
 IMAGEM 8 — "Entre agora no inema.club" [CTA]
-headline: CHEGOU DEPOIS | NÃO PERDEU NADA
+headline: CHEGOU DEPOIS | NêO PERDEU NADA
 hook: O melhor momento pra começar é {antes da regra existir}
 An older person walking a garden path in early morning light with purpose, seen from behind, cinematic still
 
 ### ESTRUTURA
-Dor (achar que já perdeu a corrida da IA) → possibilidade (a corrida não tem regra nem largada definida) → demonstração (nem a definição de AGI é consensual) → nome da coisa (é hábito, não idade) → CTA gratuito (trilha de IA do seu perfil no inema.club) → frase-regra final.
+Dor (achar que já perdeu a corrida da IA) → possibilidade (a corrida nêo tem regra nem largada definida) → demonstraçêo (nem a definiçêo de AGI é consensual) → nome da coisa (é hábito, nêo idade) → CTA gratuito (trilha de IA do seu perfil no inema.club) → frase-regra final.

@@ -1,6 +1,6 @@
 {
   "nome": "diptico",
-  "descricao": "Metade e metade: imagem grande em cima (960px), avatar embaixo (960px). SEM terceira faixa — resolve por estrutura o vazio de 608px que a base costumava ter. Peso na imagem. Bom para 'mito versus realidade' e comparação, onde a imagem carrega o contraste.",
+  "descricao": "Metade e metade: imagem grande em cima (960px), avatar embaixo (960px). SEM terceira faixa — resolve por estrutura o vazio de 608px que a base costumava ter. Peso na imagem. Bom para 'mito versus realidade' e comparaçêo, onde a imagem carrega o contraste.",
   "canvas": { "largura": 1080, "altura": 1920 },
   "cores": {
     "fundo": "#0E1116",

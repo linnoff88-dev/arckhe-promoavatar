@@ -1,17 +1,17 @@
-Formato escolhido: confissão
-Ganchos descartados: "Você usa IA do jeito preguiçoso." (acusa e fecha em si, o vídeo vira bronca); "Existe um jeito melhor de conversar com IA." (promessa vaga, nenhuma tensão); "O prompt perfeito não existe." (verdade batida, o público já ouviu); "A IA responde igual pra todo mundo." (bom insight, mas entrega a explicação antes da história).
+Formato escolhido: confissêo
+Ganchos descartados: "Você usa IA do jeito preguiçoso." (acusa e fecha em si, o vídeo vira bronca); "Existe um jeito melhor de conversar com IA." (promessa vaga, nenhuma tensêo); "O prompt perfeito nêo existe." (verdade batida, o público já ouviu); "A IA responde igual pra todo mundo." (bom insight, mas entrega a explicaçêo antes da história).
 
 ### FALA
-Eu usei IA errado por dois anos. Perguntava uma coisa, recebia uma resposta, fechava a janela. Parecia produtivo. Não era. O que mudou foi simples: parei de perguntar e comecei a contar. Quem eu sou, o que estou fazendo, como eu gosto do resultado, o que já deu errado antes. Isso tem nome: contexto. E vale mais do que qualquer frase mágica de prompt. Com contexto, a resposta deixa de ser conselho de internet e vira coisa que serve pra sua vida. É a diferença entre conversar e ser atendido. Entre agora no inema.club e comece pela trilha O Caminho Certo da IA. Pergunta boa não salva contexto ruim.
+Eu usei IA errado por dois anos. Perguntava uma coisa, recebia uma resposta, fechava a janela. Parecia produtivo. Nêo era. O que mudou foi simples: parei de perguntar e comecei a contar. Quem eu sou, o que estou fazendo, como eu gosto do resultado, o que já deu errado antes. Isso tem nome: contexto. E vale mais do que qualquer frase mágica de prompt. Com contexto, a resposta deixa de ser conselho de internet e vira coisa que serve pra sua vida. É a diferença entre conversar e ser atendido. Entre agora no inema.club e comece pela trilha O Caminho Certo da IA. Pergunta boa nêo salva contexto ruim.
 
 ## SOBREPOSIÇÕES
-ATENÇÃO: usei IA errado por dois anos
-RETENÇÃO: o que mudou não foi a pergunta — o nome vem no meio do vídeo
+ATENÇêO: usei IA errado por dois anos
+RETENÇêO: o que mudou nêo foi a pergunta — o nome vem no meio do vídeo
 ENGAJAMENTO: salva isto e testa na próxima vez que abrir a IA
 CTA: trilha O Caminho Certo da IA, no inema.club
 
 ## IMAGENS
-IMAGEM 1 — "Eu usei IA errado por dois" [ATENÇÃO]
+IMAGEM 1 — "Eu usei IA errado por dois" [ATENÇêO]
 arquivo: /home/nmaldaner/projetos/inemaccbot/state/midia/1785988341-ChatGPT-Image-5-de-ago.-de-2026-23_58_41.png
 headline: DOIS ANOS | USANDO ERRADO
 hook: parecia que estava {funcionando} esse tempo todo
@@ -22,14 +22,14 @@ headline: PERGUNTA, RESPOSTA | JANELA FECHADA
 hook: cada conversa começava e morria no mesmo {minuto}
 prompt: A single sheet of paper pulled from a machine and immediately dropped into a wastebasket, mid air, office interior, hard light, photorealistic motion capture
 
-IMAGEM 3 — "Parecia produtivo. Não era."
-headline: PARECIA PRODUTIVO | NÃO ERA
-hook: movimento não é a mesma coisa que {progresso}
+IMAGEM 3 — "Parecia produtivo. Nêo era."
+headline: PARECIA PRODUTIVO | NêO ERA
+hook: movimento nêo é a mesma coisa que {progresso}
 prompt: A person on a treadmill facing a wall in an empty gym room, side angle, cold morning light, photorealistic candid
 
-IMAGEM 4 — "parei de perguntar e comecei a contar" [RETENÇÃO]
+IMAGEM 4 — "parei de perguntar e comecei a contar" [RETENÇêO]
 headline: PAREI DE PERGUNTAR | COMECEI A CONTAR
-hook: a virada não estava na {pergunta}, estava antes dela
+hook: a virada nêo estava na {pergunta}, estava antes dela
 prompt: Two people sitting on a bench, one talking with open gestures while the other listens carefully with a notepad, park daylight, candid photorealistic
 
 IMAGEM 5 — "Quem eu sou, o que estou fazendo"
@@ -54,8 +54,8 @@ prompt: An empty chat waiting area with plastic chairs on one side and a proper 
 
 IMAGEM 9 — "Entre agora no inema.club e comece" [CTA]
 headline: COMECE PELA TRILHA | O CAMINHO CERTO DA IA
-hook: pergunta boa não salva {contexto} ruim
+hook: pergunta boa nêo salva {contexto} ruim
 prompt: A man opening a notebook and beginning to write a short list at a tidy kitchen table in the morning, calm focused expression, amber sunlight, hopeful photorealistic
 
 ## ESTRUTURA
-Fórmula dor→possibilidade→demonstração→CTA. Tese central: conversar com IA não muda nada — ela só vale quando vira sistema em cima do que você já sabe. Para pessoa comum o ângulo é confissão, atacando o gatilho do público (usar IA do jeito preguiçoso): a lacuna abre em "usei errado por dois anos" e fecha ao nomear o que mudou — contexto no lugar de pergunta solta. Elemento demonstrável: a mesma dúvida respondida com conselho genérico e depois com o histórico da pessoa dentro. Nenhum número, data ou prazo inventado. CTA em curso real do catálogo e fecho com regra repetível ("pergunta boa não salva contexto ruim").
+Fórmula dor→possibilidade→demonstraçêo→CTA. Tese central: conversar com IA nêo muda nada — ela só vale quando vira sistema em cima do que você já sabe. Para pessoa comum o ângulo é confissêo, atacando o gatilho do público (usar IA do jeito preguiçoso): a lacuna abre em "usei errado por dois anos" e fecha ao nomear o que mudou — contexto no lugar de pergunta solta. Elemento demonstrável: a mesma dúvida respondida com conselho genérico e depois com o histórico da pessoa dentro. Nenhum número, data ou prazo inventado. CTA em curso real do catálogo e fecho com regra repetível ("pergunta boa nêo salva contexto ruim").

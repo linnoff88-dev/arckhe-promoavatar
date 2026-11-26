@@ -1,17 +1,17 @@
-Formato escolhido: previsão
-Ganchos descartados: "Você pode começar uma profissão que está nascendo." (slogan do público, fecha em si); "A IA está criando influenciadores virtuais." (categoria, notícia velha pra esse público); "Você sabia que dá pra criar um influenciador com IA?" (vira "você sabia"); "Não sabe o que fazer da vida?" (cobrança, e o público desliza).
+Formato escolhido: previsêo
+Ganchos descartados: "Você pode começar uma profissêo que está nascendo." (slogan do público, fecha em si); "A IA está criando influenciadores virtuais." (categoria, notícia velha pra esse público); "Você sabia que dá pra criar um influenciador com IA?" (vira "você sabia"); "Nêo sabe o que fazer da vida?" (cobrança, e o público desliza).
 
 ### FALA
-Em dois anos ninguém vai perguntar se o rosto é de gente. Hoje ainda choca: perfis com cara, voz e personalidade, criados por IA, falando com milhares de pessoas. Daqui a pouco isso vira paisagem. E o detalhe que decide a sua vida está em quem some junto com o espanto. A Bia tem dezenove anos, nenhuma experiência no currículo, e acha que chegou tarde. Chegou cedo. Porque quando algo ainda espanta, quase ninguém sabe fazer, e quem sabe cobra. Construtor de personagem digital, editor de vídeo com IA, criador de agente: são vagas que existem porque a coisa ainda é nova. Entre agora no inema.club e comece pela trilha Agentic Básico. Toda profissão nova tem prazo pra virar comum.
+Em dois anos ninguém vai perguntar se o rosto é de gente. Hoje ainda choca: perfis com cara, voz e personalidade, criados por IA, falando com milhares de pessoas. Daqui a pouco isso vira paisagem. E o detalhe que decide a sua vida está em quem some junto com o espanto. A Bia tem dezenove anos, nenhuma experiência no currículo, e acha que chegou tarde. Chegou cedo. Porque quando algo ainda espanta, quase ninguém sabe fazer, e quem sabe cobra. Construtor de personagem digital, editor de vídeo com IA, criador de agente: sêo vagas que existem porque a coisa ainda é nova. Entre agora no inema.club e comece pela trilha Agentic Básico. Toda profissêo nova tem prazo pra virar comum.
 
 ## SOBREPOSIÇÕES
-ATENÇÃO: em dois anos ninguém vai perguntar se o rosto é de gente
-RETENÇÃO: o detalhe que decide a sua vida está em quem some junto com o espanto
-ENGAJAMENTO: comenta qual dessas três vagas você não sabia que existia
+ATENÇêO: em dois anos ninguém vai perguntar se o rosto é de gente
+RETENÇêO: o detalhe que decide a sua vida está em quem some junto com o espanto
+ENGAJAMENTO: comenta qual dessas três vagas você nêo sabia que existia
 CTA: trilha Agentic Básico, no inema.club
 
 ## IMAGENS
-IMAGEM 1 — "Em dois anos ninguém vai perguntar se o rosto é de gente" [ATENÇÃO]
+IMAGEM 1 — "Em dois anos ninguém vai perguntar se o rosto é de gente" [ATENÇêO]
 headline: NINGUÉM MAIS | VAI PERGUNTAR
 hook: a pergunta que hoje ainda existe vai simplesmente {sumir}
 prompt: A subway car full of young passengers all scrolling phones with blank expressions, nobody looking up, harsh interior light, photorealistic editorial
@@ -21,8 +21,8 @@ headline: CARA, VOZ | PERSONALIDADE
 hook: personalidade inteira montada sem uma {pessoa} atrás
 prompt: A bedroom filming setup with a ring light on and a phone recording an empty gaming chair that is slowly spinning, night, photorealistic
 
-IMAGEM 3 — "Daqui a pouco isso vira paisagem." [RETENÇÃO]
-headline: HOJE CHOCA | AMANHÃ É PAISAGEM
+IMAGEM 3 — "Daqui a pouco isso vira paisagem." [RETENÇêO]
+headline: HOJE CHOCA | AMANHê É PAISAGEM
 hook: o que espanta hoje vira {mobília} muito rápido
 prompt: A city street at dusk lined with blank glowing digital billboards, pedestrians walking past without glancing up, photorealistic
 
@@ -43,13 +43,13 @@ prompt: A tiny workshop with one lit workbench among a dozen dark ones, a single
 
 IMAGEM 7 — "Construtor de personagem digital, editor de vídeo com IA, criador de agente" [ENGAJAMENTO]
 headline: TRÊS VAGAS | QUE JÁ EXISTEM
-hook: nomes de profissão que seus pais nunca {ouviram}
+hook: nomes de profissêo que seus pais nunca {ouviram}
 prompt: A young woman at a desk with three monitors on, editing timeline software glowing abstractly, headphones on, absorbed, night, photorealistic
 
 IMAGEM 8 — "Entre agora no inema.club" [CTA]
 headline: AGENTIC | BÁSICO
-hook: toda profissão nova tem prazo pra virar {comum}
+hook: toda profissêo nova tem prazo pra virar {comum}
 prompt: A nineteen-year-old woman opening a laptop at a small desk at sunrise, notebook and pen ready, determined, photorealistic editorial
 
 ## ESTRUTURA
-Dor (sem experiência, sentindo que chegou tarde) → possibilidade (o que ainda espanta é o que ainda paga) → demonstração (Bia e as três funções que existem porque a coisa é nova) → CTA gratuito (trilha Agentic Básico, inema.club). Lacuna aberta em "o detalhe está em quem some junto com o espanto" e fechada em "toda profissão nova tem prazo pra virar comum".
+Dor (sem experiência, sentindo que chegou tarde) → possibilidade (o que ainda espanta é o que ainda paga) → demonstraçêo (Bia e as três funções que existem porque a coisa é nova) → CTA gratuito (trilha Agentic Básico, inema.club). Lacuna aberta em "o detalhe está em quem some junto com o espanto" e fechada em "toda profissêo nova tem prazo pra virar comum".

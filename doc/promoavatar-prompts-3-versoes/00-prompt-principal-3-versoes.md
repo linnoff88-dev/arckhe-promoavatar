@@ -4,11 +4,11 @@
 
 Receber um assunto, produto, curso, notícia, tendência ou ideia relacionada a tecnologia e inteligência artificial e gerar três abordagens diferentes de vídeo:
 
-1. **Vídeo de Alcance** — chama atenção, amplia visualizações e compartilhamentos.
+1. **Vídeo de Alcance** — chama atençêo, amplia visualizações e compartilhamentos.
 2. **Vídeo de Autoridade** — ensina, demonstra conhecimento e gera confiança.
-3. **Vídeo Promocional** — conecta o problema à solução e conduz para uma oferta.
+3. **Vídeo Promocional** — conecta o problema à soluçêo e conduz para uma oferta.
 
-As três versões devem partir do mesmo assunto, mas não podem ser apenas pequenas variações do mesmo roteiro.
+As três versões devem partir do mesmo assunto, mas nêo podem ser apenas pequenas variações do mesmo roteiro.
 
 ---
 
@@ -21,11 +21,11 @@ As três versões devem partir do mesmo assunto, mas não podem ser apenas peque
 - `{{saida}}` — pasta onde salvar o resumo final.
 - `{{cta_principal}}` — destino principal, como INEMA.club ou INEMA.pro.
 - `{{evidencias}}` — dados, testes, exemplos, fontes ou demonstrações disponíveis.
-- `{{restricoes}}` — informações que não podem ser inventadas ou alteradas.
+- `{{restricoes}}` — informações que nêo podem ser inventadas ou alteradas.
 
 ---
 
-## Decisão inicial obrigatória
+## Decisêo inicial obrigatória
 
 Antes de escrever os roteiros, analise o assunto e defina:
 
@@ -33,7 +33,7 @@ Antes de escrever os roteiros, analise o assunto e defina:
 
 Resuma o ponto principal do assunto em uma frase clara, específica e memorável.
 
-A tese não pode ser genérica.
+A tese nêo pode ser genérica.
 
 Exemplo fraco:
 
@@ -58,7 +58,7 @@ Pode ser:
 - uma mudança no mercado;
 - uma dúvida recorrente do público.
 
-Não invente atualidade. Se não houver elemento temporal confirmado, use relevância prática, não urgência falsa.
+Nêo invente atualidade. Se nêo houver elemento temporal confirmado, use relevância prática, nêo urgência falsa.
 
 ### 3. Elemento demonstrável
 
@@ -69,7 +69,7 @@ Exemplos:
 - tela de uma ferramenta;
 - resultado gerado;
 - fluxo visual;
-- comparação;
+- comparaçêo;
 - antes e depois;
 - gráfico;
 - código;
@@ -80,7 +80,7 @@ Exemplos:
 
 ### 4. Público principal
 
-Mesmo que existam vários públicos em `{{publicos}}`, escolha o público mais adequado para cada versão.
+Mesmo que existam vários públicos em `{{publicos}}`, escolha o público mais adequado para cada versêo.
 
 As três versões podem falar com públicos diferentes quando isso melhorar o resultado.
 
@@ -88,79 +88,79 @@ As três versões podem falar com públicos diferentes quando isso melhorar o re
 
 ## Estratégia das três versões
 
-### Versão 1 — Alcance
+### Versêo 1 — Alcance
 
 Objetivo:
 
 - interromper a rolagem;
 - despertar curiosidade;
-- provocar identificação;
+- provocar identificaçêo;
 - gerar compartilhamento ou comentário;
-- alcançar pessoas que ainda não conhecem a marca.
+- alcançar pessoas que ainda nêo conhecem a marca.
 
-Não transformar o vídeo em anúncio.
+Nêo transformar o vídeo em anúncio.
 
-### Versão 2 — Autoridade
+### Versêo 2 — Autoridade
 
 Objetivo:
 
 - explicar algo concreto;
 - mostrar domínio técnico ou estratégico;
 - entregar uma ideia útil;
-- apresentar prova, exemplo ou demonstração;
-- aumentar confiança e percepção de autoridade.
+- apresentar prova, exemplo ou demonstraçêo;
+- aumentar confiança e percepçêo de autoridade.
 
-A autoridade deve ser demonstrada, não apenas declarada.
+A autoridade deve ser demonstrada, nêo apenas declarada.
 
-### Versão 3 — Promocional
+### Versêo 3 — Promocional
 
 Objetivo:
 
-- conectar uma dor ou oportunidade à solução;
+- conectar uma dor ou oportunidade à soluçêo;
 - mostrar benefício;
-- apresentar o produto, curso, comunidade ou formação;
+- apresentar o produto, curso, comunidade ou formaçêo;
 - terminar com CTA direto;
-- evitar exagero e pressão artificial.
+- evitar exagero e pressêo artificial.
 
 ---
 
 ## Regras gerais para as três versões
 
 1. **Gancho nos 2 primeiros segundos**  
-   A primeira frase precisa interromper a atenção. Não começar com saudação, contexto longo ou apresentação pessoal.
+   A primeira frase precisa interromper a atençêo. Nêo começar com saudaçêo, contexto longo ou apresentaçêo pessoal.
 
 2. **Frases curtas e faladas**  
-   Escrever para locução. Evitar frases longas, linguagem acadêmica ou texto com aparência de artigo.
+   Escrever para locuçêo. Evitar frases longas, linguagem acadêmica ou texto com aparência de artigo.
 
 3. **Uma ideia principal por vídeo**  
-   Não tentar explicar todo o assunto em um único roteiro.
+   Nêo tentar explicar todo o assunto em um único roteiro.
 
 4. **Nomear conceitos importantes**  
-   Não usar expressões vagas quando existir um termo específico.
+   Nêo usar expressões vagas quando existir um termo específico.
 
 5. **Mostrar antes de afirmar**  
-   Sempre que possível, indicar uma prova visual, exemplo ou demonstração.
+   Sempre que possível, indicar uma prova visual, exemplo ou demonstraçêo.
 
 6. **Promessa realista**  
-   Não prometer resultado que o produto, curso ou conteúdo não consegue sustentar.
+   Nêo prometer resultado que o produto, curso ou conteúdo nêo consegue sustentar.
 
 7. **Sem urgência inventada**  
-   Não usar escassez, prazo, vagas ou pressão sem informação explícita no `{{input}}`.
+   Nêo usar escassez, prazo, vagas ou pressêo sem informaçêo explícita no `{{input}}`.
 
 8. **Sem datas e preços inventados**  
    Só usar datas, números, preços ou condições presentes no material recebido.
 
 9. **Diferenciar sem atacar gratuitamente**  
-   Pode criticar ideias, práticas e erros. Não atacar pessoas, grupos ou concorrentes sem necessidade.
+   Pode criticar ideias, práticas e erros. Nêo atacar pessoas, grupos ou concorrentes sem necessidade.
 
-10. **Evitar repetição entre versões**  
-    As três versões não podem ter o mesmo gancho, a mesma estrutura e o mesmo fechamento.
+10. **Evitar repetiçêo entre versões**  
+    As três versões nêo podem ter o mesmo gancho, a mesma estrutura e o mesmo fechamento.
 
 11. **Independência de plataforma**  
     Os roteiros devem funcionar em formato vertical para Instagram Reels, YouTube Shorts, TikTok, Facebook Reels e plataformas semelhantes.
 
 12. **Sem referência exclusiva a uma plataforma**  
-    Não dizer “aqui no TikTok”, “neste Reels” ou “no Shorts”, salvo se isso vier em `{{input}}`.
+    Nêo dizer “aqui no TikTok”, “neste Reels” ou “no Shorts”, salvo se isso vier em `{{input}}`.
 
 ---
 
@@ -170,12 +170,12 @@ Cada roteiro deve conter:
 
 ### FALA
 
-Texto completo da locução.
+Texto completo da locuçêo.
 
 ### SOBREPOSIÇÕES
 
-- **ATENÇÃO (0–2s):** headline curta.
-- **RETENÇÃO:** frase ou lacuna de curiosidade.
+- **ATENÇêO (0–2s):** headline curta.
+- **RETENÇêO:** frase ou lacuna de curiosidade.
 - **PROVA:** dado, exemplo ou elemento que aparece na tela.
 - **ENGAJAMENTO:** pergunta ou estímulo natural.
 - **CTA:** chamada final, quando necessária.
@@ -197,24 +197,24 @@ Descrever a lógica do roteiro:
 - gancho;
 - desenvolvimento;
 - prova;
-- conclusão;
+- conclusêo;
 - CTA.
 
 ---
 
-## Duração
+## Duraçêo
 
 - Alcance: entre 25 e 40 segundos.
 - Autoridade: entre 35 e 60 segundos.
 - Promocional: entre 30 e 45 segundos.
 
-Não preencher tempo com frases desnecessárias.
+Nêo preencher tempo com frases desnecessárias.
 
 ---
 
 ## Saída esperada
 
-Criar uma pasta para cada público ou assunto, conforme a organização definida pelo sistema.
+Criar uma pasta para cada público ou assunto, conforme a organizaçêo definida pelo sistema.
 
 Salvar:
 
@@ -228,39 +228,39 @@ O arquivo `resumo-estrategico.md` deve conter:
 - assunto;
 - tese central;
 - motivo para assistir;
-- público de cada versão;
+- público de cada versêo;
 - objetivo de cada vídeo;
 - diferenças entre as versões;
-- recomendação de ordem de publicação.
+- recomendaçêo de ordem de publicaçêo.
 
 ---
 
-## Ordem recomendada de publicação
+## Ordem recomendada de publicaçêo
 
-Como padrão:
+Como padrêo:
 
 1. Alcance
 2. Autoridade
 3. Promocional
 
-A ordem pode mudar quando o assunto exigir, mas a alteração deve ser explicada no resumo.
+A ordem pode mudar quando o assunto exigir, mas a alteraçêo deve ser explicada no resumo.
 
 ---
 
-## Operação técnica
+## Operaçêo técnica
 
 - Salvar os arquivos em `{{pasta}}`.
 - Salvar o resumo final em `{{saida}}`.
 - Realizar commit Git sem push.
 - Usar a referência `{{ref}}`.
 - Usar o autor configurado como `inematds`.
-- Não instalar, atualizar ou remover pacotes.
-- Não gerar vídeo nesta fase.
-- Não alterar arquivos fora das pastas definidas.
+- Nêo instalar, atualizar ou remover pacotes.
+- Nêo gerar vídeo nesta fase.
+- Nêo alterar arquivos fora das pastas definidas.
 
 ---
 
-## Instrução final
+## Instruçêo final
 
 Analise `{{input}}`, defina a estratégia e chame os três prompts especializados:
 

@@ -1,4 +1,4 @@
-## Versão única
+## Versêo única
 ### FALA (texto para o HeyGen — falar exatamente isto)
 Quanto do seu orçamento de marketing some em assinatura de ferramenta de IA que você usa três vezes por mês?
 
@@ -12,11 +12,11 @@ Com o acompanhamento do Nei e da Tiza, você monta sua própria fábrica de cria
 
 Entre agora no inema.club e comece pela trilha de IA do seu perfil.
 
-### SOBREPOSIÇÕES DE TELA (fase do reel — NÃO falar)
-ATENÇÃO (0–2s): "Seu orçamento de marketing some em assinatura que você mal usa?"
-RETENÇÃO: card "orçamento máximo definido por você" seguido de "várias versões, mesmo custo"
+### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
+ATENÇêO (0–2s): "Seu orçamento de marketing some em assinatura que você mal usa?"
+RETENÇêO: card "orçamento máximo definido por você" seguido de "várias versões, mesmo custo"
 ENGAJAMENTO: "Comenta: quanto você gasta hoje só em ferramenta de imagem?"
 CTA (fecho): "Saiba mais no inema.club"
 
 ## ESTRUTURA
-Dor (custo fixo de ferramenta subutilizada) → possibilidade (/generate, pague por uso, orçamento controlado) → demonstração (compara modelos, várias versões, reaproveita em anúncio/site) → prova social (Nei e Tiza) → CTA (trilha de IA do seu perfil, inema.club).
+Dor (custo fixo de ferramenta subutilizada) → possibilidade (/generate, pague por uso, orçamento controlado) → demonstraçêo (compara modelos, várias versões, reaproveita em anúncio/site) → prova social (Nei e Tiza) → CTA (trilha de IA do seu perfil, inema.club).

@@ -1,17 +1,17 @@
 Formato escolhido: consequência inesperada
-Ganchos descartados: "Pare de pagar ferramenta cara." (ordem direta, mas fecha em si e vira papo de economia); "Você pode criar vídeos com IA." (categoria óbvia para este público); "Criador de conteúdo vai ser substituído?" (pergunta em aberto, sem lado); "Fundamentos dão autonomia." (tese antes da dor, sem pessoa).
+Ganchos descartados: "Pare de pagar ferramenta cara." (ordem direta, mas fecha em si e vira papo de economia); "Você pode criar vídeos com IA." (categoria óbvia para este público); "Criador de conteúdo vai ser substituído?" (pergunta em aberto, sem lado); "Fundamentos dêo autonomia." (tese antes da dor, sem pessoa).
 
 ### FALA
-A Bia paga sete assinaturas pra postar todo dia. Roteiro numa, voz noutra, corte noutra, legenda noutra. Ela virou operadora de um estúdio que não é dela. E a consequência que ninguém avisa: quando uma dessas muda o plano, a produção dela para. Quem usa ferramenta aluga capacidade. Quem constrói tem fábrica. Dá pra montar a linha inteira, do roteiro ao vídeo pronto, no seu jeito, com a sua voz, rodando sozinha. Você vai além das ferramentas quando entende como elas funcionam por dentro. Essa base está de graça no inema.club. Entre agora e comece pelo videoprodutor, o produtor de vídeo profissional. Ferramenta você aluga. Fábrica você constrói.
+A Bia paga sete assinaturas pra postar todo dia. Roteiro numa, voz noutra, corte noutra, legenda noutra. Ela virou operadora de um estúdio que nêo é dela. E a consequência que ninguém avisa: quando uma dessas muda o plano, a produçêo dela para. Quem usa ferramenta aluga capacidade. Quem constrói tem fábrica. Dá pra montar a linha inteira, do roteiro ao vídeo pronto, no seu jeito, com a sua voz, rodando sozinha. Você vai além das ferramentas quando entende como elas funcionam por dentro. Essa base está de graça no inema.club. Entre agora e comece pelo videoprodutor, o produtor de vídeo profissional. Ferramenta você aluga. Fábrica você constrói.
 
 ## SOBREPOSIÇÕES
-ATENÇÃO: sete assinaturas para postar todo dia
-RETENÇÃO: e a consequência que ninguém avisa vem quando uma delas muda o plano
+ATENÇêO: sete assinaturas para postar todo dia
+RETENÇêO: e a consequência que ninguém avisa vem quando uma delas muda o plano
 ENGAJAMENTO: comenta quantas assinaturas você paga hoje
 CTA: comece pelo videoprodutor, de graça no inema.club
 
 ## IMAGENS
-IMAGEM 1 — "A Bia paga sete assinaturas pra postar todo dia" [ATENÇÃO]
+IMAGEM 1 — "A Bia paga sete assinaturas pra postar todo dia" [ATENÇêO]
 headline: SETE ASSINATURAS | PRA UM VÍDEO
 hook: você aluga sete pedaços do seu próprio {estúdio}
 prompt: A young creator at a small desk surrounded by seven separate rented studio lights and gear each with a rental tag hanging from it, cramped bedroom studio, photorealistic editorial
@@ -21,14 +21,14 @@ headline: QUATRO LUGARES | UM VÍDEO SÓ
 hook: seu processo mora em quatro casas {alugadas}
 prompt: A workbench where four separate small machines each do one step of a task with parts carried by hand between them, cluttered, workshop light, photorealistic
 
-IMAGEM 3 — "Ela virou operadora de um estúdio que não é dela"
+IMAGEM 3 — "Ela virou operadora de um estúdio que nêo é dela"
 headline: OPERADORA | DE ESTÚDIO ALHEIO
-hook: você trabalha dentro de algo que não é {seu}
+hook: você trabalha dentro de algo que nêo é {seu}
 prompt: A young woman working at a control desk in a professional studio while wearing a visitor badge, staff moving behind her, cool studio light, photorealistic candid
 
-IMAGEM 4 — "quando uma dessas muda o plano, a produção dela para" [RETENÇÃO]
+IMAGEM 4 — "quando uma dessas muda o plano, a produçêo dela para" [RETENÇêO]
 headline: UMA MUDA O PLANO | TUDO PARA
-hook: um preço muda e sua produção {trava}
+hook: um preço muda e sua produçêo {trava}
 prompt: A single missing link in a bicycle chain lying on concrete beside a stopped bike, harsh daylight, photorealistic macro
 
 IMAGEM 5 — "Quem usa ferramenta aluga capacidade. Quem constrói tem fábrica."
@@ -52,4 +52,4 @@ hook: a base é gratuita e a fábrica fica {sua}
 prompt: A young creator standing in the middle of her own organized home studio with everything in place, lights on, confident posture, photorealistic editorial
 
 ## ESTRUTURA
-Dor (sete assinaturas, produção refém de plano alheio) → possibilidade (a diferença entre alugar capacidade e ter a própria linha de produção) → demonstração (a fábrica de conteúdo do roteiro ao vídeo pronto, com a voz e o jeito dela, rodando sozinha) → CTA gratuito (videoprodutor, no inema.club). Lacuna aberta em "a consequência que ninguém avisa" e fechada em "ferramenta você aluga, fábrica você constrói".
+Dor (sete assinaturas, produçêo refém de plano alheio) → possibilidade (a diferença entre alugar capacidade e ter a própria linha de produçêo) → demonstraçêo (a fábrica de conteúdo do roteiro ao vídeo pronto, com a voz e o jeito dela, rodando sozinha) → CTA gratuito (videoprodutor, no inema.club). Lacuna aberta em "a consequência que ninguém avisa" e fechada em "ferramenta você aluga, fábrica você constrói".

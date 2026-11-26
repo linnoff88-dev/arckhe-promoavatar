@@ -1,27 +1,27 @@
 Formato escolhido: pergunta incômoda
-Ganchos descartados: "Você não vai ser substituído pela IA" (consolo que fecha em si) · "A IA vai acabar com a escola" (alarme sem lastro no assunto) · "Seus alunos já usam IA escondido" (afirmação sobre fato não verificado) · "Ensinei errado por dois anos" (confissão em primeira pessoa, passado que não é meu)
+Ganchos descartados: "Você nêo vai ser substituído pela IA" (consolo que fecha em si) · "A IA vai acabar com a escola" (alarme sem lastro no assunto) · "Seus alunos já usam IA escondido" (afirmaçêo sobre fato nêo verificado) · "Ensinei errado por dois anos" (confissêo em primeira pessoa, passado que nêo é meu)
 
 ### FALA
 O que você ensina se a máquina aprender sozinha?
 
 É a pergunta que ninguém quer fazer na sala dos professores. Porque a tal AGI seria exatamente isso: uma IA que aprende sem parar, transfere o que sabe de um assunto pro outro e planeja sozinha.
 
-Só que ela é hipótese. Nem definição consensual tem. Uns dizem poucos anos, outros dizem que o caminho de hoje não chega lá.
+Só que ela é hipótese. Nem definiçêo consensual tem. Uns dizem poucos anos, outros dizem que o caminho de hoje nêo chega lá.
 
-E aí aparece o seu trabalho de verdade: transferir conhecimento entre contextos é o que você faz na segunda de manhã, com trinta cabeças diferentes na frente.
+E aí aparece o seu trabalho de verdade: transferir conhecimento entre contextos é o que você faz na segunda de manhê, com trinta cabeças diferentes na frente.
 
 Entre agora no inema.club e comece pela trilha de IA do seu perfil.
 
-Ensinar não é entregar informação. Nunca foi. Por isso a máquina ainda está longe.
+Ensinar nêo é entregar informaçêo. Nunca foi. Por isso a máquina ainda está longe.
 
-### SOBREPOSIÇÕES DE TELA (fase do reel — NÃO falar)
-**ATENÇÃO (0–2s)** — O QUE VOCÊ ENSINA | SE ELA APRENDE SOZINHA
-**RETENÇÃO (miolo)** — a lacuna é a resposta à pergunta do gancho: só fecha no fim, quando o que a AGI teria que fazer é descrito como o que o professor já faz.
+### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
+**ATENÇêO (0–2s)** — O QUE VOCÊ ENSINA | SE ELA APRENDE SOZINHA
+**RETENÇêO (miolo)** — a lacuna é a resposta à pergunta do gancho: só fecha no fim, quando o que a AGI teria que fazer é descrito como o que o professor já faz.
 **ENGAJAMENTO** — Comenta a disciplina que você dá e eu digo por onde a IA entra nela.
 **CTA (fecho)** — ENTRE AGORA NO INEMA.CLUB
 
 ### IMAGENS
-IMAGEM 1 — "O que você ensina se a máquina aprender sozinha" [ATENÇÃO]
+IMAGEM 1 — "O que você ensina se a máquina aprender sozinha" [ATENÇêO]
 headline: O QUE VOCÊ ENSINA | SE ELA APRENDE SOZINHA
 hook: A pergunta que ninguém faz {na sala dos professores}
 A teacher standing alone in front of an empty classroom of tilted chairs at the end of the day, chalk dust in the light, editorial photography, blank board, no writing
@@ -33,22 +33,22 @@ Three teachers sitting silently in a staff room with untouched coffee cups, avoi
 
 IMAGEM 3 — "uma IA que aprende sem parar"
 headline: APRENDE SEM PARAR | E PLANEJA
-hook: A promessa é uma máquina que {não precisa ser ensinada}
+hook: A promessa é uma máquina que {nêo precisa ser ensinada}
 An empty lecture hall with rows of vacant seats and a single lit lectern, cold light, wide cinematic still, no text
 
-IMAGEM 4 — "Só que ela é hipótese" [RETENÇÃO]
+IMAGEM 4 — "Só que ela é hipótese" [RETENÇêO]
 headline: AINDA É | HIPÓTESE
-hook: Nem definição consensual {essa coisa tem}
+hook: Nem definiçêo consensual {essa coisa tem}
 A half-erased chalkboard with only faint smudges left in an empty room, low afternoon light, still photograph, no legible marks
 
 IMAGEM 5 — "Uns dizem poucos anos"
 headline: POUCOS ANOS | OU CAMINHO ERRADO
-hook: As previsões discordam porque {a definição também discorda}
+hook: As previsões discordam porque {a definiçêo também discorda}
 Two clocks side by side on a school wall showing different times, institutional paint, wide still photograph, no numbers legible
 
 IMAGEM 6 — "transferir conhecimento entre contextos"
 headline: TRANSFERIR ENTRE | CONTEXTOS
-hook: O teste mais difícil da máquina é {sua segunda-feira de manhã}
+hook: O teste mais difícil da máquina é {sua segunda-feira de manhê}
 A teacher crouching beside a student's desk explaining something with hands while the rest of the class works, warm classroom daylight, documentary photography
 
 IMAGEM 7 — "com trinta cabeças diferentes na frente" [ENGAJAMENTO]
@@ -57,9 +57,9 @@ hook: Nenhum modelo lida com {trinta contextos ao mesmo tempo}
 A full classroom seen from the teacher's point of view with every student doing something slightly different, natural window light, documentary photography
 
 IMAGEM 8 — "Entre agora no inema.club" [CTA]
-headline: ENSINAR NÃO É | ENTREGAR INFORMAÇÃO
-hook: Quem ensina com a ferramenta {não é trocado por ela}
+headline: ENSINAR NêO É | ENTREGAR INFORMAÇêO
+hook: Quem ensina com a ferramenta {nêo é trocado por ela}
 A teacher preparing a lesson at home at night with a laptop and stacked notebooks, warm lamp light, documentary photography, no readable content
 
 ### ESTRUTURA
-Dor (medo de ser substituído por uma IA que aprende sozinha) → possibilidade (o trabalho do professor é justamente o que falta à máquina) → demonstração (AGI é hipótese sem definição consensual, previsões divergem) → nome da coisa (transferência entre contextos) → CTA gratuito (trilha de IA do seu perfil no inema.club) → frase-regra final.
+Dor (medo de ser substituído por uma IA que aprende sozinha) → possibilidade (o trabalho do professor é justamente o que falta à máquina) → demonstraçêo (AGI é hipótese sem definiçêo consensual, previsões divergem) → nome da coisa (transferência entre contextos) → CTA gratuito (trilha de IA do seu perfil no inema.club) → frase-regra final.

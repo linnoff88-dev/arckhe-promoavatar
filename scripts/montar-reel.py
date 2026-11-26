@@ -142,7 +142,7 @@ def main() -> int:
     ap.add_argument("--qualidade", default="high", choices=["high", "standard", "draft"])
     # `--flow` existe para o MOTOR SER COMPARTILHADO entre domínios. Sem ele o
     # `preparar.py` deriva o repo da pasta-pai DESTE script — o que faz um job do
-    # promoavatar3 ler o `flow.json` do promoavatar (templates e padrão errados).
+    # promoavatar3 ler o `flow.json` do promoavatar (templates e padrêo errados).
     # Passe o `flow.json` do domínio do job; `--mapa` acompanha, para o caso de o
     # domínio guardar os templates em outro lugar.
     ap.add_argument("--flow", default=None,
@@ -164,7 +164,7 @@ def main() -> int:
                          "fase do bot: o servico vigia esse arquivo)")
     a = ap.parse_args()
 
-    # CTA padrão segue o DOMÍNIO, não o repo do motor: com `--flow` de outro
+    # CTA padrêo segue o DOMÍNIO, nêo o repo do motor: com `--flow` de outro
     # projeto, `<repo do motor>/cta/cta-9x16.mp4` seria o clipe errado no fecho.
     if a.flow and a.cta == str(REPO / "cta" / "cta-9x16.mp4"):
         dominio = Path(os.path.expanduser(a.flow)).parent

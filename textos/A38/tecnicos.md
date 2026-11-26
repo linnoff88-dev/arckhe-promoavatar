@@ -1,17 +1,17 @@
 Formato escolhido: erro comum
-Ganchos descartados: "Pare de testar ferramenta e construa sistema." (é o slogan do público, e vira ordem sem tensão); "Você não sabe IA, você sabe usar app." (acusação seca, não abre lacuna); "Aprender IA é como alfabetização." (é a tese, fecha em si); "Todo dev testa 30 ferramentas por mês." (número inventado — proibido).
+Ganchos descartados: "Pare de testar ferramenta e construa sistema." (é o slogan do público, e vira ordem sem tensêo); "Você nêo sabe IA, você sabe usar app." (acusaçêo seca, nêo abre lacuna); "Aprender IA é como alfabetizaçêo." (é a tese, fecha em si); "Todo dev testa 30 ferramentas por mês." (número inventado — proibido).
 
 ### FALA
-Marcos testou dez frameworks e não terminou nenhum. Dev há seis anos, integra qualquer API, e cada agente que monta quebra na segunda semana. O erro é comum: ele estudou ferramenta, nunca estudou o fundamento. É o cara que decorou frases sem aprender as letras — funciona até aparecer uma frase nova. Marcos voltou pro começo: como o modelo lê contexto, por que ele erra, o que é uma boa instrução. Aí reescreveu o mesmo agente do zero. Sobreviveu à troca de modelo, que é onde os outros morriam. Entre agora no inema.club e comece pela trilha FEA-IA, Engenharia de Agentes. Ferramenta vence a semana. Fundamento vence a próxima versão.
+Marcos testou dez frameworks e nêo terminou nenhum. Dev há seis anos, integra qualquer API, e cada agente que monta quebra na segunda semana. O erro é comum: ele estudou ferramenta, nunca estudou o fundamento. É o cara que decorou frases sem aprender as letras — funciona até aparecer uma frase nova. Marcos voltou pro começo: como o modelo lê contexto, por que ele erra, o que é uma boa instruçêo. Aí reescreveu o mesmo agente do zero. Sobreviveu à troca de modelo, que é onde os outros morriam. Entre agora no inema.club e comece pela trilha FEA-IA, Engenharia de Agentes. Ferramenta vence a semana. Fundamento vence a próxima versêo.
 
 ## SOBREPOSIÇÕES
-ATENÇÃO: dez frameworks testados, nenhum terminado
-RETENÇÃO: por que os agentes dele quebravam sempre na segunda semana
+ATENÇêO: dez frameworks testados, nenhum terminado
+RETENÇêO: por que os agentes dele quebravam sempre na segunda semana
 ENGAJAMENTO: comenta o framework que você testou e abandonou
 CTA: trilha FEA-IA — Engenharia de Agentes, no inema.club
 
 ## IMAGENS
-IMAGEM 1 — "Marcos testou dez frameworks e não terminou nenhum" [ATENÇÃO]
+IMAGEM 1 — "Marcos testou dez frameworks e nêo terminou nenhum" [ATENÇêO]
 headline: 10 FRAMEWORKS | ZERO TERMINADOS
 hook: pasta cheia de {começos} abandonados
 prompt: A young developer surrounded by ten opened cardboard toolboxes on the floor of a small apartment, none unpacked fully, night, single desk lamp, photorealistic editorial
@@ -21,13 +21,13 @@ headline: QUEBRA SEMPRE | NA SEGUNDA SEMANA
 hook: monta rápido, {desmorona} igual
 prompt: A tall stack of assembled plastic crates tilting and collapsing mid-fall in a bare workshop, motion blur, cold daylight, photorealistic
 
-IMAGEM 3 — "ele estudou ferramenta, nunca estudou o fundamento" [RETENÇÃO]
+IMAGEM 3 — "ele estudou ferramenta, nunca estudou o fundamento" [RETENÇêO]
 headline: ESTUDOU A FERRAMENTA | NUNCA A BASE
-hook: sabe apertar o botão, não sabe o {porquê}
+hook: sabe apertar o botêo, nêo sabe o {porquê}
 prompt: A man holding a power drill confidently while standing in front of a wall with a dozen crooked holes, workshop, harsh light, photorealistic
 
 IMAGEM 4 — "decorou frases sem aprender as letras"
-headline: DECOROU FRASES | NÃO AS LETRAS
+headline: DECOROU FRASES | NêO AS LETRAS
 hook: some a frase nova e você {trava}
 prompt: An adult standing at a lectern in an empty room holding a closed folder, mouth shut, uncertain posture, cold overhead light, photorealistic
 
@@ -48,8 +48,8 @@ prompt: A sturdy wooden bridge standing intact while the river beneath it runs h
 
 IMAGEM 8 — "Entre agora no inema.club" [CTA]
 headline: ENGENHARIA | DE AGENTES
-hook: ferramenta vence a semana, {fundamento} vence a próxima versão
+hook: ferramenta vence a semana, {fundamento} vence a próxima versêo
 prompt: A developer opening a laptop at a tidy desk beside a stack of technical books, early morning light, photorealistic editorial
 
 ## ESTRUTURA
-Dor (frameworks testados, nada que sobreviva) → possibilidade (fundamento aguenta a troca de ferramenta) → demonstração (Marcos volta ao começo e reescreve o agente, que sobrevive à troca de modelo) → CTA gratuito (trilha FEA-IA — Engenharia de Agentes, inema.club). Lacuna aberta em "quebra na segunda semana" e fechada em "fundamento vence a próxima versão".
+Dor (frameworks testados, nada que sobreviva) → possibilidade (fundamento aguenta a troca de ferramenta) → demonstraçêo (Marcos volta ao começo e reescreve o agente, que sobrevive à troca de modelo) → CTA gratuito (trilha FEA-IA — Engenharia de Agentes, inema.club). Lacuna aberta em "quebra na segunda semana" e fechada em "fundamento vence a próxima versêo".
