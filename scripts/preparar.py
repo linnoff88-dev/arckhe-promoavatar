@@ -28,7 +28,7 @@ secao `IMAGENS` e inventou os proprios prompts — instrucao nao e portao.
 
 Uso:
   python3 preparar.py --avatar edicion/avatar.mp4 --ws ~/projetos/output/reels/x \\
-      --alvo jovens --textos ~/projetos/promoavatar/textos/A19/jovens.md
+      --alvo jovens --textos ~/projetos/arckhe-promoavatar/textos/A19/jovens.md
   [--explicativo edicion/exp.mp4] [--sem-imagens] [--sem-transcricao]
   [--sem-montar] [--flow ... --mapa ... --template ...  (so para override)]
 """

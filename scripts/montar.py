@@ -13,7 +13,7 @@ do agente: mesmo template + mesmo conteudo = mesmo HTML, byte a byte.
 
 DIVISAO DE RESPONSABILIDADE (decidida em 2026-08-03):
   - o TEMPLATE (layout, faixas, cores, o que entra em cada banda) mora no
-    PROJETO (ex.: promoavatar/templates/*.json) — e decisao editorial, e
+    PROJETO (ex.: arckhe-promoavatar/templates/*.json) — e decisao editorial, e
     versionada em git, e vira snapshot por fluxo, e e revisavel no portao;
   - o MOTOR (este arquivo) mora na SKILL — e mecanica, e compartilhada, e nao
     deve ser duplicada em cada projeto.

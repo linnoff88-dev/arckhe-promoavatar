@@ -8,7 +8,7 @@ para 12 públicos, con una pausa para aprobación humana.
 > ## Descongelado en 2026-08-09
 >
 > Entre 2026-08-06 y 2026-08-09 este repo estuvo **congelado** ("intocable"), y todo el
-> trabajo se destinaba a [`promoavatar3`](https://github.com/linnoff88-dev/promoavatar3).
+> trabajo se destinaba a [`promoavatar3`](https://github.com/linnoff88-dev/arckhe-promoavatar3).
 > El dueño lo autorizó: **los dos vuelven a evolucionar**.
 >
 > Eso **no** los convierte en uno solo. Siguen siendo sistemas separados: cada uno tiene su
@@ -29,7 +29,7 @@ para 12 públicos, con una pausa para aprobación humana.
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-promoavatar/guia/es/**
 
 El bot escribe los guiones y SE DETIENE. Tú grabas los avatares en HeyGen; cuando
 termines, lo autorizas y el bot los descarga, arma los reels y los entrega en cada canal.

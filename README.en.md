@@ -8,7 +8,7 @@ for 12 audiences, with a human gate in the middle.
 > ## Unfrozen on 2026-08-09
 >
 > Between 2026-08-06 and 2026-08-09, this repo was **frozen** (“untouchable”), and
-> all work went to [`promoavatar3`](https://github.com/linnoff88-dev/promoavatar3).
+> all work went to [`promoavatar3`](https://github.com/linnoff88-dev/arckhe-promoavatar3).
 > The owner gave the green light: **both are evolving again**.
 >
 > This does **not** make them one system. They remain separate systems—each with
@@ -31,7 +31,7 @@ for 12 audiences, with a human gate in the middle.
 ## 📖 User guide
 
 Complete guide (landing page + step-by-step instructions):
-**https://linnoff88-dev.github.io/arckhe-/guia/en/**
+**https://linnoff88-dev.github.io/arckhe-promoavatar/guia/en/**
 
 The bot writes the scripts and STOPS. You record the avatars in HeyGen; when
 you’re done, you release them and it downloads them, assembles the reels, and
