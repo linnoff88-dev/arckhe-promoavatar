@@ -12,7 +12,7 @@ Ele anda, observa, planeja, usa as mêos, corrige o próprio erro e trabalha em 
 
 Nêo é sobre testar mais uma ferramenta que muda toda semana. É sobre aprender a montar sistema completo — atendimento, vendas, operaçêo — rodando com IA.
 
-É isso que ensinamos no ARCKHÉ.PRO. E sua equipe pode começar de graça no ARCKHÉ AI.
+É isso que ensinamos no ARCKHÉ AI. E sua equipe pode começar de graça no ARCKHÉ AI.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): "O ROBÔ NêO VAI TOMAR SEU NEGÓCIO. MAS ALGUÉM VAI"

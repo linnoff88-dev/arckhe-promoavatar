@@ -6,13 +6,13 @@ Ganchos descartados:
 - "Empresa pequena também pode usar IA." — defensivo, nega em vez de afirmar.
 
 ### FALA
-Você contratou gente pra fazer o que um sistema de IA faz em segundos. O mito é achar que IA é só um chatbot bonitinho no site. A realidade é que dá pra montar um sistema que atende, responde, organiza pedido e valida venda, sozinho, o dia inteiro. Nas imersões do ARCKHÉ, com o acompanhamento do Nei e da Tiza, você leva um problema real da sua empresa e sai com esse sistema já rodando. Entre agora em eventos.ARCKHÉ.pro e pare de pagar por trabalho que a IA já faz sozinha.
+Você contratou gente pra fazer o que um sistema de IA faz em segundos. O mito é achar que IA é só um chatbot bonitinho no site. A realidade é que dá pra montar um sistema que atende, responde, organiza pedido e valida venda, sozinho, o dia inteiro. Nas imersões do ARCKHÉ, com o acompanhamento do Nei e da Tiza, você leva um problema real da sua empresa e sai com esse sistema já rodando. Entre agora em eventos.ARCKHÉ AI e pare de pagar por trabalho que a IA já faz sozinha.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): "Você contratou pra fazer o que a IA faz em segundos"
 RETENÇêO: abre com o custo de contratar gente pra tarefa repetitiva e fecha revelando o tamanho real do que um sistema de IA cobre sozinho — atendimento, pedido, validaçêo.
 ENGAJAMENTO: "comenta qual tarefa do seu negócio você terceirizaria pra IA hoje"
-CTA (fecho): "Entra em eventos.ARCKHÉ.pro agora"
+CTA (fecho): "Entra em eventos.ARCKHÉ AI agora"
 
 ## IMAGENS
 IMAGEM 1 — "Você contratou gente" [ATENÇêO]
@@ -46,7 +46,7 @@ headline: SEU SISTEMA | JÁ RODANDO
 hook: O dia começa com {vendas} confirmadas antes do café
 A laptop on a small business counter at early morning showing a dashboard with completed orders and green checkmarks, a cup of coffee still steaming untouched, calm confident composition
 
-IMAGEM 7 — "entre agora em eventos.ARCKHÉ.pro" [CTA]
+IMAGEM 7 — "entre agora em eventos.ARCKHÉ AI" [CTA]
 headline: PARE DE PAGAR | POR TRABALHO QUE A IA FAZ
 hook: Cada dia sem sistema é {custo} que nêo precisava existir
 A single open laptop on a business desk at dawn, bright call-to-action glowing on the screen, an empty invoice tray beside it, sunlight streaming in, ready-to-work composition

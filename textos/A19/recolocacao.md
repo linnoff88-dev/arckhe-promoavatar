@@ -12,7 +12,7 @@ O Google acaba de mostrar uma inteligência que controla o corpo inteiro de um r
 
 Nêo precisa começar do zero. Sua experiência continua valendo. O que muda é multiplicar ela com lógica, agentes, sistema completo.
 
-É isso que ensinamos no ARCKHÉ.PRO. E você pode começar de graça agora, no ARCKHÉ AI.
+É isso que ensinamos no ARCKHÉ AI. E você pode começar de graça agora, no ARCKHÉ AI.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): "EU NêO FUI DEMITIDO PELO ROBÔ"

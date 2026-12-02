@@ -14,7 +14,7 @@ A disputa nêo é você contra a máquina. É você despreparado contra alguém 
 
 Sua experiência de vinte anos nêo perde valor — ela precisa de multiplicaçêo. Pare de aprender só o app da moda. Aprenda lógica, agentes, sistema completo.
 
-É isso que o ARCKHÉ.PRO forma. E sua equipe começa de graça no ARCKHÉ AI.
+É isso que o ARCKHÉ AI forma. E sua equipe começa de graça no ARCKHÉ AI.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): "AOS 47, ELE ACHOU QUE O PROBLEMA ERA A IDADE"
@@ -41,5 +41,5 @@ A weathered leather briefcase open on a desk, old handwritten notebooks next to 
 IMAGEM 6 — "Pare de aprender só" [ENGAJAMENTO]
 A cluttered desktop screen mockup with dozens of app icons scattered messily, contrasted against one clean organized folder icon glowing softly, minimalist tech illustration
 
-IMAGEM 7 — "É isso que o ARCKHÉ.PRO" [CTA]
+IMAGEM 7 — "É isso que o ARCKHÉ AI" [CTA]
 A confident man in his late 40s standing in a bright modern room, laptop under his arm, walking toward an open door with daylight streaming in, hopeful and forward-moving composition, cARCKHÉtic realism

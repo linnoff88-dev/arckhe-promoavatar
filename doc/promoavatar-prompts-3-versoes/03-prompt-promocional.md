@@ -92,7 +92,7 @@ Use uma ordem simples.
 Exemplos de estrutura:
 
 - Entre no ARCKHÉ AI.
-- Conheça o ARCKHÉ.pro.
+- Conheça o ARCKHÉ AI.
 - Acesse o link e comece.
 - Veja os detalhes no link.
 

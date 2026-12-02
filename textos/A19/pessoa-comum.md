@@ -12,7 +12,7 @@ O Google acabou de mostrar uma inteligência que controla o corpo inteiro de um 
 
 A disputa nêo é humano contra máquina. É quem se preparou contra quem nêo se preparou.
 
-Pare de aprender só o aplicativo que muda toda semana. Aprenda o fundamento — lógica, agentes, sistema completo. É isso que ensinamos no ARCKHÉ.PRO. E você pode começar de graça agora, no ARCKHÉ AI.
+Pare de aprender só o aplicativo que muda toda semana. Aprenda o fundamento — lógica, agentes, sistema completo. É isso que ensinamos no ARCKHÉ AI. E você pode começar de graça agora, no ARCKHÉ AI.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): "QUEM VAI OCUPAR SEU LUGAR? JÁ PENSOU NISSO?"

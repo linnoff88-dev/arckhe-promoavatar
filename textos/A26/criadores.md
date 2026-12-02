@@ -6,13 +6,13 @@ Ganchos descartados:
 - "Criador que só usa prompt fica pra trás." — verdade, mas fecha em si sem lacuna.
 
 ### FALA
-Você tem cinco assinaturas de ferramenta de IA e ainda faz tudo na mêo. O mito é achar que juntando mais apps o conteúdo sai sozinho. A realidade é que sem um sistema por trás, cada ferramenta nova só empilha trabalho. Nas imersões do ARCKHÉ, com o acompanhamento do Nei e da Tiza, você leva sua rotina de criaçêo real e sai com um fluxo próprio, que gera roteiro, corta, posta, sem você abrir dez abas. Entre agora em eventos.ARCKHÉ.pro e monte sua fábrica de conteúdo de verdade.
+Você tem cinco assinaturas de ferramenta de IA e ainda faz tudo na mêo. O mito é achar que juntando mais apps o conteúdo sai sozinho. A realidade é que sem um sistema por trás, cada ferramenta nova só empilha trabalho. Nas imersões do ARCKHÉ, com o acompanhamento do Nei e da Tiza, você leva sua rotina de criaçêo real e sai com um fluxo próprio, que gera roteiro, corta, posta, sem você abrir dez abas. Entre agora em eventos.ARCKHÉ AI e monte sua fábrica de conteúdo de verdade.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): "Cinco apps de IA, tudo ainda na mêo"
 RETENÇêO: abre com o exagero de ferramentas pagas sem resultado e fecha revelando que o problema nunca foi falta de ferramenta, era falta de sistema conectando elas.
 ENGAJAMENTO: "comenta quantas ferramentas de IA você já assina"
-CTA (fecho): "Entra em eventos.ARCKHÉ.pro agora"
+CTA (fecho): "Entra em eventos.ARCKHÉ AI agora"
 
 ## IMAGENS
 IMAGEM 1 — "Você tem cinco assinaturas" [ATENÇêO]
@@ -46,7 +46,7 @@ headline: ROTEIRO, CORTE E POST | RODANDO SOZINHOS
 hook: As dez abas viram {um único fluxo} automático
 A single clean laptop screen showing three connected panels — script, edit, publish — each lit green and running automatically, empty desk around it, calm and organized, contrast with earlier chaos
 
-IMAGEM 7 — "entre agora em eventos.ARCKHÉ.pro" [CTA]
+IMAGEM 7 — "entre agora em eventos.ARCKHÉ AI" [CTA]
 headline: MONTE SUA FÁBRICA | DE CONTEÚDO DE VERDADE
 hook: A virada começa antes da próxima {assinatura} inútil
 A single open laptop on a creator's clean desk at dawn, camera and ring light neatly organized beside it, bright call-to-action glowing on screen, inviting composition

@@ -12,7 +12,7 @@ Primeiro: o Google criou um robô que anda, planeja, usa as mêos e corrige o pr
 
 Nêo precisa virar programadora. Precisa entender lógica, aprender a usar agentes de IA, e transformar isso em mais autonomia e mais oportunidade pra você.
 
-No ARCKHÉ.PRO, com apoio do Nei e da Tiza, a gente ensina isso do começo. E você pode entrar de graça no ARCKHÉ AI.
+No ARCKHÉ AI, com apoio do Nei e da Tiza, a gente ensina isso do começo. E você pode entrar de graça no ARCKHÉ AI.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): "TRÊS PASSOS PRA ENTENDER O QUE ESTÁ EM JOGO"
@@ -39,5 +39,5 @@ A woman's hands writing in a notebook next to an open laptop showing a simple fl
 IMAGEM 6 — "Nêo precisa virar programadora" [ENGAJAMENTO]
 A woman presenting a simple diagram on a laptop screen to a small group of colleagues around a table, engaged expressions, warm office lighting, documentary style
 
-IMAGEM 7 — "No ARCKHÉ.PRO, com apoio" [CTA]
+IMAGEM 7 — "No ARCKHÉ AI, com apoio" [CTA]
 A woman standing at an open window in bright morning light, laptop closed under her arm, confident posture, forward-moving composition, cARCKHÉtic realism

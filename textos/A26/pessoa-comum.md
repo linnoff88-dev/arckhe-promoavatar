@@ -6,13 +6,13 @@ Ganchos descartados:
 - "A maioria das pessoas usa 10% do que a IA faz." — número solto, sem prova imediata.
 
 ### FALA
-Você pergunta pra IA, ela responde, e acabou — é só isso que você faz com ela. O mito é achar que perguntar bem já é o máximo. A realidade é que a IA de verdade executa tarefa, organiza sua vida, até valida o que fez, sozinha. Nas imersões do ARCKHÉ, com o acompanhamento do Nei e da Tiza, você aprende a montar isso do jeito simples, mesmo sem entender nada de tecnologia. Entre agora em eventos.ARCKHÉ.pro e pare de usar só a ponta do que a IA pode fazer por você.
+Você pergunta pra IA, ela responde, e acabou — é só isso que você faz com ela. O mito é achar que perguntar bem já é o máximo. A realidade é que a IA de verdade executa tarefa, organiza sua vida, até valida o que fez, sozinha. Nas imersões do ARCKHÉ, com o acompanhamento do Nei e da Tiza, você aprende a montar isso do jeito simples, mesmo sem entender nada de tecnologia. Entre agora em eventos.ARCKHÉ AI e pare de usar só a ponta do que a IA pode fazer por você.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): "Você pergunta, ela responde, e acabou"
 RETENÇêO: abre com o uso raso e comum de IA (perguntar e nada mais) e fecha revelando que a IA de verdade executa e valida tarefa inteira sozinha, sem precisar de conhecimento técnico.
 ENGAJAMENTO: "comenta como você usa a IA hoje"
-CTA (fecho): "Entra em eventos.ARCKHÉ.pro agora"
+CTA (fecho): "Entra em eventos.ARCKHÉ AI agora"
 
 ## IMAGENS
 IMAGEM 1 — "Você pergunta pra IA, ela responde" [ATENÇêO]
@@ -46,7 +46,7 @@ headline: DO JEITO SIMPLES | SEM COMPLICAÇêO
 hook: Nada de código, só {passo a passo} até funcionar
 Side by side on the same desk: a simple handwritten step list, and next to it a laptop showing the same steps now automated and glowing green, warm contrast lighting
 
-IMAGEM 7 — "entre agora em eventos.ARCKHÉ.pro" [CTA]
+IMAGEM 7 — "entre agora em eventos.ARCKHÉ AI" [CTA]
 headline: PARE DE USAR SÓ | A PONTA DO ICEBERG
 hook: O resto do que a IA faz está {esperando} você usar
 A single open laptop on a home desk at morning light, bright call-to-action glowing on the screen, a cup of coffee steaming beside it, ready-to-start composition

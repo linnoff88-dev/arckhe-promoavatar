@@ -6,13 +6,13 @@ Ganchos descartados:
 - "Recomeçar dói, mas vale a pena." — sentimental demais, sem prova.
 
 ### FALA
-Currículo atualizado, entrevista marcada, e mesmo assim silêncio. O mito é achar que só reforçar o currículo antigo resolve. A realidade é que quem constrói uma habilidade nova com IA entra numa fila diferente — a de quem tem o que ninguém mais tem. Nas imersões do ARCKHÉ, com o acompanhamento do Nei e da Tiza, você leva sua situaçêo real e sai com um sistema que já é prova prática pra mostrar em qualquer entrevista. Entre agora em eventos.ARCKHÉ.pro e transforme essa pausa forçada no seu atalho de verdade.
+Currículo atualizado, entrevista marcada, e mesmo assim silêncio. O mito é achar que só reforçar o currículo antigo resolve. A realidade é que quem constrói uma habilidade nova com IA entra numa fila diferente — a de quem tem o que ninguém mais tem. Nas imersões do ARCKHÉ, com o acompanhamento do Nei e da Tiza, você leva sua situaçêo real e sai com um sistema que já é prova prática pra mostrar em qualquer entrevista. Entre agora em eventos.ARCKHÉ AI e transforme essa pausa forçada no seu atalho de verdade.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): "Currículo pronto. E mesmo assim silêncio."
 RETENÇêO: abre com a frustraçêo de currículo atualizado sem retorno e fecha revelando que a saída nêo é reforçar o que já tinha, é construir algo novo que vira prova concreta.
 ENGAJAMENTO: "comenta há quanto tempo você está nessa procura"
-CTA (fecho): "Entra em eventos.ARCKHÉ.pro agora"
+CTA (fecho): "Entra em eventos.ARCKHÉ AI agora"
 
 ## IMAGENS
 IMAGEM 1 — "Currículo atualizado, entrevista marcada" [ATENÇêO]
@@ -46,7 +46,7 @@ headline: PROVA PRÁTICA | PRA MOSTRAR NA ENTREVISTA
 hook: Chegar com {resultado} pronto muda a conversa inteira
 A laptop screen showing a completed working project dashboard, glowing green, placed confidently on a table as if about to be presented, professional and ready composition
 
-IMAGEM 7 — "entre agora em eventos.ARCKHÉ.pro" [CTA]
+IMAGEM 7 — "entre agora em eventos.ARCKHÉ AI" [CTA]
 headline: TRANSFORME A PAUSA | NO SEU ATALHO DE VERDADE
 hook: O tempo parado vira {vantagem} a partir de hoje
 A single open laptop on a home desk at morning light, bright call-to-action glowing on the screen, a cup of coffee steaming beside it, determined fresh-start composition

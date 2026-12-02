@@ -12,7 +12,7 @@ O Google mostrou uma IA que controla o corpo inteiro de um robô: ele anda, plan
 
 Você nêo precisa abandonar sua profissêo. Precisa aprender a ampliar ela — usar IA para produzir mais rápido, decidir melhor, entregar mais.
 
-É isso que formamos no ARCKHÉ.PRO. E sua equipe pode começar de graça no ARCKHÉ AI.
+É isso que formamos no ARCKHÉ AI. E sua equipe pode começar de graça no ARCKHÉ AI.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): "TODO MUNDO ACHA QUE O PERIGO É O ROBÔ"

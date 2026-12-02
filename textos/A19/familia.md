@@ -12,7 +12,7 @@ O Google acabou de mostrar um robô que anda, planeja, usa as mêos e corrige o 
 
 A disputa dele nêo vai ser contra a máquina. Vai ser contra outros jovens que aprenderam a comandar agentes de IA antes dele. E quem prepara isso é você, agora, em casa.
 
-No ARCKHÉ.PRO, com acompanhamento do Nei e da Tiza, formamos isso. E sua família pode começar de graça no ARCKHÉ AI.
+No ARCKHÉ AI, com acompanhamento do Nei e da Tiza, formamos isso. E sua família pode começar de graça no ARCKHÉ AI.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): "O ERRO MAIS COMUM DOS PAIS HOJE"
@@ -39,5 +39,5 @@ Two teenagers side by side at a shared table, one focused intently on a laptop b
 IMAGEM 6 — "E quem prepara isso" [ENGAJAMENTO]
 A parent and teenager sitting together at a kitchen table, both looking at a laptop screen with genuine curiosity, warm evening light, candid family photography
 
-IMAGEM 7 — "No ARCKHÉ.PRO, com acompanhamento" [CTA]
+IMAGEM 7 — "No ARCKHÉ AI, com acompanhamento" [CTA]
 A parent and child walking out of their front door together into bright morning light, both carrying bags, hopeful forward-moving composition, cARCKHÉtic realism

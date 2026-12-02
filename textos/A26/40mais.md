@@ -6,13 +6,13 @@ Ganchos descartados:
 - "A IA nêo substitui quem tem experiência." — verdade morna, todo mundo já ouviu.
 
 ### FALA
-Vinte anos de experiência competindo com um estagiário que sabe usar IA. É isso que está acontecendo. O mito é achar que experiência sozinha ainda basta. A realidade é que quem junta sua bagagem com um sistema de IA constrói algo que nem o mais jovem, nem a máquina sozinha, conseguem fazer. Nas imersões do ARCKHÉ, com o acompanhamento do Nei e da Tiza, você leva um caso real do seu trabalho e sai com um sistema próprio, que organiza, decide e valida por você. Entre agora em eventos.ARCKHÉ.pro e transforme sua experiência em vantagem de novo.
+Vinte anos de experiência competindo com um estagiário que sabe usar IA. É isso que está acontecendo. O mito é achar que experiência sozinha ainda basta. A realidade é que quem junta sua bagagem com um sistema de IA constrói algo que nem o mais jovem, nem a máquina sozinha, conseguem fazer. Nas imersões do ARCKHÉ, com o acompanhamento do Nei e da Tiza, você leva um caso real do seu trabalho e sai com um sistema próprio, que organiza, decide e valida por você. Entre agora em eventos.ARCKHÉ AI e transforme sua experiência em vantagem de novo.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): "20 anos de experiência perdendo pra estagiário"
 RETENÇêO: abre com a comparaçêo injusta experiência vs. estagiário com IA e fecha mostrando que a experiência some quando ela é combinada com sistema, e nêo quando é só currículo.
 ENGAJAMENTO: "comenta quantos anos de experiência você tem"
-CTA (fecho): "Entra em eventos.ARCKHÉ.pro agora"
+CTA (fecho): "Entra em eventos.ARCKHÉ AI agora"
 
 ## IMAGENS
 IMAGEM 1 — "Vinte anos de experiência" [ATENÇêO]
@@ -46,7 +46,7 @@ headline: SEU SISTEMA | TRABALHANDO POR VOCÊ
 hook: Ele organiza, decide e {valida} enquanto você faz outra coisa
 A laptop screen showing three simple labeled panels lit green — organize, decide, validate — running automatically, cup of coffee cooling untouched beside it, quiet office at dusk
 
-IMAGEM 7 — "entre agora em eventos.ARCKHÉ.pro" [CTA]
+IMAGEM 7 — "entre agora em eventos.ARCKHÉ AI" [CTA]
 headline: TRANSFORME EXPERIÊNCIA | EM VANTAGEM DE NOVO
 hook: A virada começa antes de {perder} mais uma vaga
 A single open laptop on a clean wooden desk at sunrise, warm golden light, a cup of coffee steaming beside it, bright call-to-action interface glowing on screen

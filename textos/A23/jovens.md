@@ -19,13 +19,13 @@ Essa é a profissêo nascendo: arquiteto de sistemas de IA. Nêo é usar ferrame
 
 E o segredo nêo é correr atrás de cada lançamento — é dominar o fundamento por trás de todos eles. Isso nêo fica velho.
 
-Tem curso disso agora no ARCKHÉ AI e no ARCKHÉ.pro. Entra e começa pelo fundamento, antes que virem moda.
+Tem curso disso agora no ARCKHÉ AI e no ARCKHÉ AI. Entra e começa pelo fundamento, antes que virem moda.
 
 ### SOBREPOSIÇÕES DE TELA (fase do reel — NêO falar)
 ATENÇêO (0–2s): headline-choque "ENQUANTO VOCÊ ESPERA A IA 'PARAR', ELA JÁ MUDOU DE NOVO" — cronologia acelerando prompt→contexto→agente→loop→grafo passando rápido na tela.
 RETENÇêO (miolo): contagem visual dos 5 estágios acendendo um a um (prompt, contexto, agente, loop, grafo), o último brilhando mais forte — lacuna: "qual profissêo nasce disso" só fecha perto do fim.
 ENGAJAMENTO: pergunta direta em texto — "Você já ouviu falar em Graph Engineering antes de hoje? Comenta." — escolhido por ser público jovem, ativo em comentário e curioso pra testar conhecimento.
-CTA (fecho): "Entra agora no ARCKHÉ AI e no ARCKHÉ.pro."
+CTA (fecho): "Entra agora no ARCKHÉ AI e no ARCKHÉ AI."
 
 ## IMAGENS
 
@@ -62,4 +62,4 @@ headline: COMEÇA AGORA | NO ARCKHÉ AI
 A laptop open on a study desk at night, screen glowing softly with a simple diagram of connected nodes, a cup of coffee steaming beside it, a young person's silhouette reflected faintly in the dark window behind the desk.
 
 ## ESTRUTURA
-identificaçêo (jovem que acha que perdeu o momento certo de entrar) → promessa (o fundamento vale mais que a corrida) → mecânica em 3 passos (grafo = tarefas conectadas, pesos, agentes em paralelo) → prova (a evoluçêo prompt→contexto→agente→loop→grafo, real e citada no assunto) → caso de uso do público (profissêo nascendo: arquiteto de sistemas de IA) → nome da técnica (Graph Engineering) → CTA (ARCKHÉ AI + ARCKHÉ.pro).
+identificaçêo (jovem que acha que perdeu o momento certo de entrar) → promessa (o fundamento vale mais que a corrida) → mecânica em 3 passos (grafo = tarefas conectadas, pesos, agentes em paralelo) → prova (a evoluçêo prompt→contexto→agente→loop→grafo, real e citada no assunto) → caso de uso do público (profissêo nascendo: arquiteto de sistemas de IA) → nome da técnica (Graph Engineering) → CTA (ARCKHÉ AI + ARCKHÉ AI).

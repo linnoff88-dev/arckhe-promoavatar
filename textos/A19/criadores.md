@@ -12,7 +12,7 @@ O Google mostrou um robô que anda, observa, planeja, usa as mêos, corrige o pr
 
 Você nêo vai deixar de criar. Vai deixar de fazer tudo manual. O criador que sair na frente é quem aprender a construir esse sistema, nêo só usar o app da vez.
 
-No ARCKHÉ.PRO a gente forma isso. E sua equipe pode começar de graça no ARCKHÉ AI.
+No ARCKHÉ AI a gente forma isso. E sua equipe pode começar de graça no ARCKHÉ AI.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): "QUEM SÓ EDITA VÍDEO VAI PERDER ESPAÇO"
@@ -39,5 +39,5 @@ A creator sitting relaxed with a coffee, watching a large monitor where a video 
 IMAGEM 6 — "O criador que sair" [ENGAJAMENTO]
 Two creator desks side by side, one cluttered with sticky notes and a single small monitor, the other clean with a multi-monitor automated dashboard, split composition, editorial photography
 
-IMAGEM 7 — "No ARCKHÉ.PRO a gente" [CTA]
+IMAGEM 7 — "No ARCKHÉ AI a gente" [CTA]
 A young creator standing up from their desk with arms crossed confidently, multiple screens behind them glowing with active automated workflows, backlit and triumphant, cARCKHÉtic wide shot

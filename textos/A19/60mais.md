@@ -12,7 +12,7 @@ O Google acabou de apresentar um robô que anda, planeja e corrige o próprio er
 
 Nêo é sobre virar programador. É sobre usar sua história, sua paciência, sua experiência de vida, e transformar isso em conhecimento, em ajuda para a família, até em uma rendinha extra.
 
-No ARCKHÉ.PRO a gente forma isso do jeito simples, sem pressa. E a sua equipe pode começar de graça agora mesmo, no ARCKHÉ AI.
+No ARCKHÉ AI a gente forma isso do jeito simples, sem pressa. E a sua equipe pode começar de graça agora mesmo, no ARCKHÉ AI.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): "'DEPOIS DOS 60 É TARDE PRA APRENDER' — MENTIRA"
@@ -36,7 +36,7 @@ An open handwritten recipe notebook next to a tablet displaying the same recipe 
 IMAGEM 5 — "usar sua história, sua"
 An elderly man showing his tablet screen to his teenage grandson at a dinner table, both smiling, warm domestic lighting, candid family photography style
 
-IMAGEM 6 — "No ARCKHÉ.PRO a gente" [ENGAJAMENTO]
+IMAGEM 6 — "No ARCKHÉ AI a gente" [ENGAJAMENTO]
 A cozy living room armchair with a tablet resting on its arm, soft reading lamp light, a cup of tea beside it, inviting and unhurried atmosphere, lifestyle photography
 
 IMAGEM 7 — "E a sua equipe" [CTA]

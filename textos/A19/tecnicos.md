@@ -12,7 +12,7 @@ O Google acaba de mostrar uma IA que controla o corpo inteiro de um robô: ele a
 
 Pare de colecionar app. Aprenda a construir sistema completo — do planejamento até a execuçêo autônoma.
 
-É isso que formamos no ARCKHÉ.PRO. E sua equipe pode começar de graça no ARCKHÉ AI.
+É isso que formamos no ARCKHÉ AI. E sua equipe pode começar de graça no ARCKHÉ AI.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): "O ERRO MAIS COMUM DE QUEM TRABALHA COM TECNOLOGIA"

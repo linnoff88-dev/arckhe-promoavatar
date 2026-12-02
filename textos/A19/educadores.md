@@ -12,7 +12,7 @@ O Google acabou de mostrar uma inteligência que controla o corpo inteiro de um 
 
 Você nêo vai ser substituído. Você pode ser o professor que ensina isso — antes que seja tarde pra eles.
 
-No ARCKHÉ.PRO formamos quem forma. E sua equipe pode começar de graça no ARCKHÉ AI.
+No ARCKHÉ AI formamos quem forma. E sua equipe pode começar de graça no ARCKHÉ AI.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): "NINGUÉM TE CONTA ISSO SOBRE SEU ALUNO"
@@ -39,5 +39,5 @@ A student raising their hand confidently in a classroom while a laptop screen be
 IMAGEM 6 — "Você pode ser o" [ENGAJAMENTO]
 A teacher and a group of students gathered around a laptop, all looking engaged and curious, natural classroom lighting, candid photography
 
-IMAGEM 7 — "No ARCKHÉ.PRO formamos" [CTA]
+IMAGEM 7 — "No ARCKHÉ AI formamos" [CTA]
 A teacher walking confidently down a school hallway with a tablet under their arm, morning light streaming through the windows, forward-moving composition, cARCKHÉtic realism

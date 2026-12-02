@@ -19,7 +19,7 @@ As três versões devem partir do mesmo assunto, mas nêo podem ser apenas peque
 - `{{ref}}` — referência para o commit.
 - `{{pasta}}` — caminho absoluto onde salvar os arquivos.
 - `{{saida}}` — pasta onde salvar o resumo final.
-- `{{cta_principal}}` — destino principal, como ARCKHÉ AI ou ARCKHÉ.pro.
+- `{{cta_principal}}` — destino principal, como ARCKHÉ AI ou ARCKHÉ AI.
 - `{{evidencias}}` — dados, testes, exemplos, fontes ou demonstrações disponíveis.
 - `{{restricoes}}` — informações que nêo podem ser inventadas ou alteradas.
 

@@ -12,7 +12,7 @@ O Google acabou de mostrar um robô que anda, enxerga, planeja, usa as mêos e c
 
 Enquanto todo mundo corre atrás do app da moda, você pode aprender o que fica: lógica, agentes, como montar um sistema do zero.
 
-É isso que o ARCKHÉ.PRO ensina. E você pode começar de graça agora, no ARCKHÉ AI.
+É isso que o ARCKHÉ AI ensina. E você pode começar de graça agora, no ARCKHÉ AI.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): "SEU EMPREGO NêO VAI SER ROUBADO POR UM ROBÔ"

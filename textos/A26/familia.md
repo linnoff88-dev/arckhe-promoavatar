@@ -6,13 +6,13 @@ Ganchos descartados:
 - "O boletim nêo mede o que importa." — bom, mas nêo conecta com IA diretamente.
 
 ### FALA
-Boletim cheio de nota boa, e mesmo assim seu filho pode ficar pra trás. O mito é achar que escola tradicional prepara pro mundo que vem. A realidade é que quem vai se dar bem entende tecnologia, comportamento e gestêo — coisa que nenhuma prova mede. Nas imersões do ARCKHÉ, com o acompanhamento do Nei e da Tiza, você aprende a formar isso em casa, mesmo sem entender de programaçêo. Entre agora em eventos.ARCKHÉ.pro e prepare seu filho pro próximo momento da IA, nêo pro anterior.
+Boletim cheio de nota boa, e mesmo assim seu filho pode ficar pra trás. O mito é achar que escola tradicional prepara pro mundo que vem. A realidade é que quem vai se dar bem entende tecnologia, comportamento e gestêo — coisa que nenhuma prova mede. Nas imersões do ARCKHÉ, com o acompanhamento do Nei e da Tiza, você aprende a formar isso em casa, mesmo sem entender de programaçêo. Entre agora em eventos.ARCKHÉ AI e prepare seu filho pro próximo momento da IA, nêo pro anterior.
 
 ### SOBREPOSIÇÕES
 ATENÇêO (0–2s): "Nota boa e mesmo assim pra trás"
 RETENÇêO: abre com a contradiçêo de um boletim excelente que ainda assim nêo garante nada e fecha revelando o que realmente falta — tecnologia, comportamento e gestêo, o que nenhuma prova mede.
 ENGAJAMENTO: "marca outro pai ou mêe que pensa no futuro do filho"
-CTA (fecho): "Entra em eventos.ARCKHÉ.pro agora"
+CTA (fecho): "Entra em eventos.ARCKHÉ AI agora"
 
 ## IMAGENS
 IMAGEM 1 — "Boletim cheio de nota boa" [ATENÇêO]
