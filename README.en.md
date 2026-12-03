@@ -408,9 +408,9 @@ These are two different files, and confusing them is common:
 | **how it’s written** (tone, rules, hooks, images) | `prompts/fase1-texto.md` |
 | **an audience’s problem/angle** | `flow.json` → `alvos.<publico>.gatilho` |
 | **which channel it goes to** | `flow.json` → `alvos.<publico>.canal` |
-| **the output file format** (SPOKEN LINES / OVERLAYS / IMAGES / STRUCTURE) | the `ARCKHÉclub-textos` skill |
+| **the output file format** (SPOKEN LINES / OVERLAYS / IMAGES / STRUCTURE) | the `ARCKHÉ AI-textos` skill |
 
-`prompts/fase1-texto.md` tells the agent to use the `ARCKHÉclub-textos` skill
+`prompts/fase1-texto.md` tells the agent to use the `ARCKHÉ AI-textos` skill
 (line 1), but **overrides** its formula: “WRITING RULES (take precedence over
 the skill’s default formula).” In other words, the skill provides the structure;
 the flow prompt provides the rules.
@@ -450,7 +450,7 @@ Five variables are injected by the bot and **must not be removed**: `{{input}}`
 (the topic), `{{publicos}}` (the flow’s actual targets), `{{pasta}}` (where to
 save the file, absolute path), `{{ref}}`, and `{{saida}}`.
 
-How it works with the skill: `ARCKHÉclub-textos` provides the file **structure**
+How it works with the skill: `ARCKHÉ AI-textos` provides the file **structure**
 (SPOKEN LINES / OVERLAYS / IMAGES / STRUCTURE); this prompt provides the
 **rules** and overrides the skill where they disagree. Changed the file
 structure? Do that in the skill, and it applies to everyone—not only promoavatar.

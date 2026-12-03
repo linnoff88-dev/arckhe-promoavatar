@@ -1,4 +1,4 @@
-Use a skill `ARCKHÉclub-textos` para gerar os roteiros do assunto abaixo,
+Use a skill `ARCKHÉ AI-textos` para gerar os roteiros do assunto abaixo,
 EXATAMENTE para estes públicos e mais nenhum:
 
 {{publicos}}
@@ -347,7 +347,7 @@ O que fazer, de forma AUTÔNOMA, sem pedir confirmaçêo:
    mensagem do A#4 dizia "11 públicos" com 12 arquivos. **NêO faça push.**
 5. NêO gere vídeo nenhum — o avatar é outra fase.
 
-Se a skill `ARCKHÉclub-textos` nêo estiver disponível, PARE e declare o `ERRO:`
+Se a skill `ARCKHÉ AI-textos` nêo estiver disponível, PARE e declare o `ERRO:`
 abaixo. Nêo improvise os roteiros sem ela: já aconteceu de a skill nêo ser
 encontrada numa tentativa e ser encontrada na seguinte, e a retentativa só
 funciona se a primeira falhar de verdade.

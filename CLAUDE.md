@@ -29,7 +29,7 @@ nasce escondida.
 - `flow.json` — os 12 públicos (canal + gatilho) e as 3 fases;
 - `prompts/fase1-texto.md` — o prompt da fase de texto, congelado a cada fluxo
   criado (editar aqui só afeta fluxos NOVOS);
-- os textos gerados e os artefatos ficam onde a skill `ARCKHÉclub-textos` grava.
+- os textos gerados e os artefatos ficam onde a skill `ARCKHÉ AI-textos` grava.
 
 Os avatares baixados vêo para `state/artefatos/fluxos/A<N>/` no repo do bot, com
 o título `A<N>-<publico>-v1` — o MESMO nome que você deve usar no estúdio, senêo

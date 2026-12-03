@@ -400,9 +400,9 @@ São dois arquivos diferentes, e a confusão entre eles é comum:
 | **como se escreve** (tom, regras, ganchos, imagens) | `prompts/fase1-texto.md` |
 | **a dor / o ângulo de um público** | `flow.json` → `alvos.<publico>.gatilho` |
 | **para qual canal vai** | `flow.json` → `alvos.<publico>.canal` |
-| **o formato do arquivo de saída** (FALA / SOBREPOSIÇÕES / IMAGENS / ESTRUTURA) | a skill `arckheclub-textos` |
+| **o formato do arquivo de saída** (FALA / SOBREPOSIÇÕES / IMAGENS / ESTRUTURA) | a skill `ARCKHÉ AI-textos` |
 
-O `prompts/fase1-texto.md` manda usar a skill `arckheclub-textos` (linha 1), mas
+O `prompts/fase1-texto.md` manda usar a skill `ARCKHÉ AI-textos` (linha 1), mas
 **sobrescreve** a fórmula dela: "REGRAS DE ESCRITA (valem acima da fórmula
 padrão da skill)". Ou seja, a skill dá a estrutura; o prompt do fluxo dá as
 regras.
@@ -441,7 +441,7 @@ Cinco variáveis são injetadas pelo bot e **não devem sumir**: `{{input}}` (o
 assunto), `{{publicos}}` (os alvos reais do fluxo), `{{pasta}}` (onde gravar,
 absoluto), `{{ref}}` e `{{saida}}`.
 
-Regra de convivência com a skill: `arckheclub-textos` dá a **estrutura** do
+Regra de convivência com a skill: `ARCKHÉ AI-textos` dá a **estrutura** do
 arquivo (FALA / SOBREPOSIÇÕES / IMAGENS / ESTRUTURA); este prompt dá as
 **regras**, e sobrescreve a skill onde discordarem. Mudou a estrutura do arquivo?
 É na skill, e vale para todo mundo — não só para o promoavatar.

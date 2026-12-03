@@ -12,7 +12,7 @@ fase reel deixou de escrever HTML à mêo.
 |---|---|---|---|---|---|---|---|
 | 0 | comando no chat | gateway | — | **código** | parser de verbo e campos | 0 | ms |
 | 1 | criaçêo do fluxo | gateway | — | **código** | lê e CONGELA o `flow.json` | 0 | ms |
-| 2 | fase `texto` | agente | `texto` (2) | **LLM** | Claude sonnet/low + skill `ARCKHÉclub-textos` | **16.525** | **2min45** |
+| 2 | fase `texto` | agente | `texto` (2) | **LLM** | Claude sonnet/low + skill `ARCKHÉ AI-textos` | **16.525** | **2min45** |
 | 3 | ⏸️ portêo | **pessoa** | — | **humano + IA externa** | HeyGen (avatar) | 0 | você |
 | 3b | fase `navega-avatar` | agente | `navegador` | **LLM** | Claude no navegador, clona `TEMPLATE-AVATAR` | **17.800** | **5min48** |
 | 4 | fase `baixar` | worker | `io` (10) | **sem IA** | API do HeyGen, casa por título exato | 0 | **~61 min de FILA** |

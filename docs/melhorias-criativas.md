@@ -18,7 +18,7 @@ tropeçam no gancho por acidente e outras nêo:
 - `mulheres` (A#4): "Você já pensou em ter seu próprio sistema de IA
   trabalhando por você?" — pergunta, mas morna
 
-Onde mexer: na skill `ARCKHÉclub-textos`, ou no `prompts/fase1-texto.md` como
+Onde mexer: na skill `ARCKHÉ AI-textos`, ou no `prompts/fase1-texto.md` como
 requisito explícito de estrutura — hoje a seçêo ESTRUTURA descreve a fórmula
 (identificaçêo → promessa → mecânica → prova → CTA) e o gancho nêo aparece como
 item obrigatório e separado.

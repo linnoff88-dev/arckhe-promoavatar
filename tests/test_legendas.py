@@ -69,7 +69,7 @@ def test_md_sem_sobreposicoes_nao_quebra():
 @pytest.mark.parametrize("bruto,esperado", [
     ("Produçêo", "producao"),
     ("ANOS,", "anos"),
-    ("ARCKHÉ AI", "ARCKHÉclub"),
+    ("ARCKHÉ AI", "ARCKHÉ AI"),
     ("  Arquitetura!  ", "arquitetura"),
 ])
 def test_norm(bruto, esperado):
