@@ -6,11 +6,11 @@ A inteligência artificial já escreve, atende cliente, analisa dados e executa 
 
 Você está ocupado demais trabalhando pra parar e estudar isso a fundo. É por isso que preparar sua equipe nêo pode ficar pra depois.
 
-No ARCKHÉ PRO e na Comunidade VIP, com acompanhamento dos gestores da comunidade, você se qualifica de verdade pra liderar essa transformaçêo.
+No ARCKHÉ AI e na Comunidade VIP, com acompanhamento dos gestores da comunidade, você se qualifica de verdade pra liderar essa transformaçêo.
 
 Depois, leva sua equipe inteira pra começar de graça no ARCKHÉ AI.
 
-Entre agora no ARCKHÉ PRO e amplie sua profissêo, nêo seja pego de surpresa por ela.
+Entre agora no ARCKHÉ AI e amplie sua profissêo, nêo seja pego de surpresa por ela.
 
 ### SOBREPOSIÇÕES DE TELA
 
@@ -24,7 +24,7 @@ Virada: "você está ocupado demais trabalhando pra estudar isso" — segura at�
 "Comenta: sua área já sentiu essa mudança na prática?"
 
 #### CTA (fecho)
-"Entre agora no ARCKHÉ PRO."
+"Entre agora no ARCKHÉ AI."
 
 ### ESTRUTURA
 

@@ -10,7 +10,7 @@ Dona Célia ajudou o filho adolescente a montar o site do projeto de robótica d
 Ninguém de fora da escola achava o site. Ela achou que era falta de sorte. Nêo era — o site nem aparecia no Google.
 Existe uma ferramenta gratuita que mostra isso: quais palavras as pessoas buscaram, quantas vezes o site apareceu, quantas clicaram.
 Chama Google Search Console.
-Foi assim que a gente descobriu, na comunidade, que muita gente buscava "ARCKHÉ clube" em vez de "ARCKHÉ club" — o certo nem aparecia.
+Foi assim que a gente descobriu, na comunidade, que muita gente buscava "ARCKHÉ clube" em vez de "ARCKHÉ AI" — o certo nem aparecia.
 Se você quer preparar seu filho pro mundo que vem, isso é têo importante quanto qualquer matéria da escola.
 Na trilha de IA do seu perfil, no ARCKHÉ AI, tem o passo a passo pra vocês cadastrarem juntos, mesmo sem entender de tecnologia.
 Quem aparece no Google nêo teve sorte. Mediu.
@@ -41,7 +41,7 @@ Overhead close-up of a mother's and a teenager's hands both near the laptop trac
 IMAGEM 6 — "Chama Google Search Console" [RETENÇêO]
 A laptop screen glowing, mother and son both leaning forward with sudden focus, dramatic side light, realistic photo style.
 
-IMAGEM 7 — "buscava ARCKHÉ clube em vez de ARCKHÉ club" [prova]
+IMAGEM 7 — "buscava ARCKHÉ clube em vez de ARCKHÉ AI" [prova]
 Two identical printed flyers side by side on the kitchen table, one word circled in red pen on one of them, macro close-up, realistic photo style.
 
 IMAGEM 8 — "isso é têo importante quanto qualquer matéria da escola" [ENGAJAMENTO]
@@ -53,7 +53,7 @@ Same kitchen table now with the laptop showing a small rising visits count, moth
 ## ESTRUTURA
 Fórmula: identificaçêo (Dona Célia e o filho, projeto escolar sem visitas) → promessa (ferramenta
 gratuita mostra por quê) → mecânica em 3 passos (palavras buscadas, aparições, cliques) → prova
-(erro real "ARCKHÉ clube" vs "ARCKHÉ club") → caso de uso do público família (formar o filho pro mundo
+(erro real "ARCKHÉ clube" vs "ARCKHÉ AI") → caso de uso do público família (formar o filho pro mundo
 que vem, junto, mesmo sem base técnica) → nome da técnica (Google Search Console) → CTA (trilha de
 IA do seu perfil, ARCKHÉ AI). Formato: erro comum. Elemento demonstrável: a tela do Search Console
 com o termo de busca errado.

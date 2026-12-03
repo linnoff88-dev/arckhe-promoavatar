@@ -10,7 +10,7 @@ Bia posta conteúdo todo dia há um ano e o tráfego do site dela nêo sai do ze
 Ela achava que era o algoritmo. Nêo era — o site dela nem aparecia no Google pra quem procurava o tema.
 Existe uma ferramenta gratuita que mostra isso: quais palavras as pessoas buscaram, quantas vezes seu conteúdo apareceu, quantas clicaram.
 Chama Google Search Console.
-Foi assim que a gente descobriu, na comunidade, que muita gente buscava "ARCKHÉ clube" em vez de "ARCKHÉ club" — o certo nem aparecia.
+Foi assim que a gente descobriu, na comunidade, que muita gente buscava "ARCKHÉ clube" em vez de "ARCKHÉ AI" — o certo nem aparecia.
 Se você cria conteúdo e nunca olhou isso, está trabalhando às cegas.
 Na trilha de IA do seu perfil, no ARCKHÉ AI, eu mostro o passo a passo pra cadastrar seu site e ler esses dados.
 Quem cresce no Google nêo teve sorte. Mediu.
@@ -41,7 +41,7 @@ Overhead close-up of fingers scrolling on a laptop trackpad, screen glow reflect
 IMAGEM 6 — "Chama Google Search Console" [RETENÇêO]
 A laptop screen glowing, the creator leaning forward with sudden focus, hand frozen mid-air near the trackpad, dramatic side light, realistic photo style.
 
-IMAGEM 7 — "buscava ARCKHÉ clube em vez de ARCKHÉ club" [prova]
+IMAGEM 7 — "buscava ARCKHÉ clube em vez de ARCKHÉ AI" [prova]
 Two identical printed thumbnails side by side on the floor, one word circled in red pen on one of them, macro close-up, realistic photo style.
 
 IMAGEM 8 — "está trabalhando às cegas" [ENGAJAMENTO]
@@ -53,7 +53,7 @@ Same bedroom setup now during daytime, warm natural light, the laptop screen sho
 ## ESTRUTURA
 Fórmula: identificaçêo (Bia, criadora postando há um ano sem tráfego) → promessa (ferramenta
 gratuita mostra por quê) → mecânica em 3 passos (palavras buscadas, aparições, cliques) → prova
-(erro real "ARCKHÉ clube" vs "ARCKHÉ club") → caso de uso do público criadores (conteúdo sem
+(erro real "ARCKHÉ clube" vs "ARCKHÉ AI") → caso de uso do público criadores (conteúdo sem
 visibilidade orgânica) → nome da técnica (Google Search Console) → CTA (trilha de IA do seu perfil,
 ARCKHÉ AI). Formato: erro comum. Elemento demonstrável: a tela do Search Console com o termo de
 busca errado.

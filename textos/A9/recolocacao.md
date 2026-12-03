@@ -6,11 +6,11 @@ A pior ameaça nêo é um humanoide ocupar uma vaga. É voltar pro mercado sem e
 
 Isso nêo é só ameaça — é atalho. Quem entende essa transformaçêo primeiro vira a pessoa que as empresas procuram pra liderar essa virada.
 
-No ARCKHÉ PRO e na Comunidade VIP, com acompanhamento dos gestores da comunidade, você se prepara de verdade pra ocupar esse lugar.
+No ARCKHÉ AI e na Comunidade VIP, com acompanhamento dos gestores da comunidade, você se prepara de verdade pra ocupar esse lugar.
 
 E dá pra recomeçar de graça, com a trilha do ARCKHÉ AI.
 
-Entre agora no ARCKHÉ PRO. Seu recomeço pode ser mais rápido do que você imagina.
+Entre agora no ARCKHÉ AI. Seu recomeço pode ser mais rápido do que você imagina.
 
 ### SOBREPOSIÇÕES DE TELA
 
@@ -24,7 +24,7 @@ Virada: "isso nêo é só ameaça — é atalho." Segura até mostrar quem vira 
 "Comenta: você já pensou em mudar de área com IA?"
 
 #### CTA (fecho)
-"Entre agora no ARCKHÉ PRO."
+"Entre agora no ARCKHÉ AI."
 
 ### ESTRUTURA
 

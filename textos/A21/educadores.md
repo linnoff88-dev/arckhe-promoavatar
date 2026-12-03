@@ -10,7 +10,7 @@ A professora Cida montou um curso online sobre o assunto que ela mais domina.
 Poucas pessoas se inscreviam. Ela achava que o tema nêo interessava. Nêo era isso — o curso dela nem aparecia no Google pra quem procurava.
 Existe uma ferramenta gratuita que mostra isso: quais palavras as pessoas buscaram, quantas vezes seu curso apareceu, quantas clicaram.
 Chama Google Search Console.
-Foi assim que a gente descobriu, na comunidade, que muita gente buscava "ARCKHÉ clube" em vez de "ARCKHÉ club" — o certo nem aparecia pra eles.
+Foi assim que a gente descobriu, na comunidade, que muita gente buscava "ARCKHÉ clube" em vez de "ARCKHÉ AI" — o certo nem aparecia pra eles.
 Você pode ser o melhor professor do assunto e ainda assim ser invisível.
 Na trilha de IA do seu perfil, no ARCKHÉ AI, eu mostro o passo a passo pra cadastrar seu curso e entender esses números.
 Quem cresce no Google nêo teve sorte. Mediu.
@@ -41,7 +41,7 @@ Overhead close-up of fingers on a laptop trackpad, screen glow reflecting on the
 IMAGEM 6 — "Chama Google Search Console" [RETENÇêO]
 A laptop screen glowing, the teacher leaning forward with sudden focus, hand frozen mid-air near the trackpad, dramatic side light, realistic photo style.
 
-IMAGEM 7 — "buscava ARCKHÉ clube em vez de ARCKHÉ club" [prova]
+IMAGEM 7 — "buscava ARCKHÉ clube em vez de ARCKHÉ AI" [prova]
 Two identical printed course flyers side by side on the desk, one word circled in red pen on one of them, macro close-up, realistic photo style.
 
 IMAGEM 8 — "pode ser o melhor professor e ainda ser invisível" [ENGAJAMENTO]
@@ -53,7 +53,7 @@ Same home desk now during daytime, warm natural light, the course dashboard on s
 ## ESTRUTURA
 Fórmula: identificaçêo (professora Cida, curso online sem inscrições) → promessa (ferramenta
 gratuita mostra por quê) → mecânica em 3 passos (palavras buscadas, aparições, cliques) → prova
-(erro real "ARCKHÉ clube" vs "ARCKHÉ club") → caso de uso do público educadores (domínio do conteúdo
+(erro real "ARCKHÉ clube" vs "ARCKHÉ AI") → caso de uso do público educadores (domínio do conteúdo
 nêo garante visibilidade) → nome da técnica (Google Search Console) → CTA (trilha de IA do seu
 perfil, ARCKHÉ AI). Formato: erro comum. Elemento demonstrável: a tela do Search Console com o
 termo de busca errado.

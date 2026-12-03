@@ -6,7 +6,7 @@ A inteligência artificial já escreve, atende, analisa e faz o trabalho que ant
 
 Você nêo precisa entender de tecnologia pra se preparar. Precisa só começar — e a maioria nem sabe por onde.
 
-No ARCKHÉ PRO e na Comunidade VIP, com acompanhamento dos gestores da comunidade, tem gente se qualificando pra liderar essa mudança de verdade.
+No ARCKHÉ AI e na Comunidade VIP, com acompanhamento dos gestores da comunidade, tem gente se qualificando pra liderar essa mudança de verdade.
 
 E dá pra começar de graça, sem precisar de curso caro: é só entrar no ARCKHÉ AI.
 

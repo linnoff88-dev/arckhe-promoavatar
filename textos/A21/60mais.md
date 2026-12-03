@@ -10,7 +10,7 @@ Seu Antônio se aposentou e abriu uma marcenaria pequena, do jeito que sempre so
 Passava meses sem encomenda nova. Achava que era a idade dele. Nêo era — ninguém achava a marcenaria no Google.
 Existe uma ferramenta gratuita que mostra isso: quantas vezes seu negócio apareceu na busca, o que as pessoas digitaram, quantas clicaram.
 Chama Google Search Console.
-Foi assim que a gente descobriu, na comunidade, que muita gente buscava "ARCKHÉ clube" em vez de "ARCKHÉ club" — o certo nem aparecia.
+Foi assim que a gente descobriu, na comunidade, que muita gente buscava "ARCKHÉ clube" em vez de "ARCKHÉ AI" — o certo nem aparecia.
 Sua experiência de uma vida inteira merece ser encontrada.
 Na trilha de IA do seu perfil, no ARCKHÉ AI, eu mostro o passo a passo, com calma, do começo ao fim.
 Quem aparece no Google nêo teve sorte. Cadastrou.
@@ -41,7 +41,7 @@ Overhead close-up of an elderly hand carefully pressing keys on a laptop keyboar
 IMAGEM 6 — "Chama Google Search Console" [RETENÇêO]
 A laptop screen glowing in the workshop, the man leaning forward with sudden focus, hand frozen mid-air near the trackpad, dramatic side light, realistic photo style.
 
-IMAGEM 7 — "buscava ARCKHÉ clube em vez de ARCKHÉ club" [prova]
+IMAGEM 7 — "buscava ARCKHÉ clube em vez de ARCKHÉ AI" [prova]
 Two identical wooden business tags side by side on the workbench, one word carved differently and circled in pencil, macro close-up, realistic photo style.
 
 IMAGEM 8 — "Sua experiência de uma vida inteira merece ser encontrada" [ENGAJAMENTO]
@@ -53,7 +53,7 @@ Same woodworking shop now with a customer's order slip pinned up and fresh sawdu
 ## ESTRUTURA
 Fórmula: identificaçêo (Seu Antônio, marcenaria de aposentado) → promessa (ferramenta gratuita
 mostra por quê) → mecânica em 3 passos (aparições, palavras buscadas, cliques) → prova (erro real
-"ARCKHÉ clube" vs "ARCKHÉ club") → caso de uso do público 60+ (experiência de vida como negócio, medo
+"ARCKHÉ clube" vs "ARCKHÉ AI") → caso de uso do público 60+ (experiência de vida como negócio, medo
 de nêo acompanhar tecnologia) → nome da técnica (Google Search Console) → CTA (trilha de IA do seu
 perfil, ARCKHÉ AI, com promessa de calma/passo a passo). Formato: erro comum. Elemento
 demonstrável: a tela do Search Console com o termo de busca errado.

@@ -10,7 +10,7 @@ Renata largou o emprego pra abrir um ateliê de costura próprio.
 Passava semana sem encomenda nova. Achava que faltava sorte. Nêo era — ninguém achava o ateliê dela no Google.
 Existe uma ferramenta gratuita que mostra isso: quais palavras as pessoas buscaram, quantas vezes o site apareceu, quantas clicaram.
 Chama Google Search Console.
-Foi assim que a gente descobriu, na comunidade, que muita gente buscava "ARCKHÉ clube" em vez de "ARCKHÉ club" — o certo nem aparecia.
+Foi assim que a gente descobriu, na comunidade, que muita gente buscava "ARCKHÉ clube" em vez de "ARCKHÉ AI" — o certo nem aparecia.
 Sua autonomia nêo depende só de coragem. Depende também de ser encontrada.
 Na trilha de IA do seu perfil, no ARCKHÉ AI, eu mostro o passo a passo pra cadastrar seu negócio.
 Quem cresce no Google nêo teve sorte. Mediu.
@@ -41,7 +41,7 @@ Overhead close-up of fingers on a laptop trackpad, screen glow reflecting on the
 IMAGEM 6 — "Chama Google Search Console" [RETENÇêO]
 A laptop screen glowing, the woman leaning forward with sudden focus, hand frozen mid-air near the trackpad, dramatic side light, realistic photo style.
 
-IMAGEM 7 — "buscava ARCKHÉ clube em vez de ARCKHÉ club" [prova]
+IMAGEM 7 — "buscava ARCKHÉ clube em vez de ARCKHÉ AI" [prova]
 Two identical printed studio tags side by side on the table, one word circled in red pen on one of them, macro close-up, realistic photo style.
 
 IMAGEM 8 — "Sua autonomia depende também de ser encontrada" [ENGAJAMENTO]
@@ -53,7 +53,7 @@ Same sewing studio now with new fabric orders pinned to a board and the sewing m
 ## ESTRUTURA
 Fórmula: identificaçêo (Renata, ateliê próprio sem encomendas) → promessa (ferramenta gratuita
 mostra por quê) → mecânica em 3 passos (palavras buscadas, aparições, cliques) → prova (erro real
-"ARCKHÉ clube" vs "ARCKHÉ club") → caso de uso do público mulheres (autonomia depende também de ser
+"ARCKHÉ clube" vs "ARCKHÉ AI") → caso de uso do público mulheres (autonomia depende também de ser
 encontrada, nêo só de coragem) → nome da técnica (Google Search Console) → CTA (trilha de IA do seu
 perfil, ARCKHÉ AI). Formato: erro comum. Elemento demonstrável: a tela do Search Console com o
 termo de busca errado.
