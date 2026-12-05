@@ -22,7 +22,7 @@ CTA (fecho): "ENTRE GRÁTIS NO ARCKHÉ AI"
 
 ## IMAGENS
 IMAGEM 1 — "Deixa eu te mostrar" [ATENÇêO/capa]
-A woman in her 30s standing confidently in her kitchen at night, laptop open on the counter showing a simple glowing diagram, a humanoid robot faintly visible through the window walking down the street outside, warm domestic lighting, cARCKHÉtic realism, she looks curious not afraid
+A woman in her 30s standing confidently in her kitchen at night, laptop open on the counter showing a simple glowing diagram, a humanoid robot faintly visible through the window walking down the street outside, warm domestic lighting, cinematic realism, she looks curious not afraid
 
 IMAGEM 2 — "Primeiro: o Google criou"
 A matte white humanoid robot standing in a bright lab, one arm reaching for a tool, clean technical lighting, photojournalistic
@@ -40,4 +40,4 @@ IMAGEM 6 — "Nêo precisa virar programadora" [ENGAJAMENTO]
 A woman presenting a simple diagram on a laptop screen to a small group of colleagues around a table, engaged expressions, warm office lighting, documentary style
 
 IMAGEM 7 — "No ARCKHÉ AI, com apoio" [CTA]
-A woman standing at an open window in bright morning light, laptop closed under her arm, confident posture, forward-moving composition, cARCKHÉtic realism
+A woman standing at an open window in bright morning light, laptop closed under her arm, confident posture, forward-moving composition, cinematic realism

@@ -17,14 +17,14 @@ Existe uma camada de orquestraçêo que decide a rota certa pra cada tarefa, ada
 
 Você para de pagar retrabalho e começa a entregar aprovado de primeira — com o controle e a marca continuando seus.
 
-Entre no ARCKHÉ AI e comece pela trilha de imagens e cARCKHÉ com IA.
+Entre no ARCKHÉ AI e comece pela trilha de imagens e cinema com IA.
 
 ### SOBREPOSIÇÕES
 
 ATENÇêO (0–2s): "O erro que todo criador comete com IA"
 RETENÇêO (miolo): contador visual subindo — "3ª tentativa", "5ª tentativa" — até travar na versêo aprovada
 ENGAJAMENTO: "Quantas gerações você jogou fora esse mês? Responde nos comentários."
-CTA (fecho): "Entra no ARCKHÉ AI. Sua trilha de imagens e cARCKHÉ com IA está lá."
+CTA (fecho): "Entra no ARCKHÉ AI. Sua trilha de imagens e cinema com IA está lá."
 
 ## IMAGENS
 

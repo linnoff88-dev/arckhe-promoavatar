@@ -61,7 +61,7 @@ A meeting room mid-discussion with people standing around a table covered in dia
 IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: DISCUTIR É DE GRAÇA | ESTAR PRONTO NêO É
 hook: Ninguém pergunta sua opiniêo sobre a mudança se {você nêo está nela}
-A professional walking into an office early with a laptop bag while the floor is still empty, morning light, cARCKHÉtic still
+A professional walking into an office early with a laptop bag while the floor is still empty, morning light, cinematic still
 
 ### ESTRUTURA
 Dor (acompanhar o debate da AGI sem mudar a prática) → possibilidade (colocar a IA existente dentro do ofício) → demonstraçêo (nem quem constrói sabe a data) → nome da coisa (estar na mesa do redesenho) → CTA gratuito (trilha de IA do seu perfil no ARCKHÉ AI) → frase-regra final.

@@ -19,7 +19,7 @@ IMAGEM 1 — "Marcos vira as costas pro" [ATENÇêO]
 arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785920313-ARCKHÉagenteshubv.jpg
 headline: A profissêo dele nêo morreu | mas a segunda-feira dele sim
 hook: quando o {sistema} faz o que você fazia sozinho toda semana
-A professional in business-casual clothes stands in a dim office at dawn, back turned to a glowing computer screen behind him, one hand loosening his tie, stacks of printed spreadsheets piled on the desk casting long shadows, warm amber desk lamp light contrasting cold blue monitor glow, cARCKHÉtic wide shot, shallow depth of field, moody realistic photography
+A professional in business-casual clothes stands in a dim office at dawn, back turned to a glowing computer screen behind him, one hand loosening his tie, stacks of printed spreadsheets piled on the desk casting long shadows, warm amber desk lamp light contrasting cold blue monitor glow, cinematic wide shot, shallow depth of field, moody realistic photography
 
 IMAGEM 2 — "Duas horas copiando dado de"
 headline: A mesma tarefa | toda segunda, de novo
@@ -34,7 +34,7 @@ A cracked ceramic mask sitting on an office desk next to a laptop, sunlight brea
 IMAGEM 4 — "A realidade é outra: quem"
 headline: Amplia a profissêo | nêo some dentro dela
 hook: a diferença mora em quem decide o {próximo passo}
-A confident professional silhouette standing taller in front of a large window with city view at sunrise, warm golden light surrounding the figure, sense of growth and clarity, cARCKHÉtic realistic photography, wide shot
+A confident professional silhouette standing taller in front of a large window with city view at sunrise, warm golden light surrounding the figure, sense of growth and clarity, cinematic realistic photography, wide shot
 
 IMAGEM 5 — "Nêo é usar o ChatGPT"
 headline: Nêo é testar apps | é ter um sistema rodando

@@ -45,7 +45,7 @@ A van being loaded with a full stack of doors, a rolled blueprint on the passeng
 IMAGEM 6 — "Isso tem nome: construtor de máquina"
 headline: ISSO TEM | NOME
 hook: Construtor de {máquina de captaçêo} com IA
-A young person sitting on the tailgate of a work van with a laptop on their knees, doors stacked behind, golden hour, cARCKHÉtic portrait, no screen content
+A young person sitting on the tailgate of a work van with a laptop on their knees, doors stacked behind, golden hour, cinematic portrait, no screen content
 
 IMAGEM 7 — "todo comércio da sua cidade precisa" [ENGAJAMENTO]
 headline: TODO COMÉRCIO | DA SUA CIDADE
@@ -55,7 +55,7 @@ A street of small shopfronts at dusk, lights on inside, sidewalk empty, wide doc
 IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: COMECE POR | AGENTES
 hook: A profissêo que nenhuma faculdade forma {já está pagando}
-A bedroom desk at night with an open laptop, a bus pass and house keys tossed beside it, warm lamp light, cARCKHÉtic still, no screen content
+A bedroom desk at night with an open laptop, a bus pass and house keys tossed beside it, warm lamp light, cinematic still, no screen content
 
 ### ESTRUTURA
 Dor (sem experiência, ninguém contrata) → possibilidade (resolver um problema caro vale mais que currículo) → demonstraçêo (a loja de portas que passou a devolver ao anúncio quem comprou) → nome da profissêo (construtor de máquina de captaçêo com IA) → CTA gratuito (trilha Agentes: o Novo Office no ARCKHÉ AI) → frase-regra final.

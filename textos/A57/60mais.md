@@ -51,7 +51,7 @@ A service van parked in front of a house with a single specific spare part in ha
 IMAGEM 7 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: VOCÊ NêO SE | APOSENTOU DISSO
 hook: O ofício continua trabalhando {mesmo quando você descansa}
-An empty hammock in a quiet backyard at golden hour with a phone gently lighting up on the side table, cARCKHÉtic still, no readable screen
+An empty hammock in a quiet backyard at golden hour with a phone gently lighting up on the side table, cinematic still, no readable screen
 
 ### ESTRUTURA
 Dor (o saber continua, o corpo nêo) → possibilidade (o ofício vira instruçêo) → demonstraçêo (a triagem por perguntas antes da visita) → nome da coisa (dupla especialista + pessoa de tecnologia) → CTA gratuito (trilha de IA do seu perfil no ARCKHÉ AI) → frase-regra final.

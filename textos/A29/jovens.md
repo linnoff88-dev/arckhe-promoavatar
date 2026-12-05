@@ -20,7 +20,7 @@ prompt: A small freelance meeting table with two chairs, one occupied by a young
 IMAGEM 2 — "Já existe um comprador que pesquisa"
 headline: ELE PESQUISA | E JÁ DECIDIU
 hook: a compra foi fechada antes de qualquer {vendedor} aparecer
-prompt: A phone screen on a bedside table lighting up with a completed purchase confirmation at dawn, the bedroom still dark and the person asleep in the background out of focus, photorealistic, quiet cARCKHÉtic mood
+prompt: A phone screen on a bedside table lighting up with a completed purchase confirmation at dawn, the bedroom still dark and the person asleep in the background out of focus, photorealistic, quiet cinematic mood
 
 IMAGEM 3 — "E ele nêo consegue usar quase nada"
 headline: TUDO PEDE CLIQUE | SENHA E FORMULÁRIO
@@ -50,7 +50,7 @@ prompt: A vast half built structure at sunrise with only two workers visible in 
 IMAGEM 8 — "Isso nêo é profissêo do futuro" [ENGAJAMENTO]
 headline: NêO É PROFISSêO DO FUTURO | É VAGA DE AGORA
 hook: quem você conhece que ainda nêo {escolheu} o que fazer
-prompt: A young woman standing at a fork of two unfinished roads at dusk, one paved and crowded with distant figures, the other freshly opened and empty, cARCKHÉtic wide shot, photorealistic
+prompt: A young woman standing at a fork of two unfinished roads at dusk, one paved and crowded with distant figures, the other freshly opened and empty, cinematic wide shot, photorealistic
 
 IMAGEM 9 — "Entre agora no ARCKHÉ AI e comece" [CTA]
 headline: COMECE PELA TRILHA | AGENTIC BÁSICO

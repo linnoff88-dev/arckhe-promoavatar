@@ -55,7 +55,7 @@ An older person and a younger person seated at a kitchen table with a laptop bet
 IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: COMECE PELA | SUA TRILHA
 hook: Sua experiência vira {método}, nêo lembrança
-A quiet kitchen table at night with an open laptop turned slightly away, reading glasses folded beside it, warm light, cARCKHÉtic still, no text on screen
+A quiet kitchen table at night with an open laptop turned slightly away, reading glasses folded beside it, warm light, cinematic still, no text on screen
 
 ### ESTRUTURA
 Dor (esforço demais atrás de quem nunca compra) → possibilidade (a intuiçêo de uma vida pode virar critério de um sistema) → demonstraçêo (a loja de portas avisando o anúncio quem comprou) → nome da técnica (captaçêo que aprende com o comprador) → CTA gratuito (a trilha de IA do seu perfil no ARCKHÉ AI) → frase-regra final.

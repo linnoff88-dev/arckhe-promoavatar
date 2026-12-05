@@ -44,7 +44,7 @@ Three empty office chairs turned to face different directions around a round tab
 IMAGEM 5 — "Uns dizem poucos anos" [RETENÇêO]
 headline: UNS DIZEM ANOS | OUTROS DIZEM NUNCA
 hook: A previsêo muda conforme {quem está falando}
-A wall of many clocks each showing a different time in a public hall, wide shot, cARCKHÉtic light, no numbers legible
+A wall of many clocks each showing a different time in a public hall, wide shot, cinematic light, no numbers legible
 
 IMAGEM 6 — "tem uma IA no seu celular"
 headline: NO SEU BOLSO | JÁ AGORA

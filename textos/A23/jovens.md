@@ -31,7 +31,7 @@ CTA (fecho): "Entra agora no ARCKHÉ AI e no ARCKHÉ AI."
 
 IMAGEM 1 — "Enquanto você espera" [ATENÇêO]
 headline: A IA JÁ MUDOU | DE NOVO
-A teenager's hand holding a phone showing a chat app frozen mid-typing "consolidando...", while outside the phone screen, behind them, a wall calendar shows torn-off pages piling up on the floor, each page stamped with a different tech buzzword fading into the next. CARCKHÉtic side lighting, shallow depth of field, warm indoor tones contrasted with cool phone glow.
+A teenager's hand holding a phone showing a chat app frozen mid-typing "consolidando...", while outside the phone screen, behind them, a wall calendar shows torn-off pages piling up on the floor, each page stamped with a different tech buzzword fading into the next. Cinematic side lighting, shallow depth of field, warm indoor tones contrasted with cool phone glow.
 
 IMAGEM 2 — "Primeiro foi prompt. Depois contexto."
 headline: PROMPT | CONTEXTO

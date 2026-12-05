@@ -19,12 +19,12 @@ IMAGEM 1 — "Todo mundo da sua idade" [ATENÇêO]
 arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785918637-vczero.png
 headline: SABER PEDIR PRA IA | JÁ NêO VALE NADA
 hook: Milhões de {jovens} fazem a mesma pergunta pro mesmo robô todo dia
-A cracked smartphone screen lying face-up on a school desk, dozens of identical faint chat bubbles ghosted and overlapping across the display like an overused stamp, morning light, shallow depth of field, cARCKHÉtic, no on-screen text
+A cracked smartphone screen lying face-up on a school desk, dozens of identical faint chat bubbles ghosted and overlapping across the display like an overused stamp, morning light, shallow depth of field, cinematic, no on-screen text
 
 IMAGEM 2 — "isso nêo é mais diferencial"
 headline: ISSO É SÓ O | BÁSICO AGORA
 hook: O que era destaque virou {ruído} em menos de dois anos
-A single generic smartphone glowing among a wall of a hundred identical dark phones stacked in a locker room, the glowing one barely distinguishable, cold fluorescent light, cARCKHÉtic wide shot
+A single generic smartphone glowing among a wall of a hundred identical dark phones stacked in a locker room, the glowing one barely distinguishable, cold fluorescent light, cinematic wide shot
 
 IMAGEM 3 — "quem sabe montar o sistema"
 headline: O QUE SEPARA | QUEM VAI TER VAGA

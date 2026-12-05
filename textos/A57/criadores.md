@@ -30,7 +30,7 @@ A person filming a tutorial to an empty room, phone on tripod, same shot setup r
 IMAGEM 3 — "montou a própria linha de produçêo"
 headline: ELE MONTOU | A LINHA
 hook: Roteiro, corte, legenda: cada etapa vira {uma peça sua}
-A small home studio where three screens run different stages of one process while nobody sits at the desk, night, cARCKHÉtic wide shot, screens abstract and blurred
+A small home studio where three screens run different stages of one process while nobody sits at the desk, night, cinematic wide shot, screens abstract and blurred
 
 IMAGEM 4 — "Ele nêo vende sistema pra criador nenhum"
 headline: NêO VENDE | USA
@@ -40,7 +40,7 @@ A creator relaxed on a couch with a closed laptop while a camera and light rig s
 IMAGEM 5 — "Publica todo dia sem virar noite" [RETENÇêO]
 headline: TODO DIA | SEM VIRAR NOITE
 hook: A frequência deixou de custar {as suas madrugadas}
-A dark bedroom with someone asleep while a soft glow from a laptop on the desk continues working, quiet composition, cARCKHÉtic still, screen unreadable
+A dark bedroom with someone asleep while a soft glow from a laptop on the desk continues working, quiet composition, cinematic still, screen unreadable
 
 IMAGEM 6 — "sentar com alguém de tecnologia" [ENGAJAMENTO]
 headline: A PARTE SIMPLES | QUE NINGUÉM FAZ
@@ -50,7 +50,7 @@ Two people at a cluttered creative desk sketching a flow on a big sheet of paper
 IMAGEM 7 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: FERRAMENTA ALUGA | FÁBRICA É SUA
 hook: Alugar é despesa, construir é {patrimônio}
-An open garage converted into a tidy small production workshop at dawn, equipment arranged like an assembly line, wide cARCKHÉtic shot, no signage
+An open garage converted into a tidy small production workshop at dawn, equipment arranged like an assembly line, wide cinematic shot, no signage
 
 ### ESTRUTURA
 Dor (custo e dependência de ferramentas alugadas) → possibilidade (linha de produçêo própria) → demonstraçêo (as etapas repetidas viram sistema no canal) → nome da coisa (dupla criador + pessoa de tecnologia) → CTA gratuito (trilha Formaçêo em Automaçêo Estratégica com IA no ARCKHÉ AI) → frase-regra final.

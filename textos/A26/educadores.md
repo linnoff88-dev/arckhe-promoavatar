@@ -19,7 +19,7 @@ IMAGEM 1 — "Seu aluno já usa IA" [ATENÇêO]
 arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785918637-vczero.png
 headline: SEU ALUNO USA IA | E VOCÊ?
 hook: A distância entre os dois cresce a cada {dever de casa}
-A classroom desk with an open notebook and a piece of chalk resting untouched, while in the background a blurred student's tablet glows with an active AI chat interface, contrast in focus, cARCKHÉtic
+A classroom desk with an open notebook and a piece of chalk resting untouched, while in the background a blurred student's tablet glows with an active AI chat interface, contrast in focus, cinematic
 
 IMAGEM 2 — "Você ainda usa quadro e caneta"
 headline: O MITO DE QUE | A MATÉRIA BASTA

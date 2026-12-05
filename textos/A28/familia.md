@@ -19,12 +19,12 @@ IMAGEM 1 — "Meu filho de 11 anos me perguntou" [ATENÇêO]
 arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785920313-ARCKHÉagenteshubv.jpg
 headline: A PERGUNTA QUE | TRAVOU ESTE PAI
 hook: um filho de 11 anos perguntando sobre o {futuro} e um pai sem resposta pronta
-Photo-real, warm kitchen table at night, a father sitting across from his 11-year-old son, the boy's hand resting on a closed school notebook that looks suddenly small and outdated next to his father's laptop glowing beside it, father's face caught mid-thought with visible unease, single warm lamp light, shallow depth of field, cARCKHÉtic documentary style, no visible text or screens with legible words
+Photo-real, warm kitchen table at night, a father sitting across from his 11-year-old son, the boy's hand resting on a closed school notebook that looks suddenly small and outdated next to his father's laptop glowing beside it, father's face caught mid-thought with visible unease, single warm lamp light, shallow depth of field, cinematic documentary style, no visible text or screens with legible words
 
 IMAGEM 2 — "pai, isso vai ter meu emprego? Eu travei"
 headline: A PERGUNTA VEIO | E ELE NêO SABIA
 hook: o silêncio de um pai que percebe que nêo tem {resposta} pronta
-Close-up photo-real shot of a father's hands frozen mid-gesture over a laptop keyboard, wedding ring visible, out-of-focus child's drawing taped to the wall behind, tense stillness in the frame, warm domestic lighting, cARCKHÉtic realism, no legible text anywhere
+Close-up photo-real shot of a father's hands frozen mid-gesture over a laptop keyboard, wedding ring visible, out-of-focus child's drawing taped to the wall behind, tense stillness in the frame, warm domestic lighting, cinematic realism, no legible text anywhere
 
 IMAGEM 3 — "escola dele ensina uma ferramenta de cada vez"
 headline: A ESCOLA ENSINA | UMA PEÇA POR VEZ
@@ -34,7 +34,7 @@ Photo-real flat lay from above, a school backpack open on a wooden desk with a s
 IMAGEM 4 — "mundo que ele vai viver pede outra coisa"
 headline: O MUNDO DELE | NêO SERÁ ESSE
 hook: uma criança olhando um horizonte que os pais ainda nêo {enxergam}
-Photo-real wide shot, a child standing at a window at dusk looking out over a distant city skyline with construction cranes and lights turning on, parent's silhouette reflected faintly in the glass behind the child, sense of scale and distance, cARCKHÉtic golden hour, no text
+Photo-real wide shot, a child standing at a window at dusk looking out over a distant city skyline with construction cranes and lights turning on, parent's silhouette reflected faintly in the glass behind the child, sense of scale and distance, cinematic golden hour, no text
 
 IMAGEM 5 — "sistema inteiro, que recebe, decide, executa" [RETENÇêO]
 headline: NêO É UMA | FERRAMENTA. É UM SISTEMA
@@ -64,7 +64,7 @@ Photo-real portrait of the same boy now looking directly at camera with a hopefu
 IMAGEM 10 — "trilha do ARCKHÉ Agentes Hub V, no ARCKHÉ AI" [CTA]
 headline: A TRILHA QUE | PREPARA OS DOIS
 hook: um caminho aberto entre pai e filho rumo ao mesmo {futuro}
-Photo-real wide shot, father and son walking together down a sunlit path at golden hour seen from behind, both relaxed, city softly blurred in the far distance ahead, warm optimistic tone, cARCKHÉtic composition, no text anywhere in frame
+Photo-real wide shot, father and son walking together down a sunlit path at golden hour seen from behind, both relaxed, city softly blurred in the far distance ahead, warm optimistic tone, cinematic composition, no text anywhere in frame
 
 ## ESTRUTURA
 Fórmula dor→possibilidade→demonstraçêo→CTA: abre com a pergunta real do filho (dor de nêo saber orientar), nomeia a lacuna entre o que a escola ensina e o que o mundo vai cobrar (possibilidade), mostra o sistema automático como prova concreta e a promessa dimensionada de 5 dias (demonstraçêo), fecha convidando o pai a aprender para poder formar o filho (CTA + ideia repetível). Este ângulo foi escolhido para família porque o gatilho central do público nêo é medo abstrato de IA, é a responsabilidade concreta de preparar um filho para um mundo que os pais ainda nêo entendem — a confissêo pessoal torna essa responsabilidade palpável em vez de discursiva.

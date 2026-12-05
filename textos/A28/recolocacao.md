@@ -30,13 +30,13 @@ arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785920313-ARCKHÉage
 headline: NêO ESCREVEU | CURRÍCULO NENHUM
 hook: enquanto todo mundo manda {currículo} pro vazio
 ela abriu outra tela
-Photo-real, close on a woman's hands at a kitchen table late at night, laptop open showing a chat app instead of a resume document, a printed resume crumpled and pushed to the edge of the frame, warm lamp light, shallow depth of field, tense quiet mood, cARCKHÉtic
+Photo-real, close on a woman's hands at a kitchen table late at night, laptop open showing a chat app instead of a resume document, a printed resume crumpled and pushed to the edge of the frame, warm lamp light, shallow depth of field, tense quiet mood, cinematic
 
 IMAGEM 2 — "Tinha sido desligada na sexta"
 headline: DEMITIDA NA SEXTA | ÁREA SATURADA
 hook: currículo mandado pra {dez vagas}
 nenhuma resposta ainda
-Photo-real, medium shot of a woman sitting alone on a bench outside an office building holding a cardboard box with a few personal items, overcast daylight, empty parking lot in background, quiet dignity not despair, cARCKHÉtic realism
+Photo-real, medium shot of a woman sitting alone on a bench outside an office building holding a cardboard box with a few personal items, overcast daylight, empty parking lot in background, quiet dignity not despair, cinematic realism
 
 IMAGEM 3 — "Currículo ela já tinha mandado"
 headline: DEZ VAGAS | SILÊNCIO TOTAL
@@ -79,7 +79,7 @@ Photo-real, close-up of a calendar on a wall with five days circled in marker, a
 IMAGEM 10 — "Vai na trilha do ARCKHÉ" [CTA]
 headline: TRILHA AGENTES HUB V | ARCKHÉ AI
 hook: enquanto o currículo espera, o {sistema} já responde
-Photo-real, wide shot of the woman closing her laptop with a small satisfied smile, morning light streaming in, box from the earlier scene now packed away in a corner unused, sense of moving forward, cARCKHÉtic warmth
+Photo-real, wide shot of the woman closing her laptop with a small satisfied smile, morning light streaming in, box from the earlier scene now packed away in a corner unused, sense of moving forward, cinematic warmth
 
 ## ESTRUTURA
 Fórmula dor → possibilidade → demonstraçêo → CTA: abre com a confissêo concreta de Marina recém-demitida enviando currículo sem retorno (dor), vira a chave mostrando que ela trocou o currículo por uma mensagem que ativa um sistema autônomo (possibilidade), demonstra o fluxo fila→agente→entrega sem intervençêo humana (demonstraçêo/prova), e fecha nomeando a habilidade concreta e o tamanho certo da promessa antes do CTA. Este ângulo foi escolhido para recolocacao porque o gatilho do público é o medo de nêo se reposicionar rápido o bastante — a confissêo de uma pessoa real que já vive isso, trocando currículo por sistema, é mais convincente que uma afirmaçêo genérica sobre IA mudar o mercado.

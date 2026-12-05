@@ -24,7 +24,7 @@ Quem aparece no Google nêo teve sorte. Mediu.
 ## IMAGENS
 
 IMAGEM 1 — "Lucas abria a loja" [ATENÇêO / capa]
-A teenage boy alone in a dim bedroom at night, lit only by the glow of his phone screen, staring at an e-commerce dashboard showing a flat zero-visits graph, unopened cardboard shipping boxes stacked untouched in the shadows behind him, expression of quiet doubt, cARCKHÉtic low-key lighting, shallow depth of field, realistic photo style.
+A teenage boy alone in a dim bedroom at night, lit only by the glow of his phone screen, staring at an e-commerce dashboard showing a flat zero-visits graph, unopened cardboard shipping boxes stacked untouched in the shadows behind him, expression of quiet doubt, cinematic low-key lighting, shallow depth of field, realistic photo style.
 
 IMAGEM 2 — "Achava que o produto era ruim" [dor]
 Close-up of hands nervously turning over a small packaged product on a bedroom desk, unopened taped boxes piled nearby, soft morning window light, a look of self-doubt implied by posture, realistic photo style.

@@ -51,7 +51,7 @@ A law office at 6pm with everyone leaving on time and the desks clear, warm wind
 IMAGEM 7 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: NêO VIRE TÉCNICO | SEJA OUVIDO POR UM
 hook: Sua profissêo nêo precisa mudar, precisa {ser traduzida}
-A worn professional briefcase and a laptop closed side by side on an empty desk at dusk, warm cARCKHÉtic still, no branding
+A worn professional briefcase and a laptop closed side by side on an empty desk at dusk, warm cinematic still, no branding
 
 ### ESTRUTURA
 Dor (acumular cursos e continuar no mesmo gargalo) → possibilidade (trazer quem constrói para dentro da rotina) → demonstraçêo (o que se repete vira sistema no escritório) → nome da coisa (dupla profissional + pessoa de tecnologia) → CTA gratuito (trilha Agentes: o Novo Office — Profissional Liberal no ARCKHÉ AI) → frase-regra final.

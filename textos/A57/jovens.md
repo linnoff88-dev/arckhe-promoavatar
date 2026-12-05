@@ -51,7 +51,7 @@ A dentist and a young person standing together at the clinic entrance at end of 
 IMAGEM 7 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: NêO ENTRE PELA VAGA | ENTRE PELA DUPLA
 hook: A primeira oportunidade nêo é um emprego, é {um par}
-Two backpacks and a toolcase leaning against the same wall outside a small clinic at sunset, cARCKHÉtic still, no branding
+Two backpacks and a toolcase leaning against the same wall outside a small clinic at sunset, cinematic still, no branding
 
 ### ESTRUTURA
 Dor (falta de experiência e de primeira oportunidade) → possibilidade (fazer dupla em vez de competir) → demonstraçêo (o jovem que montou os sistemas da clínica) → nome da coisa (construtor de agentes e automações) → CTA gratuito (trilha Agentic Básico no ARCKHÉ AI) → frase-regra final.

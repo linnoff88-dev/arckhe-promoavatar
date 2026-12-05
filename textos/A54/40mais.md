@@ -55,7 +55,7 @@ An experienced salesperson mid-handshake with a customer at a counter, a second 
 IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: SUA ESTRADA | VIRA FILTRO
 hook: A experiência que ninguém mediu vira {o critério da máquina}
-A desk at dusk with an open notebook full of handwriting-shaped marks, reading glasses folded on top, laptop closed beside it, warm window light, cARCKHÉtic still, no legible writing
+A desk at dusk with an open notebook full of handwriting-shaped marks, reading glasses folded on top, laptop closed beside it, warm window light, cinematic still, no legible writing
 
 ### ESTRUTURA
 Dor (experiência tratada igual a quem está começando) → possibilidade (o critério de quem fecha pode virar o critério da máquina) → demonstraçêo (a loja de portas devolvendo ao anúncio só quem comprou) → nome da técnica (captaçêo que aprende com o comprador) → CTA gratuito (trilha Profissional Liberal Experiente com IA no ARCKHÉ AI) → frase-regra final.

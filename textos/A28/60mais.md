@@ -28,7 +28,7 @@ arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785920313-ARCKHÉage
 headline: NêO É MAIS PRA | SUA IDADE?
 hook: quem disse que {experiência} tem prazo de validade
 a sistemas que continuam rodando sozinhos
-Elderly retired man's wristwatch and a small blinking server box sitting side by side on a worn wooden kitchen table, warm late-afternoon light through a window, faded family photo slightly out of focus in the background, shallow depth of field, cARCKHÉtic still
+Elderly retired man's wristwatch and a small blinking server box sitting side by side on a worn wooden kitchen table, warm late-afternoon light through a window, faded family photo slightly out of focus in the background, shallow depth of field, cinematic still
 
 IMAGEM 2 — "Osvaldo tem 66 anos, aposentou"
 headline: 40 ANOS RESOLVENDO | PROBLEMA DE GENTE
@@ -76,7 +76,7 @@ IMAGEM 9 — "Procura a trilha do ARCKHÉ" [CTA]
 headline: A TRILHA ESTÁ | NO ARCKHÉ AI
 hook: cinco dias, uma trilha
 o próximo passo é {seu}
-Cozy home office at dusk, laptop screen glowing softly on a wooden desk, a warm cup of coffee beside it, inviting atmosphere suggesting a new beginning, no readable text on screen, cARCKHÉtic warm lighting
+Cozy home office at dusk, laptop screen glowing softly on a wooden desk, a warm cup of coffee beside it, inviting atmosphere suggesting a new beginning, no readable text on screen, cinematic warm lighting
 
 ## ESTRUTURA
 Fórmula: dor (medo de estar por fora da tecnologia, "nêo é mais pra minha idade") → possibilidade (a experiência de vida vira matéria-prima de um sistema, nêo é preciso programar do zero) → demonstraçêo (o fluxo automático: pedido entra no Telegram, agente decide e entrega sozinho, em 5 dias a primeira versêo está de pé) → CTA (trilha do ARCKHÉ Agentes Hub V no ARCKHÉ AI, gravações abertas pra quem perdeu o ao vivo).

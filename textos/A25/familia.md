@@ -40,7 +40,7 @@ A mother in her early 40s sits at the kitchen table looking over her teenage son
 IMAGEM 2 — "Mito: aprender a pedir já prepara pro futuro"
 headline: MITO | SÓ SABER PEDIR JÁ BASTA
 hook: Pedir é só {a primeira de seis camadas}
-Six glowing translucent panels stacked above the kitchen table, only the bottom one fully lit, the other five faint and dim, soft evening light. Photographic, cARCKHÉtic, no text.
+Six glowing translucent panels stacked above the kitchen table, only the bottom one fully lit, the other five faint and dim, soft evening light. Photographic, cinematic, no text.
 
 IMAGEM 3 — "Depois do pedido vem o contexto"
 headline: DEPOIS DO PEDIDO | VEM O CONTEXTO
@@ -50,17 +50,17 @@ Close-up of the teenage son explaining something to his mother while pointing at
 IMAGEM 4 — "a IA decidindo sozinha, testando e corrigindo" [RETENÇêO]
 headline: A IA TESTA | E SE CORRIGE SOZINHA
 hook: Ela erra e {ajusta}, e o filho aprende vendo isso
-Abstract glowing loop of light circling above the tablet between mother and son, dim kitchen, blue and amber tones. CARCKHÉtic, no text.
+Abstract glowing loop of light circling above the tablet between mother and son, dim kitchen, blue and amber tones. Cinematic, no text.
 
 IMAGEM 5 — "um sistema que ensina a usar com responsabilidade"
 headline: UM SISTEMA | COM RESPONSABILIDADE E LIMITE
 hook: Por cima de tudo, {existe um limite ensinado}
-Wide shot of the six-panel stack from Image 2 now fully lit and enclosed in a soft protective glow, kitchen calm and warm. Photographic, cARCKHÉtic, no lettering.
+Wide shot of the six-panel stack from Image 2 now fully lit and enclosed in a soft protective glow, kitchen calm and warm. Photographic, cinematic, no lettering.
 
 IMAGEM 6 — "Quem entende as camadas, vira quem constrói"
 headline: DE USUÁRIO | A QUEM CONSTRÓI
 hook: Nêo é mais só usar — {é entender e criar}
-The teenage son now building something on the tablet with visible focus and pride, mother watching over his shoulder with a proud smile, warm evening light. Photographic, cARCKHÉtic.
+The teenage son now building something on the tablet with visible focus and pride, mother watching over his shoulder with a proud smile, warm evening light. Photographic, cinematic.
 
 IMAGEM 7 — "Tem tempo pra preparar. Nêo tem tempo pra empurrar" [ENGAJAMENTO]
 headline: TEM TEMPO | NêO TEM TEMPO A PERDER
@@ -70,7 +70,7 @@ A calendar on the fridge with a single day circled in soft marker (no legible nu
 IMAGEM 8 — "A trilha de IA do ARCKHÉ AI" [CTA]
 headline: APRENDAM JUNTOS | HOJE
 hook: Filho que aprende a camada inteira {nêo fica refém}
-Mother and son sitting together on the couch, both looking at the same tablet screen, warm living room light, closeness and shared focus. Photographic, cARCKHÉtic, no text.
+Mother and son sitting together on the couch, both looking at the same tablet screen, warm living room light, closeness and shared focus. Photographic, cinematic, no text.
 
 ## ESTRUTURA
 

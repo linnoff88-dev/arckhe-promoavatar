@@ -19,7 +19,7 @@ IMAGEM 1 — "Vinte anos de experiência" [ATENÇêO]
 arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785918637-vczero.png
 headline: 20 ANOS DE EXPERIÊNCIA | PERDENDO PRA ESTAGIÁRIO
 hook: Quem tem menos {tempo de casa} está entregando mais rápido
-Two office desks side by side, one worn and covered in thick paper folders and a rotary-style old phone, the other minimal with a single glowing laptop, split lighting, cARCKHÉtic contrast
+Two office desks side by side, one worn and covered in thick paper folders and a rotary-style old phone, the other minimal with a single glowing laptop, split lighting, cinematic contrast
 
 IMAGEM 2 — "É isso que está acontecendo"
 headline: O MITO DE QUE | EXPERIÊNCIA BASTA

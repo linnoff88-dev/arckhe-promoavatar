@@ -55,7 +55,7 @@ A teenager and a parent sitting together on the floor of a living room with a la
 IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: COMECE COM ELE | HOJE
 hook: A formaçêo que mede resultado começa em {automaçêo}
-A kitchen table at night with two mugs, an open laptop turned slightly away, and a chair pulled out as if someone just sat down, warm indoor light, cARCKHÉtic still, no text on screen
+A kitchen table at night with two mugs, an open laptop turned slightly away, and a chair pulled out as if someone just sat down, warm indoor light, cinematic still, no text on screen
 
 ### ESTRUTURA
 Dor (a formaçêo do filho mede o que aparece, nêo o que fecha) → possibilidade (dá pra ensinar a medir resultado) → demonstraçêo (a loja de portas que passou a devolver ao anúncio quem comprou, nêo quem pediu preço) → nome da técnica (automaçêo de captaçêo com IA) → CTA gratuito (trilha Automaçêo 2026 no ARCKHÉ AI) → frase-regra final.

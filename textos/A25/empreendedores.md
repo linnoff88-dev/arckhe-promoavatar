@@ -33,12 +33,12 @@ CTA (fecho): "Construa o seu no ARCKHÉ AI"
 IMAGEM 1 — "Ele pagou três mil numa consultoria" [ATENÇêO]
 headline: PAGOU CARO | E O FLUXO QUEBROU DE NOVO
 hook: Automaçêo comprada pronta {quebra na sua ausência}
-A small business owner in his 40s stands in the back office of his shop, staring frustrated at a laptop showing an abstract broken workflow diagram (glowing red disconnected nodes, no text), boxes and shelves visible behind him. Photographic realism, cARCKHÉtic.
+A small business owner in his 40s stands in the back office of his shop, staring frustrated at a laptop showing an abstract broken workflow diagram (glowing red disconnected nodes, no text), boxes and shelves visible behind him. Photographic realism, cinematic.
 
 IMAGEM 2 — "Mito: automaçêo de IA é plugar uma ferramenta"
 headline: MITO | É SÓ PLUGAR UMA FERRAMENTA
 hook: Sem entender a camada, {ela quebra e ninguém conserta}
-Six glowing translucent panels stacked above a cluttered small-business desk, one panel visibly cracked and flickering, dim back-office lighting. Photographic, cARCKHÉtic, no text.
+Six glowing translucent panels stacked above a cluttered small-business desk, one panel visibly cracked and flickering, dim back-office lighting. Photographic, cinematic, no text.
 
 IMAGEM 3 — "O prompt manda a ordem. O contexto dá o histórico"
 headline: A ORDEM | E O HISTÓRICO DO CLIENTE
@@ -48,27 +48,27 @@ Close-up of hands typing on a laptop next to a printed customer order slip, warm
 IMAGEM 4 — "a IA decide sozinha, testa a resposta, corrige" [RETENÇêO]
 headline: ELA TESTA | E CORRIGE A RESPOSTA
 hook: Ela erra e {ajusta antes do cliente ver}
-Abstract glowing loop of light forming a circular exchange above a small business counter, dark room, blue and amber tones reflecting on a phone screen. CARCKHÉtic, no text.
+Abstract glowing loop of light forming a circular exchange above a small business counter, dark room, blue and amber tones reflecting on a phone screen. Cinematic, no text.
 
 IMAGEM 5 — "um sistema por cima garante que ela nunca saia falando bobagem"
 headline: UM SISTEMA | QUE NUNCA FALA BOBAGEM
 hook: Por cima de tudo, {o cliente está protegido}
-Wide shot of the six-panel stack from Image 2, now intact and enclosed in a soft glowing shield, back office calm and orderly. Photographic, cARCKHÉtic, no lettering.
+Wide shot of the six-panel stack from Image 2, now intact and enclosed in a soft glowing shield, back office calm and orderly. Photographic, cinematic, no lettering.
 
 IMAGEM 6 — "Quem entende a camada, conserta sozinho"
 headline: CONSERTA SOZINHO | NêO DEPENDE DE NINGUÉM
 hook: O dono que entende, {nêo paga duas vezes}
-The business owner now confidently adjusting something on the laptop himself, calm focused expression, shop visible in soft background light. Photographic, cARCKHÉtic.
+The business owner now confidently adjusting something on the laptop himself, calm focused expression, shop visible in soft background light. Photographic, cinematic.
 
 IMAGEM 7 — "o que separa negócio que escala do que trava" [ENGAJAMENTO]
 headline: ESCALA | OU TRAVA
 hook: A diferença está {em quem entende o sistema}
-Split composition: one side shows a tangled broken workflow, the other a smooth glowing pipeline, both abstract light diagrams with no text, dim office. Photographic, cARCKHÉtic.
+Split composition: one side shows a tangled broken workflow, the other a smooth glowing pipeline, both abstract light diagrams with no text, dim office. Photographic, cinematic.
 
 IMAGEM 8 — "A trilha de Automaçêo 2026" [CTA]
 headline: CONSTRUA O SEU | SISTEMA AGORA
 hook: Negócio que entende, {nêo depende de ninguém}
-The business owner standing at the shop entrance at closing time, golden hour light, relaxed confident posture, laptop closed under his arm. Photographic, cARCKHÉtic, no text.
+The business owner standing at the shop entrance at closing time, golden hour light, relaxed confident posture, laptop closed under his arm. Photographic, cinematic, no text.
 
 ## ESTRUTURA
 

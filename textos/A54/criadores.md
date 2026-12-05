@@ -45,7 +45,7 @@ A hand with a wax pencil circling one slip on a long paper strip laid across a d
 IMAGEM 6 — "Seu conteúdo tem o mesmo botêo"
 headline: VOCÊ TEM | O MESMO BOTêO
 hook: O criador também escolhe {o que o algoritmo aprende}
-A phone on a tripod facing an empty chair in a home studio, the seat still indented, warm practical lights, cARCKHÉtic still, no screen visible
+A phone on a tripod facing an empty chair in a home studio, the seat still indented, warm practical lights, cinematic still, no screen visible
 
 IMAGEM 7 — "Você pode ensinar o algoritmo" [ENGAJAMENTO]
 headline: ENSINE COM | QUEM COMPROU
@@ -55,7 +55,7 @@ Two stacks of paper on the same desk, one tall and loose, one thin and squared w
 IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: MONTE A SUA | MÁQUINA
 hook: Fábrica de conteúdo é fácil — falta a {de comprador}
-A home studio at night after the shoot, lights still on, laptop closed on the desk, a single mug beside it, cARCKHÉtic still, no text
+A home studio at night after the shoot, lights still on, laptop closed on the desk, a single mug beside it, cinematic still, no text
 
 ### ESTRUTURA
 Dor (alcance sobe e a receita nêo) → possibilidade (dá pra ensinar a plataforma com quem comprou) → demonstraçêo (a loja de portas devolvendo à plataforma só quem comprou) → nome da técnica (captaçêo que aprende com o comprador) → CTA gratuito (trilha Formaçêo em Automaçêo Estratégica com IA no ARCKHÉ AI) → frase-regra final.

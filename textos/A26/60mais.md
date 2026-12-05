@@ -19,7 +19,7 @@ IMAGEM 1 — "Acham que essa história de IA" [ATENÇêO]
 arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785918637-vczero.png
 headline: ACHAM QUE IA | É SÓ PRA JOVEM
 hook: A régua de {idade} está no lugar errado
-An empty chair placed conspicuously outside a bright room full of glowing laptop screens, warm light spilling from the doorway onto the empty chair, symbolic of exclusion, cARCKHÉtic
+An empty chair placed conspicuously outside a bright room full of glowing laptop screens, warm light spilling from the doorway onto the empty chair, symbolic of exclusion, cinematic
 
 IMAGEM 2 — "É mito"
 headline: O MITO QUE | TE TIRA DE JOGO

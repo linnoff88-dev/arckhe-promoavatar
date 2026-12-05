@@ -39,7 +39,7 @@ An empty frame on a bedroom wall waiting for a diploma, a laptop screen glowing 
 IMAGEM 5 — "entrar numa profissêo que está nascendo agora"
 headline: ENTRAR ANTES | DELA FICAR CONCORRIDA
 hook: Chegar {cedo} numa fila que ainda nem se formou
-A wide empty hallway with a single door glowing softly at the end, no crowd, symbolic representation of an unclaimed opportunity, cARCKHÉtic lighting
+A wide empty hallway with a single door glowing softly at the end, no crowd, symbolic representation of an unclaimed opportunity, cinematic lighting
 
 IMAGEM 6 — "trilha do zero, sem cobrar experiência nenhuma"
 headline: DO ZERO | SEM EXPERIÊNCIA EXIGIDA

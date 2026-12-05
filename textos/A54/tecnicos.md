@@ -55,7 +55,7 @@ A workbench with a laptop and a coiled measuring tape forming a closed loop besi
 IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: COMECE POR | FEA-IA
 hook: Agentes que provam venda {nêo sêo brinquedo}
-A dim workshop at night with one laptop closed on the bench and a work lamp still on, cARCKHÉtic still, no screen content
+A dim workshop at night with one laptop closed on the bench and a work lamp still on, cinematic still, no screen content
 
 ### ESTRUTURA
 Dor (entrega técnica impecável e resultado nenhum) → possibilidade (fechar o laço entre venda e otimizaçêo) → demonstraçêo (a loja de portas devolvendo à plataforma o evento de venda) → nome da técnica (laço de otimizaçêo por venda real, engenharia de agentes) → CTA gratuito (trilha FEA-IA, Engenharia de Agentes no ARCKHÉ AI) → frase-regra final.

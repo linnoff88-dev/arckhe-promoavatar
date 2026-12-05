@@ -15,7 +15,7 @@ Essa profissêo está nascendo agora: quem monta o sistema por trás da geraçê
 
 Você pode ser dessa primeira turma.
 
-Entre agora no ARCKHÉ AI e comece pela trilha de imagens e cARCKHÉ com IA.
+Entre agora no ARCKHÉ AI e comece pela trilha de imagens e cinema com IA.
 
 ### SOBREPOSIÇÕES
 

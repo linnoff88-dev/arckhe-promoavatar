@@ -27,7 +27,7 @@ IMAGEM 1 — "Tem uma aula que nenhum" [ATENÇêO]
 arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785920313-ARCKHÉagenteshubv.jpg
 headline: A AULA QUE NINGUÉM | ESTÁ DANDO
 hook: enquanto você corrige provas, alguém já ensina o {sistema} inteiro
-A worn teacher's desk after hours, empty classroom in soft dim light, a red grading pen resting across a stack of paper exams, beside it a smartphone lighting up alone with an unanswered notification glow, nobody in frame, warm amber and cold blue contrast, cARCKHÉtic still life, shallow depth of field
+A worn teacher's desk after hours, empty classroom in soft dim light, a red grading pen resting across a stack of paper exams, beside it a smartphone lighting up alone with an unanswered notification glow, nobody in frame, warm amber and cold blue contrast, cinematic still life, shallow depth of field
 
 IMAGEM 2 — "A Marli dá aula há"
 headline: 20 ANOS DE SALA | DE AULA
@@ -47,7 +47,7 @@ Split composition on a single wooden desk, on one side a closed notebook and an 
 IMAGEM 5 — "Isso vira conteúdo de aula"
 headline: DE FERRAMENTA | PRA MATÉRIA
 hook: o que só era um atalho agora vira {conteúdo} pra ensinar
-A teacher's hand drawing a flowchart of connected boxes and arrows in white chalk on a blackboard, mid-motion, chalk dust visible in the light beam, classroom setting, warm cARCKHÉtic lighting, close-up on hand and board, no readable text
+A teacher's hand drawing a flowchart of connected boxes and arrows in white chalk on a blackboard, mid-motion, chalk dust visible in the light beam, classroom setting, warm cinematic lighting, close-up on hand and board, no readable text
 
 IMAGEM 6 — "Em 5 dias você monta"
 headline: 5 DIAS | PRIMEIRA VERSêO RODANDO

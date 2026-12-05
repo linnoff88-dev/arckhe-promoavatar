@@ -19,7 +19,7 @@ IMAGEM 1 — "Enquanto você entrega um relatório" [ATENÇêO]
 arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785918637-vczero.png
 headline: VOCÊ ENTREGA UM | ELE ENTREGA TRÊS
 hook: A diferença nêo é {esforço}, é o sistema por trás
-Two office desks side by side, one with a single printed report and a tired employee, the other with three completed reports stacked and a laptop glowing quietly beside them, split lighting, cARCKHÉtic contrast
+Two office desks side by side, one with a single printed report and a tired employee, the other with three completed reports stacked and a laptop glowing quietly beside them, split lighting, cinematic contrast
 
 IMAGEM 2 — "sua funçêo vai sumir"
 headline: O MITO DE QUE | A FUNÇêO SOME

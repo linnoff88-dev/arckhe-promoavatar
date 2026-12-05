@@ -55,7 +55,7 @@ A teacher seated at a kitchen table at night with a laptop and a single notebook
 IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: COMECE POR | PROF2030
 hook: O professor que mede aprendizado vira {insubstituível}
-An empty classroom in early morning with sunlight across the board and a laptop open on the teacher's desk, cARCKHÉtic still, board blank, no writing
+An empty classroom in early morning with sunlight across the board and a laptop open on the teacher's desk, cinematic still, board blank, no writing
 
 ### ESTRUTURA
 Dor (aprovar nêo é aprender, e a nota nêo distingue) → possibilidade (dá pra acompanhar quem aprendeu de verdade) → demonstraçêo (a loja de portas que passou a medir quem comprou) → nome da técnica (acompanhamento com IA, aluno por aluno) → CTA gratuito (trilha Prof2030 no ARCKHÉ AI) → frase-regra final.

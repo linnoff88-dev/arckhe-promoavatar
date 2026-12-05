@@ -22,7 +22,7 @@ CTA (fecho): "MONTE SEU SISTEMA GRÁTIS NO ARCKHÉ AI"
 
 ## IMAGENS
 IMAGEM 1 — "O robô que o" [ATENÇêO/capa]
-A small business owner standing in an empty storefront at closing time, looking at a competitor's brightly lit shop across the street with visible automated delivery activity, dusk lighting, cARCKHÉtic realism, tension in composition
+A small business owner standing in an empty storefront at closing time, looking at a competitor's brightly lit shop across the street with visible automated delivery activity, dusk lighting, cinematic realism, tension in composition
 
 IMAGEM 2 — "Ele anda, observa, planeja"
 A matte white humanoid robot walking through a warehouse aisle, scanning shelves with its head sensors, cool industrial lighting, photojournalistic
@@ -40,4 +40,4 @@ IMAGEM 6 — "Nêo é sobre testar" [ENGAJAMENTO]
 A cluttered desk with several app logos printed on sticky notes scattered around, contrasted with one clean connected flowchart drawn on a whiteboard behind it, minimalist illustration
 
 IMAGEM 7 — "É isso que ensinamos" [CTA]
-A confident entrepreneur standing at the entrance of their shop in daylight, tablet in hand, open sign glowing behind them, forward-moving composition, cARCKHÉtic realism
+A confident entrepreneur standing at the entrance of their shop in daylight, tablet in hand, open sign glowing behind them, forward-moving composition, cinematic realism

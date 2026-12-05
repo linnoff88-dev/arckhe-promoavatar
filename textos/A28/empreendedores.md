@@ -30,13 +30,13 @@ arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785920313-ARCKHÉage
 headline: O PEDIDO CHEGOU ÀS 3H | E SAIU PRONTO
 hook: enquanto o dono dormia o {orçamento} já estava fechado
 esperando ninguém pra apertar o botêo
-Prompt: A small print shop office at 3am, dark and empty, owner's chair pushed back and unattended, desk lamp off, but a printer is actively spitting out a finished quote sheet onto a neat stack, phone screen glowing on the desk showing a notification, quiet nocturnal tension, cARCKHÉtic low light, shallow depth of field, photorealistic
+Prompt: A small print shop office at 3am, dark and empty, owner's chair pushed back and unattended, desk lamp off, but a printer is actively spitting out a finished quote sheet onto a neat stack, phone screen glowing on the desk showing a notification, quiet nocturnal tension, cinematic low light, shallow depth of field, photorealistic
 
 IMAGEM 2 — "Ricardo tem uma gráfica rápida"
 headline: PERDER VENDA | POR DEMORAR PRA RESPONDER
 hook: cada minuto de silêncio é um {cliente} indo pro concorrente
 a demora custa mais caro que qualquer ferramenta
-Prompt: A small graphic design/print shop storefront at night, OPEN sign glowing but no one behind the counter, a customer outside peering through the glass phone in hand looking impatient, contrast between warm shop light and empty interior, photorealistic, cARCKHÉtic
+Prompt: A small graphic design/print shop storefront at night, OPEN sign glowing but no one behind the counter, a customer outside peering through the glass phone in hand looking impatient, contrast between warm shop light and empty interior, photorealistic, cinematic
 
 IMAGEM 3 — "Contratar gente pra atender de"
 headline: MAIS GENTE | NêO CABIA NO CAIXA
@@ -66,7 +66,7 @@ IMAGEM 7 — "sem ninguém acordado pra isso" [ENGAJAMENTO]
 headline: VOCÊ DORME | O NEGÓCIO CONTINUA
 hook: escalar sem {contratar} muda a conta inteira do negócio
 essa é a pergunta que separa quem cresce
-Prompt: Wide shot of a small business owner asleep in bed at night, bedroom dark, through the open door a faint warm glow from an office down the hall where a screen is still active, quiet suggestion of work happening unattended, photorealistic, cARCKHÉtic
+Prompt: Wide shot of a small business owner asleep in bed at night, bedroom dark, through the open door a faint warm glow from an office down the hall where a screen is still active, quiet suggestion of work happening unattended, photorealistic, cinematic
 
 IMAGEM 8 — "Em 5 dias você entende a"
 headline: 5 DIAS | PRA PRIMEIRA VERSêO

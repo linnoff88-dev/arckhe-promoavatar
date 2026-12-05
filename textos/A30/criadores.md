@@ -35,7 +35,7 @@ prompt: A wide funnel completely full of colorful paper ideas jammed at a very n
 IMAGEM 5 — "O mesmo processo, do zero, toda semana"
 headline: TODA SEMANA | DO ZERO OUTRA VEZ
 hook: o esforço volta inteiro a cada {segunda-feira}
-prompt: A person pushing a heavy cart up a ramp with identical carts lined behind them, repetitive composition, warehouse interior, cARCKHÉtic wide shot, photorealistic
+prompt: A person pushing a heavy cart up a ramp with identical carts lined behind them, repetitive composition, warehouse interior, cinematic wide shot, photorealistic
 
 IMAGEM 6 — "É transformar o seu processo em fluxo"
 headline: O SEU PROCESSO | VIRA LINHA DE MONTAGEM

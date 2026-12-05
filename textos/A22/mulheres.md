@@ -13,14 +13,14 @@ Primeiro, escolhe-se o modelo certo pra aquela tarefa — nêo o mesmo de sempre
 
 Isso é o que te dá autonomia de verdade: nêo é depender de agência, nem aprender a programar. É ter controle sobre um processo que hoje só o mercado grande usa.
 
-Entre no ARCKHÉ AI e comece pela trilha de imagens e cARCKHÉ com IA.
+Entre no ARCKHÉ AI e comece pela trilha de imagens e cinema com IA.
 
 ### SOBREPOSIÇÕES
 
 ATENÇêO (0–2s): "O que acontece por trás de uma imagem de IA"
 RETENÇêO (miolo): contagem visual 1, 2, 3, 4 dos passos da desmontagem, cada um aparecendo em sequência
 ENGAJAMENTO: "Salva esse vídeo pra usar quando for criar sua próxima imagem."
-CTA (fecho): "Entra no ARCKHÉ AI. Sua trilha de imagens e cARCKHÉ com IA te espera."
+CTA (fecho): "Entra no ARCKHÉ AI. Sua trilha de imagens e cinema com IA te espera."
 
 ## IMAGENS
 

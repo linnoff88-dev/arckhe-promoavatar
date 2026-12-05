@@ -22,7 +22,7 @@ CTA (fecho): "ENSINE ISSO — COMECE GRÁTIS NO ARCKHÉ AI"
 
 ## IMAGENS
 IMAGEM 1 — "Ninguém te conta isso" [ATENÇêO/capa]
-A teacher standing at the front of a classroom, chalk in hand mid-sentence, while behind them through the window a construction site shows a humanoid robot working alongside human workers, students in the foreground looking out the window instead of at the board, cARCKHÉtic realism
+A teacher standing at the front of a classroom, chalk in hand mid-sentence, while behind them through the window a construction site shows a humanoid robot working alongside human workers, students in the foreground looking out the window instead of at the board, cinematic realism
 
 IMAGEM 2 — "O Google acabou de"
 A matte white humanoid robot in a lab setting, one hand reaching for a tool on a workbench while sensors on its head scan the room, clean technical lighting
@@ -40,4 +40,4 @@ IMAGEM 6 — "Você pode ser o" [ENGAJAMENTO]
 A teacher and a group of students gathered around a laptop, all looking engaged and curious, natural classroom lighting, candid photography
 
 IMAGEM 7 — "No ARCKHÉ AI formamos" [CTA]
-A teacher walking confidently down a school hallway with a tablet under their arm, morning light streaming through the windows, forward-moving composition, cARCKHÉtic realism
+A teacher walking confidently down a school hallway with a tablet under their arm, morning light streaming through the windows, forward-moving composition, cinematic realism

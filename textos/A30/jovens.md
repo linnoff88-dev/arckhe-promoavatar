@@ -35,7 +35,7 @@ prompt: A small shop counter with orders neatly sorted into labeled trays while 
 IMAGEM 5 — "Um atendimento que responde cliente sozinho"
 headline: RESPONDE CLIENTE | SEM VOCÊ ACORDADO
 hook: o trabalho acontece enquanto você {dorme}
-prompt: A dark bedroom at 3am with a phone face down on the nightstand and a delivered order box visible by the front door in the background, quiet cARCKHÉtic, photorealistic
+prompt: A dark bedroom at 3am with a phone face down on the nightstand and a delivered order box visible by the front door in the background, quiet cinematic, photorealistic
 
 IMAGEM 6 — "E nêo precisou de faculdade de programaçêo"
 headline: SEM FACULDADE | SEM CÓDIGO DECORADO

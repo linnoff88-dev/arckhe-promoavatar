@@ -55,7 +55,7 @@ Two desks facing each other in a small office, one covered in paperwork, the oth
 IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: COMECE POR | PROFISSIONAL 2027
 hook: Quem prova venda {nêo disputa preço}
-An office at dusk with one desk lamp on, a closed laptop and a chair turned toward the window, cARCKHÉtic still, no text
+An office at dusk with one desk lamp on, a closed laptop and a chair turned toward the window, cinematic still, no text
 
 ### ESTRUTURA
 Dor (entregar bem e perder o cliente porque a métrica nêo é venda) → possibilidade (provar o que virou faturamento) → demonstraçêo (a loja de portas devolvendo à plataforma quem comprou) → nome da técnica (ligar entrega ao resultado com IA) → CTA gratuito (trilha Profissional 2027 no ARCKHÉ AI) → frase-regra final.

@@ -17,14 +17,14 @@ Isso nêo é economizar em qualidade. É parar de pagar por erro.
 
 Pra quem vende, cada imagem de anúncio aprovada de primeira é venda que nêo esperou.
 
-Entre no ARCKHÉ AI e comece pela trilha de imagens e cARCKHÉ com IA.
+Entre no ARCKHÉ AI e comece pela trilha de imagens e cinema com IA.
 
 ### SOBREPOSIÇÕES
 
 ATENÇêO (0–2s): "Ela trocou de ferramenta três vezes. Gastou mais."
 RETENÇêO (miolo): um medidor de custo subindo a cada troca de ferramenta, depois caindo quando a rota orquestrada entra em cena
 ENGAJAMENTO: "Quanto sua empresa já gastou testando ferramenta de IA que nêo deu certo? Comenta o valor."
-CTA (fecho): "Entra no ARCKHÉ AI agora. Sua trilha de imagens e cARCKHÉ com IA te espera."
+CTA (fecho): "Entra no ARCKHÉ AI agora. Sua trilha de imagens e cinema com IA te espera."
 
 ## IMAGENS
 

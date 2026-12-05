@@ -22,7 +22,7 @@ CTA (fecho): "MONTE SEU SISTEMA GRÁTIS NO ARCKHÉ AI"
 
 ## IMAGENS
 IMAGEM 1 — "Em pouco tempo, quem" [ATENÇêO/capa]
-A content creator's desk with three monitors showing an editing timeline frozen mid-render with a spinning wheel, while beside the desk a small robotic arm on a tripod is actively adjusting a ring light by itself, moody studio lighting, cARCKHÉtic realism
+A content creator's desk with three monitors showing an editing timeline frozen mid-render with a spinning wheel, while beside the desk a small robotic arm on a tripod is actively adjusting a ring light by itself, moody studio lighting, cinematic realism
 
 IMAGEM 2 — "O Google mostrou um"
 A matte white humanoid robot walking across a warehouse floor carrying a small crate, motion blur on its legs, industrial lighting, photojournalistic
@@ -40,4 +40,4 @@ IMAGEM 6 — "O criador que sair" [ENGAJAMENTO]
 Two creator desks side by side, one cluttered with sticky notes and a single small monitor, the other clean with a multi-monitor automated dashboard, split composition, editorial photography
 
 IMAGEM 7 — "No ARCKHÉ AI a gente" [CTA]
-A young creator standing up from their desk with arms crossed confidently, multiple screens behind them glowing with active automated workflows, backlit and triumphant, cARCKHÉtic wide shot
+A young creator standing up from their desk with arms crossed confidently, multiple screens behind them glowing with active automated workflows, backlit and triumphant, cinematic wide shot

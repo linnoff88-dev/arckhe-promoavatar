@@ -31,7 +31,7 @@ An engine block opened on a workshop bench with components separated into labele
 IMAGEM 2 — "aprender continuamente"
 headline: UM | APRENDER SEM PARAR
 hook: Sem memória persistente, tudo recomeça {do zero a cada vez}
-An empty server room aisle with a single rack running, cold blue practical light, wide cARCKHÉtic still, no labels
+An empty server room aisle with a single rack running, cold blue practical light, wide cinematic still, no labels
 
 IMAGEM 3 — "transferir conhecimento entre contextos"
 headline: DOIS | TRANSFERIR CONTEXTO
@@ -61,7 +61,7 @@ A developer's desk with a small running rack of hardware beside a laptop in a ho
 IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: QUEM ESPERA NêO CONSTRÓI | QUEM CONSTRÓI JÁ ESTÁ
 hook: A vantagem é de quem está {com as mêos no problema}
-A technician working late in a workshop surrounded by partially assembled systems, focused, warm task light, cARCKHÉtic still
+A technician working late in a workshop surrounded by partially assembled systems, focused, warm task light, cinematic still
 
 ### ESTRUTURA
 Dor (esperar o modelo resolver e ficar só testando ferramenta) → possibilidade (construir hoje, em escala menor, os quatro requisitos) → demonstraçêo (os quatro requisitos e a briga das previsões) → nome da coisa (é arquitetura, nêo tamanho de modelo) → CTA gratuito (trilha FEA-IA — Engenharia de Agentes no ARCKHÉ AI) → frase-regra final.

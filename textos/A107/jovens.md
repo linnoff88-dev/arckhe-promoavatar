@@ -34,7 +34,7 @@ An older relative gesturing across a kitchen table while a young person listens 
 IMAGEM 3 — "se a tal AGI chega em poucos anos" [RETENÇêO]
 headline: POUCOS ANOS | OU NUNCA
 hook: A previsêo muda conforme {quem está prevendo}
-Two weather vanes on the same rooftop pointing in opposite directions, overcast sky, wide cARCKHÉtic still
+Two weather vanes on the same rooftop pointing in opposite directions, overcast sky, wide cinematic still
 
 IMAGEM 4 — "uma IA que aprende sozinha"
 headline: APRENDE SOZINHA | SE VIRA NO NOVO
@@ -54,12 +54,12 @@ A young person practicing something repetitive and physical in an empty gym at d
 IMAGEM 7 — "enquanto seus colegas esperam" [ENGAJAMENTO]
 headline: ELES ESPERAM | VOCÊ COMEÇA
 hook: A diferença nos próximos dois anos vai ser {quem começou antes}
-A classroom where most desks sit empty at dusk and one young person stays working at a laptop, long shadows, cARCKHÉtic wide shot
+A classroom where most desks sit empty at dusk and one young person stays working at a laptop, long shadows, cinematic wide shot
 
 IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: NINGUÉM ACERTA A DATA | COMECE MESMO ASSIM
 hook: Começar agora custa {menos que esperar mais um ano}
-A young person walking out of a building into bright morning light with a laptop bag, seen from behind, cARCKHÉtic still, no signage
+A young person walking out of a building into bright morning light with a laptop bag, seen from behind, cinematic still, no signage
 
 ### ESTRUTURA
 Dor (escolher carreira sem saber o que vem) → possibilidade (treinar a IA que já existe) → demonstraçêo (as previsões contraditórias sobre a AGI) → nome da coisa (aposta em habilidade, nêo em data) → CTA gratuito (trilha de IA do seu perfil no ARCKHÉ AI) → frase-regra final.

@@ -23,7 +23,7 @@ arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785920313-ARCKHÉage
 headline: SEU VÍDEO TERMINOU | SEM VOCÊ
 hook: enquanto você dormia o {sistema} trabalhou sozinho
 a fábrica nêo parou
-cARCKHÉtic night scene, young Brazilian woman asleep on a couch in a small apartment, laptop open on the coffee table glowing blue in the dark, screen showing an editing timeline with moving waveforms, phone beside her lit up on the table, soft moonlight through window, nobody at the desk, quiet solitary mood, shallow depth of field, photorealistic
+cinematic night scene, young Brazilian woman asleep on a couch in a small apartment, laptop open on the coffee table glowing blue in the dark, screen showing an editing timeline with moving waveforms, phone beside her lit up on the table, soft moonlight through window, nobody at the desk, quiet solitary mood, shallow depth of field, photorealistic
 
 IMAGEM 2 — "Marina pagava três assinaturas de"
 headline: TRÊS ASSINATURAS | POUCO VÍDEO
@@ -47,13 +47,13 @@ IMAGEM 5 — "manda o pedido no Telegram" [RETENÇêO]
 headline: MANDA A MENSAGEM | E SOME
 hook: o pedido entra, a fila decide sozinha
 ninguém no meio
-close-up of a smartphone screen showing a chat message being sent, hand releasing the phone, in the background a translucent stack of folder icons floating above a laptop suggesting a queue, dim blue tech-adjacent atmosphere without any circuit or hologram imagery, soft cARCKHÉtic lighting, photorealistic
+close-up of a smartphone screen showing a chat message being sent, hand releasing the phone, in the background a translucent stack of folder icons floating above a laptop suggesting a queue, dim blue tech-adjacent atmosphere without any circuit or hologram imagery, soft cinematic lighting, photorealistic
 
 IMAGEM 6 — "um agente executa sozinho, o"
 headline: O AGENTE TRABALHA | SOZINHO
 hook: nenhuma mêo no teclado, e mesmo assim
 sai pronto
-small server tower with a single blinking light glowing in a dim home office at night, laptop screen nearby displaying a rendering progress bar, empty chair, nobody present, quiet automated atmosphere, photorealistic, cARCKHÉtic
+small server tower with a single blinking light glowing in a dim home office at night, laptop screen nearby displaying a rendering progress bar, empty chair, nobody present, quiet automated atmosphere, photorealistic, cinematic
 
 IMAGEM 7 — "É uma fábrica de conteúdo"
 headline: A FÁBRICA | NêO PARA

@@ -22,7 +22,7 @@ CTA (fecho): "PREPARE SEU FILHO — GRÁTIS NO ARCKHÉ AI"
 
 ## IMAGENS
 IMAGEM 1 — "O erro mais comum" [ATENÇêO/capa]
-A parent proudly pinning a report card full of A grades on the refrigerator, while through the kitchen window in the background a humanoid robot is visible walking down the street unnoticed, warm domestic lighting, cARCKHÉtic realism, quiet irony in composition
+A parent proudly pinning a report card full of A grades on the refrigerator, while through the kitchen window in the background a humanoid robot is visible walking down the street unnoticed, warm domestic lighting, cinematic realism, quiet irony in composition
 
 IMAGEM 2 — "O Google acabou de"
 A matte white humanoid robot standing in a bright lab, one arm extended mid-task, engineers observing nearby, clean technical lighting
@@ -40,4 +40,4 @@ IMAGEM 6 — "E quem prepara isso" [ENGAJAMENTO]
 A parent and teenager sitting together at a kitchen table, both looking at a laptop screen with genuine curiosity, warm evening light, candid family photography
 
 IMAGEM 7 — "No ARCKHÉ AI, com acompanhamento" [CTA]
-A parent and child walking out of their front door together into bright morning light, both carrying bags, hopeful forward-moving composition, cARCKHÉtic realism
+A parent and child walking out of their front door together into bright morning light, both carrying bags, hopeful forward-moving composition, cinematic realism

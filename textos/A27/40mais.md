@@ -24,7 +24,7 @@ A single office chair pushed away from a desk, name plate still on the desk read
 IMAGEM 2 — "pra quem aprendeu fundamento de IA"
 headline: O QUE REALMENTE | TIROU A VAGA DELE
 hook: Nêo foi a idade. Foi quem chegou com {fundamento} pronto
-Two hands of different ages both reaching for the same laptop on a desk, one hand slightly ahead, soft cARCKHÉtic lighting, no text visible on screen
+Two hands of different ages both reaching for the same laptop on a desk, one hand slightly ahead, soft cinematic lighting, no text visible on screen
 
 IMAGEM 3 — "curtir vídeo sobre IA te deixa pronto" [RETENÇêO]
 headline: O MITO DE | ASSISTIR JÁ BASTA

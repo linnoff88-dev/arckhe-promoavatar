@@ -55,7 +55,7 @@ Two chairs facing a small sales desk, one with a rolled-up construction blueprin
 IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: COMECE PELA | ESTRATÉGIA
 hook: A máquina começa pequena e {aprende com a venda}
-An empty office chair pushed back from a desk with a closed laptop and a full coffee cup, early morning light through blinds, cARCKHÉtic still, no screen content
+An empty office chair pushed back from a desk with a closed laptop and a full coffee cup, early morning light through blinds, cinematic still, no screen content
 
 ### ESTRUTURA
 Dor (verba alta, orçamento demais, venda de menos) → possibilidade (o algoritmo pode aprender com quem compra) → demonstraçêo (a loja de portas devolvendo à plataforma só quem comprou) → nome da técnica (captaçêo com IA que qualifica a conversa) → CTA gratuito (trilha AI Strategy Factory no ARCKHÉ AI) → frase-regra final.

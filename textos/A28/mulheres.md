@@ -35,7 +35,7 @@ IMAGEM 1 — "Enquanto ela dormia, o sistema" [ATENÇêO]
 arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785920313-ARCKHÉagenteshubv.jpg
 headline: ELA DORMIU | O SISTEMA NêO
 hook: enquanto você {descansa} o pedido já virou entrega
-A softly lit bedroom at night, a smartphone lying on the nightstand glowing faintly with a notification, a woman asleep in soft focus in the background, warm lamp off, cool blue screen light casting a sharp contrast across the room, cARCKHÉtic, shallow depth of field, no visible text on any surface
+A softly lit bedroom at night, a smartphone lying on the nightstand glowing faintly with a notification, a woman asleep in soft focus in the background, warm lamp off, cool blue screen light casting a sharp contrast across the room, cinematic, shallow depth of field, no visible text on any surface
 
 IMAGEM 2 — "cuida da casa, do emprego, dos filhos"
 headline: CASA, TRABALHO | E TENTAR APRENDER
@@ -80,7 +80,7 @@ A woman standing confidently in a doorway with warm light behind her, silhouette
 IMAGEM 10 — "entra na trilha do ARCKHÉ Agentes Hub V" [CTA]
 headline: A TRILHA | ESTÁ NO ARCKHÉ AI
 hook: {autonomia} começa com o primeiro passo hoje
-A close-up of a hand tapping a smartphone screen with a warm amber glow emanating from it, confident gesture, blurred cozy home background, cARCKHÉtic lighting, no readable text or words visible
+A close-up of a hand tapping a smartphone screen with a warm amber glow emanating from it, confident gesture, blurred cozy home background, cinematic lighting, no readable text or words visible
 
 ## ESTRUTURA
 Fórmula dor (rotina sobrecarregada, testar ferramenta sem sobrar tempo/renda) → possibilidade (montar sistema, nêo testar ferramenta) → demonstraçêo (fluxo Telegram → fila → agente → entrega, sem humano no meio) → CTA (trilha no ARCKHÉ AI). Ângulo escolhido para mulheres: autonomia vem de ter algo rodando SEM ela precisar estar acordada pra isso — o oposto do "mais uma coisa pra fazer", que é o medo real de quem já cuida de tudo.

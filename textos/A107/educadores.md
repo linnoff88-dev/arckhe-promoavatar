@@ -34,7 +34,7 @@ Three teachers sitting silently in a staff room with untouched coffee cups, avoi
 IMAGEM 3 — "uma IA que aprende sem parar"
 headline: APRENDE SEM PARAR | E PLANEJA
 hook: A promessa é uma máquina que {nêo precisa ser ensinada}
-An empty lecture hall with rows of vacant seats and a single lit lectern, cold light, wide cARCKHÉtic still, no text
+An empty lecture hall with rows of vacant seats and a single lit lectern, cold light, wide cinematic still, no text
 
 IMAGEM 4 — "Só que ela é hipótese" [RETENÇêO]
 headline: AINDA É | HIPÓTESE

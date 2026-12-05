@@ -41,7 +41,7 @@ Two people at a small café table with a laptop between them, one sketching boxe
 IMAGEM 5 — "O outro construiu os sistemas"
 headline: SEM EQUIPE | SEM INVESTIDOR
 hook: Duas pessoas construíram {o que uma empresa terceirizaria}
-A home garage set up as a lean workspace with two laptops running and shipping crates in the background, evening light, cARCKHÉtic photography, screens abstract
+A home garage set up as a lean workspace with two laptops running and shipping crates in the background, evening light, cinematic photography, screens abstract
 
 IMAGEM 6 — "É fornecedor das empresas que nêo o contrataram" [ENGAJAMENTO]
 headline: NêO É CANDIDATO | É FORNECEDOR
@@ -51,7 +51,7 @@ A man in a simple shirt seated on the presenting side of a corporate meeting tab
 IMAGEM 7 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: CURRÍCULO MOSTRA ONDE | SISTEMA MOSTRA O QUÊ
 hook: Pare de provar onde você esteve, mostre {o que você resolve}
-A printed resume left face down in a drawer being closed while a laptop stays open and running on the desk, warm dusk light, cARCKHÉtic still, paper illegible
+A printed resume left face down in a drawer being closed while a laptop stays open and running on the desk, warm dusk light, cinematic still, paper illegible
 
 ### ESTRUTURA
 Dor (demissêo e a esteira de candidaturas) → possibilidade (transformar a bagagem em serviço) → demonstraçêo (os dois caminhos comparados, e o segundo virando fornecedor) → nome da coisa (dupla especialista + pessoa de tecnologia) → CTA gratuito (trilha Prof2030 no ARCKHÉ AI) → frase-regra final.

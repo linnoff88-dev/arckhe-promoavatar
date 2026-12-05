@@ -22,7 +22,7 @@ CTA (fecho): "COMECE AGORA, GRÁTIS, NO ARCKHÉ AI"
 
 ## IMAGENS
 IMAGEM 1 — "Seu primeiro emprego nêo" [ATENÇêO/capa]
-Two young people around 20 years old sitting for the same job interview in a waiting room, one nervously checking their phone, the other calmly reviewing a tablet with a simple automated project dashboard, tense contrast in body language, cARCKHÉtic realism
+Two young people around 20 years old sitting for the same job interview in a waiting room, one nervously checking their phone, the other calmly reviewing a tablet with a simple automated project dashboard, tense contrast in body language, cinematic realism
 
 IMAGEM 2 — "O Google acabou de"
 A matte white humanoid robot walking across a factory floor, motion blur on its legs, cool industrial lighting, photojournalistic style
@@ -40,4 +40,4 @@ IMAGEM 6 — "lógica, agentes, como montar" [ENGAJAMENTO]
 A young person standing in front of a whiteboard covered in simple connected boxes and arrows, marker in hand, natural daylight from a window, documentary style
 
 IMAGEM 7 — "É isso que o" [CTA]
-A young person walking out of a building into bright daylight, backpack on shoulder, laptop bag in hand, confident stride, cARCKHÉtic wide shot
+A young person walking out of a building into bright daylight, backpack on shoulder, laptop bag in hand, confident stride, cinematic wide shot

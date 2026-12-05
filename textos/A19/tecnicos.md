@@ -22,7 +22,7 @@ CTA (fecho): "CONSTRUA SISTEMA COMPLETO — GRÁTIS NO ARCKHÉ AI"
 
 ## IMAGENS
 IMAGEM 1 — "O erro mais comum" [ATENÇêO/capa]
-A developer's desk with dozens of browser tabs open showing different AI tool logos, cluttered and chaotic, while a single dark terminal window sits ignored in the corner of the screen, cool monitor glow in a dim room, cARCKHÉtic realism
+A developer's desk with dozens of browser tabs open showing different AI tool logos, cluttered and chaotic, while a single dark terminal window sits ignored in the corner of the screen, cool monitor glow in a dim room, cinematic realism
 
 IMAGEM 2 — "O Google acaba de"
 A matte white humanoid robot standing in a research lab, multiple sensor arrays visible on its head, engineers reviewing data on a nearby screen, clean technical lighting
@@ -40,4 +40,4 @@ IMAGEM 6 — "Pare de colecionar app" [ENGAJAMENTO]
 A desktop screen mockup with dozens of scattered app icons fading out, replaced by one clean glowing system diagram taking their place, minimalist tech illustration
 
 IMAGEM 7 — "É isso que formamos" [CTA]
-A developer standing confidently in front of a large monitor displaying a completed working system dashboard, dim room lit by screen glow, satisfied posture, cARCKHÉtic realism
+A developer standing confidently in front of a large monitor displaying a completed working system dashboard, dim room lit by screen glow, satisfied posture, cinematic realism

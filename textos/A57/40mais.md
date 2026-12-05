@@ -41,7 +41,7 @@ A weathered hand crossing items off a long handwritten-looking list on a legal p
 IMAGEM 5 — "Cada chatice virou um pedaço de sistema"
 headline: CADA CHATICE | VIROU MÁQUINA
 hook: O trabalho repetido sai da sua mêo e {continua acontecendo}
-A small office at 3am, empty chairs, a single monitor glowing and a printer quietly producing pages by itself, cARCKHÉtic wide shot, screen content abstract and out of focus
+A small office at 3am, empty chairs, a single monitor glowing and a printer quietly producing pages by itself, cinematic wide shot, screen content abstract and out of focus
 
 IMAGEM 6 — "ele nêo vende tecnologia pra ninguém" [ENGAJAMENTO]
 headline: ELE NêO VENDE | TECNOLOGIA
@@ -51,7 +51,7 @@ An accountant shaking hands with a client at the office door while another clien
 IMAGEM 7 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: EXPERIÊNCIA VIRA | INSTRUÇêO
 hook: Vinte anos de prática viram {a regra que a máquina segue}
-Reading glasses resting on a closed notebook beside a laptop that is quietly running, warm dusk light through an office window, cARCKHÉtic still, no visible words
+Reading glasses resting on a closed notebook beside a laptop that is quietly running, warm dusk light through an office window, cinematic still, no visible words
 
 ### ESTRUTURA
 Dor (atender no limite do próprio dia) → possibilidade (a dupla especialista + pessoa de tecnologia) → demonstraçêo (as chatices do mês viram sistema interno) → nome da coisa (construtor de automaçêo) → CTA gratuito (trilha Profissional Liberal Experiente com IA no ARCKHÉ AI) → frase-regra final.

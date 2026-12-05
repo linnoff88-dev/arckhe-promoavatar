@@ -50,7 +50,7 @@ prompt: A man's hands marking clear thresholds on a printed table of numbers wit
 IMAGEM 8 — "Recomeço nêo é apagar" [ENGAJAMENTO]
 headline: RECOMEÇO NêO É APAGAR | É MUDAR DE LUGAR
 hook: leve o que você tem para onde tem {espaço}
-prompt: A man carrying a well used toolbox across an open field toward a new building under construction, wide shot, golden hour light, photorealistic cARCKHÉtic
+prompt: A man carrying a well used toolbox across an open field toward a new building under construction, wide shot, golden hour light, photorealistic cinematic
 
 IMAGEM 9 — "Entre agora no ARCKHÉ AI e comece" [CTA]
 headline: COMECE PELA TRILHA | PROFISSIONAL 2027

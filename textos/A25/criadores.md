@@ -33,12 +33,12 @@ CTA (fecho): "Monta a sua fábrica no ARCKHÉ AI"
 IMAGEM 1 — "Ela trocou de app de ediçêo" [ATENÇêO]
 headline: MAIS UM APP | MESMO ATRASO
 hook: Trocar de ferramenta {nêo é evoluir}, é recomeçar
-A young content creator sits cross-legged on a bed surrounded by a laptop and phone, multiple app icons' glow reflected faintly on her face, an exhausted but determined expression, moody ring-light glow in a bedroom studio setup. Photographic, cARCKHÉtic, no text or app logos visible.
+A young content creator sits cross-legged on a bed surrounded by a laptop and phone, multiple app icons' glow reflected faintly on her face, an exhausted but determined expression, moody ring-light glow in a bedroom studio setup. Photographic, cinematic, no text or app logos visible.
 
 IMAGEM 2 — "O mito é que a próxima IA apaga a de hoje"
 headline: MITO | A PRÓXIMA IA APAGA A DE HOJE
 hook: Cada camada nova {soma na anterior}
-Six glowing translucent panels stacked like a production pipeline, floating above a creator's desk cluttered with a camera and ring light, dim studio room. Photographic, cARCKHÉtic, no text.
+Six glowing translucent panels stacked like a production pipeline, floating above a creator's desk cluttered with a camera and ring light, dim studio room. Photographic, cinematic, no text.
 
 IMAGEM 3 — "Você já manda um prompt, já dá contexto"
 headline: VOCÊ JÁ FAZ ISSO | SÓ NêO SABIA O NOME
@@ -48,27 +48,27 @@ Close-up of hands typing a script outline on a laptop next to a video editing ti
 IMAGEM 4 — "a IA decidindo sozinha o corte, testando" [RETENÇêO]
 headline: A IA CORTA | E TESTA SOZINHA
 hook: Ela testa o ritmo e {ajusta antes de você editar}
-Abstract glowing loop of light trails forming a circular editing timeline above the laptop, dark studio room, blue and magenta tones. CARCKHÉtic, no text.
+Abstract glowing loop of light trails forming a circular editing timeline above the laptop, dark studio room, blue and magenta tones. Cinematic, no text.
 
 IMAGEM 5 — "um sistema por cima garantindo o seu estilo"
 headline: UM SISTEMA | QUE PROTEGE SEU ESTILO
 hook: Por cima de tudo, {nada foge do seu jeito}
-Wide shot of the six-panel pipeline from Image 2 now enclosed in a soft glowing shield, studio room dim, protective calm atmosphere. Photographic, cARCKHÉtic, no lettering.
+Wide shot of the six-panel pipeline from Image 2 now enclosed in a soft glowing shield, studio room dim, protective calm atmosphere. Photographic, cinematic, no lettering.
 
 IMAGEM 6 — "Quem entende a camada, monta a própria fábrica"
 headline: SUA PRÓPRIA | FÁBRICA DE CONTEÚDO
 hook: Nêo é mais um app — {é um sistema seu}
-Wide shot of a small home studio transformed into a mini control room, multiple monitors showing abstract glowing workflows (no text), the creator standing confidently in the center, warm and cool light mixing. Photographic, cARCKHÉtic.
+Wide shot of a small home studio transformed into a mini control room, multiple monitors showing abstract glowing workflows (no text), the creator standing confidently in the center, warm and cool light mixing. Photographic, cinematic.
 
 IMAGEM 7 — "Você já sabe criar. Falta saber orquestrar" [ENGAJAMENTO]
 headline: VOCÊ CRIA | AGORA VAI ORQUESTRAR
 hook: Criar você já sabe, {orquestrar é o próximo nível}
-Close-up of a conductor's baton-like gesture made by the creator's hand over the glowing monitors, symbolic of directing rather than doing everything manually. Photographic, cARCKHÉtic, no text.
+Close-up of a conductor's baton-like gesture made by the creator's hand over the glowing monitors, symbolic of directing rather than doing everything manually. Photographic, cinematic, no text.
 
 IMAGEM 8 — "Isso está na trilha de vídeo com IA" [CTA]
 headline: SUA TRILHA | ESTÁ PRONTA
 hook: Dono da fábrica {nêo troca de ferramenta}
-The creator leaning back in her chair, satisfied smile, studio lights glowing softly behind her, sense of control and confidence. Photographic, cARCKHÉtic, no text in image.
+The creator leaning back in her chair, satisfied smile, studio lights glowing softly behind her, sense of control and confidence. Photographic, cinematic, no text in image.
 
 ## ESTRUTURA
 

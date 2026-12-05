@@ -22,7 +22,7 @@ CTA (fecho): "AMPLIE SUA PROFISSêO — GRÁTIS NO ARCKHÉ AI"
 
 ## IMAGENS
 IMAGEM 1 — "Todo mundo acha que" [ATENÇêO/capa]
-An office worker staring at an empty desk with a nameplate turned face-down, while through the glass wall behind them a colleague at another desk works confidently with a simple automated dashboard glowing on their screen, cool office lighting, cARCKHÉtic realism, tension in composition
+An office worker staring at an empty desk with a nameplate turned face-down, while through the glass wall behind them a colleague at another desk works confidently with a simple automated dashboard glowing on their screen, cool office lighting, cinematic realism, tension in composition
 
 IMAGEM 2 — "O Google mostrou uma"
 A matte white humanoid robot standing in a bright lab, adjusting its own posture with sensors visible, clean technical lighting
@@ -40,4 +40,4 @@ IMAGEM 6 — "Você nêo precisa abandonar" [ENGAJAMENTO]
 A hand holding a professional certificate or diploma next to an open laptop showing a simple flowchart, natural desk lighting, still life photography
 
 IMAGEM 7 — "É isso que formamos" [CTA]
-A professional standing confidently in a bright modern office, laptop under arm, walking toward large windows with daylight streaming in, forward-moving composition, cARCKHÉtic realism
+A professional standing confidently in a bright modern office, laptop under arm, walking toward large windows with daylight streaming in, forward-moving composition, cinematic realism

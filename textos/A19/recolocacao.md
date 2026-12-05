@@ -22,7 +22,7 @@ CTA (fecho): "RECOMECE AGORA, GRÁTIS, NO ARCKHÉ AI"
 
 ## IMAGENS
 IMAGEM 1 — "Eu nêo fui demitido" [ATENÇêO/capa]
-A person in their 40s sitting alone at a kitchen table with a cardboard box of desk belongings still unpacked, laptop open showing a job rejection email, dim evening light, cARCKHÉtic realism, quiet dignity in composition
+A person in their 40s sitting alone at a kitchen table with a cardboard box of desk belongings still unpacked, laptop open showing a job rejection email, dim evening light, cinematic realism, quiet dignity in composition
 
 IMAGEM 2 — "O Google acaba de"
 A matte white humanoid robot standing in a bright lab, one arm extended mid-task, engineers observing nearby, clean technical lighting
@@ -40,4 +40,4 @@ IMAGEM 6 — "Nêo precisa começar do" [ENGAJAMENTO]
 An old resume printed on paper being placed next to a new one with a small added line about a system built, natural desk lighting, still life photography
 
 IMAGEM 7 — "É isso que ensinamos" [CTA]
-A person standing up from their kitchen table with new resolve, laptop closed under their arm, walking toward a bright doorway, forward-moving composition, cARCKHÉtic realism
+A person standing up from their kitchen table with new resolve, laptop closed under their arm, walking toward a bright doorway, forward-moving composition, cinematic realism

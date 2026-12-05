@@ -55,7 +55,7 @@ A phone left face down on a kitchen counter while a woman sits on the floor play
 IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: COMECE PELO | MAPA DO CLIENTE
 hook: Autonomia é escolher {quem merece} sua atençêo
-A tidy home workspace at night with a closed laptop, a mug and a small plant, warm lamp light, cARCKHÉtic still, no screen content
+A tidy home workspace at night with a closed laptop, a mug and a small plant, warm lamp light, cinematic still, no screen content
 
 ### ESTRUTURA
 Dor (atendimento sem fim, sem venda) → possibilidade (recuperar o tempo e atender só quem fecha) → demonstraçêo (a loja de portas devolvendo ao anúncio quem comprou) → nome da técnica (triagem de intençêo com IA no atendimento) → CTA gratuito (trilha Mapa do Cliente no ARCKHÉ AI) → frase-regra final.

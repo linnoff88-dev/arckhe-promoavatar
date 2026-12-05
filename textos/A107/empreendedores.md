@@ -56,7 +56,7 @@ A tall stack of receipts and folders on a small business desk beside an empty ch
 IMAGEM 7 — "A concorrência que nêo esperou" [ENGAJAMENTO]
 headline: NêO FICARAM MAIS ESPERTOS | FICARAM MAIS RÁPIDOS
 hook: Velocidade virou {a única vantagem que compõe}
-Two neighboring shops at dusk, one with a queue of customers outside and the other empty, street level wide shot, cARCKHÉtic light, no signage
+Two neighboring shops at dusk, one with a queue of customers outside and the other empty, street level wide shot, cinematic light, no signage
 
 IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: ESPERAR O PERFEITO | É O MAIS CARO

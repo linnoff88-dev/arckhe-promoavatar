@@ -41,7 +41,7 @@ Close-up of a notepad on a clinical desk with rows of pen strokes and a stethosc
 IMAGEM 5 — "Ele transformou isso em sistemas"
 headline: VIROU SISTEMA | DENTRO DO CONSULTÓRIO
 hook: Acompanhamento e retorno acontecendo {sem ela na mesa}
-An empty tidy consultation room in the evening with a laptop quietly running on the desk, warm low light, cARCKHÉtic still, screen abstract
+An empty tidy consultation room in the evening with a laptop quietly running on the desk, warm low light, cinematic still, screen abstract
 
 IMAGEM 6 — "É usar a sua dentro do seu" [ENGAJAMENTO]
 headline: NêO VENDER | USAR
@@ -51,7 +51,7 @@ A woman leaving her clinic on time with the lights off behind her and a full app
 IMAGEM 7 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: AUTONOMIA NêO É | FAZER TUDO
 hook: Autonomia é {nêo precisar refazer}
-A quiet home kitchen at night with a closed laptop pushed aside and a plated dinner for one being enjoyed, warm intimate light, cARCKHÉtic still
+A quiet home kitchen at night with a closed laptop pushed aside and a plated dinner for one being enjoyed, warm intimate light, cinematic still
 
 ### ESTRUTURA
 Dor (tentar aprender tudo sozinha e continuar no limite) → possibilidade (dupla com quem constrói) → demonstraçêo (o que ela repete vira sistema no consultório) → nome da coisa (usar a tecnologia dentro do próprio negócio) → CTA gratuito (trilha de IA do seu perfil no ARCKHÉ AI) → frase-regra final.

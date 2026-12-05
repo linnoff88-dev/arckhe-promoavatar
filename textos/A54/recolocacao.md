@@ -45,7 +45,7 @@ A van being loaded with a full stack of doors, a rolled blueprint on the passeng
 IMAGEM 6 — "Isso é uma profissêo nova"
 headline: ISSO TEM | NOME
 hook: Implementador de {captaçêo com IA} para comércio
-A man sitting on a stack of doors in a warehouse with a laptop open on his knees, work lights above, cARCKHÉtic portrait, screen dark, no text
+A man sitting on a stack of doors in a warehouse with a laptop open on his knees, work lights above, cinematic portrait, screen dark, no text
 
 IMAGEM 7 — "Nêo pede diploma da área" [ENGAJAMENTO]
 headline: NêO PEDE DIPLOMA | PEDE CASO
@@ -55,7 +55,7 @@ A framed diploma leaning face-in against a wall next to a well-used work bag by 
 IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: COMECE PELO | CONSULTOR DE IA
 hook: O recomeço começa com {um caso}, nêo com uma vaga
-A kitchen table at night with an open laptop, a notebook and house keys beside it, warm lamp light, cARCKHÉtic still, no screen content
+A kitchen table at night with an open laptop, a notebook and house keys beside it, warm lamp light, cinematic still, no screen content
 
 ### ESTRUTURA
 Dor (currículo enviado sem resposta) → possibilidade (resolver um problema caro do comércio local) → demonstraçêo (a loja de portas devolvendo ao anúncio quem comprou) → nome da profissêo (implementador de captaçêo com IA para comércio) → CTA gratuito (trilha Consultor de IA — Do Rótulo ao Resultado no ARCKHÉ AI) → frase-regra final.

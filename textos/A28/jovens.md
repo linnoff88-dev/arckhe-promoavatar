@@ -19,7 +19,7 @@ IMAGEM 1 — "Essa profissêo nem tem nome" [ATENÇêO]
 arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785920313-ARCKHÉagenteshubv.jpg
 headline: A PROFISSêO | QUE AINDA NêO TEM NOME
 hook: {construtor} de sistemas — a vaga que ainda nem existe no anúncio de emprego
-prompt: A close, slightly unsettling shot of a blank white nametag pinned to a young man's hoodie, no text on it at all, standing in a dim server room lit by faint blue rack lights, shallow depth of field, cARCKHÉtic, photorealistic
+prompt: A close, slightly unsettling shot of a blank white nametag pinned to a young man's hoodie, no text on it at all, standing in a dim server room lit by faint blue rack lights, shallow depth of field, cinematic, photorealistic
 
 IMAGEM 2 — "Rafael tem dezenove anos, nunca teve"
 headline: RAFAEL, 19 ANOS | NUNCA TEVE EMPREGO
@@ -42,7 +42,7 @@ prompt: A smartphone screen glowing on a wooden desk showing a simple chat messa
 IMAGEM 6 — "executa e entrega pronto — sem ninguém" [RETENÇêO]
 headline: NINGUÉM NO MEIO | O RESULTADO CHEGA PRONTO
 hook: a parte que ninguém vê é onde mora o {trabalho}
-prompt: A laptop screen showing a finished file icon appearing automatically, timelapse light trails around the desk suggesting time passing fast with no person present, empty chair, photorealistic, cARCKHÉtic
+prompt: A laptop screen showing a finished file icon appearing automatically, timelapse light trails around the desk suggesting time passing fast with no person present, empty chair, photorealistic, cinematic
 
 IMAGEM 7 — "Em cinco dias, o Treinamento"
 headline: 5 DIAS | PRIMEIRA VERSêO NA MêO

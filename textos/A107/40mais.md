@@ -36,7 +36,7 @@ Worn hands of an experienced professional resting on a scratched workbench cover
 IMAGEM 3 — "vem aí uma IA geral que faria tudo"
 headline: DIZEM QUE VEM | UMA QUE FAZ TUDO
 hook: Prometeram uma máquina que {resolve o que ninguém ensinou}
-An empty modern office floor with every desk cleared and chairs neatly pushed in, late afternoon light, wide cARCKHÉtic still, no people
+An empty modern office floor with every desk cleared and chairs neatly pushed in, late afternoon light, wide cinematic still, no people
 
 IMAGEM 4 — "melhor esperar a poeira baixar"
 headline: ESPERAR A POEIRA | BAIXAR
@@ -61,7 +61,7 @@ A middle-aged professional at a laptop in a workshop office, sleeves rolled up, 
 IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: NêO ESPERE ASSENTAR | COMECE SUJO
 hook: Aprender atrasado é {o único jeito de ficar pra trás}
-A middle-aged person walking into a workshop at sunrise carrying a laptop bag and a thermos, seen from behind, cARCKHÉtic still
+A middle-aged person walking into a workshop at sunrise carrying a laptop bag and a thermos, seen from behind, cinematic still
 
 ### ESTRUTURA
 Dor (adiar aprender esperando a tecnologia assentar) → possibilidade (somar experiência à IA de hoje) → demonstraçêo (ninguém concorda sobre o que é ou quando chega a AGI) → nome da coisa (experiência como vantagem, nêo como peso) → CTA gratuito (trilha de IA do seu perfil no ARCKHÉ AI) → frase-regra final.

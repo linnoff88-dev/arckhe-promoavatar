@@ -55,7 +55,7 @@ Two identical mugs on a table, one full and one empty, a phone lying between the
 IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: COMECE PELO | CAMINHO CERTO
 hook: Fundamento aprendido uma vez {vale pra sempre}
-A quiet living room at night with an open laptop on a coffee table and a blanket pushed aside, warm lamp light, cARCKHÉtic still, no screen content
+A quiet living room at night with an open laptop on a coffee table and a blanket pushed aside, warm lamp light, cinematic still, no screen content
 
 ### ESTRUTURA
 Dor (a gente mede a coisa fácil e paga caro por isso) → possibilidade (medir o que virou resultado) → demonstraçêo (a loja de portas que passou a avisar o sistema quem comprou) → nome da técnica (ensinar o sistema com o resultado, nêo com o clique) → CTA gratuito (trilha O Caminho Certo da IA no ARCKHÉ AI) → frase-regra final.

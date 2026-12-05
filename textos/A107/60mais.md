@@ -24,7 +24,7 @@ Quem chegou depois nêo perdeu nada. A corrida ainda nêo começou.
 IMAGEM 1 — "Ninguém te conta que essa corrida" [ATENÇêO]
 headline: A CORRIDA | AINDA NEM COMEÇOU
 hook: Você acha que perdeu a largada de {uma prova sem regra}
-An empty running track at dawn with the starting blocks still stacked at the side of the lane, mist, wide cARCKHÉtic still, no markings legible
+An empty running track at dawn with the starting blocks still stacked at the side of the lane, mist, wide cinematic still, no markings legible
 
 IMAGEM 2 — "Falam de AGI como se fosse um trem"
 headline: FALAM COMO SE | TIVESSE HORÁRIO
@@ -59,7 +59,7 @@ An older person teaching two younger adults at a dining table, everyone leaning 
 IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: CHEGOU DEPOIS | NêO PERDEU NADA
 hook: O melhor momento pra começar é {antes da regra existir}
-An older person walking a garden path in early morning light with purpose, seen from behind, cARCKHÉtic still
+An older person walking a garden path in early morning light with purpose, seen from behind, cinematic still
 
 ### ESTRUTURA
 Dor (achar que já perdeu a corrida da IA) → possibilidade (a corrida nêo tem regra nem largada definida) → demonstraçêo (nem a definiçêo de AGI é consensual) → nome da coisa (é hábito, nêo idade) → CTA gratuito (trilha de IA do seu perfil no ARCKHÉ AI) → frase-regra final.

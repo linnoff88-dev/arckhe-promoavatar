@@ -50,7 +50,7 @@ A teacher walking between school desks with time to stop beside one student, nat
 IMAGEM 7 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: NêO SUBSTITUÍDA | MULTIPLICADA
 hook: Quem tem critério vira {a régua do sistema}
-An empty classroom at dusk with chairs neatly arranged and the teacher's desk clear for the first time, warm window light, cARCKHÉtic still, board wiped clean
+An empty classroom at dusk with chairs neatly arranged and the teacher's desk clear for the first time, warm window light, cinematic still, board wiped clean
 
 ### ESTRUTURA
 Dor (correçêo infinita fora do horário) → possibilidade (o critério do professor vira instruçêo) → demonstraçêo (redações chegando pré-separadas pelos critérios dela) → nome da coisa (dupla educador + pessoa de tecnologia) → CTA gratuito (trilha de IA do seu perfil no ARCKHÉ AI) → frase-regra final.

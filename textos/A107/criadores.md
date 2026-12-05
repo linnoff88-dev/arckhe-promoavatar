@@ -24,12 +24,12 @@ Enquanto a máquina precisa de você, aprenda a mandar nela.
 IMAGEM 1 — "Torcer pela AGI é torcer contra você" [ATENÇêO]
 headline: TORCER POR ELA | É TORCER CONTRA
 hook: O dia em que a máquina fizer tudo é {o dia em que você some}
-A row of identical framed photographs hung along a gallery wall, all exactly the same image, cold gallery light, wide cARCKHÉtic still, no captions
+A row of identical framed photographs hung along a gallery wall, all exactly the same image, cold gallery light, wide cinematic still, no captions
 
 IMAGEM 2 — "quer a IA definitiva, aquela que faz tudo"
 headline: A QUE FAZ TUDO | SOZINHA
 hook: Você pediu a ferramenta que {dispensa quem a usa}
-An empty editing desk with the chair removed and equipment still powered on in a dark studio, blue practical light, cARCKHÉtic still
+An empty editing desk with the chair removed and equipment still powered on in a dark studio, blue practical light, cinematic still
 
 IMAGEM 3 — "todo mundo aperta um botêo e sai igual" [RETENÇêO]
 headline: TODO MUNDO IGUAL | NO MESMO BOTêO
@@ -39,7 +39,7 @@ A vending machine aisle with dozens of identical packages behind glass, harsh fl
 IMAGEM 4 — "ninguém sabe se ela chega"
 headline: NINGUÉM SABE | SE CHEGA
 hook: As previsões vêo de {poucos anos a nunca}
-Two road signs on the same post pointing in opposite directions on an empty highway, dusk, cARCKHÉtic wide shot, no lettering
+Two road signs on the same post pointing in opposite directions on an empty highway, dusk, cinematic wide shot, no lettering
 
 IMAGEM 5 — "a ferramenta ainda exige direçêo"
 headline: A FERRAMENTA | AINDA PEDE DIREÇêO
@@ -54,7 +54,7 @@ A creator's wall covered in torn magazine cutouts and printed reference images p
 IMAGEM 7 — "a vantagem está aqui, na janela" [ENGAJAMENTO]
 headline: A JANELA | É AGORA
 hook: A vantagem existe só enquanto {a máquina precisa de você}
-A narrow beam of light through a half-open studio window falling on a work desk, dust in the air, cARCKHÉtic still
+A narrow beam of light through a half-open studio window falling on a work desk, dust in the air, cinematic still
 
 IMAGEM 8 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: MANDE NA MÁQUINA | ANTES DE VIRAR IGUAL

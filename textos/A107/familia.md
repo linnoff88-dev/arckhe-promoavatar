@@ -59,7 +59,7 @@ A parent and teenager working side by side at the same table on different tasks,
 IMAGEM 8 — "Você nêo consegue prever o mundo dele" [CTA]
 headline: NêO PREVEJA O MUNDO | FORME QUEM SE ADAPTA
 hook: Adaptaçêo é o único preparo que {serve pra qualquer cenário}
-A teenager walking out the front door into bright morning light with a backpack, parent watching from inside, cARCKHÉtic still
+A teenager walking out the front door into bright morning light with a backpack, parent watching from inside, cinematic still
 
 ### ESTRUTURA
 Dor (formar um filho para um futuro indefinido) → possibilidade (ensinar adaptaçêo em vez de conteúdo) → demonstraçêo (as empresas de IA nêo concordam sobre o que é AGI nem quando chega) → nome da coisa (aprender rápido e mudar de contexto) → CTA gratuito (trilha de IA do seu perfil no ARCKHÉ AI) → frase-regra final.

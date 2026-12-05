@@ -38,7 +38,7 @@ A teacher in her late 30s sits at a kitchen table late at night, a stack of pape
 IMAGEM 2 — "Mito. A IA nêo substitui quem ensina a pensar"
 headline: MITO | A IA SUBSTITUI O PROFESSOR
 hook: Ela substitui {quem só ensina a decorar}
-Six glowing translucent panels stacked like a lesson plan floating above a classroom desk, empty classroom in soft evening light. Photographic, cARCKHÉtic, no text.
+Six glowing translucent panels stacked like a lesson plan floating above a classroom desk, empty classroom in soft evening light. Photographic, cinematic, no text.
 
 IMAGEM 3 — "Tem o prompt, que é pedir. O contexto"
 headline: PEDIR | E EXPLICAR A SITUAÇêO
@@ -48,17 +48,17 @@ Close-up of a teacher's hand writing a lesson outline on paper beside an open la
 IMAGEM 4 — "a IA testando hipóteses com o aluno" [RETENÇêO]
 headline: A IA TESTA | HIPÓTESES COM O ALUNO
 hook: Ela erra junto e {corrige o raciocínio}, nêo só a resposta
-Abstract glowing loop of light forming a circular exchange between two small glowing figures at a classroom desk, dim room, blue and amber tones. CARCKHÉtic, no text.
+Abstract glowing loop of light forming a circular exchange between two small glowing figures at a classroom desk, dim room, blue and amber tones. Cinematic, no text.
 
 IMAGEM 5 — "um sistema que garante que nada fuja do plano"
 headline: UM SISTEMA | QUE SEGUE O PLANO PEDAGÓGICO
 hook: Por cima de tudo, {o plano de aula manda}
-Wide shot of the six-panel lesson stack from Image 2 enclosed in a soft glowing shield above a classroom, protective calm atmosphere. Photographic, cARCKHÉtic, no lettering.
+Wide shot of the six-panel lesson stack from Image 2 enclosed in a soft glowing shield above a classroom, protective calm atmosphere. Photographic, cinematic, no lettering.
 
 IMAGEM 6 — "Quem ensina a pensar em camadas"
 headline: FORMAR QUEM PENSA | NêO QUEM DECORA
 hook: O aluno que vem {precisa de professor}, nêo de atalho
-A teacher standing in front of a small group of engaged students, gesturing toward a whiteboard with abstract diagrams (no legible text), warm classroom light, sense of purpose. Photographic, cARCKHÉtic.
+A teacher standing in front of a small group of engaged students, gesturing toward a whiteboard with abstract diagrams (no legible text), warm classroom light, sense of purpose. Photographic, cinematic.
 
 IMAGEM 7 — "Você já sabe ensinar. Falta nomear cada etapa" [ENGAJAMENTO]
 headline: VOCÊ JÁ ENSINA | AGORA NOMEIA CADA ETAPA
@@ -68,7 +68,7 @@ Close-up of the teacher's hands organizing small labeled cards into a sequence o
 IMAGEM 8 — "A trilha de IA para educadores" [CTA]
 headline: SUA PRIMEIRA AULA | COMEÇA AGORA
 hook: Professor que ensina com IA {comanda, nêo compete}
-The teacher closing her laptop with a confident smile, classroom softly lit by morning sun through windows, sense of resolve. Photographic, cARCKHÉtic, no text.
+The teacher closing her laptop with a confident smile, classroom softly lit by morning sun through windows, sense of resolve. Photographic, cinematic, no text.
 
 ## ESTRUTURA
 

@@ -2,13 +2,13 @@ Formato escolhido: comparaçêo
 Ganchos descartados: "Transforme IA em vendas." (slogan do público, fecha em si); "Anúncio com IA custa menos." (afirmaçêo que fecha em si); "Sua produçêo de vídeo está cara." (dor sem lacuna); "A IA está impossível de identificar." (é o tema, nêo a consequência no caixa).
 
 ### FALA
-Onze mil na produtora. Zero de retorno. O Rafael tinha uma loja de móveis e um vídeo bonito que ninguém assistiu até o fim. No mês seguinte ele publicou outra coisa: a mesma sala de estar em duas versões, uma fotografada, outra gerada, e a pergunta qual é qual. Nêo gastou diária, nêo gastou estúdio. O comentário mais curtido foi um cliente jurando que a falsa era a real. Aquele post trouxe orçamento. Repara na diferença: o vídeo caro mostrava o produto. O barato criou uma dúvida que a pessoa precisou resolver. Atençêo nêo se compra, se provoca. Entre agora no ARCKHÉ AI e comece pela trilha Prompt Director, Imagens e CARCKHÉ com IA. Produçêo alta nêo é mais vantagem. Ideia é.
+Onze mil na produtora. Zero de retorno. O Rafael tinha uma loja de móveis e um vídeo bonito que ninguém assistiu até o fim. No mês seguinte ele publicou outra coisa: a mesma sala de estar em duas versões, uma fotografada, outra gerada, e a pergunta qual é qual. Nêo gastou diária, nêo gastou estúdio. O comentário mais curtido foi um cliente jurando que a falsa era a real. Aquele post trouxe orçamento. Repara na diferença: o vídeo caro mostrava o produto. O barato criou uma dúvida que a pessoa precisou resolver. Atençêo nêo se compra, se provoca. Entre agora no ARCKHÉ AI e comece pela trilha Prompt Director, Imagens e Cinema com IA. Produçêo alta nêo é mais vantagem. Ideia é.
 
 ## SOBREPOSIÇÕES
 ATENÇêO: onze mil na produtora, zero de retorno
 RETENÇêO: o post que custou nada e trouxe orçamento — e o que ele tinha de diferente
 ENGAJAMENTO: comenta quanto você já gastou num vídeo que ninguém assistiu
-CTA: trilha Prompt Director — Imagens e CARCKHÉ com IA, no ARCKHÉ AI
+CTA: trilha Prompt Director — Imagens e Cinema com IA, no ARCKHÉ AI
 
 ## IMAGENS
 IMAGEM 1 — "Onze mil na produtora. Zero de retorno." [ATENÇêO]
@@ -52,4 +52,4 @@ hook: produçêo alta nêo é mais vantagem, {ideia} é
 prompt: A Brazilian small business owner opening a laptop at the store counter before opening hours, keys and coffee beside it, focused, photorealistic editorial
 
 ## ESTRUTURA
-Dor (dinheiro alto em produçêo sem retorno) → possibilidade (a dúvida visual custa pouco e gera atençêo) → demonstraçêo (Rafael, as duas salas, o cliente que errou, o orçamento que entrou) → CTA gratuito (trilha Prompt Director — Imagens e CARCKHÉ com IA, ARCKHÉ AI). Lacuna aberta em "onze mil, zero de retorno" e fechada em "produçêo alta nêo é mais vantagem, ideia é".
+Dor (dinheiro alto em produçêo sem retorno) → possibilidade (a dúvida visual custa pouco e gera atençêo) → demonstraçêo (Rafael, as duas salas, o cliente que errou, o orçamento que entrou) → CTA gratuito (trilha Prompt Director — Imagens e Cinema com IA, ARCKHÉ AI). Lacuna aberta em "onze mil, zero de retorno" e fechada em "produçêo alta nêo é mais vantagem, ideia é".

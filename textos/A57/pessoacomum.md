@@ -51,7 +51,7 @@ A small shop counter at closing time with a full cash drawer and the two owners 
 IMAGEM 7 — "Entre agora no ARCKHÉ AI" [CTA]
 headline: NêO É SABER | É COM QUEM SENTA
 hook: A tecnologia é a parte fácil, difícil é {achar a outra metade}
-Two people walking out of a small storefront together at dusk, one carrying a laptop bag and one a toolbag, cARCKHÉtic still, no branding
+Two people walking out of a small storefront together at dusk, one carrying a laptop bag and one a toolbag, cinematic still, no branding
 
 ### ESTRUTURA
 Dor (achar que tecnologia é para os outros) → possibilidade (a dupla especialista + pessoa de tecnologia) → demonstraçêo (os três passos, com o terceiro como virada) → nome da coisa (usar a tecnologia dentro do próprio serviço) → CTA gratuito (trilha O Caminho Certo da IA no ARCKHÉ AI) → frase-regra final.

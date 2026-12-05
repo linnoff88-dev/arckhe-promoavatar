@@ -19,7 +19,7 @@ IMAGEM 1 — "Rafael tinha 12 automações no" [ATENÇêO]
 arquivo: /home/nmaldaner/projetos/ARCKHÉccbot/state/midia/1785920313-ARCKHÉagenteshubv.jpg
 headline: 12 automações rodando | nenhuma sozinha
 hook: doze fluxos {travados} esperando alguém clicar de novo
-Wide shot of a cluttered home office desk at night, a laptop screen showing a tangled flowchart of disconnected automation nodes with red warning icons, a young technician's hand frozen mid-air over the mouse, empty energy drink cans, blue monitor glow, shallow depth of field, cARCKHÉtic realism, moody tension
+Wide shot of a cluttered home office desk at night, a laptop screen showing a tangled flowchart of disconnected automation nodes with red warning icons, a young technician's hand frozen mid-air over the mouse, empty energy drink cans, blue monitor glow, shallow depth of field, cinematic realism, moody tension
 
 IMAGEM 2 — "Nenhuma rodava sozinha — ele clicava"
 headline: cada etapa dependia | dele clicar
@@ -34,7 +34,7 @@ Split composition on a single desk: left side a small sticky note pad covered in
 IMAGEM 4 — "Um sistema que recebe pedido, decide"
 headline: pedido entra | sistema decide sozinho
 hook: nenhum humano no meio do {caminho}
-Macro shot of a phone lying on a desk with a message notification glowing, next to it a small server rack blinking in the dark background, light trail visually connecting phone to server, photorealistic, cARCKHÉtic depth, no visible text on screens
+Macro shot of a phone lying on a desk with a message notification glowing, next to it a small server rack blinking in the dark background, light trail visually connecting phone to server, photorealistic, cinematic depth, no visible text on screens
 
 IMAGEM 5 — "Fila, worker e agente, rodando numa"
 headline: fila, worker, agente | rodando juntos
