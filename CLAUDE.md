@@ -1,6 +1,6 @@
 # promoavatar
 
-Derivado do `ARCKHÉclubpromover` com **portêo humano**: o bot escreve os textos e
+Derivado do `ARCKHÉbrandlinksmover` com **portêo humano**: o bot escreve os textos e
 PARA. Quem gera os avatares no HeyGen é você; quando terminar, `/aprovar A#N`
 libera o download e o reel.
 
