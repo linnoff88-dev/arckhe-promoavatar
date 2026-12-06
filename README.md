@@ -1,4 +1,4 @@
-[![arckhe-promoavatar — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-promoavatar/)
+[![arckhe-promoavatar — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-promoavatar/guia/)
 
 # promoavatar
 
